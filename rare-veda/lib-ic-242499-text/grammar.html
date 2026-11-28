@@ -1,0 +1,767 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-242499-text/grammar.html">
+<link rel="prev" href="algebra.html">
+<link rel="next" href="asoka-pillars.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>39. GRAMMAR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#391-grammar" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+39. GRAMMAR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ancient and Mediaeval India Vol. I (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-and-medieval-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANCIENT AND MEDIEVAL INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS TO VOL. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="savitri-surya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SAVITRI––SURYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-hymns-of-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CONTENTS TO VOL. I · HYMNS OF THE RIG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-hymns-of-the-rig-veda-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CONTENTS TO VOL. I · HYMNS OF THE RIG-VEDA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-hymns-of-the-rig-veda-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CONTENTS TO VOL. I · HYMNS OF THE RIG-VEDA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-hymns-of-the-rig-veda-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CONTENTS TO VOL. I · HYMNS OF THE RIG-VEDA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="das-yus.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DAS YUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-aitareya-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CONTENTS TO VOL. I · AITAREYA BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-aitareya-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CONTENTS TO VOL. I · AITAREYA BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yajur-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. YAJUR-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="satapatha-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SATAPATHA-BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="talavak-vra-tip-vmishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TALAVAK.VRA-TIP.VMISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chandogya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHANDOGYA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SANKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-practices.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. YOGA PRACTICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. NYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaiseshika.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. VAISESHIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimansa.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. MIMANSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-bodha.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ATMA-BODHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CONTENTS TO VOL. I · BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-bhagavad-gita-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CONTENTS TO VOL. I · BHAGAVAD-GITA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="padma-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PADMA-PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="puranas.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. PURANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="origin-of-visnu-and-siva-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ORIGIN OF VISNU AND SIVA WORSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vallabhacharyas-or-maharajas.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. VALLABHACHARYAS OR MAHARAJAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-code-of-manu.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CONTENTS TO VOL. I · CODE OF MANU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-code-of-manu-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CONTENTS TO VOL. I · CODE OF MANU (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="woman-s-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. WOMAN'S PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-practice-in-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. MEDICAL PRACTICE IN RIG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ayur-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. AYUR-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charaka-sushruta.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. CHARAKA. / SUSHRUTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duties-of-a-physician.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. DUTIES OF A PHYSICIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. MEDICINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CONTENTS TO VOL. I · ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-astronomy-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. CONTENTS TO VOL. I · ASTRONOMY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="algebra.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. ALGEBRA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+39. GRAMMAR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="grammar.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+39. GRAMMAR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#391-grammar" class="md-nav__link">
+<span class="md-ellipsis">
+39.1 GRAMMAR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="asoka-pillars.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ASOKA PILLARS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. CONTENTS TO VOL. I · ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-architecture-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. CONTENTS TO VOL. I · ARCHITECTURE (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#391-grammar" class="md-nav__link">
+<span class="md-ellipsis">
+39.1 GRAMMAR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-39-grammar">Chapter 39: GRAMMAR<a class="headerlink" href="#chapter-39-grammar" title="Permanent link">&para;</a></h1>
+<h2 id="391-grammar">39.1 GRAMMAR<a class="headerlink" href="#391-grammar" title="Permanent link">&para;</a></h2>
+<p>for the routine of students, the Hindu system has the advantage o f guarding against preconceived grammatical theories, founded on mere speculation; and that even its artificial and technical contrivances stimulate the powers of combination to an extent which allows its influence to be compared to that of the study of mathematics. That a science based on religion, and studied with enthusiasm from the earliest periods of ancient India, should have produced a widely-spread and important literature, might be anticipated. W hilst some who first worked in this field o f literature left nothing but their names, the celebrated Panini bequeathed to posterity one of the oldest and most renowned books ever written in any language.</p>
+<p>The work o f P&amp;nini is believed to be the Vedanga, which is called Yyakarana; and it is in all probability the only work which has dealt with this subject in that ex­ haustive and masterly mode which led to its being attributed to inspiration. O f Panini’ s personal history nothing is known, except that he was a native of Salatura, to the north-west of Attock, on the Indus, and that his mother was called D&amp;kshi,— showing, that on his mother’ s side he was descended from the celebrated family o f Daksba.</p>
+<p>Professor Groldstiicker considers it very probable that Panini lived previous to Sakyamunt, the founder o f the Buddhist religion, whose death took place about 543 b .c ., but that in the actual state of Sanskrit philology it is impossible to obtain an exact date of his life.</p>
+<p>“ The rules o f PAuini were criticised and. completed by Katyayana, who, according to all probability, was the teacher, and therefore the contemporary of Patanjali. ’ 1</p>
+<p>Khtyayana, in his turn, was criticised by Pataujali;<sup id="fnref:p398-1"><a class="footnote-ref" href="#fn:p398-1">1</a></sup></p>
+<p>PANINI.</p>
+<p>PRATISAKHYAS.</p>
+<p>385 and these three sages are “ the canonical triad of the gramma­ rians of India.”</p>
+<p>Their works are so remarkable, that “ in their own department ” they are said to exceed in merit nearly all, if not all, grammatical productions of other nations.”</p>
+<p>The best running commentary on Panini is that called the Kasikavritti, by Vfimana Jayaditya. Besides the Vyakarana, the Vedfmga called Siksha is also attributed to Panini, and in addition to these grammatical works there are some writings called Pratisfikhyas, which have the ap­ pearance of being grammatical, and have been supposed to be older than the work of the great grammarian; but these Prati­ sfikhyas deal merely with ready-made words as they occur in the Veda, and their main object is to record Vedic peculiarities in order to ensure the safety of Vedic texts.</p>
+<p>And it is observed, that the very fact of their doing this more fully and more com­ pletely than Panini, is one kind of evidence that they were later than Panini, whose work claims to be as much a grammar of the Vedic as of the classical Sanskrit.</p>
+<p>Other internal evidence is afforded by the fact, that in the Pratisfikhyas the existence of Vyakarana is pre-supposed, without which they would be unin­ telligible ; and that although the object of these treatises is not grammatical, their authors are observed occasionally to yield to the temptation of giving an opinion on grammar, apparently, in order to correct or modify rules laid down by Panini.</p>
+<p>It may fiu’ther be added, that the Pratisfikhyas are never allowed in Sanskrit literature to be Vedfmgas; whereas Panini Js work is invariably ranked as one of those supplementary Vedic produc­ tions. In more recent periods, some attempts have been made in India to fashion new systems o f grammar with a terminology differing from that of Panini; but their success has been only partial, and on the whole of so little durability, that the system and terminology of Panini is paramount even in the present day. The most important grammarians of such new schools are Hemachandra and Vopadeva.</p>
+<p>But the system o f the former is as yet only known through references made to it by Hemachandra himself in some o f his other works, particularly in a renowned commentary of his on dhatus (the Dhatu-Parayana).</p>
+<p>Vopadeva was a grammarian of considerable fame, especially in his native country, Bengal.</p>
+<p>His work was so fortunate as to have an ex­ cellent commentator in Durgadasa; and we are told, that whilst in itself Vopadeva’s grammar would be quite insufficient for a thorough attainment o f classical Sanskrit, yet when supplemented by Durgadasa’s commentary, it becomes worthy o f study as a learned contribution to the literature o f Sanskrit grammar.</p>
+<p>L e x ic o g r a p h y. Before entering upon this department of philology, it must be borne in mind that Hindus do not understand by a lexicon such a dictionary as European philologists would require. Sanskrit lexicon is not strictly an alphabetical arrangement o f words with their various meanings.</p>
+<p>N or when a Sanskrit lexi­ cographer gives various meanings, docs he arrange them in the logical or historical sequence expected in a scientific European dictionary.</p>
+<p>N or, again, was it from the lexicographer that Hindus expected etymologies o f words that task devolved upon grammarians, or was performed by the commentators on Sanskrit vocabularies.</p>
+<p>But although vocabularies, these works are ranked by Sanskrit scholars not only as works o f merit, but as works indispensable for the attainment o f a thorough and complete, knowledge o f the Sanskrit language.</p>
+<p>Sanskrit lexicons or vocabularies are characterized by the purpose for which they are written; and this is a point o f especial interest to those who arc not studying philology, but who are endeavour-</p>
+<p>387</p>
+<p>TYPE OP A SANSKRIT NATIVE LEXICON. ing to obtain correct and familiar knowledge of national Hindu character.</p>
+<p>The purpose aimed at in these vocabularies is', in fact, different from that proposed by the dictionaries o f Europe. The type of a Sanskrit native lexicon is a vocabulary consisting of two parts: the on e,. exhibiting synonymous words for the same idea; the other, 'explaining the many meanings which attach to single words.</p>
+<p>Thus, in the first part of such a work will be found synonyms for heaven, God (or different gods), for planets, stars, time, and divisions o f tim e; for crime, virtue, language, sound, earth, hell, water, &amp;c.</p>
+<p>And in its second park, certain words, assumed to be words o f peculiar importance, are singled out and explained. The first parts are, therefore, dictionaries of synonyms, and although the product of Sanskrit science in its earliest period, are works unequalled in any contemporary literature.</p>
+<p>These synonyms are not arranged alphabetically, and the order in which the ideas are marshalled is more or less arbitrary; but nevertheless, a certain land o f systematic arrangement may be detected, and unconscious hints are given of the manner and the order in which various objects o f the visible world, and o f the invisible world, presented themselves to the Hindu mind. In the second part of such' a lexicon, where single words with various meanings are placed in sequence, some sort o f alpha­ betical arrangement is observed.</p>
+<p>This usually consists in clas­ sifying them according to their final consonants, final vowels not</p>
+<p>But some lexicographers even take being taken into account. a further step; for after having classed words according to their final consonants alike, they further arrange these in the order o f the alphabet according to their initial sounds.</p>
+<p>Tins is not affected with the strict accuracy o f a European dictionary, but in a mode which, on the whole, suffices for the discovery of a word without much inconvenience or loss of time.</p>
+<p>Some rare and exceptional cases occur, in which the author has arranged the l e x i c o g r a p h y. second part o f his dictionary merely according to initial sounds, without regarding their final consonants.</p>
+<p>And again, we are told o f lexicographical whims which induced authors to arrange words neither according to their final nor their initial sounds, but solely with reference to the space which his explanations would occupy.</p>
+<p>Tims, words with their meanings and the author’s explanatory additions might occupy the fourth part, or the half, or the whole of a sloka, he., eight, sixteen, or thirty-two syllables or more, and be classified accordingly. W e have now described the type o f a classical Hindu diction­ ary, but without considering the greater or less completeness with which it treats the subject-matter o f its two distinctive parts.</p>
+<p>There was, and we might say there could not fail to be, considerable differences between the various works o f this cate­ gory.</p>
+<p>For, in addition to individual differences in their authors, it must be remembered that the books were written at various periods, and had to satisfy the demands peculiar to each period; some words having acquired greater importance and others having become less interesting to certain men and at certain eras. In addition to these types o f Sanskrit vocabularies, there axe vocabularies which may be called supplementary, being intended to complete that which w'as done by their predecessors.</p>
+<p>Some of these works deal with the synonyms o f the first part, but more usually they are devoted to the homonyms of the second part, and only intended, therefore, to supplement previous works which have already given the synonyms. As in other Hindu sciences, so also in Hindu lexicography, all which refers to exterior arrangement is regulated by reference to tradition and custom.</p>
+<p>As a rule, therefore, the first part of a native vocabulary which contains synonyms must be followed by a second part containing homonyms; but this second part has sometimes a supplementary character, and in this case it</p>
+<p>389</p>
+<p>YASKA.</p>
+<p>KOSHAS. may form an independent work, quite separate from the chapter o f synonyms which it usually precedes. The first trace o f lexicography in Sanskrit occurs during the Vedic period, when lists of words collected by Yaska were given in a work called Nighantn.</p>
+<p>This Nighantu was the precursor o f the Nirukta, which is another work by Yaska; and one of such importance as an excgetical work, that it became one o f the Vedangas.</p>
+<p>Yfiska’s lists are distributed over five short chapters, the first three o f which contain synonyms, whilst the last two merely enumerate words without giving their meanings. Amongst the synonyms are words denoting earth, sky, ray o f light, regions, night, dawn, speech, sacrifice, &amp; c.; hut also verbs, expressing, for instance, such notions as shining, eating, being angry, moving. Yaska’s vocabulary may thus he regarded as the germ from which two important classes o f works developed: the one, the class with which we were concerned when treating o f gram m ar; the other, that with which we have just been dealing.1 The former is the Dhatupatha, or list o f dhatus, which we observed are generally hut inaccurately called verbal roots.</p>
+<p>The second class are the Koshas, or vocabularies, of which we have just beeh considering the characteristic features.</p>
+<p>The oldest Kosha is the Amarakosha, which was composed by Amarasinha, an author who probably did not live later than the third century after Christ.</p>
+<p>The Amarakosha was supplemented by several works, o f which the Trikandaseslia o f Purushottama, and the. Sabdaratnavali of Mathuresa, are the most conspicuous.</p>
+<p>Another Kosha which lays claim to antiquity, is the AbhidMnaratnamala o f Halayudha; and of later works, the Bliuriprayoga o f Padmanftthadatta, and the Haimakosha, or Kosha o f Ilemachandra, may be mentioned.</p>
+<p>Hemachandra gave to the first part o f his work, which treats on synonyms, the name o f Abhidh&amp;nachin-<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">2</a></sup></p>
+<p>L E X IC O G R A P H Y. tam ani; the latter part of his work was supplemented by the Viswaprakasa o f Malieswara. For further details, see Colebrooke’s Essays, vol. i. p. 50 If.; and Professor W ilson's Preface to the first edition of his D ic­ tionary, also edited by Dr. Rost, with valuable notes, in W ilson's W orks, vol. v., p. 158 ff'. “ The bracket is almost exclusively an original Indian form of capital.” — Fergusson, H ist. Ancni., vol. ii. p. 604.</p>
+<p>CHAPTER X X I. No temples mentioned in the earliest Sanskrit literature.—Cities and palaces in poems and dramas.— 'Extant Buddhist monuments, b.c. 250.—Sanskrit works on architecture.—Dravidian architecture^ a .d , 857, described.—Sanskrit works.— Rdm Rdz.—Northern Hindu style, from seventh century, a . d .—Ellora a :&lt;l Elephanta.— Temples in Rajputana.—Remarks on ethnology. The ancient architecture of India is so amazing, that the first European observers could not find terms sufficiently intense to express their wonder and admiration; and although the vividness of such emotions subsides on more intimate acquaintance, the most sober critics still allow that it is both wonderful and beautiful. Although we can, however, energetically praise the “ ancient architecture of In d ia/’ we cannot speak of the “ architecture of ancient India” without explanation.</p>
+<p>The older Sanskrit litera­ ture. does not, apparently, recognise it as a sacred art, and does not therefore give any treatise on the subject.</p>
+<p>The religion of the Yedas did not require temples.</p>
+<p>Each dwelling was furnished with a room for sacred fire, and when fresh fire was to he gene­ rated for a grand ceremonial, we read of a certain space being enclosed for the purpose,— such places of worship duly arranged, whether covered or uncovered, being occasional and temporary. Some preparation of this kind may be seen in the picture from A janta/ which represents the coronation of the king who had conquered Ceylon.</p>
+<p>The horse is presented for sacrifice, before which divine object worshippers fall prostrate.</p>
+<p>Below this group there is a line of posts or pillars, reminding one that in the Rig-Veda the rays of light which rise up in the east at day-break are by one poet compared to the “ pillars planted at sacrifices, whilst another desires that " the posts which devout men have cut d o w n ,........... arranged in bright (garments) . . . . . ranging in rows like sw ans...........entire in all parts and girded with r-n„ s ........... ” may he a protection in battle.</p>
+<p>This scene is un­ doubtedly in the open air, as we believe was the sacrifice on the plains of Kurukshetra, with the description of which the great poem of the Mahftbhkrata commences.3</p>
+<p>Asramas or Hermitagas are mentioned in the code o f Manu, as also in the poem s; but these abodes of learned ascetics and pupils were apparently mere collections of rustic huts.</p>
+<p>The description of the town of Ayodhyft in the RAm&amp;yana is, perhaps,</p>
+<p>■ The same custom being apparently<sup id="fnref:p406-1"><a class="footnote-ref" href="#fn:p406-1">3</a></sup> From a fresco, in Cave 17, at Ajauta.</p>
+<p>395</p>
+<p>D E SC R IPT IO N S OP A N C IE N T B U IL D IN G S. the oldest record of positive building to be found in Sanskrit: “ the houses formed one continual row of equal h eigh t,.............. and it was beautified with gardens and with gates.”</p>
+<p>Nothing is said o f temples.</p>
+<p>W hen the old king of Ayodhya prepared to inaugurate his son, Rfima, as vice-king, the spy of the envious step-mother looks out from an upper window or balcony, and tells her what passes in the streets.</p>
+<p>In the story of Nala and Damayanti, the abodes of kings are more fully described.</p>
+<p>The lofty balcony or belvedere, from which distant travellers are seen, is never omitted.</p>
+<p>In the dramas we have towns and streets, and a beautiful dwelling-house, where “ the top of the gate is lofty, and gives one the pleasure of looking up to the clouds.”</p>
+<p>The first court is surrounded by dwellings, “ white as the m oon /’ and “ golden steps set with coloured stones lead to the upper cham­ bers. ’</p>
+<p>In the second court are the stables, with carriage-oxen, fighting-rams, and a monkey.</p>
+<p>The third and the fourth courts are devoted to amusements.</p>
+<p>The sixth court, in which jewellers are working, is entered by an arched gateway o f gold and gems. Ihc seventh and last court contains an aviary, and opens into a lovely garden.</p>
+<p>W e also read in the dramas of courts o f justice and of temples; but the garden in which the shrine was placed served, apparently, as a temple, or, at all events, was more notable than any building.</p>
+<p>W e must not forget the splendid pavilions erected for sports and tournaments, described in the Malmbharata; but these were but temporary, however glittering.</p>
+<p>W e under­ stand, however, that in untranslated passages of the same poem, palaces are described, w hich were substantial and intended to be permanent.</p>
+<p>Nevertheless, there are no architectural remains o f the classic Sanskrit period; and no discovery more startled our first Orientalists than the comparatively recent date o f the primaeval, pre-historic, stupendous, and mysterious caves and temples for which India had become celebrated. The most famous are the rock-cut caves in western India; they are cut out of the Amygdaloid hills, this mode o f architec- Aure being apparently a fashion introduced by Buddhists. lias the signal advantage o f protecting the work o f architect and sculptor from the tlu'ee-fold destruction caused by insects, rain, and vegetation.</p>
+<p>B u d d h is t A r c h it e c t u r e.</p>
+<p>W e explained in the Introduction to this volume that Buddh­ ism was a religious revolt which struggled with Brahmanism for about a thousand years.</p>
+<p>It was then defeated and expelled, and left no sign except its architecture.</p>
+<p>One o f the main principles o f Buddhism was the equality o f all m ankind; consequently, arrangements previously required for a few Brahmans, were, under Buddhism, needed for multitudes.</p>
+<p>A nd another effect o f the doctrine o f equality was, that if an unprivileged foreigner or nishdda knew how to build better than men wearing the sacred thread, Buddhism had no law against employing the foreigner or low -boni man o f genius.</p>
+<p>Buddhism had also within itself peculiarities, which demanded architecture peculiar to itself. Unlike the V edic Hindus who worshipped the appearances o f Nature, as symbols o f unseen deity, the Buddhists worshipped memorials o f their teacher and ultimately his sculptured image. There is m uch in the history o f Buddhism which requires elucidation.</p>
+<p>W e do not know what first induced Buddhists to excavate rather than to build, and we cannot distinctly trace the connection to which architecture is supposed to point,— between Buddhists, Persepolitans, Assyrians, Greeks, and people in India o f apparently an older race than the Aryan Hindus.1</p>
+<p>Then, again, we long to know whence came the cliurch-like form o f the Buddhist Chaitya Temple.</p>
+<p>A nd whilst awaiting further in-<sup id="fnref:p409-1"><a class="footnote-ref" href="#fn:p409-1">4</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0407.jpg" alt="Page 407 of the scan: a picture, a plate or a page with little text." loading="lazy" width="840" height="527">
+<figcaption><strong>Scan page 407.</strong> Page 407 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 398–409 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ancient_and_Mediaeval_India_Vol._I/nid=242499">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p398-1">
+<p>Chambers’ Encyclopedia For the</p>
+<p>Sanskrit Language, and Goldatiieker’s literature connected with PAnini, ,e,</p>
+<p>plnini. Preface to Colebrooko’s Grammar of the&#160;<a class="footnote-backref" href="#fnref:p398-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-1">
+<p>See ante, p. 381.&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-1">
+<p>Wilson's tram., vol. iii. p. 215; continued even in the seventh century,</p>
+<p>^ -T e d a , w. 52. a.d . Ante, p. So.&#160;<a class="footnote-backref" href="#fnref:p406-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-1">
+<p>Alexander the Great left Greek and</p>
+<p>signs of Greek influence at dates someother foreign artists in India, about the</p>
+<p>what earlier than our own era ; whilst year B.e. 326; and sculptures found in</p>
+<p>no Buddhist monument claims to bo Kashmere, and coins struck in mints os-</p>
+<p>earlier than about b . c . 217. tahlished on the Indus, give undoubted&#160;<a class="footnote-backref" href="#fnref:p409-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="algebra.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 38. ALGEBRA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+38. ALGEBRA
+</div>
+</div>
+</a>
+<a href="asoka-pillars.html" class="md-footer__link md-footer__link--next" aria-label="Next: 40. ASOKA PILLARS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+40. ASOKA PILLARS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
