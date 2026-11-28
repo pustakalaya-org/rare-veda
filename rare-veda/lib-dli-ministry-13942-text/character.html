@@ -1,0 +1,859 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-dli-ministry-13942-text/character.html">
+<link rel="prev" href="social-system.html">
+<link rel="next" href="chivalry.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. Character - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-character" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. Character
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu superiority (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-superiority.html" class="md-nav__link">
+<span class="md-ellipsis">
+Hindu Superiority
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="constitution.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Constitution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="antiquity.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Antiquity
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Government
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="social-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Social System
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. Character
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="character.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. Character
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-character" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Character
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chivalry.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chivalry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patriotism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Patriotism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="valour.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Valour
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-position-of-women.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Position of Women
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreign-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Foreign Relations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-colonization.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Hindu Colonization
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lyric-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Lyric Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ethico-didactic-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Ethico-Didactic Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="science.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Science
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="music.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Music
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-sciences.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Other Sciences
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arts.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Arts
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="commerce-and-wealth.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Commerce and Wealth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliographical-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Bibliographical Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-character" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Character
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-character">Chapter 5: Character<a class="headerlink" href="#chapter-5-character" title="Permanent link">&para;</a></h1>
+<h2 id="51-character">5.1 Character<a class="headerlink" href="#51-character" title="Permanent link">&para;</a></h2>
+<p>modern, can show such high character as that of the Ancient Hindus?</p>
+<p>Their generosity, simplicity, honesty, truthfulness, courage, refinement and chivalry are proverbial.</p>
+<p>In fact, the elements were so mixed in them that nature might stand up and say to all the world, “ These were men.”</p>
+<p>The first and highest virtue in man is truthfulness. Chaucer says :—</p>
+<p>Truth is the highest thing that man may keep.</p>
+<p>From the. earliest times, the</p>
+<p>Hindus have always been praised by men of all countries and creeds for their truthfulness.</p>
+<p>Strabo says: “They are so honest as neither to require locks to their doors nor writings to bind their agreements.” *</p>
+<p>Arrian (in the second century), the pupil of Epictetus, says that “no Indian was ever known to tell an untruth.”*</p>
+<p>This, making a due allowance for exaggeration, is no mean praise.</p>
+<p>Hioven-thsang, the most famous of the Chinese travellers, says:</p>
+<p>“The</p>
+<p>Indians are distinguished by the straightforwardness and honesty of their character.</p>
+<p>With regard to riches, they never take anything unjustly; with regard justice, they make even excessive concessions sireignicorwarcnoss is the leading feature of their saaninié. tration.”<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">1</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">2</a></sup></p>
+<p>Khang-thai, the Chinese ambassador to Siam, says, that Su-We, a relative of Fauchen, King of Siam, who came to India about 231 A.D., on his return reported to the king that “the Indians are straightforward and honest.” *</p>
+<p>“In the fourth century, Friar Jordanus tells us that the people of India are true in speech and eminent in justice.” *</p>
+<p>Fei-tu, the ambassador of the Chinese Emperor Yangti to India in 605 A.D., among other things points out as peculiar to the Hindus that “they believe in solemn oaths,’ ®</p>
+<p>Idrisi, in his Geography (written in the 11th century), says: “The Indians are naturally inclined to justice, and never depart from it in their actions. Their good faith, honesty and fidelity to their engagements are well known, and they are so famous for these qualities that people flock to their country from every side.” *</p>
+<p>In the thirteenth century, Shams-ud-din Abu Abdullah quotes the following judgment of Bedi-ezr Zeman: “The Indians are innumerable, like grains of sand, free from deceit and violence. They fear neither death nor life.” *</p>
+<p>Marco Polo (thirteenth century) says: “ You must know that these Brahmins are the best merchants in the world and the most truthful, for they would not tell a lie for anything on earth.’’°</p>
+<p>Kamal-ud-din Ibd-errazak Samarkandi (1413-1482), who went a8 ambassador of the Khakan to the prince of Calicut and to the King of Vidyanagar (1440-1445), bears testimony to “the perfect security which merchants enjoy in that country.”". “Max Muller's India: What can it teach us? p. 55, °Marco Polo, ed. H. Yule, Vol. II, p. 354. *Max Muller's India: What can it teach us? p, 275, “Elliot's. History of India, Vol. I, p. 88. “India: What can it teach us? p. 275. _ ©Marco Polo, ed. H. Yule, Vol. II, p. 350, "Notices des Manuscrits, Tom, xiv, p. 436.</p>
+<p>Abul Fazal says: “The Hindus are admirers of truth and of unbounded fidelity in all their dealings.” *</p>
+<p>“Two hundred years ago you did not need to give written receipts for money or written promise for a trust placed in your hands.</p>
+<p>Your immense banking business three centuries ago was carried on by word of mouth.</p>
+<p>So much so that Phillimore and later writers speaking of the Indians said that they were a peculiarly truthful people.</p>
+<p>Truth was specifically an Indian virtue ”?</p>
+<p>Sir John Malcolm says: “Their truth is as remarkable as their courage.”’”</p>
+<p>Colonel Sleeman, who had better and more numerous opportunities of knowing the Hindu character than most Europeans, assures us ‘‘that falsehood or lying between members of the same village is almost unknown.”</p>
+<p>He adds: “I have had before me hundreds of cases in which a man’s property, liberty and life has depended upon his telling a lie and he has refused to tell it.”</p>
+<p>What is the pivot on which the whole story of Ramayana, the book which even now exercises the greatest influence in the formation of Hindu character throughout India, turns? To remain true, though life may depart, and all that is near and dear in this world may perish.</p>
+<p>What is the lesson taught by the life of the greatest character unfolded to view by the</p>
+<p>Mahabharata,</p>
+<p>Bheeshma Pitamah?</p>
+<p>To remain true and stedfast, come what may. Professor Max Muller says: ‘It was love of truth that struck all the people who came in contact with India, as the prominent feature in the national character of its inhabitants.</p>
+<p>No one ever accused them of falsehood.</p>
+<p>There must surely be some ground for this, for it is not a remark that is frequently made by travellers in foreign countries even in our time, that their inhabitants invariably speak the truth, Read the accounts of English travellers in France, and you will find very little said about French honesty. and veracity.’</p>
+<p>*Tod’s Rajasthan, Vol. I, p. 643.</p>
+<p>*Lecture on “ Education as the Basis of National Life” at Adyar:</p>
+<p>SMill’s. History of India, Vol. I, p. 523. “Max Muller's India: What can it teach. us! p. 57.</p>
+<p>But it is not for truthfulness alone that the Hindus have been famous.</p>
+<p>Their generosity, tolerance, frankness, intelligence, courtesy, loyalty, gentleness, sobriety, love of knowledge, industry, valour and a strong feeling of honour are even now remarkable.</p>
+<p>‘“‘Megasthenes’ observed with” admiration the absence of slavery’ in India, the chastity of the women, and the courage of the men.</p>
+<p>In valour they excelled all other Asiatics, sober and industrious, good farmers and skilful artizans, they scarcely ever had recourse to a lawsuit, and lived peaceably under their native chiefs.”</p>
+<p>That acute observer, the historian Abul Fazal, says:</p>
+<p>‘ The Hindus are religious, affable, courteous to strangers, cheerful, enamoured of knowledge, lovers of justice, able in business, grateful, admirers of truth, and of unbounded fidelity in all their dealings.”* Colonel Dixon dilates upon “ their fidelity, truthfulness, honesty, their determined valour, their simple loyalty, and an extreme and almost touching devotion when put upon their honour.”*</p>
+<p>“The Indians,” says Neibuhr, “are really the most tolerant nation in the world.”</p>
+<p>He also says that “they are gentle, virtuous, laborious, and that, perhaps of all men, they are the ones who seek to injure their fellow-beings the least.”</p>
+<p>The high character, the noble self-sacrifice, the unbounded love of a Hindu for howe whe a6 near and dear to him are well illustrated by the refusal of Yudhisthira to accept salvation, +Hunter’s Gazeteer, “India,” p. 266. *Mr. Elphinstone says: “It is remarkable that in the Hindu dramas there is not @ trace of servility in the behaviour of other characters the king.” —-History of India, p, 243. *Tod’s Rajasthan, Vol. I, p. 643. Colonel Dixon was</p>
+<p>Comunestinee of Ajmer- Morwara from 1845 to. 1857 while his wife and brothers were outside Heaven.</p>
+<p>The Mababharata says :—</p>
+<p>‘‘ Lo, suddenly, with a sound that ran through heaven and earth, Indra came riding on his chariot and cried to the king ‘Ascend.’</p>
+<p>Then indeed did Yudhisthira look back to his fallen brothers and spoke thus unto Indra with a sorrowful heart:</p>
+<p>‘ Let my brothers, who yonder lie fallen go with me,</p>
+<p>Not even into thy heaven, O Indra, would I enter, if they are not to be there; and yon fairfaced daughter of a king, Draupadi, the all-deserving, let her too enter with us!’”</p>
+<p>Sir Monier Williams says :* ‘ Natives never willingly destroy life.</p>
+<p>‘Live and let live’ is their rule of conduct towards the inferior creation.”’</p>
+<p>“ The villagers,” says Mr. Elphinstone,’ “are inoffensive, amiable people, affectionate to their family, kind to their neighbours.”</p>
+<p>In 1813 A.D., when evidence was given before the British Parliament, * Mr. Mercer said: ‘‘ They (Hindus) are mild in their disposition, polished in their general manners; in their domestic relations, kind and affectionate,”</p>
+<p>Mr, Chaplin, Commissioner of the Deccan, declared to the committee of the Commons on East India Affairs in 1831: “ They will bear an advantageous comparison with the natives of any country’ in the world.” *</p>
+<p>Captain Sydenham said: “‘ The general character of the Hindus is submissive, docile, sober, inoffensive, capable of great attachment and loyalty, quick in apprehension, intelligent, active; generally honest and performing the duties of charity, benevolence and filial affection with as much sincerity and regularity as any nation with which I am acquainted.”<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">3</a></sup><sup id="fnref:p72-2"><a class="footnote-ref" href="#fn:p72-2">4</a></sup></p>
+<p>Abbe Dubois says: “ The Hindus are not in want of improvement in the discharge of social duties amongst themselves.”</p>
+<p>Sir</p>
+<p>John Malcolm said: “ The Hindu inhabitants are a race of men, generally speaking, not more distinguished by their lofty stature and robust frame, than they are for some of the finest qualities of the mind—they. are brave, generous, humane, and their truth is as remarkable as their courage.”</p>
+<p>At a subsequent examination, he said, with respect to the feeling of honour; “I have known innumerable instances of its being carried to a pitch that would be considered in England more fit for the page of a romance than a history.</p>
+<p>With regard to their fidelity, I think, as far as my knowledge extends, there is, generally speaking, no race of men more to be trusted.”</p>
+<p>Sir Thomas Munro when asked if he thought the civilization of the Hindus would be promoted by trade with England being thrown open, replied: “I do not exactly understand what is meant by the ‘civilization’ of the Hindus.</p>
+<p>In the knowledge of the theory and practice of good government, and in an education which, by banishing prejudice and superstition, opens the mind to receive instruction of every kind, they are inferior to Kuropeans.</p>
+<p>But if a good system of agriculture, unrivalled manufacturing skill, a capacity to produce whatever can contribute to either luxury or convenience, schools’</p>
+<p>established in every village for teaching, reading, writing and arithmetic, the general practice of hospitality and charity amongst each other, and, above all, _a treatment of the female sex, full of confidence, respect and delicacy, are among the signs which denote a civilized people, then the Hindus are not inferior to the nations of Europe.<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">5</a></sup></p>
+<p>Of the ancient Universities of Nalanda, Takshashila, Sridhanya, Kataka and others, Mr. Havell says:</p>
+<p>‘The whole range of education in these great Universities was schemed and co-ordinated with a breadth and largeness undreamt of in Modern India.”’ Professor Max Muller? says: “During the last twenty years, however, I have had some excellent opportunities of watching a number of native scholars under circumstances where it is not difficult to detect a man’s true character, I mean in literary work, and, more particularly, in literary controversy.</p>
+<p>1 have watched them carrying on such controversies both among themselves and with certain Kuropean scholars, and I feel bound to say that, with hardly one exception they have displayed a far greater respect for truth, and a far more manly and generous spirit than we are accustomed to even in Europe and America.</p>
+<p>They have shown strength, but no rudeness; nay, know that nothing has surprised them as much as the coarse invective to which certain Sanskrit scholars have condescended, rudeness of speech being, according to their view of human nature, a safe sign not only of bad breeding but of want of knowledge. When they were wrong they have readily admitted their mistake; when they were right they have never sneered at their European adversaries.</p>
+<p>There has been, with few exceptions, no quibbling, no special pleading, no untruthfulness on their part,.and certainly none of that low cunning of the scholar who writes down and publishes what he knows perfectly well to be false, and-snaps his fingers at those who still value truth and self-respect more highly than victory or applause at any price, Let me add that I have been repeatedly told by English merchants that commercial honour stands higher in India than in any other country, and that a dishonoured bill is hardly known there.”</p>
+<p>The first Governor-General of India, Warren Hastings, said: “ The Hindus are gentle, benevolent, more susceptible of gratitude for kindness shown to them, than prompted to vengeance for wrongs inflicted, and as exempt from the worst propensities of. human passion as any people upon the face of the earth.</p>
+<p>They are faithful, affectionate,” etc. (Minutes of evidence before the Committee of both Houses of Parliament, March and April 1813).</p>
+<p>Bishop Heber says: “ To say that the Hindus are deficient in any essential feature of a civilized people is an assertion which I can scarcely suppose to be made by any who have lived with them.”*</p>
+<p>Again, “they are decidedly by nature a mild, pleasing, intelligent race, sober and parsimonious, and, where an object is held out to them, most industrious and persevering®</p>
+<p>. .. They are men of high and gallant courage, courteous, intelligent, and most eager for knowledge and improvement, with a remarkable aptitude for the abstract sciences, geometry, astronomy, etc., and for imitative arts, painting and sculpture; dutiful towards their parents, affectionate to children, more easily affected by kindness and attention to their wants and feelings than almost any men have met with,”*</p>
+<p>Again, “I have found in India a race of gentle and temperate habits, with a natural talent and acuteness beyond the ordinary level of mankind.”</p>
+<p>Of the labourers and workmen in the Calcutta mint in India, Professor Wilson says: “There was considerable skill and-ready ‘docility. So far from there being any servility there was extreme frankness, and I should say that where there is confidence without fear, frankness is one of the most universal features in the Indian character.</p>
+<p>In men of learning I found similar merits of industry, intelligence, cheerfulness, frankness.</p>
+<p>A very common characteristic of Hindus especially was simplicity, truly childish, and a total unacquaintance with business and manners of life, Generally speaking, boys are much more quick in apprehension and earnest in application than those of our own schools.</p>
+<p>Men of property and respectability afforded me many opportunities of witnessing polished manners, clearness and comprehensiveness of understanding, liberality of feeling, and independence of principle that would have stamped them gentlemen in any country in the world,</p>
+<p>The capacity of lads of 12 and 13 is often surprising.” *</p>
+<p>Sir Thomas Munro, Mercer and others quoted above, says Professor Wilson, were “men, equally eminent in wisdom as in station, remarkable for the extent of their opportunities of observation and the ability and diligence with which they used them, distinguished for possessing, by their knowledge of the language and the literature of the country, and by their habits of intimacy with the natives, the best, the only means of judging of the native character, and unequalled for the soundness of their judgment and comprehensiveness of their views.” *</p>
+<p>Professor Monier Williams’® says: ‘I have found no people in Europe more religious, none. more patiently persevering in common duties.”</p>
+<p>Elphinstone says:</p>
+<p>“If we compare them (Hindus) with our own (English people) the absence of drunkeness and of</p>
+<p>1Mill’s History of India, Vol. I, pp. 530-532.<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">6</a></sup><sup id="fnref:p76-2"><a class="footnote-ref" href="#fn:p76-2">7</a></sup> immodesty in their other vices, will leave the superiority in purity of manners on the side least flattering to our self-esteem.” He adds, “No set of people among the Hindus are so depraved as the dregs of our own great towns.” ?</p>
+<p>“The cleanliness of the Hindus,” he says again, “is proverbial.2</p>
+<p>They are a cleanly people, and may be compared with decided advantage with the nations of the south of Europe, both as regards their habitations and their persons.</p>
+<p>There are many of their practices which might be introduced even into the North with benefit.”</p>
+<p>Mr. Elphinstone says:</p>
+<p>‘The natives are often accused of wanting in gratitude.</p>
+<p>But it does not appear that those who make the chatge have done much to inspire such a sentiment: when masters are really kind and considerate they find as warm a return from Indian servants as any in the world; and there are few who have tried them in sickness or in difficulties and dangers who do not bear witness to their sympathy and attachment. Their devotion to their own chief 1s proverbial and can arise from no other cause than gratitude, unless where caste supplies the place of clannish feelings.</p>
+<p>The fidelity of our sepoys to their<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">8</a></sup><sup id="fnref:p77-2"><a class="footnote-ref" href="#fn:p77-2">9</a></sup><sup id="fnref:p77-3"><a class="footnote-ref" href="#fn:p77-3">10</a></sup> foreign masters has been shown in instances which it would be difficult to match even among the national troops in any other country.”</p>
+<p>He again says: “It is common to see persons who have been patronised by men in power not only continuing their attachment to them when in disgrace, but even to their families when they have left them in a helpless condition.” *</p>
+<p>To the diet*® and the sobriety of living is due the greater</p>
+<p>1“A perfectly authentic instance might be mentioned of.a gentleman in a high station in Bengal who was dismissed and afterwards reduced to great temporary difficulties in his own country:</p>
+<p>a native of rank, to whom he had been kind, supplied him, when in those circumstances, with upwards of Rs. 1,00,000, of which he would not accept repayment and for which he could expect no possible return.</p>
+<p>This generous friend was a Mahratta Brahman, a race of all others who have least sympathy with other castes, and who are most hardened and corrupted by power.”—Elphinstone’s Hist. of India, p. 201.<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">11</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">12</a></sup></p>
+<p>There are three insanes in every healthiness of the Hindus, 10,000 persons in parts of India peopled by the Hindus, as compared to 30 insanes in every 10,000 in England and Wales. *</p>
+<p>Mr. Ward says: “In their forms of address and behaviour in company the Hindus must be ranked amongst the politest nations.”</p>
+<p>Speaking of the inhabitants of the Gangetic Hindustan, Mr. Elphinstone says: “It is there we are most likely to gain a clear conception of their high spirit and generous self-devotion singularly combined with gentleness of manners and softness of heart, together with an almost infantine simplicity.”</p>
+<p>Even honest writers, who have had no opportunities of studying the Hindu character, sometimes hastily generalize from stray instances of untruthfulness and dishonesty they happen to come across in life.</p>
+<p>In respect of such, Professor Max Muller says: ‘We may, to follow an Indian proverb, judge of a whole field of rice by tasting one or two grains only, but if we apply this rule to human beings we are sure to fall into the same mistake as the English chaplain who had once on board an English vessel christened a French child, and who remained fully convinced for the rest of his life that all French babies had very long noses.”</p>
+<p>The physical structure of the Hindu is still as admirable as that of any other people on the globe.</p>
+<p>Mr. Orme saya: “ There is not a handsomer race in the universe than the Banians of Gujrat.”*</p>
+<p>We read in Chamber’s Encyclopeedia that “ the body of the Hindu js admirably proportioned.” *</p>
+<p>A strong opponent of the Hindus admires their physical agility. Mr. Mill says: “ The body of the Hindu is agile to an extraordinary degree.</p>
+<p>Not only in those surprising contortions and feats which constitute the art of the tumbler do they excel almost all the nations in the world, but even in running and marching they equal, if not surpass, people of the most robust constitutions.” ¢<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">13</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">14</a></sup><sup id="fnref:p79-3"><a class="footnote-ref" href="#fn:p79-3">15</a></sup><sup id="fnref:p79-4"><a class="footnote-ref" href="#fn:p79-4">16</a></sup></p>
+<p>The Hindus were renowned for wisdom in ancient times,</p>
+<p>“Wisdom, my father, is the noblest: gift.</p>
+<p>The gods bestow on man, and better far</p>
+<p>Than all his treasures.”</p>
+<p>SopnHocies: Antigone.</p>
+<p>“We are told by Grecian writers that the Indians were the wisest of nations.” *</p>
+<p>Mr. Coleman? says: “The sages and poets of India have inculcated moral precepts and displayed poetic beauties which no country in the world of either ancient or medern date need be ashamed to acknowledge.”</p>
+<p>The didactic poetry of the Hindus furnishes sufficient proof of their transcendent wisdom.</p>
+<p>Mr, Elphinstone® says: that “ the Greeks had a great impression of their (Hindus) wisdom.”</p>
+<p>Mr, Burnouf says that the “‘ Indians are a nation rich in spiritual gifts, and endowed with peculiar sagacity and penetration.”</p>
+<p>It is the wisdom of the Hindus that invented the best and the greatest of indoor games, the game of Chess, which is now universally acknowledged to be of Hindu origin, the Sanskrit chaturanga becoming shaturanga in Persian.</p>
+<p>Sir W. Jones says:* ‘The Hindus are said to have boasted of three inventions, all of which indeed are admirable; the method of instructing by apologues, the decimal scale and the game of Chess, on which they have some curious treatises.”</p>
+<p>Professor Heeren* says; ‘‘ Chess-board is mentioned in Ramayana, where an account of Ayodhia is given.”<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">17</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">18</a></sup><sup id="fnref:p80-3"><a class="footnote-ref" href="#fn:p80-3">19</a></sup><sup id="fnref:p80-4"><a class="footnote-ref" href="#fn:p80-4">20</a></sup><sup id="fnref:p80-5"><a class="footnote-ref" href="#fn:p80-5">21</a></sup></p>
+<p>Chess is thus proved to have been in use in India long before Moses and Hermes made their appearance in the world. J. Mill, however, with his characteristic prejudice against the Hindus, observes that “there is no evidence that Hindus invented the game, except their own pretentions.”</p>
+<p>On this, Professor Wilson says:</p>
+<p>“This is not true; we have not the evidence of their pretentions.</p>
+<p>The evidence is that of Muhammadan writers; the king of India is said, by Firdausi in the Shahnama—and the story is therefore of the tenth century at latest—to have sent a Chess-board and a teacher to Nausherawan.</p>
+<p>Sir W. Jones refers to Firdausi as his authority, and this reference might have shown by whom the story was told.</p>
+<p>Various Muhammadan writers are quoted by Hyde, in his Historia Shahiludii, who all concur in attributing the invention to the Indians.” *</p>
+<p>Prof. Macdonell says: ‘‘Contemporaneously with the fable literature, the most intellectual game the world has known began its westward migration from India.</p>
+<p>Chess in Sanskrit is called ““ Chater Anga...... The earliest direct mention of the game in Sanskrit literature is found in the works of Bana and the kavyalamkana of Rudradatta...... Introduced into Persia in the sixth century Chess was brought by the Arabs into Europe, where it was generally known by 1000 A.D...... Besides the fable literature of India, this Indian game served to while away the tedious life of myriads during the Middle Ages,”°</p>
+<p>Mr, Murray in his “ History of Chess,” after giving reasons for accepting the fact that Chess was originally a Hindu invention, says: ‘We must accordingly conclude that our European Chess is a direct descendant of an Indian game played in the 7th century with substantially the same arrangement and method as in Europe five centuries later, the game having been adopted<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">22</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">23</a></sup> first ‘by the Persians, then handed on by the Persians to the Moslem world and finally borrowed from Islam by Christian Europe.” *</p>
+<p>Mr, Murray adds: “Games of asimilar nature exist to-day in other parts of Asia than India..... . but there can be no doubt that all these games are equally descended from the same original Indian game.” ?</p>
+<p>“The wisdom of Solomon” is proverbial.</p>
+<p>But the story most frequently quoted to show his wisdom, itself stamps that wisdom as inferior to that of the Hindus.</p>
+<p>Says, Professor Max Muller: “Now you remember the judgment of Solomon, which has always been admired as a proof of great legal wisdom among the.Jews!</p>
+<p>I must confess that, not having a legal mind, I never could suppress a certain shudder when reading the decision of Solomon:</p>
+<p>‘ Divide the living child in two, and give half to the one, and half to the other.’”*</p>
+<p>‘Let me now tell you the same story as it is told by the Buddhists, whose sacred Canon is full of such legends and parables.</p>
+<p>In the Kanjur, which is the Tibetan translation of the Buddhist Tripitaka, we read of two women who claimed each to be the mother of the same child. The king, after listening to their quarrels for a long time, gave it up as hopeless to settle who was the real mother.</p>
+<p>Upon this, Visakha stepped forward and said:</p>
+<p>‘ What is the use of examining and cross-examining these women?</p>
+<p>Let them take the boy and settle it among themselves.’</p>
+<p>Thereupon, both women fell on the child, and when the fight became violent, the child was hurt and began to cry.</p>
+<p>Then one of them let him go, because she could not bear to hear the child cry.</p>
+<p>That settled the question. The king gave the child to the true mother, and had the other beaten with a rod.”<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">24</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">25</a></sup></p>
+<p>“This seems to me, if not the more primitive, yet the more natural form of the story, showing a deeper knowledge of human nature and more wisdom than even the wisdom of Solomon ” ”</p>
+<p>Mr. Elphinstone speaks of the Hindu character in misfortune in glowing terms.</p>
+<p>‘When fate,” he says, “is inevitable, the lowest Hindu encounters it with a coolness that would excite admiration in Europe.” ”</p>
+<p>The national character of a people necessarily suffers from unsympathetic domination of a less civilized people.</p>
+<p>Successful falsehood, says Bentham, is the best defence of a slave; and it is no wonder that the character of the Hindus deteriorated under the Moslem rule.</p>
+<p>The wonder is their character is still so high. Professor Max Muller says: “I can only say that after reading the accounts of the terrors and horrors of Muhammadan rule, my wonder is that so much of native virtue and truthfulness should have survived.”*</p>
+<p>He also says:</p>
+<p>“When. you read of the atrocities committed by the Muhammadan conquerors of India after that time (1000 A.D.) to the time when England stepped in and, whatever may be said by her envious critics, made, at all events, the broad principles of our common humanity respected once more in India, the wonder, to my mind, is how any nation could have survived such an Inferno, without being turned into devils. themselves,”*</p>
+<p>When, however, centuries of foreign (Moghul) domination have left the people as virtuous, truthful and refined as any.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">26</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">27</a></sup><sup id="fnref:p83-3"><a class="footnote-ref" href="#fn:p83-3">28</a></sup><sup id="fnref:p83-4"><a class="footnote-ref" href="#fn:p83-4">29</a></sup> free people to be found anywhere in the world, what further, evidence is necessary to prove the high character of the ancient Hindus, whose lives were regulated by ethical principles of the highest order<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">30</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">31</a></sup><sup id="fnref:p84-3"><a class="footnote-ref" href="#fn:p84-3">32</a></sup></p>
+<p>CHIVALRY.</p>
+<p>Let laurels, drench’d in pure Parnassian dews,</p>
+<p>Reward the memory, dear to every muse,</p>
+<p>Who with a courage of unshaken root,</p>
+<p>In honour’s field advancing his firm foot,</p>
+<p>Plants it upon the line that justice draws,</p>
+<p>And will prevail or perish in the cause.</p>
+<p>— Cowper, Tue innate chivalry of Hindu character is well known to those who have studied their history, or lived with them and studied their manners and customs.</p>
+<p>Their treatment of the female sex, their unwillingness to injure or take away life unnecessarily, their magnanimous treatment of their fallen foes, their unwilling- ‘ness to take advantage of their own superiority to their adversaries, prove the chivalrous character of the Hindu race.</p>
+<p>The undaunted heroism and the unequalled valourof the Ancient Hindus, their magnificent self-confidence, their righteousness of conduct, and, above all, the sublime teachings of their Shastras, containing the loftiest spiritual ideals yet conceived by humanity, made them the most chivalrous and humane people on the face of the earth.</p>
+<p>So much is the warrior caste of the Hindus even now identified with chivalry that Rajputi and Chivalry have become convertible terms."</p>
+<p>Rajputana is eminently the land of chivalry, and the Rajputs, the descendents of the ancient Kshatriyas, have preserved some of the latter’s virtues, prominent among which is chivalry.</p>
+<p>Rama, Arjuna, Karna, Krishna, Bhima, Bali, Baldeo (Hercules), Sagara, and others were ideal characters; but coming down to modern times we find that Rana Pratap of Mewar, Durga Das of Marwar and Prithvi Raj of Ajmer were characters for whose equals in chivalry and patriotism we may search in vain the annals of other nations, European or Asiatic.</p>
+<p>The annals of no nation record instances that outshine the romantic chivalry displayed by Sadoo, heir of the lord of Pugal, till lately a fief of Jaisalmer, or the chivalrous conduct of his bride, Kurramdevi, daughter of the Mohil chief Manik Rao, who “ was at once a virgin, a wife and a widow.” *</p>
+<p>Colonel Tod says: ‘‘ Nor is there anything finer in the annals of the chivalry of the West than the dignified and the heroic</p>
+<p><em>Scan pages 68–85 of the <a href="https://archive.org/details/dli.ministry.13942">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p68-1">
+<p>Strabo, Lib. xv p. 488 (ed. 1587).&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>Indica, Cap. xii, 6. See also McCrindle in “Indian Anaane?: 1876, p. 92. &#36; Vol. II. p, 83,&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Modern India and the Indians, p. 33. \: Se aa s History of _ p. 199.</p>
+<p>ill’ History of India, Vol. I, p. 523. . Tod&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-2">
+<p>Western India, p, lvii&#160;<a class="footnote-backref" href="#fnref:p72-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>“In Bengal there existed 80,000 native schools, though doubtless for the most part of a poor quality.</p>
+<p>According to a Government. Report of 1835 there was a village school for every 400 persons. [Skt.] Missionary: : Intelligenoer, IX, pp. 183-193,</p>
+<p>Mee</p>
+<p>ee ee Sir. Thomas Munro estimated the children educated at public schools in the Madras Presidency as less than one in three.”—Elphinstone’s History of India, p. 205, 1Havell’s Indian Soulpture and Painting, p. 106. *India: What can it teach us? p. 63. 1Journal, Il, p. 382, "Ibid, p. 329, ‘Ibid, p, 369,&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>Mill’s History of India, Vol. I, p. 523.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-2">
+<p>Modern India and the Indians, pp. 88 and 128,&#160;<a class="footnote-backref" href="#fnref:p76-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>History of India, p. 202.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-2">
+<p>Elphinstone’s History of india, pp, 375-381. The percentage of criminals in India is lower than in England.</p>
+<p>“By a series of reports laid: before the House of Commons in 1832 (Minutes of Evidence No. 4., page 103) it appeats that in an average of four years the number of capital sentences carried into. effect annually in England and Wales is as 1 for 203,281 souls, and in the provinces under the Bengal Presidency 1 for 1,004,182; transportation for life, in England 1 for 67,173 and in Bengal, 1 for 402,010.</p>
+<p>The annual number of sentences to death in England was 1,232, in Bengal 59:</p>
+<p>The</p>
+<p>pulation of England is 13,000,000; the population of Bengal, 60,000,000." The great Darwin wes struok with the Hindu convicts</p>
+<p>at Port Louis and he wondered that they wore such noble-looking figures.</p>
+<p>He says: “These men are generally quiet and well-conducted ; from</p>
+<p>their outward</p>
+<p>conduct,</p>
+<p>their cleanliness, and faithful observance of their strange religious rites, it is impossible to look at them with the same eyes as on our wretched convicts in New South Wales’—A Naturalist’s Voyage Round the World, p, 484.&#160;<a class="footnote-backref" href="#fnref:p77-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-3">
+<p>Elphinstone’s History of India, p. 202.&#160;<a class="footnote-backref" href="#fnref:p77-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Mr, J. H. Bourdillon, in his report on the Census of 1881,</p>
+<p>observes that the superior healthiness of middle-age among the Hindus is more</p>
+<p>strikingly shown, for out of each 100 living persons the number</p>
+<p>of those aged&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>years and over is among the—</p>
+<p>Hindus</p>
+<p>mes</p>
+<p>eee</p>
+<p>ove</p>
+<p>[Skt.]</p>
+<p>Christians</p>
+<p>wes</p>
+<p>ade</p>
+<p>eee</p>
+<p>«21431</p>
+<p>Muhammadans</p>
+<p>aes</p>
+<p>woe</p>
+<p>Aboriginals</p>
+<p>15°86</p>
+<p>As regards the diet of the Hindus, Mr. Buckle tells us: “In India the</p>
+<p>heat of the climate brings into play that law (of nature) already pointed out, by virtue of which the ordinary food is of an oxygenous rather than of a carbonaceous character,</p>
+<p>This, according to another Jaw, obliges the people to derive their usual diet not from the animal but from the vegetable world, of which starch is the most importdnt constituent.</p>
+<p>At the same</p>
+<p>time, the high temperature, incapacitating men for arduous labour, makes</p>
+<p>necessary a food of which the returns will be abundant, and which wil! contain much nutriment in a comparatively small space.</p>
+<p>Here, then, we have some characteristics which, if the preceding views are correct, ought to be found in the ordinary food of the Indian nations,</p>
+<p>So they all are;</p>
+<p>From the earliest period the most general food in India has been nee, which is the most nutritive of all cerealia, which contains an enormous</p>
+<p>proportion of starch, and: which yields to the labourer an average return of at least sixty fold.” —His. tory of Civilization in England, Volume I, page 64.</p>
+<p>Neibubr says: “Perhaps the Indian lawgivers thought it was for the sake of health absolutely necessary to- prohibit the eating of meat, because the multitude follows more easily the prejudice of religion than the advice of a physician.</p>
+<p>It ia also very likely that the law of the Oriental insists so strongly on the purification of the body for bygienic reasons,”&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>See the comparative tabular statement-on page 204 of the report on the Census of Bengal, Vol I (1881).&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>On the effeminacy of the inhabitants of Hindustan, pp. 461-465.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-3">
+<p>Chamber's Encyclopedia, p. 539,&#160;<a class="footnote-backref" href="#fnref:p79-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-4">
+<p>Mill’s India, Val. I, p. 478,&#160;<a class="footnote-backref" href="#fnref:p79-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>See Introduction.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>Mythology of the Hindus, p, 7.&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-3">
+<p>History of India, p, 242.&#160;<a class="footnote-backref" href="#fnref:p80-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-4">
+<p>As quoted by Mill in his History of British India, Vol., IT, p. 43.&#160;<a class="footnote-backref" href="#fnref:p80-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-5">
+<p>Historical Researches, Vol, II. p. 151,&#160;<a class="footnote-backref" href="#fnref:p80-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>Mill’s India, Vol. II., p. 44, footnote.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>Macdonell’s Sanskrit Literature, p. 421.&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>History of Chess: Introductory, Chapter I, p. 27 (Ed. 1913).&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>History of Chess: Introductory, Chapter I, p. 27. &gt; Kings iii, 25,&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>India; What can it teach us‘ p. 11.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>Eiphinstone’s History of India, pages 198 and 199.</p>
+<p>Of the great grandfather of the present Maharaja of Jodhpur, Colonel Tod says: “The biography of Man Singh would afford a. remarkable picture of. human patience, fortitude and constancy never surpassed in any age or country,”—Rajasthan,</p>
+<p>Vol. II, p. 711.&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-3">
+<p>Max Muller’s India; What can it teach us! p. 72.&#160;<a class="footnote-backref" href="#fnref:p83-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-4">
+<p>Max Muller’s India: What ean it teach us?’ p, 54.</p>
+<p>It must not be supposed from the condemnatory language used in. more than one place in this book with regard to the treatment of the Hindus and their literature by some of the Mussalman invaders and rulers of India, that the history of those reigns is one continuous record of cruelty and oppression, unredeemed by any humanitarian considerations or sympathetic treatment. As Sir Arthur Helps observes, no dark cloud is without its silver lining. There are instances on record which show a chivalrous and generous regard displayed by some of the Muhammadan kings for the Hindus, It is related that when, during the reign of Rana Bikramajit, son of Rana Sanga of Chitor, who was at the time in Haravati, Mewar was invaded by Bahadur, King of Gujrat, and Chitor was invested by the combined armies of Gujrat and Malwa, Maharani Karnavati, the mother of the infant son of Rana Sanga, who was in the fortress, appealed for help to Humayun, whom she had adupted as her Rakhiband bhai (bracelet-bound brother). Humayun, like&#160;<a class="footnote-backref" href="#fnref:p83-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>true cavalicr. accepted the obligation laid on him by the laws of chivalry and honour, to come to her aid, and abandoning his conquests in Bengal, hastened to answer the call of her adoptive sister, the Dowager Maharani of Chitor.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>He amply fulfilled the pledge, expelled the foe from Chitor, took Mandoo by assault and, as some revenge for her king’s aiding the King of Gujrat,</p>
+<p>he sent for the Rana Bikramajit, whom following their own notions of investiture, he girt with.a sword in the captured citadel of his foe.”</p>
+<p>Nor should it be forgutten that it was a Mussalman who preserved the King of Marwar at the most critical period of his life.</p>
+<p>Not satisfied with the blood of Jaswant and of his eldest son, Pirthi Singh, the unrelenting tyrant (Aurangzeb) carrying his vengeance towards the Maharaja of Marwar even beyond the grave, commanded that his infant son, Ajit, should be surrendered to his custody.&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-3">
+<p>Aurang offered</p>
+<p>to divide Maroo (Marwar) amongst her nobles if they would surrender their prince, but they replied, ‘our country is with our sinews, and these can defend both it and our lord.”</p>
+<p>With eyes red with rage they left the Am-s-khas.</p>
+<p>Their abode was surrounded by the hos of the Shab.”</p>
+<p>A fearful battle ensued.</p>
+<p>The first care of the Rajputs was to save the infant prince, and to avoid suspicion, the heir of Marwar, concealed, in a basket of sweetmeats, was entrusted to a Moslem, who rigorously executed his trust and conveyed him to th: appointed spot, where he was</p>
+<p>joined by the gallant Durga Das and his Rajputs, who had out their way through all opposition to Marwar.&#160;<a class="footnote-backref" href="#fnref:p84-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="social-system.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. Social System">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. Social System
+</div>
+</div>
+</a>
+<a href="chivalry.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Chivalry">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. Chivalry
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

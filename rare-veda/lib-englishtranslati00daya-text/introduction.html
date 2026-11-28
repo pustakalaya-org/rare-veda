@@ -1,0 +1,674 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-englishtranslati00daya-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="autobiography-travels.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An English translation of the Satyarth Prakash (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="autobiography-travels.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTOBIOGRAPHY & TRAVELS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="satyarth-prakash.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SATYARTH PRAKASH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-of-home-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II OF HOME EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-academical-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III ACADEMICAL EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-retirement-renunciaton.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. RETIREMENT & RENUNCIATON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-or-the-duties-of-royalty.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI Or the Duties of Royalty
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-op-god-and-the-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII. —op GOD AND THE VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-or-creation-preservation-destruction.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. —or creation, preservation & destruction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX. —OF —
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-of-the-propriety-and-impropriety-of-conduct.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X. —OF THE PROPRIETY AND IMPROPRIETY OF CONDUCT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI. PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII. PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-p-r-e-fac-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII- P R E FAC B-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV- PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>JVhen a learned person comes io see that all the creatures are like one's self, he is convinced of the Oneness of life and ceases to yearn and sorrow.— Tapir Veda.</p>
+<p>Ingnorance diversifies and knoicledge unifies Nature.</p>
+<p>Monotheism</p>
+<p>Vedas.</p>
+<p>u There</p>
+<p>The primary doctrine of the Vedas is the Unity of</p>
+<p>God.</p>
+<p>44 but one Deity , the Supreme Spint,</p>
+<p>Lord the truth” say repeated texts, the Universe f whose work is the Universe — Elphmstone.</p>
+<p>BOUT half a ago century the religious</p>
+<p>Hindus was state the</p>
+<p>The people, the’</p>
+<p>off from well the worldly deplorable.</p>
+<p>point of right knowledge of view, were very wretched as far as the religion was</p>
+<p>They were sunk in idolatry and content with gross concerned.</p>
+<p>the performances of externalism as the evident signs of true religion.</p>
+<p>Elaborate and at temples fatigue and and cumbrous ceremonial expense long pilgrimages to sacred shrines and streams were regarded the highest aspiration of the religious &amp; pious mind.</p>
+<p>Both priests and people were in to what the scriptures contained.</p>
+<p>Their the dark as false translations^</p>
+<p>How supported the prevalent practice long religion.</p>
+<p>could such state last ?</p>
+<p>missionaries, whose works were learned included in the</p>
+<p>Christian mission and the weaknesses of state schools, exposed the curriculum of</p>
+<p>Hindu faith, and set theirs own before the popular colours brilliant amazed and gaping Hindu youths, whose ignorance of their ancestral faith gave them no option but to embrace the Christian religion either secretly church</p>
+<p>Their sordid priests sometimes joined the</p>
+<p>Christian openly.</p>
+<p>considerations and then betrayed the hidden from worldly uglinesses of of the scriptures of their own manufacture.</p>
+<p>Except those whose object was to make money and live the life is manifest in the agriof the senses the Hindu cultural and commercial thinking portion people, all the community was inclined to the simple and apparently rational teachings</p>
+<p>Had this state continued longer, the catastrophe of the missionaries.</p>
+<p>to Christianity would been tremendous and have conversion appalling. But it was not so fated.</p>
+<p>From the ancient forest and weird fastness of the venerable Himalayas was heard a clarion voice of a broad-chested holy son of calling on</p>
+<p>India, hear to halt before proceeding farther on their wrong all that had ear</p>
+<p>It was no other than the thunder think what they were after. course to voice of Swami Dayanand Saraswati, who had mastered the</p>
+<p>Vedas independently of the spurious commentaries, and who had gone through three, to make thousand ancient books sure sens 3 of the Vedas.</p>
+<p>His his chaste and ascetic life and profound and logical knowledge soon succeeded in showing the falsity of the popular Hindu religion which had no support in the Vedas, the supreme authority on religion, and demolishing the</p>
+<p>Mahomedan and a few Christian missionaries priests representative discussions held in different parts of the country.</p>
+<p>People advance ! education w en naturally attracted to him as he spoke from authority and commanded extensive acquaintance sacred and philosophical with lore of saved the Hindu people from religious and thus Indian antiquity. national effacement. Truly observes Dr. A. J. Davis, Seer and Clairvoyant, Ploughkeepsie, America, regardinghis work u To restore primitive</p>
+<p>Aryan first pure state was the religion to its</p>
+<p>“Arya</p>
+<p>Samaj,”</p>
+<p>which and the furnace burnt fire in called started inspired son of God</p>
+<p>Dayananda brightly in the bosom of that</p>
+<p>India,</p>
+<p>From him the to many inspiration was transferred Saraswati.</p>
+<p>fire inflaming souls in the land of Eastern dreams</p>
+<p>Hindoos and noble Moslems which was run together consuming extinguish the fire, was never dreamt d£ by the flaming on all with a fierceness that sides</p>
+<p>And kindler Dayananda.</p>
+<p>fires and too, whose</p>
+<p>Christians, altar first sacred candles were orginally lighted in the dreamy East, joined Moslems efforts to extinguish the New Light of Asia.</p>
+<p>But and</p>
+<p>Hindoos in their the heavenly fire increased and propagated itself.”</p>
+<p>The perusal of his works, and especially the one here presented the public in English, called the Satyarth Prahash , an epoch making book</p>
+<p>Hindu, in the religious world, revives the sinking heart anciently of the called the Arya, inspires him with appreciation of chastity or Brahmacharya and zeal for Sanscrit learning, which contains the seed of his religion and and honest and manly exertion in the progress, girdles for his loins struggle for existence threatened by the inroads of political faiths."</p>
+<p>Swami Dayanand</p>
+<p>Not only the Hindu</p>
+<p>Saraswati’s is interested the Mahomedan and the Christian equally find food for reformation, but too, have cogitation, as they, been not fortunate maintaining the</p>
+<p>The pious frauds, the misinterpreted scripprimal purity of their faiths. tures, and the idolatrous practices are found in rank abundance their faiths. The educated Mahomedan has been benefited by S. D. S.’s preach-</p>
+<p>He no ing, the’ he does not acknowledge longer believes eternal nymphs</p>
+<p>The hell and the gift of 72 houries paradisial salvation.</p>
+<p>much European Christian, the’ saved by Martin Luther, will get aid impede breaking the last fetters of lurking papacy which progress his</p>
+<p>Vedas explained by</p>
+<p>Swami brotherhood universal the ably Dayanand Saraswati, the</p>
+<p>Luther of India.</p>
+<p>whether</p>
+<p>Therefore person endorses the views of S. D. S. or not, he will be much benefited reading this work of his.</p>
+<p>Thus convinced of the use thought</p>
+<p>Satyarth</p>
+<p>Prakash, the way translate it so early as 1885, but the question of right came However, hearing the cry from all sides of true Arya gentlemen, sincerely the Vedas, devoted to the benevolent cause of the Divine. Mission ior a translation of the Satyarth Prahash, which contains an able exposition of Vedic of our and the principles from the pen</p>
+<p>Swamiji, religion whose perusal alone back to the path can bring the strayed people true virtue, I could not further suspend my energies from the cause benefiting the community of learned men'all over the world.</p>
+<p>Therefore in 1886 or so I translated a page or two with the Preface and sent it to Pt. Shyasent me maji Krishna Varma, M,</p>
+<p>A., then at Ajmere or Odeypore.</p>
+<p>encouraging letter and advised me</p>
+<p>The very</p>
+<p>Pratinidhi to finish</p>
+<p>N. W. P. also supplied me with some Sabha of the ruling of the Govt.,</p>
+<p>But the objec which settled the question the right translation the Arya</p>
+<p>Samaj leaders in the Punjab to the translation which tion sale of its Hindi edition and thus they thought might reduce the injur</p>
+<p>Vedic Press at Ajmere, which had already objected to my translation the the Go-Karuna Nidhi, dissuaded me from proceeding further.</p>
+<p>was</p>
+<p>1891, when</p>
+<p>So I wrote on the</p>
+<p>September the translation</p>
+<p>10 tin given up from legal and other obstructions pity that, when appreciate Vedic impartial Europeans</p>
+<p>It is a great</p>
+<p>; above testamony, taught in modern times religion, as is shown in Dr Divis by our Swamiji, whose object was that the whole learned world should beneit, we should throw legal obstacles, by prohibiting the translation fit of the Satyartha Prnhasha , which is the mater-piece of our Swamiji, in the in whose absence the world 'was deluged progress of this Divine</p>
+<p>Light, with countless ugly forms of vice.</p>
+<p>It is well known</p>
+<p>Prahasha being</p>
+<p>Satyartha</p>
+<p>Hindi, that the and the N. W.</p>
+<p>Behar, Oude read and</p>
+<p>Provinces, cannot be language understood by the remaining nine provinces of India, viz., Scinde, Derajat, the Punjab excluding the centres of education, Bengal, the Car-</p>
+<p>Orissa, the Koncan, Bombay, the</p>
+<p>; when</p>
+<p>Deccan confined to a pornatic, it can not certainly be understood in the other countries of of India, tion</p>
+<p>America, Australia, and</p>
+<p>Europe, Africa,</p>
+<p>Oceania.</p>
+<p>think that Asia, the world</p>
+<p>Hindi to reach Vedic the people condescend to learn will all history and human nature given book, the ignore religion and to impede</p>
+<p>Also, the knowledge of Hindi the spread of Vedic truth.</p>
+<p>the Vedas, which assist in the can does not interpretation of only understood by the</p>
+<p>But study</p>
+<p>Panini and</p>
+<p>Vedic other accessories.</p>
+<p>book may carry it not an English of the only to the whole translation people who speak India but</p>
+<p>English all over the millions world. When the English to know come have our they can doctrines, easily disseminate them</p>
+<p>European countries and thus in other the rest of hope</p>
+<p>This of ours is strengthened by the the world.</p>
+<p>that the fact, scientific mind of modern Europe.</p>
+<p>does nob s itisfy Bible the</p>
+<p>Afterwards for the benefit of the English knowing brought public out the most important parts of the Satyarth Prahash in two small volumes. One</p>
+<p>11th chapter which refutes all the prevailing these contains the</p>
+<p>Swami</p>
+<p>Dayanand Saraswati’s with life and Ibeliefs religions of</p>
+<p>India, given at the end of the</p>
+<p>Satyarth</p>
+<p>Prahash.</p>
+<p>entitled the S. D. S.</p>
+<p>It is</p>
+<p>The other volume on Indian Religions.</p>
+<p>his exposition of the called and Vedic Religion , containing</p>
+<p>8th, 9th</p>
+<p>10th the</p>
+<p>7th, chapters, with important held</p>
+<p>Lucknow, and</p>
+<p>Discussions</p>
+<p>Benares,</p>
+<p>Jallandher,</p>
+<p>Thus books are Bareilly.</p>
+<p>these complete in themselves to give inform-</p>
+<p>Saraswati’s Reformation. ation of</p>
+<p>A desire for the translation of the whole book as being still felt some quarters,</p>
+<p>English translation the complete</p>
+<p>Satyarth Prakash is here presented to the public, brought out under most trying circumstances.</p>
+<p>This translation is almost literal to furnish pure materials some future European translator, who alone can express meaning our correctly in a European tongue. Hence, my awkward expressions, inelegant style, barbarisms, solecisms and numerous typographical and other errors reader’s thoughts from the pursuit not the deflect will the subject-matter of the book,</p>
+<p>Lahore</p>
+<p>DURGA PRASAD. 29th May 1908. J</p>
+<p>INDIAN IDEAL</p>
+<p>—ko:i- Swam; Dayanand Saraswati 44 Sunshine was he in the winter day And in the midsimmer coolness and shade.” READER “ Lives of great men ail remind us,</p>
+<p>We may make our lives sublime, And departing leave behind us</p>
+<p>Fooot-prints on the sands of time.”</p>
+<p>peruse, 0 Bffother With this view,</p>
+<p>Saint Dayanand Swami’s life, Who was Monotheistic Teacher</p>
+<p>In this world with idols rife. Swann was a truly great man</p>
+<p>Of enlightened modern time He kept no distinction of clan,</p>
+<p>Creed, and caste of any clime. Truth he taught and truth he followed,</p>
+<p>Giving up the worldly ease Seed of Monotheism true he sowed,</p>
+<p>Made men Nature’s votaries. ‘ All the vice, prejudices,</p>
+<p>Vanities and wicked rites, Whereto sin our mind entices,</p>
+<p>Leave,’ he charged his proselytes. Day and night he worked for our good,</p>
+<p>Both with head and hand in life, Boldly dread and despair withstood,</p>
+<p>And o’ercame in vulgars’ strife. He combined with lore and piety</p>
+<p>Reason, moral courage, zeal, Virtue, strength, the sense of duty,</p>
+<p>And the love of general weal. Ho was sure a good example</p>
+<p>Of the ancieufc sages groat, And a model imitable us, then, him imitate;</p>
+<p>Let So that we may be as righteous,</p>
+<p>Content, learned, just, and strong Useful to our brethren make us</p>
+<p>And save them from wrench of wrong, Brothers; we learn from Dayanand</p>
+<p>Sanscrit was our mother tongue, Lord God gave the truth of Vedas</p>
+<p>To our fathers when they sprung, Vedic truth enjoins contentment,</p>
+<p>Holiness, love, humbleness, Labour, knowledge, self-denial,</p>
+<p>Equal rights, and faithfulness. ’T was the Aryan mode of training,</p>
+<p>Which produced men learned, strong, Moral, sober, abstemious,</p>
+<p>Active, social, hating wrong. Scriptures sanction intermarriage</p>
+<p>With the best folks of the earth, Free trade, self-help, co-operation,</p>
+<p>Venture, firm will, ease and mirth. jjefc us heartily act on th’advice,</p>
+<p>He gave for our betterment, Wipe all quarrels of old folly,</p>
+<p>And hence make new agreement,</p>
+<p>DURGA PRASAD.</p>
+<p>IDEAL. ffi MONO the many blessings a people receives from its great men the most important one is that they serve as ideals to their countrymen. And every nation has one or more ideals which guide the people their perilous path through earthly life.</p>
+<p>That ideal is of the greatest practical is reared in the native soil of a nation. A foreign ideal value, which little use, as its actions are impractical from the change of local environments.</p>
+<p>But it is often seen that a national ideal is apotheosized or exalted the dignity of a demi-god, a misfortune, which defeats the purpose] of “ its</p>
+<p>No human being the Deity or a superhuman being, can imitate utility.</p>
+<p>as much</p>
+<p>Deity and man as difference between the between for there is heaven and earth.</p>
+<p>This useless and repulsive exaltation is the outcome blind and</p>
+<p>It is on slavish devotion.</p>
+<p>account that nations this fall, although they have best ideals to copy them in their life.</p>
+<p>Specially the Hindus are placed in this predicament.</p>
+<p>Their ideals Parasarama, Rama, Krishna, Vyasa, Shankara, &amp;c.—are all deified by the</p>
+<p>We do not derive any benefit, say, from reverence of popular ignorance.</p>
+<p>father’s command, love for his brothers, Rama, whose obedience his fidelity to his wife, acting upon truth, ruling his people with justice for their own happiness, are sung to beguile the relaxing hours a sultry</p>
+<p>He was an incarnation of God and the human mind intuitively summer! infers that he can not be copied in human life.</p>
+<p>Therefore our life is conducted, not according the standard given us in Rama’s life, but according to our whims and caprices, or the vicious low</p>
+<p>Hence our comrades.</p>
+<p>preclude the recurrence of character this old error which is advantageous to an ambitious mind, as it converts a God, Swami Dayanand Saraswati always himself associated into to make him with the people and repudiated superior insinuations all</p>
+<p>Hindus in any way to his fellow brethren.</p>
+<p>So he is the best ideal for the</p>
+<p>As he was a man, and not a demi-god messenger of modern time.</p>
+<p>copied by all of God, or a vicegerant pope, he can of us according to</p>
+<p>He laid</p>
+<p>For instance, studied</p>
+<p>Sanscrit first of our capacities.</p>
+<p>all.</p>
+<p>He devoted life and all his his whole a great stress on adult marriage. powers—learning and property— to the good of his country.</p>
+<p>If we try to become something of him, we shall leave the worlo much better than what we have found it, which should be the end of our life. The life &amp; preaching of the great Swami to which the reader is here introduced, will effect in him for good, of picking up the the view read with areat change good &amp; not cavilling at supposed faults or otherwise as a mischievous man.</p>
+<p>DURGA PRASAD.</p>
+<p>The</p>
+<p><em>Scan pages 15–20 of the <a href="https://archive.org/details/englishtranslati00daya">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="autobiography-travels.html" class="md-footer__link md-footer__link--next" aria-label="Next: AUTOBIOGRAPHY &amp; TRAVELS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+AUTOBIOGRAPHY & TRAVELS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
