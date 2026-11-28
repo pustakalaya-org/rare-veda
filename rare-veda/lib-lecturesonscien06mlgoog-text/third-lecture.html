@@ -1,0 +1,866 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-lecturesonscien06mlgoog-text/third-lecture.html">
+<link rel="prev" href="second-lecture.html">
+<link rel="next" href="fourth-lecture.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. THIRD LECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-third-lecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. THIRD LECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lectures on the science of religion (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lectures-on-the-science-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+LECTURES ON THE SCIENCE OF RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. THIRD LECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-lecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. THIRD LECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-third-lecture" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THIRD LECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fourth-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-nihilism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BUDDHIST NIHILISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha-s-dhammapada-or-path-of-virtue.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHA'S DHAMMAPADA, OR "PATH OF VIRTUE."
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-third-lecture" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THIRD LECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-third-lecture">Chapter 3: THIRD LECTURE<a class="headerlink" href="#chapter-3-third-lecture" title="Permanent link">&para;</a></h1>
+<h2 id="31-third-lecture">3.1 THIRD LECTURE<a class="headerlink" href="#31-third-lecture" title="Permanent link">&para;</a></h2>
+<p>[F we approached the religions of mankind without any prejudices or predilections, in that frame of mind in which the lover of truth or the man of science ought to approach every subject, I believe we should - not be long before recognizing the natural lines of demarkation which divide the whole religious world into several great continents.</p>
+<p>I am speaking, of course, of ancient religions only, or of the earliest period in the history of religious thought.</p>
+<p>In that primitive period which might be called, if not prehistoric, at least purely ethnic, because what we know of it consists only in the general movements of nations, and not in the acts of individuals, of parties, or of states, —in that primitive period, I say, nations have been called languages ; and in our best works on the ancient history of mankind, a map of languages has actually taken the place of a map of nations.</p>
+<p>But during the same primitive period nations might with equal right be called religions; for there is at that time the same, nay, an even more intimate, relationship between religion and nationality as between language and nationality. In order clearly to explain my meaning, I shall have to refer, as shortly as possible, to the speculations of some German philosophers on the true relation between language, religion, and nationality,</p>
+<p>— speculations which have as yet received less attention on the part of modern ethnologists than they seem to me to deserve. It was Schelling, one of the profoundest thinkers of Germany, who first asked the question, What makes an ethnos?</p>
+<p>What is the true origin of a people ? How did human beings become a people?</p>
+<p>And the answer which he gave, though it sounded startling to me when, in 1845, I listened, at Berlin, to the lectures. of the old philosopher, has been confirmed more and more by subsequent researches into the history of language and religion. To say that man is a gregarious animal, and that, like swarms of bees, or herds of wild elephants, men keep together instinctively and thus form themselves into a people, is saying very little.</p>
+<p>It might explain the agglomeration of one large flock of human beings, but it would never explain the formation of individual peoples. Nor should we advance much towards a solution of our problem if we were told that men are broken up into peoples as bees are broken up into swarms, by following different queens, by owing allegiance to dift ferent governments.</p>
+<p>Allegiance to the same government, particularly in ancient times, is the result rather than the cause of nationality; while in historical times, such has been the confusion produced by extraneous influences, by brute force, or dynastic combinations, that the natural development of peoples has been entirely arrested, and we frequently find one and the same people divided by different governments, and different peoples united under the same ruler. Our question, What makes a people? has to be considered in reference to the most ancient times. How did men form themselves into a people before there were kings or shepherds of men! Was it through community of blood?</p>
+<p>I doubt it. Community of blood produces families, clans, possibly races, but it does not produce that higher and purely moral feeling which binds men together and makes them a people. Itislanguage and religion that make a people, but religion is even a more powerful agent than language. The languages of many of the aboriginal inhabitants of Northern America are but dialectic varieties of one type, but those who spoke these dialects have never coalesced into a people. They remained mere clans or wandering tribes; they never knew the feeling of a nation because they never knew the feeling of worshipping the same gods.</p>
+<p>The Greeks, on the contrary, though speaking their strongly marked, and I doubt whether mutually intelligible dialects, the Aolic, the Doric, the Ionic, felt themselves at all times, even when ruled by different tyrants, or broken up into numerous republics, as one great Hellenic people. What was it, then, that preserved in their hearts, in spite of dialects, in spite of dynasties, in spite even of the feuds of tribes and the jealousies of states, the deep feeling of that ideal unity which constitutes a people? It was their primitive religion; it was a dim recollection of the common allegiance they owed from time immemorial to the great father of gods and men ; it was their belief in the old Zeus of Dodona, in the Panhellenic Perhaps the most signal confirmation of this view that it is religion even more than language which supplies the foundation of nationality, is to be found in the history of the Jews, the chosen people of God. The language of the Jews differed from that of the Phenicians, the Moabites, and the other neighboring tribes much less than the Greek dialects differed from each other.</p>
+<p>But the worship of Jehovah made the Jews a peculiar people, the people of Jehovah, separated by their God, though not by their language, from the people of Chemush (the Moabites)! and from the worshippers of Baal and Ashtoreth.</p>
+<p>It was thei¢ faith in Jehovah that changed the wandering tribes of Israel into a nation. ‘** A people,” as Schelling says, “exists only when it has determined itself with regard to its mythology. This mythulogy, therefore, cannot take its origin after a national separation has taken place, after a people has become a people ; nor could it spring up while a people was still contained as an invisible part in the whole of humanity ; but its origin must be referred to that very period of transition before a people has assumed its definite existence, and when it is on the point of separating and constituting itself. The same applies to the language of a people ; it becomes definite at the same time that a people becomes definite.” ? IIegel, the great rival of Schelling, arrived at the same conclusion.</p>
+<p>In his * Philosophy of History ” he says: * The idea of God constitutes the general foundation of a people.</p>
+<p>Whatever is the form of a religion, the same is the form of a state and its constitution; it springs from religion, so much so that the Athenian and the Roman states were possible only with the peculiar heathendom of those peoples, and that even now a Roman Catholic state has a different genius and a different constitution from a Protestant state.</p>
+<p>The genius of a people is a definite, individ-<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">1</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">2</a></sup> ual genius, which becomes conscious of its individuality in different spheres; in the character of its moral life, its political constitution, its art, religion and science.” } _ But this is not an idea of philosophers only.</p>
+<p>Historians, and more particularly the students of the history of law, have arrived at very much the same conclusion.</p>
+<p>Though to many of them law seems naturally to be the foundation of society, and the bond that binds a nation together, those who look below the surface have quickly perceived that law itself, at least ancient law, derives its authority, its force, its very life from religion.</p>
+<p>Mr. Maine is no doubt right when, in the case of the so-called Laws of Manu, he rejects the idea of the Deity dictating an entire code or body of law, as an idea of decidedly modern origin.</p>
+<p>Yet the belief that the lawgiver enjoyed some closer intimacy with the Deity than ordinary mortals, pervades the ancient traditions of many nations.</p>
+<p>According to a well-known passage in Diodorus Siculus,? * the Egyptians believed their laws to have been. communicated to Mnevis by Hermes; the Cretans held that Minos received his laws from Zeus, the Lacedemonians that Lykurgos received his laws from Apollon.</p>
+<p>According to the Aryans, their lawgiver, Zathraustes, had re-<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">3</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">4</a></sup> ceived his laws from the Good Spirit; according to the Getz, Zamolxis received his laws from the goddess Hestia; and, according to the Jews, Moses received his laws from the god Iao.””</p>
+<p>No one has pointed out more forcibly than Mr. Maine that in ancient times religion as a divine influence was underlying and supporting every relation of life and every social institution.</p>
+<p>‘A supernatural presidency,” he writes, “ is supposed to consecrate and keep together all the cardinal institutions of those early times, the state, the race, and the family.” !</p>
+<p>‘* The elementary group is the family ; the aggregation of families forms the gens or the house.</p>
+<p>The aggregation of houses makes the tribe.</p>
+<p>The aggregation of tribes constitutes the commonwealth.”’2</p>
+<p>Now the family is held together by the family sacra, and so were the gens, the tribe, and the commonwealth; and strangers could only be admitted to these brotherhoods by being admitted to their sacra. Ata later time, law breaks away from religion,®, but even then many traces remain to show that the hearth was the first altar, the father the first elder, his wife and children and slaves the first congregation gathered together round the sacred fire, — the Hestia, the goddess of the house, and in the end the goddess of the people.</p>
+<p>To the present day marriage, the most important of civil acts, the very foundation of civilized life, has retained the religious character which it had from the very beginning of history. Let us see now what religion really is in those early ages of which we are here speaking; I do not mean religion as a silent power, working in the heart of man; I mean religion in its outward appearance, religion as something outspoken, tangible, and definite,</p>
+<p>* Pagel3l. that can be described and communicated to others. We shall find that in that sense religion lies within a very small compass.</p>
+<p>A few words, recognized as names of the deity; a few epithets that have been raised from their material meaning to a higher and more spiritual stage, I mean words which expressed originally bodily strength, or brightness, or purity, and which came gradually to mean greatness, goodness, and holiness; lastly, some more or less technical terms expressive of such ideas as sacrifice, altar, prayer, possibly virtue and sin, body and spirit, — that is what constitutes the outward framework of the incipient religions of antiquity.</p>
+<p>If we look at this simple manifestation of religion, we see at once why religion, during those early ages of which we are here speaking, may really and truly be called a sacred dialect of human speech ; how at all events early religion and early language are most intimately connected, religion depending entirely for its outward expression on the more or less adequate resources of language. If this dependence of early religion on language is once clearly understood, it follows, as a matter of course, that whatever classification has been found most useful in the science of language ought to prove _ equally useful in the science of religion.</p>
+<p>If there is a truly genetic relationship of languages, the same relationship ought to hold together the religions of the world, at least the most ancient religions. Before we proceed therefore to consider the proper classification of religions, it will be necessary to say a few words on the present state of our knowledge with regard to the genetic relationship of languages. If we confine ourselves to the Asiatic continent with its important peninsula of Europe, we find that in the vast desert of drifting human speech three and only three oases lave been formed in which, before the beginning of all history, language became permanent and traditional, assumed in fact a new character, a character totally different from the original character of the floating and constantly varying speech of human beings.</p>
+<p>These three oases of language are known by the name of Turanian, Aryan, and Semitic.</p>
+<p>In these three centres, more particularly in the Aryan and Semitic, language ceased to be natural;</p>
+<p>its growth was arrested, and it became permanent, solid, petrified, or, ‘if you like, historical speech.</p>
+<p>I have always maintained that this centralization and traditional conservation of language could only have been the result of religious and political influences, and I now mean to show that we really have clear evidence of three independent settlements of religion, the Zuranian, the Aryan, and the Semitic, concomitantly with the three great settlements of language. Taking Chinese for what it can hardly any longer be doubted that it is, namely, the earliest representative of Turanian speech, we find in China an ancient colorless and unpoetical religion, a religion we might almost venture to call monosyllabic, consisting of the worship of a host of single spirits, representing the sky, the sun, storms and lightning, mountains and rivers, one standing by the side of the other without any mutual attraction, without any higher principle to hald_ them together.</p>
+<p>In addition to this, we likewise meet in China with the worship of ancestral spirits, the spirits of the departed, who are supposed to retain some cognizance of human affairs, and to possess peculiar powers which they exercise for good or for evil. This double worship of human and of natural spirits constitutes the old popular religion of China, and it has lived on to the present day, at least in the lower ranks of society, though there towers above it a more elevated range of half religious and half philosophical faith, a belief in two higher Powers, which, in the language of philosophy, may mean Form and Matter, in the language of Ethics, Good and Evil, but which in the original language of religion and mythology are represented as Heaven and Karth. It is true that we know the ancient popular religion of China from the works of Confucius only, or from even more modern sources.</p>
+<p>But Confucius, though he is called the founder of a new religion, was really but the new preacher of an old religion,</p>
+<p>He was emphatically a transmitter, not a maker.!</p>
+<p>He says himself, “ I only hand on; I cannot create new things. I believe in the ancients, and therefore I love them.” 2 We find, secondly, the ancient worship of the Semitic races clearly marked by a number of names of the Deity, which appear in the polytheistic religions of the Babylonians, the Phenicians, and Carthaginians, as well as in the monotheistic creeds of Jews, Christians, and Mohammedans.</p>
+<p>It is almost impossible to characterize the religion of people so different from each other in language, in literature, and general civilization, so different also from themselves at different periods of their history; but if I ventured to characterize the worship of all the Semitic nations by one word, I should say it was preéminently a worship of God in History, of God as affecting the destinies of individuals and races and nations rather than of God as wielding the powers of nature.</p>
+<p>The names of<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">5</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">6</a></sup> the Semitic deities are mostly words expressive of moral qualities; they mean the Strong, the Exalted, the Lord, the King; and they grow but seldom into divine personalities, definite in their outward appearance, or easily to be recognized by strongly marked features of a real dramatic character.</p>
+<p>Hence many of the ancient Semitic gods have a tendency to flow together, and a transition from the worship of single. gods to the worship of one God required no great: effort.</p>
+<p>In the monotonous desert, more particularly, the worship of single gods glided away almost perceptibly into the worship of one God.</p>
+<p>If I were to add, as a distinguishing mark, that the Semitic religions excluded the feminine gender in their names of the Deity, or that all their female deities were only representatives of the active energies of older and sexless gods, this would be true of some only, not of all; and it would require nearly as many limitations as the statement of M. Renan, that the Semitic religions were instinctively monotheistic. We find lastly the ancient worship of the Aryan race, carried to all the corners of the earth by its adventurous sons, and easily recognized, whether in the valleys of India or in the forests of Germany, by the common names of the Deity, all originally expressive of natural powers.</p>
+<p>Their worship is not, as has been so often said, a worship of nature.</p>
+<p>But if it had to be characterized by one word, I should venture to call it a worship of God in Nature, of God as appearing behind the gorgeous veil of Nature, rather than as hidden behind the veil of the sanctuary of the luman heart. The gods of the Aryan pantheon assume an individuality so strongly marked and permanent, that with the Aryans, a transition to monotheism required a powerful struggle, and seldom took effect without iconoclastic revolutions or philosophical despair. These three classes of religion are not to be mistaken, as little as the three classes of language, the Turanian, the Semitic, and the Aryan.</p>
+<p>They mark three events in the most ancient history of the world, events which have determined the whole fate of the human race, and of which we ourselves still feel the consequences in our language, in our thoughts, and in our religion. But the chaos which these three heroes in language, thought, and religion, the Turanian, the Semitic, and the Aryan, left behind, was not. altogether a chaos. The stream of language from which these three channels had separated rolled on; the sacred fire of religion from which these three altars had been lighted was not extinguished, though hidden in smoke and ashes. ‘There was language and there was religion everywhere in the world, but it was natural, wild-growing language and religion; it had no history, it left no history, and it is therefore incapable of that peculiar scientific treatment which has been found applicable to a study of the languages and the religions of the Chinese, the Semitic, and the Aryan nations. People wonder why the students of language have not succeeded in establishing more than three families of speech — or rather two, for the Turanian can hardly be called a family, in the strict sense of that word, until it has been fully proved that Chinese forms the centre of the two Turanian branches, the North Turanian on one side, and the South Turanian on the other ; that Chinese! forms, in fact, the earliest settlement of that unsettled mass of speech, which, at a<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">7</a></sup> later stage, became more fixed and traditional: in the north, in Zungusic, Mongolic, Tatarie, and Finnic ; and in the south, in Zaic, Malate, Bhotiya, and Tamulie. Now the reason why scholars have discovered no more than these two or three great families of speech is very simple.</p>
+<p>There were no more, and we cannot make more.</p>
+<p>Families of languages are very peculiar formations ; they are, and they must be, the exception, not the rule, in the growth of language.</p>
+<p>There was always the possibility, but there never was, as far as I can judge, any necessity of human speech leaving its primitive stage of wild growth and wild decay.</p>
+<p>If it had not been for what I consider a purely spontaneous act on the part of the ancestors of the Semitic, Aryan, and Turanian races, all languages might forever have remained ephemeral, answering the purposes of every generation that comes and gues, struggling on, now gaining, now losing, sometimes acquiring a certain permanence, but after a season breaking up again, and carried away like blocks of ice by the waters that rise undgrneath the surface.</p>
+<p>Our very idea of language would then have been something totally different from what it is now.</p>
+<p>For what are we doing?</p>
+<p>We first form our idea of what language ought to be from those exceptional languages which were arrested in their natural growth by social, religious, political, or at al] events by extraneous influences, and we then turn round and wonder why all languages are not like these two or three exceptional channels of speech. might as well wonder why all animals are not’ domesticated, or why, besides the garden anemone, there should be endless varieties of the same flower growing wild on the meadow and in the woods. In the Turanian class, in which the original concentration was never so powerful as in the Aryan and Semitie families, we can still catch a glimpse of the natural growth of language, though confined within certain limits.</p>
+<p>The different settlements of this great floating mass of homogeneous speech do not show such definite marks of relationship as Hebrew and Arabic, Greek and Sanskrit, but only such sporadic coincidences and general structural similarities as can be explained by the admission.of a primitive concentration, followed by a new period of independent growth. would be willful blindness not to reccgnize the definite and characteristic features which pervade the North \~ Turanian languages ; it would be impossible to explain the coincidence between Hungarian, Lapponian, Esthonian, and Finnish, except on the supposition that there was a very early concentration of speech whence these dialects branched off. We see less clearly in the South Turanian group, though I confess my surprise even here has always been, not that there should be so few, but that there should be even these few relics, attesting the former community of these diver- ' gent streams of language.</p>
+<p>The point in which the South Turanian and North Turanian languages meet \~ goes ‘back as far as Chinese ; for that Chinese is at the root of Mandshu and Mongolian as well as of Siamese and Tibetan becomes daily more apparent through the researches of Mr. Edkins.</p>
+<p>There is no hurry for pronouncing definitely on these questions; only we must not allow the progress of free inquiry to be barred by dogmatic skepticism; we must not look for evidence which from the nature of the case we cannot and ought not to find; and, before all things, we must not allow ourselves to be persuaded that for the discovery of truth, blinkers are more useful than spectacles. If we turn away from the Asiatic continent, the original home of the Aryan, the Semitic, and the Turanian languages, we find that in Africa, too, a comparative study of dialects has clearly proved a concentration of African language, the results of which may be seen in the uniform Bantu dialects, spoken from the equator tu the Keiskamma.!_</p>
+<p>North of this body of Bantu or Kafir speech, we have an independent settlement of Semitic language in the Berber and the Galla dialects; south of it we have only the Hottentot and Bushman tongues, the latter hardly analyzed as yet, the former supposed to be related to languages spoken in Northern Africa, from which it became separated by the intrusion of the Kafir tribes.</p>
+<p>Some scholars have indeed imagined a relationship between the language of the Hottentots, the Nubian dialects, and the ancient Evyptian, a language which, whatever its real relationship may be, marks at all events another primeval settlement of speech and religion, outside the Asiatic continent.</p>
+<p>But while the spoken languages of the African continent enable us tg see the general articulation of the primitive population of Africa, — for there is a continuity in language which nothing can destroy, — we know, and can know, but little of the growth and decay of African religion.</p>
+<p>In many places Mohammedanism and Christianity have swept away every recollection of the ancient gods; and even when attempts have been made by missionaries or travellers to describe the religious status of Zulus or Hottentots, they could only see the most recent forms of African faith, and those were changed almost invariably into grotesque caricatures.</p>
+<p>Of ancient African religion we have but one record, namely, in the monu-<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">8</a></sup> ments of Egypt; but here, in spite of the abundance of materials, in spite of the ruins of temples, and numberless statues, and half-deciphered papyri, I must confess that we have not yet come very near to the beatings of the heart which once gave life to all this strange and mysterious grandeur.! What applies to Africa applies to America.</p>
+<p>In the North we have the languages as witnesses of ancient migrations, but of ancient religion we have, again, hardly anything.</p>
+<p>In the South we know of two linguistic and political centres; and there, in Mexico and Peru, we meet with curious, though not always trustworthy, traditions of an ancient and well-established system of religious faith and worship. , The Science of Religion has this advantage over the Science of Language, if advantage it may be called, that in several cases where the latter has materials sufficient to raise problems of the highest importance, but not sufficient for their satisfactory solution, the former has no materials at all.</p>
+<p>The ancient temples are destroyed, the names of the ancient deities are clean forgotten in many parts of the world where dialects, however changed, still keep up the tradition of the most distant ages.</p>
+<p>. But even if it were otherwise, the students of religion would, I think, do well to follow the example of the students of language, and to serve their first apprenticeship in a comparative study of the Aryan and Semitic religions.</p>
+<p>If it can only be proved that the religions of the Aryan nations are united by the same bonds of a real relationship which have enabled us to treat their languages as so many varieties of the same type; and so also of the Semitic;<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">9</a></sup> the field thus opened is vast enough, and its careful clearing and cultivation will occupy several generations of scholars.</p>
+<p>And this original relationship, I believe, can be proved.</p>
+<p>Names of the principal deities, words also expressive of the most essential elements of religion, such as prayer, sacrifice, altar, spirit, law, and faith, have been preserved among the Aryan and among the Semitic nations, and these relics admit of one explanation only.</p>
+<p>After that, a comparative study of the Turanian religions may be approached with better hope of success;</p>
+<p>for that there was not only a primitive Aryan and a primitive Semitic religion, but likewise a primitive Turanian religion, before each of these primeval races was broken up and became separated in language, worship, and national sentiment, admits, I believe, of little doubt. Let us begin with our own ancestors, the Aryans. In a lecture which I delivered in this place some years ago, I drew a sketch of what the life of the Aryans must have been before their first separation, that is, before the time when Sanskrit was spoken in India, or Greek in Asia Minor and Europe.</p>
+<p>The outline of that sketch and the colors with which it was filled were simply taken from language.</p>
+<p>We argued that it would be possible, if we took all the words which exist in the same form in French, Italian, and Spanish, to show what words, and therefore what things, must have been known to the people who did not as yet speak French, Italian, and Spanish, but who spoke that language which preceded these Romance dialects. We happen to know that language; it was Latin; bat if we did not know a word of Latin or a single chapter of Roman history, we should still be able, by using the evidence of the words which are common to all the Romance languages, to draw some kind of picture of what the principal thoughts and occupations of those people must have been who lived in Italy a thousand years at least before the time of Charlemagne. could easily prove that those people must have had kings and laws, temples and palaces, ships and carriages, high roads and bridges, and nearly all the ingredients of a highly civilized life.</p>
+<p>We could prove this, as I said, by simply taking the names of all these things as they occur in French, Spanish, and Italian, and by showing that as Spanish did not borrow them from French, or Italian from Spanish, they must have_ existed in that previous stratum of language from which these three modern Romance dialects took their origin. Exactly the same kind-of argument enabled us to put together a kind of mosaic picture of the earliest civilization of the Aryan people before the time of their separation.</p>
+<p>As we find in Greek, Latin, and Sanskrit, also in Slavonic, Celtic, and Teutonic, the same word for ** house,” we are fully justified in concluding that before any of these languages had assumed a separate existence, a thousand years at least before Agamemnon and before Manu, the ancestors of the Aryan race were no longer dwellers in tents, but builders of permanent houses.1</p>
+<p>As we find the name for town the same in Sanskrit and Greek,? we can conclude with equal certainty that towns were known to the Aryans before Greek and before Sanskrit was spoken. As we find the name for king the same in Sanskrit, Latin, Teutonic, and Celtic, we know again that kingly gov-<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">10</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">11</a></sup><sup id="fnref:p81-3"><a class="footnote-ref" href="#fn:p81-3">12</a></sup> ernment was established and recognized by the Aryans at the same prehistoric period.</p>
+<p>I must not allow myself to be tempted to draw the whole of that picture of primeval civilization over again.!</p>
+<p>I only wish to call back to your recollection the fact that in exploring together the ancient archives of language, we found that the highest god had received the same name in the ancient mythology of India, Greece, Italy, and Germany, and had retained that name whether worshipped on the Himalayan mountains, or among the oaks of Dodona, on the Capitol, or in the forests of Germany. I pointed out that his name was Dyaus in Sanskrit, Zeus in Greek, Jovis in Latin, Ziv in German; but I hardly dwelt with sufficient strength on the startling nature of this discovery.</p>
+<p>These names are not mere names; they are historical facts, aye, facts more immediate, more trustworthy, than many facts of medieval history.</p>
+<p>These words are not mere words, but they bring before us, with all the vividness of an event which we witnessed ourselves but yesterday, the ancestors of the whole Aryan race, thousands of years it may be before Homer and the Veda, worshipping an unseen Being, under the selfsame name, the best, the most exalted name, they could find in their vocabulary, — under the name of Light and Sky. And let us not turn away, and say that this was after all but nature-worship and idolatry.</p>
+<p>No, it was not meant for that, though it may have been degraded into that in later times ; Dyaus did not mean the blue sky, nor was it simply the sky personified</p>
+<p>—it was meant for something else.</p>
+<p>We have in the Veda the invocation Dyaus pitar, the Greek Zeb wdrep, the Latin Jupiter; and that means in all the three languages what it<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">13</a></sup> meant before these three languages were torn asunder it means Heaven-Father!</p>
+<p>These two words are not ®ere words;</p>
+<p>; they are to my mind the oldest poem, the oldest prayer of mankind, or at least of that pure branch of it to which we belong, — and I am as firmly convinced that this prayer was uttered, that this name was given to the unknown God before Sanskrit was Sanskrit and Greek was Greek, as, when I see the ‘Lord’s Prayer in the languages of Polynesia and Melanesia, I feel certain that it was first uttered in the language of Jerusalem.</p>
+<p>We little thought when we heard for the first time the name of Jupiter, degraded it may be by Homer or Ovid into a scolding husband or a faithless lover, what sacred records lay enshrined in this unholy name.</p>
+<p>We shall have to learn the same lesson again and again in the Science of Religion, namely, that the place whereon we stand is holy ground. Thousands of years have passed since the Aryan nations separated to travel to the North and the South, the West and the East; they have each formed their languages, they have each founded empires and _ philosophies, they have each built temples and razed them to the ground ; they have all grown older, and it may be wiser and better; but when they search for a name for what is most exalted and yet most dear to every one of us, when they wish to express both awe and love, the infinite and the finite, they can but do what their old fathers did when gazing up to the eternal sky, and feeling the presence of a Being as far as far, and a8 near as near can be; they can but combine the selfsame words, and utter once more the primeval Aryan prayer, Heaven-Father, in that form which will endure forever, ‘*Our Father which art in heaven.” Let us now turn to the early religion of the Semitic nations.</p>
+<p>The Semitic languages, it is well known, are even more closely connected together than the Aryan languages, so much that a comparative grammar of the Semitic languages seems to have but few of the attractions possessed by a comparative study of Sanskrit, Greek, and Latin.</p>
+<p>Semitic scholars complain that there is no work worth doing in comparing the grammars of Hebrew, Syriac, Arabic, and Ethiopic, for they have only to be placed side by side? in order to show their close relationship.</p>
+<p>I do not think this is quite the case, and I still hope that M. Renan will carry out his original design, and, by including not only the literary branches of the Semitic family, but also the ancient dialects of Phenicia, Arabia, Babylon, and Nineveh, produce a comparative grammar of the Semitic languages that may hold its place by the side of Bopp’s great work on the * Comparative Grammar of the Aryan Languages.” But what is still more surprising to me is that no Semitic scholar should have -followed the example of the Aryan scholars, and collected from the different Semitic dialects those common words which must have existed before Hebrew was Hebrew, before Syriac was Syriac, and before Arabic was Arabic, and from which some kind of idea might be formed as to what were the principal thoughts and occupations of the Semitic race in its earliest undivided state.</p>
+<p>The materials seem much larger and much more easily accessible? The principal degrees of relationship, for instance, have common names among the Semitic as among the Aryan nations, and if it was important to show that the Aryans had named and recognized not only the natural<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">14</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">15</a></sup> members of a family, such as father and mother, son and daughter, brother and sister, but also the more distant members, the father and mother-in-law, the son and daughter-in-law, the brother and sister-in-law, would it not be of equal interest to show that the Semitic nations had reached the same degree of civilization long before the time of the laws of Moses ? Confining ourselves to the more immediate object of our researches, we see without difficulty that the Semitic languages, like the Aryan languages, posse’s a number of names of the Deity in common, which must have existed before the Southern or Arabic, the Northern or Aramaic, the Middle or Hebraic branches became permanently separated, and which, therefore, allow us an insight into the religious conceptions of the once united Semitic race long before Jehovah was worshipped by Abraham, or Baal was invoked in Phenicia, or El in Babylon. It is true, as I pointed out before, that the meaning of many of these names is more general than the original meaning of the names of the Aryan gods. Many of them signify Powerful, Venerable, Exalted, King, Lord, and they might seem, therefore, like honorific titles, to have been given independently by the different branches of the Semitic family to the gods whom they worshipped each in their own sanctuaries.</p>
+<p>But if we consider how many words there were in the Semitic languages to express greatness, strength, or lordship, the fact that the same appellatives occur as the proper names of the deity in Syria, in Carthage, in Babylon, and in Palestine, admits of one historical explanation only.</p>
+<p>There must have been a time for the Semitic as well as for the Aryan races, when they fixed the names of their deities, and that time must have preceded the formation of their separate languages and separate religions. One of the oldest names of the deity among the ancestors of the Semitic nations was £7. It meant Strong. It occurs in the Babylonian inscriptions as Hu, God,} and in the very name of Bab-il, the gate or temple of</p>
+<p>In Hebrew it occurs both in its general sense of strong or hero, and as a name of God; and we find it applied, not to the true God only, but also to the gods of the Gentiles or to false gods. We have it in Beth-el, the house of God, and in many other names.</p>
+<p>If used with the article, as ha-Hi, the Strong One, or the God, it always is meant in the Old Testament for Jehovah, the true God. The same El was worshipped at Byblus by the Phenicians, and he was called there the son of Heaven and Earth.2</p>
+<p>His father was the son of Eliun, the most high God, who had been killed by wild animals. The son of Eliun, who succeeded him, was dethroned, and at last slain by his own son El, whom Philo identifies with the Greek Kronos, and represents as the presiding deity of the planet Saturn.</p>
+<p>In the Himyaritic inscriptions, too, the name of El] has been discovered.</p>
+<p>With the name of Zl, Philo connected the name of Elohim, the plural of EHloah.</p>
+<p>In the battle between<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">16</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">17</a></sup><sup id="fnref:p86-3"><a class="footnote-ref" href="#fn:p86-3">18</a></sup><sup id="fnref:p86-4"><a class="footnote-ref" href="#fn:p86-4">19</a></sup><sup id="fnref:p86-5"><a class="footnote-ref" href="#fn:p86-5">20</a></sup> Eloeim, as those who were with Kronos were called Kronioi.1</p>
+<p>This is, no doubt, a very tempting etymology of Eloah; but as the best Semitic scholars, and particularly Professor Fleischer, have declared against it, we shall have, however reluctantly, to surrender it. Eloah is the same word as the Arabic dlah, God. In the singular, Eloah is used in the Bible synonymously with £7, in the plural it may mean gods in general or false gods, but it becomes in the Old Testament the recognized name of the true God, plural in form, but singular in meaning.</p>
+<p>In Arabic, dah, without the article, means a God in general ; with the article, Al-Ilah, or Allah, becomes the name of the God of Mohammed, as it was the name of the God of Abraham and of Moses. The origin of Hlvuah or lah has been frequently discussed by European as well as by native scholars. The Kamus eays that there were twenty, Mohammed El Fasi that there were thirty, opinions about it. Professor Fleischer,* whose judgment in such matters we may trust implicitly, traces H/, the strong one, back to a root al (with middle vav, aval), to be thick and dense, to be fleshy and strong.</p>
+<p>But he takes Eloah or lah for an abstract noun, in the sense of fear, derived from a totally different root, namely, alah, to be agitated, confounded, perplexed.</p>
+<p>From meaning fear, Eloah came to mean the object of fear or reverence,<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">21</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">22</a></sup> and thus became a name of God. In the same way we find pachad, which means fear, used in the sense of God; Gen. xxxi. 42: “Except the God of my father, the God of Abraham, and the fear of Isaac had been with me.”</p>
+<p>And again, v. 538: * And Jacob sware by the fear of his father Isaac.””</p>
+<p>In Aramaic, dachla, fear, is the recognized name for God or for an idol. The same ancient name appears also in its feminine form as Allat.1 Her famous temple at Zuif, in Arabia, was second only in importance to the sanctuary of Mekkah, and was destroyed at the command of Mohammed.</p>
+<p>The worship of Allat, however, was not confined to this one place ; and there can be no doubt that the Arabian goddess Alibat, mentioned by Herodotus,? is the same as the Allat of the Koran. Another famous name of the deity, traces of which can be found among most of the Semitic nations, is Baal or Bel.. The Assyrians and Babylonians,’ the Phenicians* and Carthaginians, the Moabites and Philistines, and, we must add, the Jews also, all knew of Bel or Baal as a great, or even as the supreme God. Baal can hardly be considered as a strange and foreign god in the eyes of the Jewish people, who in spite of the protests of the Hebrew prophets, worshipped him so constantly in the groves of Jerusalem.</p>
+<p>He was felt by them almost as a home deity, or, at all events, as a<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">23</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">24</a></sup><sup id="fnref:p88-3"><a class="footnote-ref" href="#fn:p88-3">25</a></sup> Semitic deity, and among the gods whom the fathers served on the other side of the flood, Bel held most likely a very prominent place. Though originally one, Baal became divided into many divine personalities through the influence of local worship.</p>
+<p>We hear of a Baal-tsur, Baal-tsidon, Baal-tars, originally the Baal of Tyre, of Sidon, and Tarsus.</p>
+<p>On two candelabra found on the island of Malta we read the Phenician dedication to “ Melkarth, the Baal of Tyre.” At Shechem Baal was worshipped as Baal-barith,? supposed to mean the god of treaties; at Ekron the Philistines worshipped him as Baal-zebub,® the lord of flies ; while the Moabites, and the Jews too, knew him also by the name of Baal-peor.t|</p>
+<p>On Phenician coins Baal is called Baal Shamayim, the Baal of heaven, which is the Beelsamen of Philo, identified by him with the sun.5 ‘© When the heat became oppressive, the ancient races of Phenicia,” he says, “lifted their hand heavenward to the sun.</p>
+<p>For him they considered the only God, the lord of heaven, calling him Beelsamén,® which with the Phenicians is lord of heaven, and with the Greeks Zeus.”’ We likewise hear of Baalim, or many Baals or gods.</p>
+<p>And in the same way as by the side of the male Zlah or Allah we found a female Allat, we also find by the side of the male Baal, a female deity Baalt, the’ Baaltis of the’ Phenicians.</p>
+<p>It may be that the original conception of female deities differs among<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">26</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">27</a></sup><sup id="fnref:p89-3"><a class="footnote-ref" href="#fn:p89-3">28</a></sup><sup id="fnref:p89-4"><a class="footnote-ref" href="#fn:p89-4">29</a></sup><sup id="fnref:p89-5"><a class="footnote-ref" href="#fn:p89-5">30</a></sup> Semitic and Aryan nations, and that these feminine ‘forms of Allah and Baal were at first intended only to express the energy or activity, or the collective powers of the deity, not a separate being, least of all a wife. This opinion 1 is certainly confirmed when we see that in a Carthaginian inscription the goddess Tantt is called the face of Baal, and that in the inscription of Eshmunazar, the Sidonian Astarte is called the name of Baal.</p>
+<p>In course of time, however, this abstract idea was supplanted by that of a female power, and even a wife, and as such we find Baaltis worshipped by Phenicians,? Babylonians, and Assyrians ;* for the name of Mylitta in Herodotus * is, according to Dr. Oppert, a mere corruption of Baaltis. Another famous female goddess is Ashtoreth, a name which presupposes a masculine deity, Ashtar.</p>
+<p>Traces of this god have been discovered in the Ishtar of the Babylonian inscriptions, and more recently in the Ashtar of the Moabite stone.</p>
+<p>In this case, however, the female deity became predominant, and was worshipped, not only by Carthaginians, Phenicians, and Philistines, but likewise by the Jews,® when they forsook the Lord, and served Baal and Ashtaroth.6</p>
+<p>The Syrians called her Astarte, and by that ominous name she became known to Greeks and Romans. When Jeremiah speaks of the Queen of Heaven,’ this can only be meant for Astarte, or Baaltis.</p>
+<p>Even in Southern Arabia there are traces of the worship of this ancient goddess. For in Sanfa, the ancient capital of the Himyaritic kingdom, there was a magnificent palace and temple dedicated to Venus (Bait Ghumdan), and the<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">31</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">32</a></sup><sup id="fnref:p90-3"><a class="footnote-ref" href="#fn:p90-3">33</a></sup><sup id="fnref:p90-4"><a class="footnote-ref" href="#fn:p90-4">34</a></sup><sup id="fnref:p90-5"><a class="footnote-ref" href="#fn:p90-5">35</a></sup> name of Athtar has been read in the Himyaritic inscriptions ; nay, it is preceded in one place by the verb in the masculine gender. Another word, meaning originally king, which must have been fixed upon as a name of the Deity in prehistoric times, is the Hebrew Melech.</p>
+<p>We find it in Moloch, who was worshipped, not only at Carthage, in the Islands of Crete and Rhodes, but likewise in the valley of Hinnom. We find the same word in Milcom, the god of the Ammonites, who had a sanctuary in Mount Olivet; and the gods Adrammelech and Anammelech, to whom the Sepharvites burnt their children in the fire,? seem again but local varieties of the same Semitic idol. Adonai, which in Hebrew means my lord, and in the Old Testament is used exclusively of Jehovah, appears in Phenicia as the name of the Supreme Deity, and after undergoing manifold mythological transformations, the same name has become familiar to us through the Greek tales about the beautiful youth Adonis, loved by Aphrodite, and killed by the wild boar of Ares. Elyon, which in Hebrew means the Highest, is used in the Old Testament as a predicate of God. occurs also by itself as a name of Jehovah.</p>
+<p>Melchizedek is called emphatically the priest of HZ elyon, the priest of the most high God. But this name, again, is not restricted to Hebrew. It occurs in the Phenician cosmogony as Eliun, the highest God, the Father of Heaven, who was the<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">36</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">37</a></sup> father of E7.</p>
+<p>Dr. Oppert has identified this Eliun with the Jddinus mentioned by Damascius. Another word used in the Bible, sometimes in combination with El, and more frequently alone, as a name of the supreme deity, is Shaddai, the Powerful. It comes from a kindred root to that which has yielded the substantive Shed, meaning demon in the language of the Talmud, and the plur. Shedim, a name for false gods or idols in the Old Testament.</p>
+<p>This name occurs as Set or Sed in the hieroglyphic inscriptions..</p>
+<p>It is there the name of a god introduced by the shepherds, and one of his surnames is given as Baal.</p>
+<p>The same deity Shaddat, the Powerful, has, by a clever conjecture, been discovered as one of the deities worshipped by the ancient Phenicians.? While these names of the Deity and some others are shared in common by all, or by the most important members of the Semitic family, and must therefore have existed previous to the first Semitic separation, there are others peculiar to each branch. Thus the name of Jehovah, or Jahveh,® as it seems originally to have been pronounced, seems to me to be a divine name peculiar to the Jews.</p>
+<p>It is true that in a well-known passage of Lydus, [AO * is said to have been the name of God among the Chaldzans. But granting that [AO was the same word as Jahveh<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">38</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">39</a></sup><sup id="fnref:p92-3"><a class="footnote-ref" href="#fn:p92-3">40</a></sup> or Jehovah or Jah (as in Hallelu-jah), may not Lydus by the Chaldwans have simply meant the Jews? as Sir Henry Rawlinson maintains, the name of Jehovah occurred in the Babylonian inscriptions, the case would be different ; we should then have to admit that this name, too, was fixed before the Semitic family was broken up; but until this is fully proved, we shall be justified in claiming Jehovah as a name of the Deity peculiar to Hebrew, or, at all events, as fixed by the Hebrew prophets in the sense of the one true God, opposed to all other gods of the Semitic race.} But whether we include or exclude the name of Jehovah, we have, I think, sufficient witnesses to establish what we wished to establish, namely, that there was a period during which the ancestors of the Semitic family had not yet been divided, whether in language or in religion.</p>
+<p>That period transcends the recollection of every one of the Semitic races in the same way as neither Hindus, Greeks, nor Romans have any recollection of the time when they spoke a common language, and worshipped their Father in heaven bya name that was as yet neither Sanskrit, nor Greek, nor Latin.</p>
+<p>But I do not hesitate to call this pre-historic period historical in the best sense of the word.</p>
+<p>It was a real period, because, unless it was real, all the realities of the Semitic languages and the Semitic religions, such as we find them after their separation, would be unintelligible.</p>
+<p>Hebrew, Syriac, and Arabic point to a@ common source as much as Sanskrit, Greek, and Latin; and unless we can bring ourselves to doubt<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">41</a></sup> that the Hindus, the Greeks, the Romans, and the Teutons derived the worship of their principal deity from their common Aryan sanctuary, we shall not be able to deny that there was likewise a primitive religion of the whole Semitic race, and that Hl, the Strong One in Heaven, was invoked by the ancestors of all the Semitic races, before there were Babylonians in Babylon, Phenicians in Sidon and Tyrus, before there were Jews in Mesopotamia or Jerusalem.</p>
+<p>The evidence of the Semitic is the same as that of the Aryan languages ; the conclusion cannot be different. We now come to the third nucleus of language, and as I hope to show, of religion also, — to that which forms the foundation of the Turanian world.</p>
+<p>The subject is extremely difficult, and I confess I doubt whether I shall succeed in engaging your sympathy in favor of the religious opinions of people so strange, so far removed from us, as the Chinese, the Mongolians, the Samoyedes, the Finns, and Lapps.</p>
+<p>We naturally take an interest in the ancient history of the Aryan and Semitic nations, for, after all, we are ourselves Arvan in language, and Semitic, at least to a certain extent, in religion.</p>
+<p>But what have we in common with the Turanians, with Chinese and Samoyedes ? Very little, it may seem; and yet it is not very little, for it is our common humanity.</p>
+<p>It is not the yellow skin and the high cheek-bones that make the man. Nay, if we look but steadily into those black Chinese eyes, we shall find that there, too, there is a soul that responds to a soul, and that the God whom they mean is the same God whom we mean, however helpless their utterance, however imperfect their worship. If we take the religion of China as the earliest representative of Turanian worship, the question is, whether we can find any names of the Deity in Chinese which appear again in the religions and mythologies of other Turanian tribes, such as the Mandshus, the Mongolians, the Tatars, or Finns.</p>
+<p>I confess that, considering the changing and shifting character of the Turanian languages, considering also the long interval of time that must have passed between the first linguistic and religious settlement in China, and the later gradual and imperfect consolidation of the other Turanian races, I was not very sanguine in my expectation that any such names as Dyaus Pitar among the Aryans, or El and Baal among the Shemites, could have survived in the religious traditions of the vast Turanian world.</p>
+<p>However, there is no reason why we should not look for such names in Chinese, Mongolian, and Turkish;</p>
+<p>still less, why we should pass them by with indifference or incredulity, because, from the very nature of the case, their coincidence is not so striking and convincing as that of the Semitic and Aryan names of the Deity.</p>
+<p>There are in researches of this kind different degrees of certainty, and I am the very last person to slur them over, and to represent all our results as equally certain.</p>
+<p>But if we want to arrive at terra firma, we must not mind a plunge now and then; and if we wish to mount a ladder, we must not be afraid of taking the first step.</p>
+<p>The coincidences between the religious phraseology of Chinese and other Turanian languages are certainly not like the coincidences between Greek and Sanskrit, or between Hebrew and Phenician ; but they are such that they ought not to be neglected by the pioneers of a new science. You remember that the popular worship of ancient China was a worship of single spirits, of powers, or, we might almost say, of names; the names of the most prominent powers of nature which are supposed to exercise ‘an influence for good or evil on the life of man.</p>
+<p>We find a belief in spirits of the sky, the sun, the moon, the stars, the earth, the mountains, the rivers; to say nothing as yet of the spirits of the departed.</p>
+<p>In China, where there always has been a strong tendency towards order and regularity, some kind of system has been superinduced by the recognition of two powers, one active, the other passive, one male, the other female, which comprehend everything, and which, in the mind of the more enlightened, tower high above the great crowd of minor spirits.</p>
+<p>These two powers are within and beneath and behind everything that is double in nature, and they have frequently been identified with heaven and earth. can clearly see, however, that the spirit of heaven _ occupied from the beginning a much higher position than the spirit of the earth.</p>
+<p>It is in the historical books only, in the Shu King,! that we are told that heaven and earth together are the father and mother of all things.</p>
+<p>In the ancient poetry Heaven alone is both father and mother.2</p>
+<p>This spirit of heaven is known in Chinese by the name of Tien, and wherever in other religions we should expect the name of the supreme deity, whether Jupiter or Allah, we find in Chinese the name of Tien or sky. This Tien, accord- _ing to the Imperial Dictionary of Kanghee, means the<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">42</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">43</a></sup> Great One, he that dwells on high and regulates all below.</p>
+<p>We see in fact that Zien, originally the name of the sky, has passed in Chinese through nearly all the phases, from the lowest to the highest, through which the Aryan name for sky, dyaus, passed in the poetry, the religion, mythology, and philosophy of India and Greece. The sign of tien in Chinese is compounded of two signs: ta, which means great, and yih, which means one.</p>
+<p>The sky, therefore, was conceived as the One, the Peerless, and as the Great, the High, the Exalted.</p>
+<p>I remember reading in a Chinese book, “As there is but one sky, how can there be many gods?”</p>
+<p>In fact, their belief in Zien, the spirit of heaven, moulded the whole of the religious phraseology of the Chinese.</p>
+<p>‘ The glorious heaven,” we read, “ is called bright, it accompanies you wherever you go; the glorious heaven is called luminous, it goes wherever you roam.”</p>
+<p>Tien is called the ancestor of all things; the highest that is above.</p>
+<p>He is called the great framer, who makes things as a potter frames an earthen vessel.</p>
+<p>The Chinese also speak of the decrees and the will of Heaven, of the steps of Heaven or Providence.</p>
+<p>The sages who teach the people are sent by Heaven, and Confucius himself is said to have been used by Heaven as the “alarum” of the world. The same Confucius, when on the brink of despondency, because no one would believe in him, knows of one coinfort only; that comfort is, ‘* Heaven knows</p>
+<p>It is clear from many passaves that with Confucius Tien or the Spirit of Heaven was the supreme deity, and that he looked upon the other gods of the people, the spirits of the air, the mountains, and the rivers, the spirits also of the departed, very much with the same feeling with which Sokrates regarded the mythological deities of Greece.</p>
+<p>Thus when asked on one occasion how the spirits should be served, he replied, “If we are not able to serve men, how can we serve the spirits?”’</p>
+<p>And at another time he said in his short and significant manner, * Respect the Gods, and keep them at a distance.” 1 We have now to see whether we can find any traces of this belief in a supreme spirit of heaven among the other branches of the Turanian class, the Mandshus, Mongolians, Tatars, Finns, or Lapps.</p>
+<p>As there are many names for sky in the Turanian dialects, it would not be absolutely necessary that we should find the - same name which we found in Chinese; yet, if traces of that name could be found among Mongolians and Tatars, our argument would, no doubt, gain far greater strength.</p>
+<p>It is the same in all researches of comparative mythology.</p>
+<p>If we find the same conceptions, the same myths and legends, in India, Greece, Italy, and Germany, there is, no doubt, some presumption in favor of their common origin, but no more.</p>
+<p>But if we meet with guds and heroes, having the same name in the mythology of the Veda, and the mythology of Greece and Rome and Germany, then we stand on firmer ground.</p>
+<p>We have then to deal with real facts that cannot be disputed, and all that remains is to explain them.</p>
+<p>In Turanian mythology, however, such facts are not easily brought together. With the exception of China, we know very little of the ancient history of the Turanian races, and what we know of their present state comes frequently from prejudiced observers.</p>
+<p>Besides, their old heathendom is fast disappearing before the advance of Buddhism, Mohammedanism, and Christianity.</p>
+<p>Yet if we take the accounts of the most<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">44</a></sup> trustworthy travellers in Central and Northern Asia, and more particularly the careful observations of Castrén, we cannot but recognize some most striking coincidences in the scattered notices of the religion of the Tungusic, Mongolic, Tataric, and Finnic tribes. Everywhere we find a worship of the spirits of nature, of the spirits of the departed, though, behind and abvve it there rises the belief in some higher power, known by different names, sometimes called the Father, the Old One, who is the Maker and Protector of the world, and who always resides in heaven.</p>
+<p>Chinese historians are the only writers who give us an account of the earlier history of some of these Turanian tribes, particularly of the Huns, whom they call Hiongnu, and of the Turks, whom they call Tukiu.</p>
+<p>They relate! that the Huns worshipped the sun, the moon, the spirits of the sky and the earth, and the spirits of the departed, and that their priests, the Shamans, possessed a power over the clouds, being able to bring down snow, hail, rain, and wind.’ Menander, a Byzantine historian, relates of the Turks that in his time they worshipped the fire, the water, and the earth, but that at the same time they believed in a God, the maker of the world, and offered to him sacrifices of camels, oxen, and sheep. Still later we get some information from mediaval travellers, such as Plano Carpini, and Marco Polo, who say that the Mongol tribes paid great reverence to the sun, the fire, and the water, but that they believed also in a great and powerful God, whom they called Natagat (Natigay) or Itoga. In modern times we have chiefly to depend on Cas-<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">45</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">46</a></sup> trén, who had eyes to see and ears to hear what few other travellers would have seen or heard, or understood. Speaking of the Tungusic tribes, he says, “ They worship the sun, the moon, the stars, the earth, fire, the spirits of forests, rivers, and certain sacred localities; they worship even images and fetiches, but with all this they retain a faith in a supreme being which they call Buga.”!</p>
+<p>“The Samoyedes,” he says, “ worship idols and various natural objects; but they always profess a belief in a higher divine power which they call Num.” This deity which is called Mum, is also called Juma by the Samoyedes,? and is in fact the same deity which in the grand mythology of Finland is known under the name of Jumala.</p>
+<p>The mythology of Finland has been more carefully preserved than the mythologies of all the other Altaic races, and in their ancient epic poems, which have been kept up by oral tradition for centuries, and have been written down but very lately, we have magnificent descriptions of Jumala, the deity of the sky. Jumala meant originally the sky.</p>
+<p>It is derived, as Castrén has shown,® from Juma, thunder, and la, the place, meaning therefore, the place of thunder, or the sky.</p>
+<p>It is used first of all for sky, secondly for god of the sky, and thirdly for gods in general.</p>
+<p>The very same word, only modified according to the phonetic rules of each language, occurs among the Lapps,4 the Esthonians, the Syrjanes, the Tcheremissians, and the Votyakes.5</p>
+<p>We can watch the growth and the changes of this heavenly deity as we catch a glimpse here and there of the religious thoughts of these Altaic tribes.</p>
+<p>An old Samoyede woman who was asked by<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">47</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">48</a></sup><sup id="fnref:p100-3"><a class="footnote-ref" href="#fn:p100-3">49</a></sup><sup id="fnref:p100-4"><a class="footnote-ref" href="#fn:p100-4">50</a></sup> Castrén! whether she ever said her prayers, replied, “Every morning I step out of my tent and bow before the sun, and say: * When thou risest, I, too, rise from my bed.’</p>
+<p>And every evening I say: ‘When thou sinkest down, I too, sink down to rest.’’’</p>
+<p>That was her prayer, perhaps the whole of her religious service, —a poor prayer it may seem to us, but not to her; for it made that old woman look twice at least every day away from earth and up to heaven; it implied that her life was bound up with a larger and higher life; it encircled the daily routine of her earthly existence with something of a divine halo.</p>
+<p>She herself was evidently proud of it, for she added, with a touch of self-righteousness, * There are wild people who never say their morning and evening prayers.” As in this case the deity of the sky is represented, as it were, by the sun, we see Jumala, under different circumstances, conceived as the deity of the sea. When walking one evening with a Samoyede sailor along the coast of the Polar Sea, Castrén asked him, “Tell me, where is Num?” (#. e.</p>
+<p>Jumala.) Without a@ moment's hesitation the old sailor pointed to the dark, distant sea, and said, “ He ts there.” Again, in the epic poem Kalevdla, when the hostess of Pohjola is in labor, she calls on</p>
+<p>Jumala, and says, ‘‘Come now into the bath, Jumala, into the warmth, O lord of the air!’’? At another time Jumala is the god of the air, and is invoked in the following lines : §—<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">51</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">52</a></sup><sup id="fnref:p101-3"><a class="footnote-ref" href="#fn:p101-3">53</a></sup></p>
+<p>Passing through our bones, our ankles,</p>
+<p>Through our flesh that shakes and trembles,</p>
+<p>Through our veins which seem all broken.</p>
+<p>Knit the flesh and bones together,</p>
+<p>Fasten vein to vein more firmly.</p>
+<p>Let our joints be filled with silver,</p>
+<p>Let our veins with gold be running !” In all these cases the deity invoked is the same, it is the deity of the sky, Jumala; but so indefinite is his character, that we can hardly say whether he is the god of the sky, or the sun, or the sea, or. the air, or whether he is a supreme deity reflected in all these aspects of nature. However, you will naturally ask, where is there any similarity between the name of that deity and the Chinese deity of the sky, Zien?</p>
+<p>The common worship of Jumala may prove some kind of religious concentration among the different Altaic nations in the North of Asia, but it does not prove any pre-historic community of worship between those nations and the ancient inhabitants of China.</p>
+<p>It is true that the Chinese Tren with its three meanings of sky, god of the sky, and god in general, is the exact counterpart of the North Turanian Jumala; but still we want more ; we want traces of the same name of the deity in China, in Mongolia, and Tatary, just as we found the name of Jupiter in India and Italy, and the name of El in Babylon and Palestine. Well, let us remember that Chinese is a monosyllabic language, and that the later Turanian dialects have entered into the agglutinative stage, that is to say, that they use derivative suffixes, and we shall then without much difficulty discover traces of the Chinese word Tien, with all its meanings, among some at least of the most important of the Turanian races.</p>
+<p>In the Mongolian language we find Zeng-ri,' and this means, first, sky ; then, god of the sky ; then, god in general ; and lastly, spirit or demon, whether good or bad. I think you will see the important bearing of this discovery, for it clinches the argument as nothing else could have clinched it.</p>
+<p>Unless we had found the same name of the supreme deity in the hymns of the Veda and in the prayer of the priestesses at Dodona, we could not have forced the conviction that it was originally one and the same conception of divine personality, that had been worshipped long b-fore the Hindus had entered India, or the dove had alighted on the oak of Dodona.</p>
+<p>The same applies to the Chinese Zien and the Mongolian Zengri.</p>
+<p>And this is not all. a fortunate accident the Turanian name of Tengri can be traced back from the modern Mongolian to an earlier period.</p>
+<p>Chinese authors, in their accounts of the early history of the Huns, tell us that the title given by the Huns to their leaders was tangli-kutu (or tchenjai).2 This tangli-kutu meant in their language Son of Heaven, and you will remember that the same name, Son of Heaven, is still given to the Chinese Emperor.® It does not mean Son of God, but Emperor by the grace of God.</p>
+<p>Now the Chinese title is tien-tze, corresponding to the Hunnish tanglt-kutu.</p>
+<p>Hence Hunnish tang-li, or Mongolian teng-rt, are the same as the Chinese Tien. Again, in the historical accounts which the Chinese give of the Tukiu, the ancestors of the Turks, it is said that they worshipped the spirits of the Earth, and that they called these spirits pu-teng-t-li.</p>
+<p>Here the first<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">54</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">55</a></sup><sup id="fnref:p103-3"><a class="footnote-ref" href="#fn:p103-3">56</a></sup> syllable must be intended for earth, while in teng-s-li we have again the same word as the Mongolian tengri, only used, even at that early time, no longer in the sense of heaven, or god of heaven, but as a name of gods and spirits in general.</p>
+<p>We find a similar transition of meaning in the modern Yakute word tanyara. It means the sky, and it means God; but among the. Christian converts in Siberia, tangara. is also used to signify * the Saints.””</p>
+<p>The wild reindeer is called in Yakute God’s reindeer, because it lives in the open air, or because God alone takes care of it. Here, then, we have the same kind of evidence which enabled us to establish a primitive Aryan and a primitive Semitic religion: we have a common name, and this name given to the highest deity, preserved in the monosyllabic language of China, and in the cognate, though agglutinative, dialects of some of the principal North Turanian tribes.</p>
+<p>We find in these words, not merely a vague similarity of sound and meaning, but, watching their growth in Chinese, Mongolian, and Turkish, we are able to discover in them traces of organic identity.</p>
+<p>Everywhere they begin with the meaning of sky, they rise to the meaning of God, and they sink down again to the meaning of gods and spirits.</p>
+<p>The changes in the meaning of these words run parallel with the changes that took place in the religions of these nations, which in China, as elsewhere, combine the worship of numberless spirits with. the belief in'a supreme heavenly deity. Did we allow ourselves to be guided by mere similarity of sound and meaning, it would be easy, for instance, to connect the name given to the highest deity by the Samoyedes, Num, the same as the Finnish Juma(la), with the name used for God in the language of Tibet, Nam.</p>
+<p>This might seem a most important link, because it would help us to establish an original identity of religion among members of the North and South Turanian branches.</p>
+<p>But till we know something of the antecedents of the Tibetan word, till we know, as I said before, its organic growth, we cannot think of using it for sach purposes. If we now turn for a moment to the minor spirits believed in by the large masses in China, we shall easily see that they, too, in their character are strikingly like the spirits worshipped by the North Turanian tribes. These spirits in Chinese are called Shin.) which is really the name given to every invisible power or influence which can be perceived in operation in the universe.</p>
+<p>Some Shing or spirits receive real worship, which is graduated according to their dignity ; others are looked upon with fear.</p>
+<p>The spirits of pestilence are driven out and dispersed by exorcism ; many are only talked about.</p>
+<p>There are so many spirits that it seems impossible to fix their exact number.</p>
+<p>The principal classes ? are the celestial spirits (tien shin), the terrestrial spirits (ti ki), and the ancestral spirits (jin kwei), and this is the order ® in which they are ranked according to their dignity.</p>
+<p>Among celestial spirits (tien shin) we find the spirits of the sun and the moon -and the stars, the clouds, wind, thunder, and rain; among terrestrial spirits, those of the mountains, the fields, the grain, the rivers, the trees, the year. Among the departed spirits are those of the emperors, the sages, and other public benefactors, which are to be re-<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">57</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">58</a></sup><sup id="fnref:p105-3"><a class="footnote-ref" href="#fn:p105-3">59</a></sup> vered by the whole nation, while each family has its own manes which are treated with special reverence and honored by many superstitious rites.! The same state of religious feeling is exhibited among the North Turanian tribes, only without those minute distinctions and regulations in which the Chinese mind delights.</p>
+<p>The Samoyedes, as we saw, believed in a supreme god of heaven, called Num ; but Castrén, who lived so long among them, says: * The chief deities invoked by their priests or sorcerers, the Shamans, are the so-called Tudebejos,? invisible spirits dwelling in the air, the earth, the water, and everywhere in nature. I have heard many a Samoyede say that they were merely the spirits of the departed, but others look upon them as a class of inferior deities.” The same scholar tells us ® that</p>
+<p>‘the mythology of the Finns is flooded with names of deities.</p>
+<p>Every object in nature has a genius, called haltia, which is supposed to be its creator and protector.</p>
+<p>These spirits were not tied to these outward objects, but were free to roam about, and had a body and soul, and their own well-marked personality.</p>
+<p>Nor did their existence depend on the existence of a single object; for though there was no object in nature without a genius, the . genius was not confined to any single object, but comprehended the whole class or genus.</p>
+<p>This mountainash, this stone, this house has its own genius, but the same genius cares for all other mountain-ashes, stones, and houses.”<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">60</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">61</a></sup><sup id="fnref:p106-3"><a class="footnote-ref" href="#fn:p106-3">62</a></sup> We have only to translate this into the language’ of logic, and we shall understand at once what has happened here as elsewhere in the growth of religious ideas and mythological names.</p>
+<p>What we call a general conception, or what used to be called ‘ essentia generalis,” ‘the tree-hood,” * the stone-hood,” * the house-hood,”’ in fact, the genus tree, stone, and house, . is what the Finns and Samoyedes call the genius, the haltia, the tadebeyo, and what the Chinese call Shin. We speak very glibly of an essentia generalis, but to the unschooled mind this was too great an effort. Something substantial and individual had to be retained when trees had to be spoken of as a forest, or days as a year; and in this transition period from individual to general conceptions, from the tangible to the comprehensible, from the real to the abstract, the shadow, the ghost, the power or the spirit of the forest, of the year, of the clouds, and the lightning, took possession of the human mind, and a class of beings was called into ex- . istence which stands before us as so-called deities in the religion and mythology of the ancient world. The worship of ancestral spirits is ikewise shared in common by the North Turanian races and the Chinese. I do not lay much stress on that fact, because the worship of the spirits of the departed is perhaps the most widely spread form of natural superstition all over the world.</p>
+<p>It is important, however, to observe that on this point also, which has always been regarded as most characteristic of Chinese religion, there is no difference between China and Northern Asia. Most of the Finnish and Altaic tribes, says Castrén,! cherish a belief that death, which they look upon with terrible fear, does not entirely destroy individual existence.</p>
+<p>And even those who do not profess belief in a future life, observe certain ceremonies which show that they think of the departed as still existing.</p>
+<p>They take food, dresses, oxen, knives, tinder-boxes, kettles, and sledges, and place them on the graves; nay, if pressed, they would confess that this is done to enable the departed to hunt, to fish, and to fight, as they used to do when alive. Lapps and Finns admit that the body decays, but they imagine that a new body is given to the dead in the lower world.</p>
+<p>Others speak of the departed as ghosts or spirits, who either stay in the grave or in the realms of the dead, or who roam about on earth, particularly in the dead of night, and during storm and rain. They give signs of themselves in the howling of the wind, the rustling of leaves, the crackling of the fire, and in &amp; thousand other ways.</p>
+<p>They are invisible to ordinary mortals, bat the soreerers or Shamans can see them, and can even divine their thoughts.</p>
+<p>It is curious that im general these spirits are supposed to be mischievous; and the most mischievous of all are the spirits of the departed prieste.1</p>
+<p>They interrupt the sleep, they send tilness and misfortunes, and they trouble the conscience of their relatives.</p>
+<p>Everything is done to keep them away.</p>
+<p>Whien the corpse has been carried out of the house, a red hot stone is thrown after the departed, as a charm to prevent his return.</p>
+<p>The offerings of food and other articles deposited on the grave are accounted fer by some as depriving the dead of any excuse for eoming to the house, and fetching these things himself. Among the Tchuvashes a son uses the following invocation when offering sacrifice to the spirit of his father: “We honor thee with a feast; look, here is bread for thee, and different kinds of meat; thou hast all thow canst want; but do not trouble us, do not come near us.” 1</p>
+<p>It is certainly a general belief that if they receive no such offerings, the dead revenge themselves by sending diseases and other misfortunes.</p>
+<p>The ancient Hiongnu or Huns killed the prisoners of war on the tombs of their leaders ; for the Shamans assured them that the anger of the spirits could not be appeased otherwise. The same Huns had regular sacrifices in honor of their ancestral spirits.</p>
+<p>One tribe, the Topas, which had migrated from Siberia to Central Asia, sent ambassadors with offerings to the tombs of their ancestors. Their tombs were protected with high palings, to prevent the living from clambering in, and the dead from clambering out.</p>
+<p>Some of these tombs were magnificently adorned,? and at last grew almost, and in China altogether, into temples where the spirits of the departed were actually worshipped.</p>
+<p>All this takes place by slow degrees; it begins with placing a flower on the tombs ; it ends with worshipping the spirits of departed emperors‘ as equals of the Supreme Spirit, the Shang-te or Tien, and as enjoying a divine rank far above other spirits or Shins.</p>
+<p>The difference at first sight, between the minute ceremonial of China and the homely worship of Finns and Lapps may seem enormous; but if we trace both back as far as we can, we see that the early stages of their religious belief are curiously alike.</p>
+<p>First, a worship of heaven, as the emblem of thé most exalted conception which the un-<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">63</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">64</a></sup><sup id="fnref:p109-3"><a class="footnote-ref" href="#fn:p109-3">65</a></sup><sup id="fnref:p109-4"><a class="footnote-ref" href="#fn:p109-4">66</a></sup></p>
+<p>99 {Stutored mind of man can entertain, expanding with the need expanding thoughts of its worshippers, and eventually: — oad leading and lifting the soul from horizon to horizon, to‘ z x a belief in that which is beyond all horizons, a belief in % that which is infinite.</p>
+<p>Secondly, a belief in deathless</p>
+<p>NSANU spirits or powers of nature; which supplies the more immediate and every-day wants of the religious instinct of man, satisfies the imagination, and furnishes the earliest poetry with elevated themes.</p>
+<p>Lastly, a belief in the existence of ancestral spirits; which implies, consciously or unconsciously, in a spiritual or in a material form, that which is one of the life-springs of all religion, a belief in immortality. Allow me in conclusion to recapitulate shortly the results of this lecture.</p>
+<p>We found, first of all, that there is a natural connection between language and religion, and that therefore the classification of languages is applicable to the ancient religions of the world. We found, secondly, that there was a common Aryan religion before the separation of the Aryan race; a common Semitic religion before the separation of the Semitic race; and a common Turanic religion before the separation of the Chinese and the other tribes belonging to the Turanian class. We found, in fact, three ancient centres of religion as we had found before three ancient centres of language, and we have thus gained, omens</p>
+<p>HEN I came to deliver the first of this short course of lectures, I confess I felt sorry for having undertaken so difficult a task; and if I could have withdrawn from it with honor, I should gladly have done so,</p>
+<p>Now that I have only this one lecture left,</p>
+<p><em>Scan pages 65–110 of the <a href="https://archive.org/details/lecturesonscien06mlgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p68-1">
+<p>Numb. xxi. 29; Jer. xlviii. 7: “ And Chemosh shall go forth into captivity, with his priests and his princes together.”&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>Vorlesungen uber Philosophie der Mythologie, vol i. p. 107, seq.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Though these words of Hegel’s were published long before Schelling’s lectures, they seem to me to breathe the spirit of Schelling rather than of Hegel, and it is but fair therefore to state that Schelling’s lectures, though not published, were printed and circulated among friends tventy years before they were delivered at Berlin. The question of priority may seem of little importance on matters such as these, but there is nevertheless much truth in Schelling’s remark, that philosophy advances not so much by the answers given to difficult problems, as by the starting of new problems, and by asking questions which no one else would think of asking.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>L. i. c. 94.&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Dr. Legge, Life of Confucius, p. 96.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>Lun-yu [Skt.] i. a.) ; Schott, Chinesische Literatur, p. 7.&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>Lecture on the Stratification of Language, p. 4.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Bleek, Comparative Grammar of the South African Languages, p. 2.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>De Vogue, Journal Asiatique, 1867, p.186.</p>
+<p>De Rouge, “Sur la Religion des Anciens Egyptiens,” in Annales de Philosophie Chretienne, Nov. 1869.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>[Skt.] dama, [Skt.] domus, Goth. tim rjan, “to build,’”’ 8]. dom. Sk. vesa, [Skt.] vicus, Goth. veih-s.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>Sk. pur, puri, or puri; Gr. w6AK; Sk. vastu, “house”; Gr. dorw&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-3">
+<p>Sk. Rag, ragan, rex; Goth. reiks; In. ricch,&#160;<a class="footnote-backref" href="#fnref:p81-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>S:e Chips from a German Workshop, vol. ii. p. 22, seg.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>See Bunsen’s Christianity and Mankind, vol. iii. p. 246, seq.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>Thid. iii. 246 ; iv. 345.&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>El and his father, the allies of #1, he says, were called&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>Schrader, in Zeitschrift der.Deutschen Morgenlandischen Gesellschaft, vol. xxiii. p. 350.</p>
+<p>Fragmenta Hist. Grec., vol. iii. p. 567.&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-3">
+<p>Bunsen, Egypt, iv. 187.&#160;<a class="footnote-backref" href="#fnref:p86-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-4">
+<p>Fragmenta Hist. Grec., iii. pp. 567-571.</p>
+<p>That Et is the presiding deity of the planet Saturn according to the Chaldeans is also confirmed by Diodorus Siculus, ii. 30-3.&#160;<a class="footnote-backref" href="#fnref:p86-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-5">
+<p>Osiander, Zeitschrift der Deutschen Morgenlandischen Gesellschaft, x. 61.&#160;<a class="footnote-backref" href="#fnref:p86-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Frag. Hist. Grec., iii. 568,18.</p>
+<p>of d2 cippaxot "HAov rod Kpovov - "Edoeip trexAnenoay, [Skt.] dv Kpévio: obras hoav of Aeyouevar éxi Kpovov.&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>See a note by Professor Fleischer in Delitzsch, Commentar uber die Genesis, third ed. 1860, p. 64; also Zeitschrift der Deutschen Morgenlandischen Gesellschaft, vol. x. p. 60; and Sitzungsberichte der konigl. Sachsischen Gesellschaft der Wissenschaften, Philosoph. Hist. Classe, vol. xviii. (1866), pp. 290-292.</p>
+<p>Dr. W. Wright adopts Prof. Fleischer’s derivation; likewise Prof. Kuenen, in his work, De Godsdienst van Israel, p. 45.&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>Osiander, Zeitschrift der Deutschen Morgenlandischen Gesellschaft, vii. pp. 479-482.</p>
+<p>Allat, goddess, is contracted from Al-Ilahat.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>Herod. iii. 8. ’Ovoudouat (ot ’ApaPror) rdv pev Acdvvoov ’Oparaa, thy 6&amp; Oipavipy ’AMAaT.</p>
+<p>In Herod. i. 131, 138, this name is corrupted to’Adirra.</p>
+<p>See Osiander, Zeitschrift der Deutschen Morgenlandischen Gesellschaft, ii. 482, 483.&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-3">
+<p>Fragmenta Hist. Grac., ii. 498, 2. # Ibid. iii. 568, 21.&#160;<a class="footnote-backref" href="#fnref:p88-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>M. de Vogue, Journal Asiatique, 1867, p. 135.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>Judges viii. 33; ix.4.</p>
+<p>[Skt.] 2 Kingsi.2,3,16.&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-3">
+<p>Numbers xxv.&#160;<a class="footnote-backref" href="#fnref:p89-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-4">
+<p>Fragmenta Hist. Grec. iii. 565, 5. It is impossible to change #Acoy into #Aov, because El or Kronos is mentioned afterwards.&#160;<a class="footnote-backref" href="#fnref:p89-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-5">
+<p>Is this the same as Barsamus, mentioned by Moses of Chorene (Hist. Arm. i. 13) as a deified hero worshipped by the Syrians? Or is Barsamus the Son of Heaven?</p>
+<p>See Rawlinson, Ancient Monarchies, vol. i. p. 116.&#160;<a class="footnote-backref" href="#fnref:p89-5" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>De Vogue, I. c. p. 188.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Fragmenta Hist. Grec. iii. 569, 25.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-3">
+<p>Ibid. iv. 283, 9,&#160;<a class="footnote-backref" href="#fnref:p90-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-4">
+<p>Herod. i, 181, 199.</p>
+<p>[Skt.] 1 Kings xi. 5. &#36; Judges iii. 12.&#160;<a class="footnote-backref" href="#fnref:p90-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-5">
+<p>Jer. vii. 18.&#160;<a class="footnote-backref" href="#fnref:p90-5" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Osiander, Lc. p. 472; Gildemeister, Zeitschrift der D. M. G. xxiv. pp. 180, 181; Tenormant, Comptesrendus des seances de l’ Acad. des incriptions et belles-lettres de Vannes 1867; Levy, Zeitschrift der D M. G. xxiv. p. 189.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>2 Kings xvii. 81.&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>De Vogue, I. c. p. 160.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>Bunsen, Egypt, iv. 221.</p>
+<p>De Vogue, Melanges d’ Archeologie, p. 77.&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-3">
+<p>Theodoret.</p>
+<p>Quest. xv. ad Exodum (420 a. D.)}: xadoda 02 abtro Zapuapertut [Skt.] ’lovdacoe de [Skt.]</p>
+<p>Diod. Sic. i. 94 (59 B.0.): mapa de [Skt.] ’lovdatog Muvojy rdv lad éxixadovmevov Sedv, x. 7. A. 4Lydus, De Mensibus, iv. 88,14: Ol XaAdax rdv Gedy 1AQ Aéyovor, éytt, Tov gaa vonrov' TH Powixuwy yAwoooy cal [Skt.] de rodAayos Aéyeras, olov 6 trep rods extg modouc, rovrécriw 6 énuovpyos.</p>
+<p>Bunsen, Egypt, iv. 193; Renan, Sanchoniathon, p. 44, note.</p>
+<p>And see Diodorus Siculus, i. 94, 2.&#160;<a class="footnote-backref" href="#fnref:p92-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Lobeck, Aglaophamus, p. 461.</p>
+<p>Sir H. Rawlinson has kindly informed me that he doubts whether Yahu, which occurs in the sense of God in the Assyrian inscription, belonged properly to the Assyrian language.</p>
+<p>He thinks that it may have been borrowed from Syria, and adopted with the language, as were so many other foreign terms.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>In the Shu-king (3, 11) Tien is called Shang-tien, or High Heaven, which is synonymous with Shang-te, High Spirit, another very common name of the supreme deity.</p>
+<p>The Confucians never made any image of Shang-te, but the Taosse represented their (Yah-hwang) Shang-te under the human form.</p>
+<p>Medhurst, /nquiry, p. 46.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>Chalmers, Origin of the Chinese, p. 14; Medhurst, I. c. p. 124; contrast between Shins and Shangti.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Medhurst, Reply to Dr. Boone, p. 32.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>Castrén, Vorlesungen ueber Finnieche Mythologie, p. 2.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>Ibid. 1. [Skt.] p. 36.&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>Is this the Russian “bog,” god?&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>Castrén, l. c. p. 15.&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-3">
+<p>Page 24.</p>
+<p># Page 11.&#160;<a class="footnote-backref" href="#fnref:p100-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-4">
+<p>Page 24.&#160;<a class="footnote-backref" href="#fnref:p100-4" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Harness now thyself, Jumala, Ruler of the air, thy horses ! Bring them forth, thy rapid racers, Drive the sledge with glittering colors, 1Page 16.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>Page 19.&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-3">
+<p>Page 21.&#160;<a class="footnote-backref" href="#fnref:p101-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>Turkish “tangry ” (or tenri), the Yakute “ tangara.’’&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>Schott, Ueber dans Altaische Sprachgeschlecht, p. 9.&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-3">
+<p>Schott, Chinesische Literatur, p. 63.&#160;<a class="footnote-backref" href="#fnref:p103-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>Medhurst, Reply, p. 11.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>Medhurst, Reply, 1. [Skt.] p. 21.&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-3">
+<p>Ibid. l. c., p. 22.</p>
+<p>The spirits of heaven are called shin; the spirits of earth are called ki; when men die their wandering and trans formed souls and spirits are called kwei.&#160;<a class="footnote-backref" href="#fnref:p105-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Medhurst, Reply, i. p. 43. The great sacrifices are offered unly to Te or Shang-te, the same as Tien. The five Te which used to be joined with Shang-te at the great border sacrifice were only the five powers or qualities of Shang-te personified.</p>
+<p>Since the year a. p. 1369, the worship of these five Je has been abolished.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>Castren, Finnische Mythologie, p. 122.&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-3">
+<p>Page 105.&#160;<a class="footnote-backref" href="#fnref:p106-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Page 122.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>Castrén, 1. c., p. 122.&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-3">
+<p>When an emperor died, and men erected an ancestral temple, and set up a parental tablet (as a resting-place for the “shin ” or spirit of the departed), they called him Te.— Medhurst, Inquiry, p. 7; from Le-ke, vol. i. p. 49.&#160;<a class="footnote-backref" href="#fnref:p109-3" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-4">
+<p>Medhurst, Inquiry, p. 45. I believe, a truly historical basis for a scientific classification of the principal religions of the world.&#160;<a class="footnote-backref" href="#fnref:p109-4" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-lecture.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. SECOND LECTURE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. SECOND LECTURE
+</div>
+</div>
+</a>
+<a href="fourth-lecture.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. FOURTH LECTURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. FOURTH LECTURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,571 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-lecturesonscien06mlgoog-text/second-lecture.html">
+<link rel="prev" href="first-lecture.html">
+<link rel="next" href="third-lecture.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. SECOND LECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-second-lecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. SECOND LECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lectures on the science of religion (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lectures-on-the-science-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+LECTURES ON THE SCIENCE OF RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. SECOND LECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="second-lecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. SECOND LECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-second-lecture" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 SECOND LECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="third-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-nihilism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BUDDHIST NIHILISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha-s-dhammapada-or-path-of-virtue.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHA'S DHAMMAPADA, OR "PATH OF VIRTUE."
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-second-lecture" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 SECOND LECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-second-lecture">Chapter 2: SECOND LECTURE<a class="headerlink" href="#chapter-2-second-lecture" title="Permanent link">&para;</a></h1>
+<h2 id="21-second-lecture">2.1 SECOND LECTURE<a class="headerlink" href="#21-second-lecture" title="Permanent link">&para;</a></h2>
+<p>HERE is no lack of materials, and there is abundance of work for the student of the Science of Religion.</p>
+<p>It is true that, compared with the number of languages which the comparative philologist has to deal with, the number of religions is small.</p>
+<p>In a comparative study of languages, however, we find most of our materials ready for use; we possess grammars and dictionaries.</p>
+<p>But where are we to look for the grammars and dictionaries of the principal religions of the world?</p>
+<p>Not in the catechisms or the articles, not even in the so-called creeds or confessions of faith which, if they do not give us an actual misrepresentation of the doctrines which they profess to epitomize, give us always the shadow only, and never the soul and substance of a religion.</p>
+<p>But how seldom do we find even such helps ! Among Eastern nations it is not unusual to distinguish between religions that are founded on a book, and others that have no such vouchers to produce. The former are considered more respectable, and, though they may contain false doctrine, they are looked upon as a kind of aristocracy among the vulgar and nondescript crowd of bookless or illiterate religions. To the student of religion canonical books are, no doubt, of the utmost importance, though he ought never to forget that nearly all canonical books give the reflected image only of the real doctrines of the founder of a new religion, an image always blurred and distorted by the medium through which it had to pass. But how few are the religions which possess even a sacred canon, how small is the aristocracy of real book-religions in the history of the world!</p>
+<p>Let us look at the two families that have been the principal actors in that great drama which we call the history of the world, the Aryan and the Semitic, and we shall find that two members only of each family can claim the possession of a sacred code.</p>
+<p>Among the Aryans, the Hindus and the Persians; among the Shemites, the Hebrews and the Arabs.</p>
+<p>In the Aryan family the Hindus, in the Semitic family the Hebrews, have each produced two book-religions; the Hindus have given rise to Brahmanism and Buddhism; the Hebrews to Mosaism and Christianity.</p>
+<p>Nay, it is important to observe that in each family the third book-religion can hardly lay claim to an independent origin, but is only a weaker repetition of the first.</p>
+<p>Zoroastrianism has its sources in the same stratum which fed the deeper and broader stream of Vedic religion; Mohammedanism springs, as far as its most vital doctrines are cons cerned, from the ancient fountain-head of the religion of Abraham, the worshipper and the friend of the one true God.</p>
+<p>If you keep before your mind the foregoing simple outline, you can see the river system in which the religious thought of the Aryan and the Semitic nations has been running for centuries, those, at least, who are in possession of sacred and canonical books. While Buddhism is the direct offspring, and, at the same time the antagonist of Brahmanism, Zoroastrianism is rather a deviation from the straight course of ancient Vedic faith, though it likewise contains a protest against some of the doctrines of the earliest worshippers of the Vedic gods.</p>
+<p>The same, or nearly the same relationship holds together the three principal religions of the Semitic stock, only that, chronologically, Mohammedazism is later than</p>
+<p>Christianity, while Zoroastrianism is earlier than Buddhism. ' Observe also another, and, as we shall see, by no means accidental coincidence in the parallel ramifications of these two religious stems. Buddhism, which is the offspring of, but at the same time marks a reaction against the ancient Brahmanism of India, withered away after a time on the soil from which it had sprung, and assumed its real importance only after it had been transplanted from India, and struck root among Turanian nations in the very centre of the Asiatic continent.</p>
+<p>Buddhism, being at its birth an Aryan religion, ended by becoming the principal religion of the Turanian world. The same transference took place in the second stem.</p>
+<p>Christianity, being the offspring of Mosaism, was rejected by the Jews as Buddhism was by the Brahmans.</p>
+<p>It failed to fullfil its purpose as a mere reform of the ancient Jewish religion, and not till it had been transferred from Semitic to Aryan ground, from the Jews to the Gentiles, did it develop its real nature and assume its world-wide importance.</p>
+<p>Having been at its birth a Semitic religion, it became the principal religion of the Aryan world. There is one other nation only, outside the pale of the Aryan and Semitic families, which can claim one, or even two book-religions as its own.</p>
+<p>China became the mother, at almost the same time, of two religions, each founded on a sacred code, — the religion of Confucius, and the religion of Lao-tse, the former resting on the Five King and the Four Shu, and the latter on the Tao-te-king. With these eight religions the library of the Sacred Books of the whole human race is complete, and an accurate study of these eight codes, written in Sanskrit, Pali, and Zend, in Hebrew, Greek, and Arabic, lastly in Chinese, might in itself not seem too formidable an</p>
+<p>Yet, let us begin at undertaking for a single scholar. home, and look at the enormous literature devoted to the interpretation of the Old Testament, at the number of books published every year on controverted points in the doctrine or the history of the Gospels, and you may then form an idea of what a theological library would be that should contain the necessary materials for an accurate and scholarlike interpretation of the eight sacred codes.</p>
+<p>Even in so modern, and, in the beginning, at least, so illiterate a religion as that of Mohammed, the sources that have to be consulted for the history of the faith during the early centuries of its growth are so abundant, that few critical scholars could master them in their completeness.?</p>
+<p>If we turn our eyes to the Aryan religions, the sacred writings of the Brahmans, in the narrowest acceptation of the word, might seem within easy grasp. The hymns of the Rig-veda, which are the real bible of the ancient faith of the Vedic Rishis, are only 1,028<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">1</a></sup> in number, consisting of about 10,580 verses.!1</p>
+<p>The commentary, however, on these hymns, of which I have published four good sized quarto volumes, is estimated at 100,000 lines, consisting of thirty-two syllables each, that is at 3,200,000 syllables.</p>
+<p>There are besides, the three minor Vedas, the Yagur-veda, the Sama-veca, the Artharva-veda, which, though of less importance for religious doctrines, are indispensable for a right appreciation of the ceremonial system of the worshippers of the ancient Vedic gods. To each of these four Vedas belong collections of so-called Brahmanas, scholastic treatises of a later time, it is true, but nevertheless written in archaic Sanskrit, and reckoned by every orthodox Hindu as part of his revealed literature.</p>
+<p>Their bulk is much larger than that of the ancient Vedic hymn-books. And all this constitutes the text only for numberless treatises, essavs, manuals, glosses, etc., forming an uninterrupted chain of theological literature, extending over more than three thousand years, and receiving new links even at the present time.</p>
+<p>There are, besides, the inevitable parasites of theological literature, the controversial writings of different schools of thought and faith, all claiming to be orthodox, yet differing from each other like day and night; and lastly, the compositions of writers, professedly unorthodox, professedly at variance with the opinions of the majority, declared enemies of the Brahmanic faith and the Brahmanic priesthood, whose accusations and insinuations, whose sledge-hammers of argument, and whose poisoned arrows of invective need fear no comparison with the weapons of theological warfare in any other country.<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">2</a></sup> Nor can we exclude the sacred law books, nor the ancient epic poems, the Mahabharata and Ramayana, nor the more modern, yet sacred literature of India, the Puranas and Tantras, if we wish to gain an insight into the religious belief of millions of human beings, who though they all acknowledge the Veda as their supreme authority in matters of faith, yet are unable to understand one single line of it, and in their daily life depend entirely for spiritual food on the teaching conveyed to them by these more recent and more popular books.</p>
+<p>And even then our eye would not have reached many of the sacred recesses in which the Hindu mind has taken refuge, either to meditate on the great problem of life, or to free itself from the temptations and fetters of worldly existence by penances and mortifications of the most exquisite cruelty. India has always been teeming with religious sects, and as far as we can look back into the history of that marvelous country, its religious life has been broken up into countless local centres which it required all the ingenuity and perseverance of a priestly caste to hold together with a semblance of dogmatic uniformity. Some of these sects may almost claim the title of independent religions, as, for instance, the once famous sect of the Sikhs, possessing their own sacred code and their own priesthood, and threatening for a time to become a formidable rival of Brahmanism and Mohammedanism in India.</p>
+<p>Political circumstances gave to the sect of Nanak its historical prominence and more lasting fame.</p>
+<p>Tothe student of religion it is but one out of many sects which took their origin in the fifteenth and sixteenth centuries, and attempted to replace the corruptions of Hinduism and Mohammedanism by a purer and more spiritual worship.</p>
+<p>The Granth, 7. e. the Volume, the sacred book of the Sikhs, is full of interest, full of really deep and poetical thought; and it 1s to be hoped that it will soon find an English translator. But there are other collections of religious poetry, more ancient and more original than the stanzas of Nanak ; nay, many of the most beautiful verses of the Granth were borrowed from these earlier authorities, particularly from Kabir, the pupil of Ramanand.</p>
+<p>Here there is enough to occupy the students of religion : an intellectual flora of greater variety and profuseness than even the natural flora of that fertile country. And yet we have not said a word as yet of the second book-religion of India — of the religion of Buddha, originally one only out of numberless sects, but possessing a vitality which has made its branches to overshadow the largest portion of the inhabited globe. Who can say —I do not speak of European scholars only, but of the most learned members of the Buddhist fraternities — who can say that he has read the whole of the canonical books of the Buddhist Church, to say nothing of their commentaries or later treatises?</p>
+<p>The text and commentaries of the Buddhist canon contain, according to a statement in the Saddharma-alankara,! 29,368,000 letters.</p>
+<p>Such statements do not convey to our mind any very definite idea, nor could any scholar vouch for their absolute correctness. But if we consider that the English Bible is said to contain about three millions and a half of letters,2 (and here vowels are counted separately from consonants), five or six times that amount would hardly seem enough, as a rough estimate of the bulk of the Buddhist scriptures.</p>
+<p>The Tibetan edition of the Buddhist canon, consisting of<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">3</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">4</a></sup> two collections, the Kanjur and Tanjur, numbers, about three hundred and twenty-five volumes folio, each weighing, in the Pekin edition, from four to five pounds.} Apparently within a smaller compass lies the sacred literature of the third of the Aryan book-religions, the so-called Zendavesta.</p>
+<p>But here the very scantiness of the ancient text increases the difficulty of its successful interpretation, and the absence of native commentaries has thrown nearly the whole burden of deciphering on the patience and ingenuity of European scholars. If lastly we turn to China, we find that the religion of Confucius is founded on the Five King and the Four Shu — books in themselves of considerable extent, and surrounded by voluminous commentaries, without which even the most learned scholars would not venture to fathom the depth of their sacred canon.? Lao-tse, the contemporary or rather the senior of Confucius, is reported to have written a large number of books ;® no less than nine hundred and thirty on different questions of faith, morality, and worship, and seventy on magic.</p>
+<p>His principal work, however, the Tao-te-king, which represents the real scripture of his followers, the Tao-sse, consists only of about five thousand words,‘ and fills no more than thirty pages. But here again we find that for that very reason the text is unintelligible without copious commentaries, so that M. Julien had to consult more than sixty commentators for<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">5</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">6</a></sup><sup id="fnref:p47-3"><a class="footnote-ref" href="#fn:p47-3">7</a></sup><sup id="fnref:p47-4"><a class="footnote-ref" href="#fn:p47-4">8</a></sup> ' the purpose of his translation, the earliest going back as far as the year 163 B. c. There is a third established religion in China, that of Fo; but Fo is only the Chinese corruption of Buddha, and though the religion of Buddha, as transferred from India to China, has assumed a peculiar character and produced an enormous literature of its own, yet Chinese Buddhism cannot be called an independent religion, any more than Buddhism in Ceylon, Burmah, and Siam, or in Nepaul, Tibet, and Mongolia. But after we have collected this library of the sacred books of the world with their indispensable commentaries, are we then in possession of the requisite materials for studying the growth and decay of the religious convictions of mankind at large?</p>
+<p>Farfromit.</p>
+<p>The largest portion of mankind,</p>
+<p>— aye, and some of the most valiant champions in the religious and intellectual struggles of the world, would be unrepresented in our theological library.</p>
+<p>Think only of the Greeks and the Romans; think of the Teutonic, the Celtic, and Slavonic nations!</p>
+<p>Where are we to gain an insight into what we may. call their real religious convictions, previous to the comparatively recent period when their ancient temples were leveled to the ground to make room for new cathedrals; and their sacred oaks were felled to be changed into crosses, planted along every mountain pass and forest lane?</p>
+<p>Homer and Hesiod do not tell us what was the religion, the real heartreligion of the Greeks, nor were their own poems ever considered as sacred, or even as authoritative and binding, by the highest intellects among the Greeks. Rome we have not even an Iliad or Odyssey; and when we ask for the religious worship of the Teutonic, the Celtic, or the Slavonic tribes, the very names of many of the deities in whom they believed are forgotten and lost forever, and the scattered notices of their faith have to be picked up and put together like the small stones of a broken mosaic that once formed the pavement in the ruined temples of Rome. The same gaps, the same want of representative authorities, which we witness among the Aryan, we meet again among the Semitic nations, as soon as we step out of the circle of their book-religions.</p>
+<p>The Babylonians, the Phenicians, and Carthaginians, the Arabs before their conversion to Mohammedanism, all are without canonical books, and a knowledge of their religion has to be gathered, as well as may be, from monuments, inscriptions, traditions, from proper names, from proverbs, from curses, and other stray notices which require the greatest care before they can be properly sifted and successfully fitted together. But now let us go on further.</p>
+<p>The two beds in which the stream of Aryan and Semitic thought has been rolling on for centuries from southeast to north- ° west, from the Indus to the Thames, from the Euphrates to the Jordan and the Mediterranean, cover but a narrow tract of country compared with the vastness of our globe.</p>
+<p>As we rise higher, our horizon expands on every side, and wherever there are traces of human life there are traces also of religion.</p>
+<p>Along the shores of the ancient Nile we see still standing the Pyramids, and the ruins of temples and labyrinths, their walls covered with hieroglyphic inscriptions, and with the strange pictures of gods and goddesses.</p>
+<p>On rolls of papyrus, which seem to defy the ravages of time, we have even fragments of what may be called the sacred books of the Egyptians.</p>
+<p>Yet though much has been deciphered in the ancient records of that mysterious race, the mainspring of the religion of Egypt and the original intention of its ceremonial worship are far from being fully disclosed to us.</p>
+<p>As we follow the sacred stream to its distant sources the whole continent of Africa opens before us, and wherever we now see kraals and cattle-pens, depend upon it there was to be seen once, or there is to be seen even now, the smoke of _ sacrifices rising up from earth to heaven.</p>
+<p>The ancient relics of African faith are rapidly disappearing at the approach of Mohammedan and Christian missionaries; but what has been preserved of it, chiefly through the exertions of learned missionaries, is full of interest to the student of religion, with its strange worship of snakes and ancestors, its vague hope of a future life, and its not altogether faded reminiscence of a Supreme God, the Father of the black as well as of the white man. From the eastern coast of Africa our eye is carried across the sea where, from Madagascar to Hawaii, isl- ' and after island stands out like so many pillars of a sunken bridge that once spanned the Indian and Pacific oceans.</p>
+<p>Everywhere, whether among the dark Papuan or the yellowish Malay, or the brown Polynesian races scattered on these islands, even among the lowest of the low in the scale of humanity, there are, if we will but listen, whisperings about divine beings, imaginings of a future life; there are prayers and sacrifices which, even in their most degraded and degrading form, still bear witness to that old and ineradicable faith that everywhere there is a God to hear our prayers, if we will but call on Him, and to accept our offerings, if they are offered as a ransom for sin or as a token of a grateful heart. Still farther east the double continent of America becomes visible, and in spite of the unchristian vandalism of its first discoverers and conquerors, there, too, we find materials for the study of an ancient, and, it would seem, independent faith.</p>
+<p>Unfortunately, the religious and mythological traditions, collected by the first Europeans who came in contact with the natives of America, reach back but a short distance beyond the time when they were written down, and they seem in several cases to reflect the thoughts of the Spanish listeners as much as those of the native narrators. The quaint hieroglyphic manuscripts of Mexico and Guatemala have as yet told us very little, and the accounts written by natives in their native language have to be used with great caution.</p>
+<p>Still the ancient religion of the Aztecs of Mexico and of the Incas of Peru is full of interesting problems.</p>
+<p>As we advance towards the north and its red skinned inhabitants, our information becomes more meagre still, and after what happened some years ago, no * Livre des Sauvages’”’ is likely to come to our assistance again.</p>
+<p>Yet there are wild and home-grown specimens of religious faith to be studied ‘even now among the receding and gradually perishing tribes of the Red Indians, and, in their languages as well as in their religions, traces may possibly still be ‘found, before it is too late, of pre-historic migrations of men from the primitive Asiatic to the American -continent, either across the stepping-stones of the Aleutic bridge in the north, or lower south by drifting with favorable winds from island to island, till the hardy canoe was landed or wrecked on the American coast, never more to return to the Asiatic home from which it started. And when in our religious survey we finally come back again to the Asiatic continent, we find here too, although nearly the whole of its area is now occupied by one or the other of the eight book-religions, by Mosaism, Christianity, and Mohammedanism, by Brahmanism, Buddhism, and Zoroastrianism, and in China by the religions of Confucius and Lao-tse, that nevertheless partly below the surface, and in some places still on the surface, more primitive forms of worship have maintained themselves.</p>
+<p>I mean the Shamanism of the Mongolian race, and the beautiful half-Homeric mythology of the Finnish and Esthonian tribes. And now that [ have displayed this world-wide panorama before your eyes, you will share, I think, the’ feeling of dismay with which the student of the science of religion looks around and asks himself where to begin and how to proceed.</p>
+<p>That there are materials. in abundance, capable of scientific treatment, no one would venture to deny.</p>
+<p>But how are they to be held together?</p>
+<p>How are we to discover what all these religions share in common?</p>
+<p>How they differ?</p>
+<p>How they rise and how they decline?</p>
+<p>What they are and what they mean ? Let us take the old saying, Divide et impera, and translate it somewhat freely by ‘Classify and conquer,” and I believe we shall then lay hold of the old thread of Ariadne which has led the students of many a science through darker labyrinths even than the, labyrinth of the religions of the world.</p>
+<p>All real science rests on classification, and only in case we cannot succeed in classifying the various dialects of faith shall we have to confess that a science of religion is really an impossibility.</p>
+<p>If the ground before us has once been properly surveyed and carefully parceled out, each scholar may then cultivate his own glebe, without wasting his energies and without losing sight of the general purposes to which all special researches must be subservient. How, then, is the vast domain of religion to be parceled out?</p>
+<p>How are religions to be classified, or, we ought rather to ask first, how have they been classified before now?</p>
+<p>The simplest classification, and one which we find adopted in almost every country, is that into true and false religions.</p>
+<p>It is very much like the first classification of languages into one’s own language and the language of the rest of the world; as the Greeks would say, into the languages of the Greeks and the Barbarians; or, as the Jews would say, into the languages of the Jews and the Gentiles; or, as the Xucntiane Hindus would say, into the languages of the Aryas on! ~t ef. and Mlekkhas ; or, as the Chinese would say, into the languages of the Middle Empire and that of the Outer Barbarians.</p>
+<p>I need not say why that sort of classification is useless for scientific purposes. There is another classification, apparently of a more scientific character, but if examined more closely, equally worthless to the student of religion.</p>
+<p>I mean the well-known division into revealed and natural religions. I have first to say a few words on the meaning attached to Natural Religion.</p>
+<p>That word is constantly used in very different acceptations.</p>
+<p>It is applied by several writers to certain historical forms of religion, which are looked upon as not resting on the authority of revelation, in whatever sense that word may be hereafter interpreted.</p>
+<p>Thus Buddhism would be a natural religion in the eyes of the Brahmans, Brahmanism would be a natural religion in the eyes of the Mohammedans.</p>
+<p>With us, all religions except Christianity, and, though in a lesser degree, Mosaism, would be classed as merely natural; and though natural does not imply false, yet it distinctly implies the absence of any sanction beyond the sense of truth, or the voice of conscience that is within us. But Natural Religion is also used in a very different sense, particularly by the philosophers of the last century.</p>
+<p>When people began to subject the principal historical religions to a critical analysis, they found that after removing what was peculiar to each, there remained certain principles which they all shared in common.</p>
+<p>‘These were supposed to be the principles of Natural Religion. Again, when everything that seemed supernatural, miraculous, and irrational, had been removed from the pages of the New Testament, there still remained a kind of skeleton of religion, and this too was passed off under the name of Natural Religion.</p>
+<p>During the last century, philosophers who were opposing the spread of skepticism and _ infidelity, thought that this kind of natural, or, as it was also called, rational religion, might serve as a breakwater against utter unbelief; but they soon found out that a mere philosophical system, however true, can never take the place of religious faith,</p>
+<p>When Diderot said that all revealed religions were the heresies of Natural Religion, he meant by Natural Religion a body of truths implanted in human nature, to be discovered by the eye of reason alone, and independent of any such historical or local influences as give to each religion its peculiar character and local aspect.</p>
+<p>The existence of a deity, the nature of his attributes, such as Omnipotence, Omniscience, Omnipresence, Eternity, Self-ex- - istence, Spirituality, the Goodness also of the Deity, and connected with it, the admission of a distinction between Good and Evil, between Virtue and Vice, all this, and according to some writers, the Unity and Personality also of the Deity, were included in the domain of Natural Religion.</p>
+<p>The scientific treatment of this so-called Natural Religion received the name of Natural Theology, a title rendered famous in the beginning of our century by the much praised and much abused work of Paley:</p>
+<p>Natural Religion corresponds in the science of religion to what in the science of language used to be called Grammaire générale, a collection of fundamental rules which are supposed to be self-evident, without which no grammar would be possible, but which, strange to say, never exist in their purity and completeness in any language that is or ever has been spoken by human beings.</p>
+<p>It is the same with religion.</p>
+<p>There never has been any real religion, consisting exclusively of the pure and simple tenets of Natural Religion, though there have been certain philosophers who brought themselves to believe that their religion was entirely rational, — was, in fact, pure and simple Deism. If we speak, therefore, of a classification of all historical religions into revealed and natural, what is meant by natural is simply the negation of revealed, and if we tried to carry out the classification practically, we should find the same result as before. should have on one side Christianity alone, or, according to some theologians, Christianity and Judaism; on the other, all the remaining religions of the world. This classification, therefore, whatever may be its practical value, is perfectly useless for scientific purposes.</p>
+<p>A more extended study shows us very soon that the claim of revelation is set up by the founders, or if not by them, at all events by the later preachers and advocates of most religions ; and would therefore be declined by all but ourselves as a distinguishing feature of Christianity and Judaism.</p>
+<p>We shall see, in fact, that the claims to a revealed authority are urged far more strongly and elaborately by the believers in the Veda, than by the apologetical theologians among the Jews and Christians.</p>
+<p>Even Buddha, originally the most thoroughly human and self-dependent among the founders of religion, is by a strange kind of inconsistency represented in later controversial writings, as in possession of revealed truth.1</p>
+<p>He himself could not, hke Numa, or Zoroaster, or Mohammed,? claim communication with higher spirits; still less could he, like the poets of the Veda, speak of divine inspirations and god-given utterances: for according to him there was none among the spirits greater or wiser than himself, and the gods of the Veda -had become his servants and worshippers.</p>
+<p>Buddha himself appeals only to what we should call the inner light.2</p>
+<p>When he delivered for the first time the four fundamental doctrines of his system, he said, ** Mendicants, for the attainment of these previously unknown doctrines, the eye, the knowledge, the wisdom, the clear perception, the light were developed within me.”</p>
+<p>He was called Sarvagna or omniscient by his earliest pupils; but when in later times it was seen that on several points Buddha had but spoken the language of his age, and had shared the errors current among his contemporaries with regard to the shape of the earth and the movement of the heavenly bodies, an important concession was made by Buddhist theologians.</p>
+<p>They<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">9</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">10</a></sup><sup id="fnref:p56-3"><a class="footnote-ref" href="#fn:p56-3">11</a></sup> limited the meaning of the word “ omniscient,” as applied to Buddha, to a knowledge of the principal doctrines of his system, and concerning these, but these only, they declared him to have been infallible. This may seem to be a modern kind of view, but whether modern or ancient, it certainly reflects great credit on the Buddhist theologians.</p>
+<p>In the Milinda Prasna, however, which is a canonical book, we see that the same idea was already rising in the mind of the great Nagasena.</p>
+<p>Being asked by King Milinda whether Buddha is omniscient, he replies:</p>
+<p>‘ Yes, Great King, the blessed Buddha is omniscient.</p>
+<p>But Buddha does not at all times exercise his omniscience. By meditation he knows all things; meditating he knows everything he desires to know.”</p>
+<p>In this reply a distinction is evidently intended between subjects that may be known by sense and reason, and subjects that can be known by meditation only.</p>
+<p>Within the domain of sense and reason, Nagasena does not claim omniscience or infallibility for Buddha, but he claims for him both omniscience and infallibility in all that is to be perceived by meditation only, or, as we should say, in matters of faith. I shall have to explain to you hereafter the extraordinary contrivances by which the Brahmans endeayored to eliminate every human element from the hymns of the Veda, and to establish, not only the revealed, but the prehistoric or even antemundane character of their scriptures.</p>
+<p>No apologetic writings have ever carried the theory of revelation to greater extremes. In the present stage of our inquiries, all that I wish to point out is this, —that when the founders or defenders of nearly all the religions of the world appeal to some kind of revelation in support of the truth of _ their doctrines, it could answer no useful purpose were we to attempt any classification on such disputed ground.</p>
+<p>Whether the claim of a natural or preternatural revelation, put forward by different religions, is well founded or not, is not the question at present. falls to the province of Theoretic Theology to explain the true meaning of revelation, for few words have been used so vaguely and in so many different senses. It falls to its province to explain, not only how the veil was withdrawn that intercepted for a time the rays of divine truth, but what is a far more difficult problem, how there could ever have been a veil between truth and the seeker of truth, between the adoring heart and the object of the highest adoration, between the Father and his children. In Comparative Theology our task is different: we have simply to deal with the facts such as we find them.</p>
+<p>If people regard their religion as revealed, it is to them a revealed religion, and has to be treated as such by an impartial historian.</p>
+<p>We cannot determine a question by adopting, without discussion, the claims of one party, and ignoring those of the other.</p>
+<p>But this principle of classification into revealed and natural religions appears still more faulty, when we look at it from another point of view.</p>
+<p>Even if we granted that all religions, except Christianity and Mosaism, derived their origin from those faculties of the mind only which, according to Paley, are sufficient by themselves for calling into life the fundamental tenets of what we explained before as natural religion, the classification of Christianity and Judaism on one side as revealed, and of the other religions as natural, would still be defective, for the simple reason that no religion, though founded on revelation, can ever be entirely separated from natural religion.</p>
+<p>The tenets of natural religion, though by themselves they never constituted a real historical religion, supply the only ground on which revealed religion can stand, the only soil where it can strike root, and from which it can receive nourishment and life.</p>
+<p>If we took away that soil, or if we supposed that it, too, had to be supplied by revelation, we should not only run counter to the letter and spirit of the Old and the New Testament, but we should degrade revealed religion by changing it into a mere formula, to be accepted by a recipient incapable of questioning, weighing, and appreciating its truth; we should indeed have the germ, but we should have thrown away the congenial soil in which alone that germ of true religion can live and grow. Christianity, addressing itself not only to the Jews, but also to the Gentiles, not anly to the ignorant, but also to the learned, not only to the believers, but in the first instance, to the unbeliever, presupposed in all of them the elements of natural religion, and with them the power of choosing between truth and untruth.</p>
+<p>Thus only could St. Paul say: “ Prove all things; hold fast that which is good.”</p>
+<p>(1 Thess. v. 21.) The same is true with regard to the Old Testament. There, too, the belief in a Deity, and in some at least of its indefeasible attributes, is taken for granted, and the prophets who call the wayward Jews back to the worship of Jehovah, appeal to them as competent, by the truth-testing power that is within them, to choose between Jehovah and the gods of the Gentiles, between truth and untruth.</p>
+<p>Remember only the important chapter in the earliest history of the Jews, when Joshua gathered all the tribes of Israel to Shechem, and called for the elders of Israel, and for their neads, and for their judges, and for their officers; and they presented themselves before God. “And Joshua said unto all the people: Thus saith the Lord God of Israel: Your fathers dwelt on the other side of the flood in old time, even Terah, the father of Abraham, and the father of Nachor; and they served other gods.” And then, after reminding them of all that God has done for them, he concludes by saying: — ‘© Now, therefore, fear the Lord, and serve Him in sincerity and in truth; and put away the gods which your fathers served on the other side of the flood, and in Egypt, and serve ye the Lord. “ And if it seem evil unto you to serve the Lord, choose you this day whom ye will serve; whether the gods which your fathers served that were on the other side of the flood, or the gods of the Amorites in whose lands ye dwell; but as for me and my house, we will serve the Lord.’</p>
+<p>In order to choose between different gods and different forms of faith, a man must possess the faculty of choosing; the instruments of testing truth and untruth, whether revealed or not; he must know that certain fundamental tenets cannot be absent in any true religion, and that there are doctrines against which his rational or moral conscience revolts as incompatible with truth.</p>
+<p>In short, there must be the foundation of religion, there must be the solid rock, before it is possible to erect an altar, a temple, or a church;</p>
+<p>and if we call that foundation natural religion, it is clear that no revealed religion can be thought of which does not rest more or less firmly on natural religion.</p>
+<p>These difficulties have been felt distinctly by some of our most learned divines, who have attempted a classification of religions from their own point of view. New definitions of natural religion have therefore been proposed in order to avoid the overlapping of the two - definitions of natural and revealed religion.</p>
+<p>Natural religion has, for instance, been explained as the religion of nature before revelation, such as may be supposed to have existed among the patriarchs, or to exist still among primitive people who have not yet been enlightened by Christianity or debased by idolatry. According to this view we should have to distinguish, not two, but three classes of religion: the primitive or natural, the debased or idolatrous, and the revealed. But, as pointed out before, the first, the so-called primitive or natural religion, exists in the minds of modern philosophers rather than of ancient poets and prophets. History never tells us of any race with whom the simple feeling of reverence for higher powers was not hidden under mythological disguises.</p>
+<p>Nor would it be possible even thus to separate the three classes of religion by sharp and definite lines of demarcation, because both the debased or idolatrous and the purified or revealed religions would, of necessity, include within themselves the elements of natural religion.</p>
+<p>Nor do we diminish these difficulties in the classificatory stage of our science, if, in the place of this simple natural religion, we admit with other theologians and philosophers, a universal primeval revelation.</p>
+<p>This universal primeval revelation is only another name for natural religion, and it rests on no authority but the speculations of philosophers.</p>
+<p>The same class of philosophers, considering that language was too wonderful an achievement for the human mind, insisted on the necessity of admitting a universal primeval language revealed directly by God to man, or rather to mute beings; while the more thoughtful and the more reverent among the Fathers of the Church and among the founders of modern philosophy pointed out that it was more consonant with the general working of an all-wise and all-powerful Creator, that he should have endowed human nature with germinant faculties of speech, instead of pre-senting mute beings with grammars and dictionaries ready made.</p>
+<p>Is an infant less wonderful than a man ? an acorn less wonderful than an oak-tree? a cell, if you like, or a protoplasm, including potentially within itself all that it has to become hereafter, less wonderful than all the moving creatures that have life?</p>
+<p>The same applies in religion.</p>
+<p>A universal primeval religion revealed direct by God to man, or rather to a crowd of atheists, may, to our human wisdom, seem the best solution of all difficulties; but a higher wisdom speaks to us from out the realities of history, and teaches us, if we will but learn, that ** we have all to seek the Lord, if haply we may feel after Him, and find Him, though he be not far from every one of us.” Of the hypothesis of a universal primeval revelation and all its self-created difficulties we shall have to speak again ; for the present it must suffice if we have shown that the problem of a scientific classification of religion is not brought nearer to its solution by the additional assumption of another purely hypothetical class of religion. We have not finished yet.</p>
+<p>A very important, and, for certain purposes, very useful classification has been that into polytheistic, dualistic, and monotheistic religions.</p>
+<p>If religion rests chiefly on a belief in a Higher Power, then the nature of that Higher Power would seem to supply a very characteristic feature by which to classify the religions of the world.</p>
+<p>Nor do I deny that for certain purposes such a classification has proved useful ; all I maintain is that we should thus have to class together religions heterogeneous in other respects, though agreeing in the number of their deities. sides, it would certainly be necessary to add two other classes — the henotheistic and the atheistic.</p>
+<p>Henotheistic religions differ from polytheistic because, although they recognize the existence of various deities, or names of deities, they represent each deity as independent of all the rest, as the only deity present in the mind of the worshipper at the time of his worship and prayer. This character is very prominent in the religion of the Vedic poets.</p>
+<p>Although many gods are invoked in different hymns, sometimes also in the same hymn, yet there is no rule of precedence established among them;</p>
+<p>and, according to the varying aspects of nature, and the various cravings of the human heart, it is sometimes Indra, the god of the blue sky, sometimes Agni, the god of fire, sometimes Varuna, the ancient god of the firmament, who are praised as supreme without any suspicion of rivalry, or any idea of subordination. This peculiar phase of religion, this worship of single gods, forms probably everywhere the first stage in the growth of polytheism, and deserves therefore a separate name. As to atheistic religions, they might seem to be perfectly impossible ; and yet the fact cannot be disputed away that the religion of Buddha was from the beginning purely atheistic.</p>
+<p>The idea of the Godhead, after it had been degraded by endless mythological absurdities which struck and repelled the heart of Buddha, was, for a time at least, entirely expelled from the sanctuary of the human mind ; and the highest morality that was ever taught before the rise of Christianity was taught by men with whom the gods had become mere phantoms, and who had no altars, not even an altar to the Unknown God.</p>
+<p>It will be the object of my next lecture to show that the only scientific and truly genetic classification of religions is the same as the classification of languages, and that, particularly in the early history of the human intellect, there exists the most intimate relationship between language, religion, and nationality</p>
+<p>— a relationship quite independent of those physical elements, the blood, the skull, or the hair, on which ethnologists have attempted to found their classification of the human race.</p>
+<p><em>Scan pages 40–64 of the <a href="https://archive.org/details/lecturesonscien06mlgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p43-1">
+<p>Sprenger, Das Leben des Mohammed, vol.i. p. 9. “Die Quellen, die ich benutzt habe, sind so zahlreich, und der Zustand der Gelehrsamkeit war unter den Moslimen in ihrer Urzeit von dem unsrigen so verschieden, dass die Materialien, die ich uber die Quellen gesammelt habe, ein ziemlich beleibtes Bandchen bilden werden.</p>
+<p>Es ist in der That nothwendig, die Literaturgeschichte des Islam der ersten zwei ' Jahrhunderte zu schreiben, um den Leser in den Stand zu setzen, den hier gesammelten kritischen Apparat zu benutzen.</p>
+<p>Ich gedenke die Resultate meiner Forschungen als ein separates Werkchen nach der Prophetenbiographie herauszugeben.”&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Max Miller, History of Ancient Sanskrit Literature, p. 220.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Spence Hardy, The Legends and Theories of the Buddhists, p. 66.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>3,567,180.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Chips from a German Workshop, vol. i. p. 193.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>The Chinese Classics, with a Translation, Notes, Prolegomena, and Indexes.</p>
+<p>By James Legge, D. D.; 7 vols.</p>
+<p>London: Triibner &amp; Co.&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-3">
+<p>Stan. Julien, Tao te king, p. xxvii.&#160;<a class="footnote-backref" href="#fnref:p47-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-4">
+<p>Julien, Tao te king, p. xxxi., xxxv.</p>
+<p>The texts vary from 5,610, 5,630, 5,688, to 5,722 words.</p>
+<p>The text published by M. Stan. Julien consists of 5,820 words.&#160;<a class="footnote-backref" href="#fnref:p47-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>History of Ancient Sanskrit Literature, by Max Miller, p. 83.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>Sprenger, Mohammed, vol. ii. p. 426.&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-3">
+<p>Gogerly, The Evidences and Doctrines of Christian Religion. lombo, 1862.</p>
+<p>Part i.&#160;<a class="footnote-backref" href="#fnref:p56-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="first-lecture.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. FIRST LECTURE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. FIRST LECTURE
+</div>
+</div>
+</a>
+<a href="third-lecture.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. THIRD LECTURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. THIRD LECTURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
