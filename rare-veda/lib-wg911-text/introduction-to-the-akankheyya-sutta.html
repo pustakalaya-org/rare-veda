@@ -1,0 +1,765 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg911-text/introduction-to-the-akankheyya-sutta.html">
+<link rel="prev" href="introduction-to-the-tevigga-sutta.html">
+<link rel="next" href="atetokhila-sutta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION TO THE AKANKHEYYA SUTTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#akankheyya-sutta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION TO THE AKANKHEYYA SUTTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books Of East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-book-of-the-great-decease.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE BOOK OF THE GREAT DECEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-foundation-of-the-kingdom-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE FOUNDATION OF THE KINGDOM OF RIGHTEOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-tevigga-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION TO THE AKANKHEYYA SUTTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-to-the-akankheyya-sutta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION TO THE AKANKHEYYA SUTTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#akankheyya-sutta" class="md-nav__link">
+<span class="md-ellipsis">
+AKANKHEYYA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction-to-the-akankheyya-sutta_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE AKANKHEYYA SUTTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="atetokhila-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ATETOKHILA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-atetokhila-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE ATETOKHILA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAHA-SUDASSANA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE MAHA-SUDASSANA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-sabbasava-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE SABBASAVA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#akankheyya-sutta" class="md-nav__link">
+<span class="md-ellipsis">
+AKANKHEYYA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction-to-the-akankheyya-sutta_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE AKANKHEYYA SUTTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-to-the-akankheyya-sutta">INTRODUCTION TO THE AKANKHEYYA SUTTA<a class="headerlink" href="#introduction-to-the-akankheyya-sutta" title="Permanent link">&para;</a></h1>
+<h2 id="akankheyya-sutta">AKANKHEYYA-SUTTA<a class="headerlink" href="#akankheyya-sutta" title="Permanent link">&para;</a></h2>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0256.jpg" alt="Page 256 of the scan: a picture, a plate or a page with little text." loading="lazy" width="605" height="963">
+<figcaption><strong>Scan page 256.</strong> Page 256 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0257.jpg" alt="Page 257 of the scan: a picture, a plate or a page with little text." loading="lazy" width="605" height="963">
+<figcaption><strong>Scan page 257.</strong> Page 257 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 256–257 of the <a href="https://archive.org/details/wg911">original scan</a>.</em></p>
+<h2 id="introduction-to-the-akankheyya-sutta_1">INTRODUCTION TO THE AKANKHEYYA SUTTA<a class="headerlink" href="#introduction-to-the-akankheyya-sutta_1" title="Permanent link">&para;</a></h2>
+<p>an argumentum ad JUST</p>
+<p>Tevigg*a Sutta as the hominem to the man the Vedas, and wise seeking through that knowledge for union with the Deity, urging him to adopt rather the Buddhist method of a life of righteousness here on earth is a similar</p>
+<p>; so the present Sutta argument addressed to the seeker after the various things</p>
+<p>If he should desire any specified in its different sections.</p>
+<p>let him of these things then live the life of uprightness in the opening section, and cultivate the as set out inteland described earnestness insight ligent spiritual refrain. The two combined amount, as would naturally be exthe Nirvana in Arahatship of a pected, to perfect life the supreme goal not only of every good</p>
+<p>Buddhist, but every good</p>
+<p>Buddhist argument.</p>
+<p>applied is only a re-statement of a familiar docearlier sections it has the additional</p>
+<p>; as applied in the later sections trine us the answer of early Buddhism of showing interest answer shows</p>
+<p>Tevigg*a mystics, its</p>
+<p>And in the answer we the theologians.</p>
+<p>find details in India when Budof some curious beliefs which existed times, and dhism arose, and which especially after the northern church, had so disastrous an effect upon it. With powers mystical regard these reality leaving, however, an our Sutta gives an uncertain sound</p>
+<p>The argument is equally impression rather in its favour. good the author of the</p>
+<p>Sutta either way, but say</p>
+<p>Arahatship does not stay grossed with that 208 whether he regards in the powers belief referred</p>
+<p>I have no doubt that he a delusion not.</p>
+<p>really possibility, which is elsewhere believed in their theoretical</p>
+<p>; though the in the Pali Pi/akas accepted or implied also varied among belief has greatly practical effect Buddhists in different times and countries.</p>
+<p>In the southern church, which adhered more closely to the simple doctrines of early Buddhism, these beliefs have been relegated the region of legend and fairy tale in the northern church time, believers who there have been found, from time to attached to them a practical importance.</p>
+<p>There is a useful i Samuel xxviii, analogy between the expressions used and those in the latter part of our Suttas and between general position witchcraft history the history of Bud- Christianity, and of these beliefs dhism it would take too long to carry out the combut parison and contrast here, and with due regard detail to the necessary limitations under which the comparison</p>
+<p>The made.</p>
+<p>analogy should only reaches their history, and relative importance in the their religious systems with which they were connected the two sets of belief themselves are fundamentally different, the Indian beliefs being much more nearly allied to modern spiritualism and mesmerism. We have a curious of the way in which such instance legends grow and passage parallel earlier lives of Gotama as accepted by orthodox Buddhists. later In the Maha Vagga * said that during the first watch of the night following on Gotama's victory over the Evil his mind One, he upon</p>
+<p>Chain fixed</p>
+<p>Causation, during the second watch he did the same, and during the did the same—the only difference third watch he in the narrative being the verses with which in each of the three watches the meditation closed.</p>
+<p>of Gotama</p>
+<p>Gatakas 2 prefixed to the life is improved away by saying that simplicity of this account</p>
+<p>I, 2-6.<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">1</a></sup><sup id="fnref:p259-2"><a class="footnote-ref" href="#fn:p259-2">2</a></sup></p>
+<p>209 in the first watch he acquired the knowledge of Past Births (Pubbe-nivasa-nana, described our second the knowledge of Present Births (Dibba-^akkhu, described in our § 19), and only in the third the knowledge of the Chain of Causation (Pati/£/£a-samuppada).</p>
+<p>It is in the corresponding passage of the northern curious that poem, Buddhist</p>
+<p>Vistara 1</p>
+<p>Sanskrit</p>
+<p>Lalita find the same which must therefore have precisely tradition, been current in both northern and southern churches before fifth century of our era.</p>
+<p>time had think possible that that quite</p>
+<p>Buddhist theory that every Arahat become part as Gotama was</p>
+<p>; and supernatural possessed insight this supposed by the authors of these two later works to have</p>
+<p>Arahatship by his victory over the Evil One, acquired naturally seemed to them proper to say that he then also</p>
+<p>It is clear that even acquired these particular powers. the time when the Pi/akas were put into their present form the Buddha had acquired them' it was considered that and that they could be acquired by less exalted persons 3 instances are given of par- In the later literature several persons who of them in a possessed one or other ticular less degree</p>
+<p>; but greater or is instructive to notice that these are always persons who lived long before the time of the writer who records the instances. The early Buddhist doctrine as to witchcraft, astrology, omens, auguries, sacrifices, prophecies, and the like, will be in the Maha pp. 196-200), and found</p>
+<p>Sila (above, in the Third Fetter (below, p. 222).<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">3</a></sup><sup id="fnref:p260-2"><a class="footnote-ref" href="#fn:p260-2">4</a></sup><sup id="fnref:p260-3"><a class="footnote-ref" href="#fn:p260-3">5</a></sup></p>
+<p>The</p>
+<p>Blessed One was i. Thus have heard. once staying at Savatthi in Anatha Pi^ika's park.</p>
+<p>Blessed One addressed the Brethren, There the</p>
+<p>' Bhikkhus/</p>
+<p>' Yea, and</p>
+<p>Lord said said,</p>
+<p>Blessed One. Brethren, to the assent, Then spake the</p>
+<p>Blessed One</p>
+<p>' Continue, practice of Right</p>
+<p>Brethren, in the</p>
+<p>Order 2 Conduct adhering</p>
+<p>Rules continue enclosed by the restraint of the Rules of</p>
+<p>Order, devoted uprightness train life</p>
+<p>, taking them yourselves according to the Precepts 4 upon you in the sense of the danger in the least offence.</p>
+<p>' If a Bhikkhu should desire, Brethren, to come beloved, popular, respected among his fellowlet him then righteousness, disciples, all let fulfil him devoted quietude of heart which that let him springs from drive back within not him through of contemplation 6 look ecstasy let let him be much things 7 alone!'<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">6</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">7</a></sup><sup id="fnref:p261-3"><a class="footnote-ref" href="#fn:p261-3">8</a></sup><sup id="fnref:p261-4"><a class="footnote-ref" href="#fn:p261-4">9</a></sup><sup id="fnref:p261-5"><a class="footnote-ref" href="#fn:p261-5">10</a></sup><sup id="fnref:p261-6"><a class="footnote-ref" href="#fn:p261-6">11</a></sup><sup id="fnref:p261-7"><a class="footnote-ref" href="#fn:p261-7">12</a></sup></p>
+<p>211</p>
+<p>* If a Bhikkhu should desire, Brethren, to receive the requisites—clothing, food, lodging, and medicine, and other necessaries for the sick—let him then fulfil all righteousness, let him be devoted to that quietude him heart which from not springs within, let drive back the ecstasy of contemplation, let him look through things, let him be much alone !'</p>
+<p>' If a Bhikkhu should desire, Brethren, that to those people among whom he receives the requisites —clothing, lodging, and medicine, and other food, necessaries for the sick—that charity of theirs should redound to great fruit and great advantage, let him let him be devoted to then all righteousness, fulfil that quietude of heart which springs from within, let him not drive back ecstasy of contemplation, let him him much look through things, let alone</p>
+<p>Bhikkhu should</p>
+<p>Brethren, that desire, those relatives of his, of one blood with him, dead gone, who think and of him with heart believing should find therein great fruit and great advantage 1 let him then righteousness, let him be fulfil all voted to that quietude of heart which springs from let him not drive back the ecstasy of conwithin, templation, let him look through things, let him be much alone Y<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">13</a></sup><sup id="fnref:p262-2"><a class="footnote-ref" href="#fn:p262-2">14</a></sup> 212 should be victorious over discontent and lust</p>
+<p>, that discontent should never overpower him, that he should master and subdue any discontent that had sprung up within him, let him then all righteousness, fulfil let him be devoted to that quietude of heart which let him from back springs not drive within, ecstasy of contemplation, let him look through things, let him be much alone</p>
+<p>' If a Bhikkhu should desire, Brethren, that he should over danger and victorious</p>
+<p>(spiritual) dismay, that neither danger nor dismay should ever overcome him, that he should master and subdue every danger and him dismay, then let fulfil all righteousness, let him be devoted to that quietude heart which from him springs within, not let back let him ecstasy of contemplation, drive let him be much look through things, alone!'</p>
+<p>* If a Bhikkhu should desire, Brethren, to realise the hopes of those spiritual men who live in the bliss which comes, even this present world, from the four C^anas, should he desire not fall into the and let him pains</p>
+<p>(which they difficulties avoid), all righteousness, let him be devoted to then fulfil that quietude of heart which springs from within, let him not drive back ecstasy of contemplation, let him look through things, let him be much alone 2 V a Bhikkhu should</p>
+<p>Brethren, desire, his body and remain reach with in those stages of deliverance which are incorporeal, and pass beyond 1 Aratiratisaho.<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">15</a></sup><sup id="fnref:p263-2"><a class="footnote-ref" href="#fn:p263-2">16</a></sup></p>
+<p>AKANKHEYYA</p>
+<p>SUTTA. phenomena 1</p>
+<p>, let him then fulfil all righteousness, let him devoted of heart which quietude that him springs from back within, not drive let him contemplation, look through ecstasy let let him be much alone things,</p>
+<p>'If a Bhikkhu should desire, Brethren, by the destruction of the three Bonds to become complete to be no to be reborn converted, longer liable a state of suffering, and to be assured of final salvalet him then all righteousness, let him tion fulfil be devoted to that quietude of heart which springs from within, let him not drive back the ecstasy of contemplation, let him look through things, let him be much alone!'</p>
+<p>'If a Bhikkhu should desire, Brethren, by the complete destruction of the three Bonds, and by the reduction to a minimum of lust, hatred, and delusion, to become a Sakadagamin, and</p>
+<p>(thus) on his first return to this world to make an end of sorrow, let all righteousness, let him be devoted him then fulfil to that quietude of heart which springs from within, let him not drive back the ecstasy of contemplation, let him look through things, let him be much alone!'</p>
+<p>'If a Bhikkhu should desire, Brethren, by the five Bonds which bind complete destruction earth, to become an inheritor of the people to this</p>
+<p>, there to pass entirely away, thence highest heavens 3 1 These eight Vimokkha, of which occurs are the list the Great Decease, Chap. Ill, §§ 33-42-<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">17</a></sup><sup id="fnref:p264-2"><a class="footnote-ref" href="#fn:p264-2">18</a></sup> 214 never to return, let him then fulfil all righteousness, let him be devoted to that quietude of heart which him drive back from not springs within, let him contemplation, look through ecstasy let let him be much alone!' things,</p>
+<p>Bhikkhu should</p>
+<p>'If a desire, Brethren, exercise one by one each different</p>
+<p>Iddhis, being one to become multiform, being multiform to become to become to become one visible, or to go without being stopped to the further visible of a mountain, side wall, fence, penetrate up and down through through air to walk on the solid ground, as if through water if on solid ground water without dividing it, as travel cross-legged through the sky, like the birds on and feel with the hand even the wing touch sun and moon, mighty and powerful though they be</p>
+<p>; and in the body even up to the reach heaven of Brahma let him then fulfil all righteousuncaused, and seeming appear chance.</p>
+<p>All higher devas (angels are opapatika, there being no or gods)</p>
+<p>sex or the highest heavens</p>
+<p>; and is with birth especial allusion that the word</p>
+<p>There from is here of course this used. Buddhist point of view (which admits of nothing without a cause)</p>
+<p>the sudden appearance of an opapaa very sufficient cause for viz. the karma of a being who has past away tika in heaven, somewhere</p>
+<p>; but the Buddhist theory necessitated the choice else of an expression which would give no countenance the (heretical) idea of a soul flying away after the death of its body from one world to another.<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">19</a></sup><sup id="fnref:p265-2"><a class="footnote-ref" href="#fn:p265-2">20</a></sup> ness, let him be devoted to that quietude of heart let him not drive back which springs from within, let him look through the ecstasy of contemplation, let him be much alone things,</p>
+<p>'If a Bhikkhu should</p>
+<p>Brethren, desire, clear and heavenly hear with ear, surpassing that of men, sounds both human and celestial, whether far or near, let him then all righteousness, let fulfil him be devoted of heart which quietude that from let him back springs not drive within, him ecstasy contemplation, look through let let him be much alone V things,</p>
+<p>' If a Bhikkhu should desire, Brethren, to com-</p>
+<p>16. 2 prehend by his own heart the hearts of other beings and of other men</p>
+<p>; to discern the passionate mind to passionate, and the calm mind calm the angry mind and angry, peaceable peaceable the deluded mind to be deluded, and the wise mind</p>
+<p>; the concentrated thoughts to be concentrated, wise and the lofty mind to be scattered scattered lofty, and the narrow mind narrow to be the sublime thoughts to be sublime, and the mean to be mean steadfast mind to be steadfast, and the the free mind to be free, wavering to be wavering and the enslaved mind to be enslaved let him then let him be devoted all righteousness, to that fulfil from quietude heart which springs within, let him not drive back the ecstasy of contemplation, let him look through things, let him be much alone</p>
+<p>* If a Bhikkhu should desire, Brethren, to be to mind various temporary able his states call days gone by birth, two such as one births,<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">21</a></sup><sup id="fnref:p266-2"><a class="footnote-ref" href="#fn:p266-2">22</a></sup> 2l6 twenty, fifty, a three, four, ten, thirty, forty, five, hundred or a hundred thousand thousand, births in many an aeon of destruction, births * his aeon of renovation, in many an in many an aeon of both destruction and renovation 2</p>
+<p>(so as to be able to say), " In that place such was my name, such my family, such my caste 3 such my subsistence, such my experience of comfort or of pain, and such the limit of my</p>
+<p>; and when passed from thence, life place where my took form again that other such my such my name was and family, caste, such my subsistence, such my experience of comfort or of joy, and such my term of life</p>
+<p>; and when fell from thence,</p>
+<p>I took form in such and place 4 ;"—should he such a desire thus call mind temporary states in days gone by his all their modes and let him then their details all fulfil all righteousness, let him be devoted that quieof heart which springs from let him tude within, not drive back the ecstasy of contemplation, let him look through things, let him be much alone</p>
+<p>' If a Bhikkhu should desire, Brethren, to see 18. 5 with pure and heavenly surpassing that of vision,<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">23</a></sup><sup id="fnref:p267-2"><a class="footnote-ref" href="#fn:p267-2">24</a></sup><sup id="fnref:p267-3"><a class="footnote-ref" href="#fn:p267-3">25</a></sup><sup id="fnref:p267-4"><a class="footnote-ref" href="#fn:p267-4">26</a></sup><sup id="fnref:p267-5"><a class="footnote-ref" href="#fn:p267-5">27</a></sup></p>
+<p>21 7 men, beings as they pass from one state of existence and form take others beings base noble, ill-favoured, happy good-looking miserable, to the karma they inherit—(if he should according say), " These desire to be able to beings, reverend action, by sirs, by their bad their bad conduct conduct in word, by their bad conduct in thought, by of the Noble Ones by speaking their evil their adhesion doctrine, acquiring false their the karma of false doctrine</p>
+<p>, have been reborn, on body in some dissolution after death, unhappy state of suffering or woe 3."</p>
+<p>"These beings, sirs, by their good action, by reverend conduct their good conduct in word, by their good conduct in thought, by their not speaking evil of the Noble Ones, by their adhesion right doctrine, by their karma doctrine, have been acquiring the of right dissolution of the body after death, reborn, on the into some happy state in heaven ;"— should he desire and with pure heavenly thus see vision, surpassing that of men, beings as they thus pass from one and form of existence take others state beings base or noble, good-looking or ill-favoured, the karma happy or miserable, according they let him then fulfil all righteousness, let him inherit be devoted to that quietude of heart which springs<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">28</a></sup><sup id="fnref:p268-2"><a class="footnote-ref" href="#fn:p268-2">29</a></sup> 2l8 within, let him not drive back the from ecstasy of contemplation, let him look through things, let him be much alone</p>
+<p>* If a Bhikkhu</p>
+<p>Brethren, by should desire, the destruction of the great evils (Asavas 2</p>
+<p>), by himself, and even in this very world, to know and realise and attain to Arahatship, to emancipation of heart, and emancipation of mind, let him then fulfil all rightlet him be devoted to that quietude eousness, springs from within, let him not drive heart which let him back contemplation, look ecstasy let him be much alone through things,</p>
+<p>'Continue therefore, Brethren, in the practice of Right</p>
+<p>Conduct, adhering</p>
+<p>Rules enclosed by the Order;</p>
+<p>continue restraint Rules of the Order, devoted to uprightness in life train yourselves according</p>
+<p>Precepts, taking them upon you in the sense of the danger in the</p>
+<p>For to this end alone has least offence.</p>
+<p>all, that has been said, been said</p>
+<p>And 21. Thus spake</p>
+<p>Blessed</p>
+<p>One.</p>
+<p>those the word Brethren, delighted heart, exalted the Blessed One.</p>
+<p>End of the Akahkheyya</p>
+<p>Sutta.<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">30</a></sup></p>
+<p><em>Scan pages 258–269 of the <a href="https://archive.org/details/wg911">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p259-1">
+<p>Gataka I, 75, translated in&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-2">
+<p>Buddhist Birth Stories,' p. 102.&#160;<a class="footnote-backref" href="#fnref:p259-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-1">
+<p>Calcutta edition, pp. 440-448.&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-2">
+<p>See, for instance, the Tevig-g-a-va&amp;Magotta Sutta.&#160;<a class="footnote-backref" href="#fnref:p260-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-3">
+<p>Samara Phala Sutta, pp. 144-154.&#160;<a class="footnote-backref" href="#fnref:p260-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>Patimokkha. Sila.&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>A/£arago/£ara. Comp. Tevi^a Sutta I, 49.&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-3">
+<p>Sikkhapadesu.&#160;<a class="footnote-backref" href="#fnref:p261-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-4">
+<p>Bud- The Buddhist Decalogue (given in dhism/ p. 160).&#160;<a class="footnote-backref" href="#fnref:p261-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-5">
+<p>GHna.&#160;<a class="footnote-backref" href="#fnref:p261-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-6">
+<p>Kggh&amp;it&amp;m /£eto samathaw.&#160;<a class="footnote-backref" href="#fnref:p261-6" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-7">
+<p>Vipassana:</p>
+<p>to samatha always</p>
+<p>used,</p>
+<p>contrast&#160;<a class="footnote-backref" href="#fnref:p261-7" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>If a Bhikkhu should desire, Brethren, that he (note 5), of insight into objective phenomena.</p>
+<p>These</p>
+<p>three quali-</p>
+<p>The Rev.</p>
+<p>are</p>
+<p>constantly referred</p>
+<p>as parts of Arahatship. ties</p>
+<p>Silva makes vipassana David</p>
+<p>identical with the</p>
+<p>sevenfold perception (sawwa, mentioned</p>
+<p>conditions of the welfare of a community in the Book of the Great Decease, Chap.&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-2">
+<p>Even after death those who remember the Buddha, the Truth,</p>
+<p>the Order with</p>
+<p>heart can reap</p>
+<p>spiritual advantage.</p>
+<p>believing Compare the Dhammapada commentary, p. 97. Arati the disinclination the fulfil duties of a Samara, discontent with the restrictions of the Order.&#160;<a class="footnote-backref" href="#fnref:p262-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>The</p>
+<p>here</p>
+<p>to, and</p>
+<p>bliss</p>
+<p>referred</p>
+<p>described</p>
+<p>below,</p>
+<p>detail Maha-Sudassana</p>
+<p>Chap.</p>
+<p>Sutta,</p>
+<p>the</p>
+<p>'ecstasy</p>
+<p>contem-</p>
+<p>Ill,&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-2">
+<p>referred to in the refrain. plation&#160;<a class="footnote-backref" href="#fnref:p263-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>On</p>
+<p>following sections compare this and</p>
+<p>Mahaparithe two 7, and on the Bonds or Fetters below, p. 222. nibbana Sutta II,&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-2">
+<p>Opapatika.</p>
+<p>of those words which, from This</p>
+<p>another</p>
+<p>ideas unknown</p>
+<p>in Europe, Buddhist</p>
+<p>are connoting</p>
+<p>really their</p>
+<p>being who It means</p>
+<p>springs</p>
+<p>existence</p>
+<p>into untranslatable.</p>
+<p>and</p>
+<p>were,</p>
+<p>parents,</p>
+<p>therefore, without the intervention&#160;<a class="footnote-backref" href="#fnref:p264-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>which bind people to this world/ by world In the expression</p>
+<p>the R up a -1 ok a, is meant</p>
+<p>or world</p>
+<p>of form, which</p>
+<p>include</p>
+<p>all</p>
+<p>universe whose</p>
+<p>inhabitants have an outward those</p>
+<p>of the</p>
+<p>parts form and are subject to lusts.&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-2">
+<p>With this paragraph compare Mahaparinibbana Sutta III, and Samaima Phala Sutta, p. 145,&#160;<a class="footnote-backref" href="#fnref:p265-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>With this paragraph compare Samara Phala Sutta, p. 146.&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-2">
+<p>Compare M. P. S.</p>
+<p>I, 16, and Samara Phala Sutta, p. 147.&#160;<a class="footnote-backref" href="#fnref:p266-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-1">
+<p>The</p>
+<p>Lalita Vistara</p>
+<p>this enu-</p>
+<p>(p. 442)</p>
+<p>characteristically carries</p>
+<p>ko/is</p>
+<p>and niyutas of meration</p>
+<p>innumerable</p>
+<p>further</p>
+<p>into births.&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-2">
+<p>This is based on the Buddhist theory of the periodical destruction and renovation of the universe, each of which takes countless years to be accomplished.&#160;<a class="footnote-backref" href="#fnref:p267-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-3">
+<p>Va«?za, colour.&#160;<a class="footnote-backref" href="#fnref:p267-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-4">
+<p>The</p>
+<p>recurs nearly word</p>
+<p>for word</p>
+<p>text of this</p>
+<p>clause</p>
+<p>the Brahma-gala</p>
+<p>pp. 17-21; and</p>
+<p>Lalita Vistara, Chap.</p>
+<p>Sutta,</p>
+<p>the XXII, p. 442</p>
+<p>; and exactly in the Samamia Phala Sutta, p. 148.&#160;<a class="footnote-backref" href="#fnref:p267-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-5">
+<p>This paragraph recurs</p>
+<p>the Sama?ma Phala Sutta,</p>
+<p>p. 150, and in nearly the same words in the Lalita Vistara, Chap. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p267-5" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>This</p>
+<p>is a collective term, meaning Buddhas, Pa^eka Buddhas, Arahats, Anagamins, Sakadagamins, and Sotapannas;</p>
+<p>that is, those who are walking in the Noble Eightfold Path.&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-2">
+<p>The Pali</p>
+<p>is mi^M- (and below samma-) di//Ai-kammasamadana;</p>
+<p>whose</p>
+<p>expressions</p>
+<p>the</p>
+<p>Lalita</p>
+<p>Vistara,</p>
+<p>other</p>
+<p>are</p>
+<p>has, very strangely, mi thy a- (and below</p>
+<p>with</p>
+<p>the identical</p>
+<p>Pali, samyag-) di//^i -karma- dharma-s am adana.</p>
+<p>See note on M. P.</p>
+<p>S., Chap.</p>
+<p>I, [Skt.] 23.&#160;<a class="footnote-backref" href="#fnref:p268-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>Compare Samaw</p>
+<p>Phala</p>
+<p>Mahaparinibbana</p>
+<p>151</p>
+<p>Sutta,</p>
+<p>; and Lalita Vistara, Chap. XXII, p. 442. Sutta II, Sensuality, individuality, delusion, and ignorance.&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction-to-the-tevigga-sutta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION TO THE TEVIGGA SUTTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</div>
+</div>
+</a>
+<a href="atetokhila-sutta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. ATETOKHILA-SUTTA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. ATETOKHILA-SUTTA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

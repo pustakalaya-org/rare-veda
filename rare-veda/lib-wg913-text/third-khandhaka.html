@@ -1,0 +1,1164 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg913-text/third-khandhaka.html">
+<link rel="prev" href="second-khandhaka.html">
+<link rel="next" href="fourth-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. THIRD KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-third-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. THIRD KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books Of East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patimokkha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PATIMOKKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIRST KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECOND KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. THIRD KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. THIRD KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-third-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 THIRD KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fourth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-third-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 THIRD KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-third-khandhaka">Chapter 4: THIRD KHANDHAKA<a class="headerlink" href="#chapter-4-third-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="41-third-khandhaka">4.1 THIRD KHANDHAKA<a class="headerlink" href="#41-third-khandhaka" title="Permanent link">&para;</a></h2>
+<p>(residence during the rainy season, vassa.) 1. At that time the Blessed One dwelt at Ra^a-</p>
+<p>Kalandakanivapa gaha, in the Ve/uvana, time the retreat during the rainy season that had not yet been instituted by the Blessed One for</p>
+<p>Thus the Bhikkhus went on the Bhikkhus.</p>
+<p>their travels alike during winter, summer, and the rainy season.</p>
+<p>People were annoyed, murmured, and became</p>
+<p>' How can the Sakyaputtiya Samaras angry, saying, go on their travels alike during winter, summer, and</p>
+<p>They crush the green herbs, they the rainy season ?</p>
+<p>life of many hurt vegetable</p>
+<p>, they destroy the life 2 ascetics who belong small living things.</p>
+<p>Shall the schools, whose doctrine to Titthiya ill preached, retire during the rainy season and arrange places for themselves to live in 3 ? shall the birds make their nests on the summits of the trees, and retire during<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">1</a></sup><sup id="fnref:p342-2"><a class="footnote-ref" href="#fn:p342-2">2</a></sup></p>
+<p>299 Ill, 2, 2. the rainy season, and arrange themselves places to</p>
+<p>; and yet the Sakyaputtiya Samaras go on live alike during winter, summer, and the their travels rainy crushing green hurting season, herbs, vegetable life, and destroying the life of many small things ?'</p>
+<p>3. Now some Bhikkhus heard those people that were annoyed, murmured, and had become angry. These Bhikkhus told this thing to the Blessed One.</p>
+<p>In consequence of that and on this occasion the Blessed One, after having delivered a religious discourse, thus addressed the Bhikkhus ' I prescribe, O enter upon that you</p>
+<p>Bhikkhus, Vassa</p>
+<p>1. Now the</p>
+<p>Bhikkhus thought: 'When are we to enter upon Vassa ?'</p>
+<p>prescribe, O enter upon</p>
+<p>Bhikkhus, that you Vassa in the rainy season/</p>
+<p>* How many 2. Then</p>
+<p>Bhikkhus thought periods are there for entering upon Vassa ?' ' There are two periods, O Bhikkhus, for entering</p>
+<p>The earlier upon Vassa, the earlier and the later. time for entering (upon Vassa) is the day after the enter upon prescribed for the rainy season.</p>
+<p>retreat<sup id="fnref:p343-1"><a class="footnote-ref" href="#fn:p343-1">3</a></sup><sup id="fnref:p343-2"><a class="footnote-ref" href="#fn:p343-2">4</a></sup> 300</p>
+<p>Ill, 3, full moon of Asi/y^a (June-July)</p>
+<p>; the later, a month</p>
+<p>These, O Bhikkhus, after the full moon of Asa//£a 1 are the two periods for entering upon Vassa.'</p>
+<p>At that time the AT^abbaggiya Bhikkhus, having entered upon Vassa, went on during their travels</p>
+<p>People were annoyed, murthe period of Vassa.</p>
+<p>' How can the mured, and became angry</p>
+<p>(saying),</p>
+<p>Samaras go Sakyaputtiya their travels alike during winter, summer, and the rainy season, ....</p>
+<p>2, down to:) and destroy the life (&amp;c, as in chap. of many small living things?' 2. Now some Bhikkhus heard those people that were annoyed, murmured, and had become angry. The moderate Bhikkhus were annoyed, murmured,</p>
+<p>' How and became can the Kkabangry</p>
+<p>(saying), baggiya Bhikkhus, having entered upon Vassa, go on their travels during the period of Vassa ?' These Bhikkhus told this thing to the Blessed One.<sup id="fnref:p344-1"><a class="footnote-ref" href="#fn:p344-1">5</a></sup></p>
+<p>3OI Ill, 4, 3.</p>
+<p>In consequence of that and on this occasion the Blessed One, after having delivered a religious discourse, thus addressed the Bhikkhus</p>
+<p>' Let no one, O Bhikkhus, who has entered upon his travels before he has kept Vassa Vassa, go on during the earlier or during the later three months. He who does so, commits a dukka/a offence/</p>
+<p>1. At that time the A^abbaggiya Bhikkhus were not willing to enter upon Vassa. i Let no one, O Bhikkhus, forbear to enter upon</p>
+<p>He who does not enter upon Vassa, com- Vassa. mits a dukka^a offence/</p>
+<p>2. At that time the .A^abbaggiya Bhikkhus, who enter upon Vassa on the were not willing prescribed day, purposely district (where they left the were living). ' Let no one, O Bhikkhus, purposely leave the district (where he living), because he is not willing to enter upon Vassa on the prescribed day. who does, commits a dukka^a offence/ 3. At that time the Magadha king Seniya Bimbi- Sclra, who wished that the Vassa period might be postponed, sent a messenger to the Bhikkhus: 'What if their reverences were to enter upon Vassa on the next full moon day ?</p>
+<p>I prescribe, O Bhikkhus, that you obey kings/ 302</p>
+<p>Ill, 5, 1. 1. And the Blessed One, after having resided at Rd^agaha as long as he thought fit, went forth to</p>
+<p>Wandering from place to place he came Sclvatthi.</p>
+<p>Blessed One</p>
+<p>There, at Savatthi,</p>
+<p>Savatthi. dwelt in the ^etavana, the garden of Anathapi/zafika. At that time an upasaka</p>
+<p>(lay devotee) named Udena, in the Kosala country, had a Vihara built messenger sent for</p>
+<p>Sa//2gha.</p>
+<p>' Might reverences come Bhikkhus</p>
+<p>(saying), their</p>
+<p>I desire to bestow gifts (on the Sawgha) and hither to hear the Dhamma and to see the Bhikkhus/ 2. The Bhikkhus replied: 'The Blessed One has prescribed, friend, that no one who has entered upon Vassa, may go on a journey before he has kept Vassa during the earlier or during the later three</p>
+<p>Let the upasaka Udena wait so long as months.</p>
+<p>their Vassa residence; when</p>
+<p>Bhikkhus keep they have finished Vassa, they</p>
+<p>But will necessity, let him dedicate the is any urgent there of the Bhikkhus who Vihara presence reside there/ 3. The upasaka Udena was annoyed, murmured,</p>
+<p>' How can and became angry</p>
+<p>(saying), their reve-</p>
+<p>I am rences, when</p>
+<p>I send for them, refuse to come ? a giver and a doer (of good works), and do service</p>
+<p>Some Bhikkhus heard the upato the fraternity/ saka Udena, who was annoyed, &amp;c. These Bhikkhus told the thing to the Blessed One.</p>
+<p>In consequence of that the Blessed One, after having delivered a religious discourse, thus addressed the Bhikkhus you, O to go (even during</p>
+<p>Bhikkhus, allow</p>
+<p>303 Ill, 5, 6. the rainy season), if the affair for which you go can days, and if you are sent be accomplished in seven if you are not sent for, by a person of for, but not one of the following seven classes</p>
+<p>Bhikkhus, Bhikkhunis, sikkhamaln&amp;s 1</p>
+<p>, sama/zeras, sama/zeris, you, O lay devotees, female lay devotees.</p>
+<p>allow if the thing (you go for) can be Bhikkhus, to go, accomplished in seven days, and if you are sent for, if you are not sent for, by a person of one but not</p>
+<p>Within you these seven seven days classes. ought to return.</p>
+<p>case, O Bhikkhus, an upasaka has built</p>
+<p>Sa^gha.</p>
+<p>If he a Vihara sends a mesfor</p>
+<p>" Might</p>
+<p>Bhikkhus senger their</p>
+<p>(saying), reverences come to bestow hither desire gifts the Dhamma and them) and hear see the Bhikkhus," you ought to go, O Bhikkhus, if the you go for which can accomplished affair seven days, and if he sends for you, but not if he days you not send</p>
+<p>Within seven does you.</p>
+<p>for ought to return.</p>
+<p>' In case, O Bhikkhus, an upasaka has built for the Sawgha an addh^yoga 2</p>
+<p>, has built a storied house, has built an attic, has constructed a cave, a cell, a store-room, a refectory, a fire-room, a warehouse 3</p>
+<p>, a privy, a place to walk in, a house to walk in, a well, a well house, a ^antaghara 4</p>
+<p>, a ^antaghara room 5 pavilion, a park, or</p>
+<p>, a lotus-pond,<sup id="fnref:p347-1"><a class="footnote-ref" href="#fn:p347-1">6</a></sup><sup id="fnref:p347-2"><a class="footnote-ref" href="#fn:p347-2">7</a></sup><sup id="fnref:p347-3"><a class="footnote-ref" href="#fn:p347-3">8</a></sup><sup id="fnref:p347-4"><a class="footnote-ref" href="#fn:p347-4">9</a></sup> 304</p>
+<p>Ill, 5, 7.</p>
+<p>If he sends a has prepared for a park.</p>
+<p>site the Bhikkhus, .... messenger</p>
+<p>(&amp;c, as down to the end of the section).</p>
+<p>case, O Bhikkhus, an upasaka has built for a number of Bhikkhus an aafo^ayoga .... (&amp;c, section), ....</p>
+<p>the end for one</p>
+<p>Bhikkhu</p>
+<p>Vihara, aafo^ayoga, storied house .... (&amp;c, as in § 6 to the end). 8. 'In case, O Bhikkhus, an upasaka has built for the sisterhood of Bhikkhunis, &amp;c, for a number of Bhikkhunis, for one Bhikkhuni, for a number of sikkhamdnis, for one sikkhamdnd, for a number of sama^eras, for one sama^era, for a number of for one sama^erl a Vihara, &amp;C. 1 sama^eris, he sends a messenger to the Bhikkhus, &amp;c.</p>
+<p>case, O Bhikkhus, an upasaka has built his own use sleeping room, residence, for a one-peaked stable 2 tower, building 3 shop, storied house, an a boutique, a attic, a cave, a cell, refectory, a fire-room, a kitchen, a a store-room, a to walk privy, a place a house to walk in, a well, a well house, a ^antaghara, a ^antaghara room, a lotus-pond, a pavilion, a park, or has prepared park son for that his site choose a consort</p>
+<p>; or that his daughter is to choose</p>
+<p>; or that he knows how</p>
+<p>; or that he is sick a consort<sup id="fnref:p348-1"><a class="footnote-ref" href="#fn:p348-1">10</a></sup><sup id="fnref:p348-2"><a class="footnote-ref" href="#fn:p348-2">11</a></sup><sup id="fnref:p348-3"><a class="footnote-ref" href="#fn:p348-3">12</a></sup></p>
+<p>305 111,6,</p>
+<p>If he suttanta.</p>
+<p>sends recite a celebrated</p>
+<p>" Might messenger to the Bhikkhus their</p>
+<p>(saying), reverences come and this suttanta;</p>
+<p>learn otherinto oblivion ;"—or this suttanta will wise fall he has any other business or any work to be done messenger</p>
+<p>Bhikkhus and if he sends</p>
+<p>" Might come reverences hither their (saying), (&amp;c.) .... then you ought to go (&amp;c, as down to</p>
+<p>. you ought to return.</p>
+<p>case, O an upasika has</p>
+<p>Bhikkhus,</p>
+<p>10-12. built a Vihara for the Sa^gha (&amp;c, as in §§ 5-9 case, O Bhikkhus, a Bhikkhu has built, &amp;c, a Bhikkhuni, a sikkhamana, a sama^era, a sama/zeri has built for the Sawgha, for a number of Bhikkhus, for one Bhikkhu, for the sisterhood of Bhikkhunis, ....</p>
+<p>his own for one sama^eri, for use, a Vihara (&amp;c, as in §</p>
+<p>1. At was</p>
+<p>Bhikkhu time certain that sick.</p>
+<p>messenger</p>
+<p>Bhikkhus</p>
+<p>(saying), sent to me ' I am come might</p>
+<p>Bhikkhus sick I long for the Bhikkhus coming/ ' I allow you, O Bhikkhus, to go (even during the for which you go can if the rainy season), affair be accomplished in seven days, even if you are not for, by a for, and much more if you are sent sent<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">13</a></sup><sup id="fnref:p349-2"><a class="footnote-ref" href="#fn:p349-2">14</a></sup> 306</p>
+<p>Ill, 6, 2.</p>
+<p>of one of the following person</p>
+<p>Bhikclasses five khus, Bhikkhunis, sikkhaman^s, sdma^eras, and you, O sama^erts.</p>
+<p>allow</p>
+<p>Bhikkhus, the affair for which you go can be accomplished for, and much seven days, even if you are not sent more for, by a person if you of one are sent</p>
+<p>Within seven days you ought these five classes. to return.</p>
+<p>case, O</p>
+<p>Bhikkhus, a Bhikkhu is sick.</p>
+<p>Bhikkhus a messenger sends</p>
+<p>(saying), " I am to me</p>
+<p>Bhikkhus come might sick I long for the Bhikkhus' coming/' you ought to go, if the thing can be accomplished</p>
+<p>Bhikkhus, for you, much if he had not sent seven days, even more when has sent</p>
+<p>(saying yourselves) " I will try to get food for the sick, or food for the tender of the sick, or medicine for the sick, or</p>
+<p>I will ask him to the Dhamma), or</p>
+<p>(questions referring</p>
+<p>Within seven you ought nurse him."</p>
+<p>days return.</p>
+<p>case, O</p>
+<p>Bhikkhus, inward struggles have</p>
+<p>If he a messenger befallen a Bhikkhu.</p>
+<p>sends</p>
+<p>" Inward struggles have befallen me the Bhikkhus to me might the Bhikkhus come</p>
+<p>I long for to go ... Bhikkhus coming," you ought</p>
+<p>2, down to)</p>
+<p>(saying yourselves)</p>
+<p>will appease those cause try struggles,</p>
+<p>(by another), or compose him by to be appeased</p>
+<p>Within you seven days religious conversation." ought to return.</p>
+<p>case, O a Bhikkhu in whose</p>
+<p>Bhikkhus, mind have doubts sends conscience arisen</p>
+<p>3, down</p>
+<p>(saying your-</p>
+<p>" I will try to dispel those doubts, or cause selves)</p>
+<p>307 Ill, 6, 10. them to be dispelled, or compose him by religious con-</p>
+<p>Within seven days you ought to return. versation."</p>
+<p>case, O</p>
+<p>Bhikkhus, a Bhikkhu takes to a sends .... (&amp;c, down</p>
+<p>If he doctrine. false (saying yourselves)</p>
+<p>discuss that will false it, or compose doctrine, or cause another to discuss (that Bhikkhu) by religious</p>
+<p>Within conversation." seven days you ought to return.</p>
+<p>case, O Bhikkhus, a Bhikkhu is guilty of a grave offence and ought to be sentenced to par i-</p>
+<p>If he sends .... (&amp;c, down vasa discipline.</p>
+<p>that he yourselves)</p>
+<p>take care (saying to will may be sentenced to parivasa discipline, or</p>
+<p>I will propose the resolution</p>
+<p>(to the assembly), or</p>
+<p>I will help to complete the quorum (required for passing</p>
+<p>Within of pariv&amp;sa)/"</p>
+<p>seven days sentence you ought to return.</p>
+<p>' In case, O Bhikkhus, a Bhikkhu ought to be to recommence penal</p>
+<p>If he sentenced discipline. sends ....</p>
+<p>(&amp;c, as in § 6, down to the end of the section).</p>
+<p>case, O Bhikkhus,</p>
+<p>Bhikkhu ought the manatta discipline imposed upon him. have If he sends ....</p>
+<p>(&amp;c, as in § 6, down to the end of the section).</p>
+<p>' In case, O Bhikkhus, a Bhikkhu (having duly undergone, penal discipline) ought to be rehabilitated. If he sends ....</p>
+<p>(&amp;c, as in § 6).</p>
+<p>case, O Bhikkhus, the Sa^gha is going</p>
+<p>10. 'In a Bhikkhu by the ta^aniyato proceed against kamma, pabba^aniyanissaya, kamma, pa/isara^iyakamma, ukkhepaniyakamma.</p>
+<p>If that Bhikkhu sends messenger to the Bhikkhus (saying), " The Sa^gha 308</p>
+<p>Ill, 6, n. is going to proceed against me</p>
+<p>; might the Bhikkhus come to me</p>
+<p>I long for the Bhikkhus coming," you ought to go ...</p>
+<p>2, down to)</p>
+<p>. (&amp;c, as in §</p>
+<p>\: (saying to yourselves): "What can be done in order that the Sawgha may not proceed (against that Bhikkhu) or may proceeding?"</p>
+<p>Within seven mitigate days you ought to return.</p>
+<p>11. 'Or the</p>
+<p>Sa^/gha has instituted a proceeding against him, the ta^aniyakamma .... (&amp;c, down</p>
+<p>\: .... or the ukkhepaniyakamma if he sends</p>
+<p>" The Sa^gha has a messenger to the Bhikkhus instituted a proceeding against me</p>
+<p>; might the Bhikkhus come to me</p>
+<p>I long for the Bhikkhus' coming," you ought to go ...</p>
+<p>3, down</p>
+<p>" What can be done in order (saying to yourselves): that this Bhikkhu may behave himself properly, live modestly, and aspire to get clear of his penance, and that the Sawgha may revoke its sentence ?" Within seven days you ought to return.</p>
+<p>case, O</p>
+<p>Bhikkhunf 12-15.</p>
+<p>Bhikkhus, sick, &amp;C. 1</p>
+<p>'In case, O Bhikkhus, a Bhikkhunf is guilty of a grave offence and ought to be sentenced m an at t a discipline 2</p>
+<p>If she sends.</p>
+<p>(as in § down to)</p>
+<p>.... (saying to yourselves)</p>
+<p>I will take that she may be sentenced to manatta discicare pline 3 ."</p>
+<p>Within seven days you ought to return.<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">15</a></sup><sup id="fnref:p352-2"><a class="footnote-ref" href="#fn:p352-2">16</a></sup><sup id="fnref:p352-3"><a class="footnote-ref" href="#fn:p352-3">17</a></sup><sup id="fnref:p352-4"><a class="footnote-ref" href="#fn:p352-4">18</a></sup></p>
+<p>309 Ill, 6, 25.</p>
+<p>case, O Bhikkhus, a Bhikkhuni ought 17. 'In be sentenced to recommence penal discipline .... (&amp;c, as in §</p>
+<p>'In case, O Bhikkhus, a Bhikkhun! who is to be rehabilitated .... (&amp;c, as in § 9).</p>
+<p>case, O Bhikkhus, the Sa;^gha is going 19. 'In against a Bhikkhun! by the ta^aniproceed yakamma .... (&amp;c, as in § 10).</p>
+<p>' Or the Sa^gha has instituted a proceeding against her .... (&amp;c, as in §</p>
+<p>' In case, O Bhikkhus, a sikkhamana 21. 22. sick (&amp;c, see §§ 2-5).</p>
+<p>case, O Bhikkhus, a sikkhamana has vio-</p>
+<p>(in which she precepts trained). lated 1 she sends .... (&amp;c, as</p>
+<p>3, down to):</p>
+<p>(saying</p>
+<p>" I will take care that she may take to yourselves)</p>
+<p>Within seven upon precepts (again)."</p>
+<p>herself the days you ought to return.</p>
+<p>' In case, O Bhikkhus, a sikkhamana desires the upasampada</p>
+<p>If she ordination.</p>
+<p>receive sends, &amp;c, .... you ought to go your-</p>
+<p>(saying to she may receive take care that selves)</p>
+<p>will the upasampada proclaim ordination, will assembly), ordination before formula</p>
+<p>Within to complete quorum.''</p>
+<p>will help seven days you ought to return.</p>
+<p>case, O</p>
+<p>Bhikkhus, a sama^era<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">19</a></sup><sup id="fnref:p353-2"><a class="footnote-ref" href="#fn:p353-2">20</a></sup></p>
+<p>111,6,26. to ask concerning Vassa 1</p>
+<p>If he sends .... (sayask him or ing yourselves)</p>
+<p>will will tell</p>
+<p>Within seven days you ought to return. it to him."</p>
+<p>' In case, O Bhikkhus, a sama^era who to receive the upasampada ordination (&amp;c, sires see § 23).</p>
+<p>'In case, O Bhikkhus, a sama^eri is sick 27, 28. (&amp;c, see §§ 24-25).</p>
+<p>' In case, O Bhikkhus, a sama/zeri desires to take upon herself the precepts.</p>
+<p>If she sends .... &amp;c, you should go (saying to yourselves)</p>
+<p>I will that she may take upon herself the pre-take care</p>
+<p>Within seven days you ought to return/ cepts/' 1. At the mother</p>
+<p>Bhikkhu was time of a that</p>
+<p>She sent a messenger her son</p>
+<p>(saying), sick.</p>
+<p>; might my son come * I am sick to me</p>
+<p>I long for</p>
+<p>Now</p>
+<p>Bhikkhu coming/ that thought son's * The Blessed One has allowed (a Bhikkhu) to go, if for which he goes can be accomplished affair within seven days, and if he is sent for, but not for, by a person of any one of the is not sent</p>
+<p>; (and he has also allowed to go), seven classes if the thing he goes for can be accomplished within seven if he is not sent for, and much more if he days, even is sent for, by a person of any one of the five classes. Now my mother</p>
+<p>; she is not a lay-devotee sick</p>
+<p>What am (upasikd).</p>
+<p>I, therefore, to do ?'<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">21</a></sup> Ill, 7, 8.</p>
+<p>' I allow you, O Bhikkhus, to go (even during if the thing you go rainy for can be season), accomplished within seven days, even if you are not for, and much more if you are sent for, by a sent person of any one of the following seven classes Bhikkhus, Bhikkhunfs, sikkhamin^s, s&amp;ma^eras, sama/zerls, the mother, and</p>
+<p>I allow father. you, O Bhikkhus, to go, if the thing you go for can be accomplished within seven days, even if you are for, and much more if you are sent for, by not sent a person of any one of these seven classes.</p>
+<p>Within seven days you ought to return.</p>
+<p>case, O Bhikkhus, a Bhikkhus mother</p>
+<p>If she sends a messenger to her son (saying), sick. " I am sick</p>
+<p>; might my son come to me</p>
+<p>I long for my son's coming (&amp;c, see chap.</p>
+<p>case, O</p>
+<p>Bhikkhus, a Bhikkhus father sick .... (&amp;c, as in § 3).</p>
+<p>' In case, O Bhikkhus, a Bhikkhus brother</p>
+<p>If he sends a messenger to his brother (saying), sick. I am sick</p>
+<p>; might my brother come to me</p>
+<p>I long for my brothers coming," he ought to go, O Bhikkhus, if the affair can be accomplished within seven days, and if he sends for him, but not if he does not send for him.</p>
+<p>Within seven days he ought to return.</p>
+<p>case, O</p>
+<p>Bhikkhus,</p>
+<p>Bhikkhu's sister sick .... (&amp;c, see §</p>
+<p>' In case, O Bhikkhus, a relation of a Bhikkhu</p>
+<p>If he sends a messenger to that Bhikkhu is sick.</p>
+<p>" I am sick</p>
+<p>; might his reverence come to (saying),</p>
+<p>. (&amp;c, as in §</p>
+<p>' In case, O</p>
+<p>Bhikkhus, a person that used</p>
+<p>Ill, 8. live with the Bhikkhus 1 is sick.</p>
+<p>If he sends a mes-</p>
+<p>I am</p>
+<p>Bhikkhus senger</p>
+<p>(saying), sick might the Bhikkhus come to me " i sY At that time a Vihara belonging to the Samgha</p>
+<p>A certain upasaka had a quantity of went to ruin. wood cut a messenger in the forest.</p>
+<p>sent</p>
+<p>Bhikkhus reverences</p>
+<p>(saying), their will fetch that wood,</p>
+<p>I will give it to them/</p>
+<p>I allow you, O Bhikkhus, to go out on the Sa/^-</p>
+<p>Within seven days you ought gha's business. return/</p>
+<p>End of the first Bha^avara about the Vassa residence. i. At that time</p>
+<p>Bhikkhus of a certain disin the Kosala country who had entered upon trict Vassa, were troubled 2 by beasts of prey</p>
+<p>; the beasts carried them off and killed them.</p>
+<p>case, O Bhikkhus, the</p>
+<p>Bhikkhus who have entered upon Vassa, are troubled by beasts of prey, and the beasts carry them off and kill them this is<sup id="fnref:p356-1"><a class="footnote-ref" href="#fn:p356-1">22</a></sup><sup id="fnref:p356-2"><a class="footnote-ref" href="#fn:p356-2">23</a></sup></p>
+<p>3 I 3 Ill, 9, 4. to be considered as a case of danger, and they ought</p>
+<p>They leave not guilty of that residence.</p>
+<p>are interruption of Vassa.</p>
+<p>case, O</p>
+<p>Bhikkhus who have</p>
+<p>Bhikkhus, the entered upon Vassa, are infested by snakes; they bite them and kill them.</p>
+<p>This is to be considered</p>
+<p>I down to) ... as a case of danger, .... (&amp;c., as in § Vassa.</p>
+<p>' In case, O Bhikkhus, the Bhikkhus who have entered upon Vassa, are troubled by robbers; robbers plunder them and beat them.</p>
+<p>This is to be considered .... (&amp;c, as in</p>
+<p>. Vassa.</p>
+<p>case, O</p>
+<p>Bhikkhus who have</p>
+<p>Bhikkhus, the entered upon Vassa, are troubled by demons; demons enter into them and take their power from</p>
+<p>This is to be considered .... (&amp;c, as in § i) .... Vassa.</p>
+<p>case, O Bhikkhus, the village near which the Bhikkhus have entered upon Vassa, is destroyed by fire</p>
+<p>; the Bhikkhus suffer from want of food. This is to be considered .... (&amp;c.,as in § i) ...</p>
+<p>. Vassa.</p>
+<p>case, O Bhikkhus, the places of rest of the Bhikkhus who have entered upon Vassa, are stroyed by</p>
+<p>Bhikkhus suffer from having fire no place of rest.</p>
+<p>This is to be considered .... (&amp;c,</p>
+<p>. Vassa. as in § 1)</p>
+<p>case, O Bhikkhus, the village near which the Bhikkhus have entered upon Vassa, is destroyed by water;</p>
+<p>the Bhikkhus suffer from want of food,</p>
+<p>. Vassa.</p>
+<p>case, O Bhikkhus, the of rest of the places Bhikkhus who have entered upon Vassa, are stroyed by water</p>
+<p>; the Bhikkhus suffer from having no place of rest, .... (&amp;c, as in § i) ...</p>
+<p>. Vassa/ 314</p>
+<p>Ill, 10. At that time the village near which the Bhikkhus district had entered upon Vassa, was of a certain transferred to another place through (fear of) robbers. ' 1 prescribe, O Bhikkhus, that you go where the village is/ The village (people) divided themselves in two parts. * I prescribe, O Bhikkhus, that you go where the greater part is/ The greater part were unbelieving, unconverted people.</p>
+<p>prescribe, O Bhikkhus, that you go where the believing, converted people are/</p>
+<p>At that time the Bhikkhus of a certain district in the Kosala country who had entered upon Vassa, could get (there) neither coarse nor fine food sufficiently as required.</p>
+<p>case, O Bhikkhus, the</p>
+<p>Bhikkhus who have entered upon Vassa, can get neither coarse nor fine</p>
+<p>This food sufficiently as required.</p>
+<p>considered as a case of danger, and they ought to leave</p>
+<p>They are not guilty of interruption that residence. of Vassa.</p>
+<p>case, O the Bhikkhus who have</p>
+<p>Bhikkhus, entered upon Vassa, get food coarse or fine suffi-</p>
+<p>315 Ill, ii, 4.</p>
+<p>required, but they cannot get sustaining ciently as</p>
+<p>This is to be considered .... (&amp;c, as in § 1) food. .... Vassa.</p>
+<p>' In case, O Bhikkhus, the Bhikkhus who have entered upon Vassa, get food coarse or fine suffirequired, they get but ciently as sustaining food, they cannot get proper</p>
+<p>This to be medicine. considered .... (&amp;c, as</p>
+<p>. Vassa. ' In case, O Bhikkhus, the Bhikkhus .... (&amp;c, as § 1, down to) ...</p>
+<p>. sustaining food, and they can get profitable medicine, but they cannot find suitable laymen to do service to them.</p>
+<p>This is to be considered</p>
+<p>. Vassa.</p>
+<p>case, O Bhikkhus, to a Bhikkhu who has entered upon Vassa, a woman makes an offer</p>
+<p>" Come, give you these words)</p>
+<p>venerable</p>
+<p>Sir,</p>
+<p>I give you</p>
+<p>I give you a gold, or bullion 1 field,</p>
+<p>I give you a site (for a house or a garden), or give you an ox, or</p>
+<p>I give you a cow, or</p>
+<p>I give you</p>
+<p>I give you a female slave, or</p>
+<p>I give you a slave, or my daughter as your wife, or</p>
+<p>I will be your wife, or get another wife</p>
+<p>In that for you."</p>
+<p>if the case,</p>
+<p>" The Blessed One has Bhikkhu thinks said that the mind of men is easily changeable</p>
+<p>; danger might arise to the purity of my life," he ought to go away from is not guilty of interruption that place. of Vassa.</p>
+<p>' In case, O Bhikkhus, to a Bhikkhu who has entered upon Vassa, a harlot makes an offer, &amp;c, an girl makes an offer, &amp;c, a eunuch makes an adult offer, &amp;c, relations make an offer, &amp;c, kings make<sup id="fnref:p359-1"><a class="footnote-ref" href="#fn:p359-1">24</a></sup><sup id="fnref:p359-2"><a class="footnote-ref" href="#fn:p359-2">25</a></sup></p>
+<p>Ill, n, 5.</p>
+<p>offer, &amp;c, robbers make offer, &amp;c, rascals</p>
+<p>" Come, venerable make an</p>
+<p>(in these words)</p>
+<p>offer Sir, we give you gold, .... (&amp;c, down we give you our daughter as your wife, or we get</p>
+<p>In that case, .... (&amp;c, as in another wife for you."</p>
+<p>. Vassa.</p>
+<p>case, O</p>
+<p>Bhikkhus, a Bhikkhu who has tered upon Vassa, finds an ownerless treasure. that case, .... (&amp;c, as in § 3, down to) ...</p>
+<p>. Vassa.</p>
+<p>case, O</p>
+<p>Bhikkhu who</p>
+<p>Bhikkhus, a has a number entered upon Vassa, sees of Bhikkhus who in the Sa^gha.</p>
+<p>to cause divisions strive</p>
+<p>Bhikkhu thinks</p>
+<p>Blessed that if that case, One has said that it is a grievous sin to cause divi-</p>
+<p>; may no division in the Sa^gha in the sions arise in my presence," let him go away. Sa^gha not guilty of interruption of Vassa.</p>
+<p>case, O</p>
+<p>Bhikkhu who</p>
+<p>Bhikkhus, a has</p>
+<p>\: " A number of Bhikkhus tered upon Vassa, hears are striving to cause divisions in the Sa^gha."</p>
+<p>(&amp;c, as in § 5, down to)</p>
+<p>Vassa. that case, case, O a Bhikkhu who</p>
+<p>Bhikkhus, has</p>
+<p>" In such and such a entered upon Vassa, hears district a number of Bhikkhus are striving to cause divisions in the Sawgha."</p>
+<p>If that Bhikkhu thinks "Those Bhikkhus are of mine;</p>
+<p>will say friends</p>
+<p>Blessed One, my friends, has said to them that is a grievous sin to cause in the divisions Sawgha</p>
+<p>; let not divisions in the Sa^gha please you, then they will do what say, they will obey Sirs;' me and give let him go (to that ear," in that case</p>
+<p>He is not guilty of interruption of Vassa. place).</p>
+<p>case, O</p>
+<p>Bhikkhu who</p>
+<p>Bhikkhus, a has</p>
+<p>" In such and such a entered upon Vassa, hears</p>
+<p>317 Ill, 12, I. district a number of Bhikkhus are striving to cause in the Sawgha."</p>
+<p>If that Bhikkhu thinks divisions " Those Bhikkhus are not friends of mine, but their friends are friends of mine</p>
+<p>I will say, and to these they will say to</p>
+<p>Blessed One, their friends .... (&amp;c./ as in § 6, down</p>
+<p>Vassa.</p>
+<p>case, O</p>
+<p>Bhikkhu who</p>
+<p>Bhikkhus, a has</p>
+<p>" In such and such a entered upon Vassa, hears:</p>
+<p>in the Sa^gha have been caused district divisions by a number of Bhikkhus."</p>
+<p>If that Bhikkhu .... (&amp;c, as in § 6, down to) ...</p>
+<p>. Vassa.</p>
+<p>case, O</p>
+<p>Bhikkhu who</p>
+<p>Bhikkhus, a has entered upon Vassa, hears: "In such and such a in the Sa^gha have been caused district divisions by a number of Bhikkhus."</p>
+<p>If that Bhikkhu ....</p>
+<p>. Vassa. (&amp;c, as in</p>
+<p>' In case, O Bhikkhus, a Bhikkhu who has 10-13. entered upon Vassa, hears: "In such and such a district a number of Bhikkhunls strive to cause divisions in the Sa^gha .... (&amp;C.</p>
+<p>At that time a Bhikkhu desired to enter upon Vassa in a cattle-pen.</p>
+<p>allow you, O</p>
+<p>Bhikkhus, to enter upon Vassa<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">26</a></sup><sup id="fnref:p361-2"><a class="footnote-ref" href="#fn:p361-2">27</a></sup><sup id="fnref:p361-3"><a class="footnote-ref" href="#fn:p361-3">28</a></sup><sup id="fnref:p361-4"><a class="footnote-ref" href="#fn:p361-4">29</a></sup><sup id="fnref:p361-5"><a class="footnote-ref" href="#fn:p361-5">30</a></sup></p>
+<p>Ill, 12, ' I allow you, O Bhikkhus, to go with the cattle-pen/</p>
+<p>At that time</p>
+<p>Bhikkhu, when the time for entering upon Vassa approached, desired to go on a journey with a caravan.</p>
+<p>allow you, O Bhikkhus, to enter upon Vassa in a caravan/ At that time a Bhikkhu, when the time for entering upon Vassa to go approached, desired journey in a ship. 'I allow you, O Bhikkhus, to enter upon Vassa in a ship/ that time some upon</p>
+<p>Bhikkhus entered Vassa</p>
+<p>People were annoyed, hollow tree.</p>
+<p>' (These Bhikkhus murmured, and became angry behave)</p>
+<p>like goblins 1/ ' Let no one, O Bhikkhus, enter upon Vassa in a</p>
+<p>He who a dukka^a does, commits hollow tree.</p>
+<p>some</p>
+<p>Bhikkhus entered upon that time Vassa on a branch of a tree.</p>
+<p>People were annoyed,</p>
+<p>' (These Bhikkhus behave) like huntsmen/ * Let no one, O Bhikkhus, enter upon Vassa on a</p>
+<p>He who does, commits a dukka^a branch of a tree.</p>
+<p>some entered upon</p>
+<p>Bhikkhus that time</p>
+<p>When Vassa it began in the open rain, air.<sup id="fnref:p362-1"><a class="footnote-ref" href="#fn:p362-1">31</a></sup></p>
+<p>319 Ill, 12, 9. they ran up to the foot of a tree, or to the hollow of a Nimba tree. ' Let no one, O Bhikkhus, enter upon Vassa in the open air. He who does, commits a dukka/a offence/ that time some</p>
+<p>Bhikkhus upon entered Vassa</p>
+<p>They without having place rest. suffered from coldness and heat. They told</p>
+<p>Blessed One.</p>
+<p>this thing to the one, O * Let upon Vassa</p>
+<p>Bhikkhus, enter</p>
+<p>He who without having place does, rest. commits a dukka/a offence/ time some entered upon</p>
+<p>Bhikkhus that Vassa dead house keeping bodies for</p>
+<p>' (These Bhikkhus People were annoyed, &amp;c.</p>
+<p>are) like those who burn corpses/ They told this thing to the Blessed One.</p>
+<p>one, O Bhikkhus, enter upon Va s s a ' Let no</p>
+<p>He who for keeping dead a house bodies.</p>
+<p>does, commits a dukka/a offence/ some upon</p>
+<p>Bhikkhus that time entered Vassa under a</p>
+<p>People were annoyed, sun-shade.</p>
+<p>' Like cowherds/ 1 Let one, O upon Vassa</p>
+<p>Bhikkhus, enter</p>
+<p>He who does, commits a dukunder a sun-shade. ka/a time some</p>
+<p>Bhikkhus upon entered that Vassa under an earthenware vessel.</p>
+<p>People were</p>
+<p>' Like Titthiyas/ annoyed, &amp;c.</p>
+<p>one, O ' Let upon Vassa</p>
+<p>Bhikkhus, enter</p>
+<p>He who does, comunder an earthenware vessel. mits a dukka/a offence/ 320</p>
+<p>13, 1.</p>
+<p>At that time the Sawgha at Savatthi had made an agreement that nobody should receive the pabba/^a ordination during the rainy season. A grandson of Visikha Migaramata 1 went to the Bhikkhus and asked them for the pabbaj^a ordination.</p>
+<p>' The Sa^gha, to him Bhikkhus has said friend, made an agreement that nobody receive the shall pabba^a during ordination rainy season. Wait, friend, as long as the Bhikkhus keep Vassa; when the Vassa have concluded they residence, they will confer on you the pabba^a ordination/ When those Bhikkhus had concluded the Vassa residence, they said to the grandson of Visakha Mi-</p>
+<p>' Come now, friend, you may receive the garamata pabba^a ordination/</p>
+<p>He replied:</p>
+<p>* If I had received the pabba^d before, reverend ordination</p>
+<p>I should remain (in the religious life), but now, Sirs, the pabba^a reverend not receive will</p>
+<p>Sirs, ordination/</p>
+<p>Visakha Migaramata was annoyed, murmured,</p>
+<p>' How can and became angry noble</p>
+<p>(saying), ones make such an agreement that nobody shall the pabba^-^l ceive during ordination rainy</p>
+<p>At what season?</p>
+<p>ought time duties of the Dhamma not to be performed?' Some Bhikkhus heard Visakha Migaramata, who was annoyed, murmured, and had become angry.<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">32</a></sup></p>
+<p>32 I Ill, 14, 3. Those Bhikkhus told the thing to the Blessed One. * Such an agreement, O Bhikkhus, ought not be made—that nobody shall receive the pabba^a ordination during the rainy season. He who makes (an agreement like this), commits a dukka^a offence/</p>
+<p>At that time the venerable Upananda Sakyaputta had promised to king Pasenadi of Kosala to take up his Vassa residence (with him) at the earlier</p>
+<p>When he was going to the district (where period 1 he had consented to go to), he saw on his way two in which there were plenty of robes, and he districts</p>
+<p>I were to keep Vassa thought: 'What in these</p>
+<p>And</p>
+<p>I obtain many robes/ two districts</p>
+<p>; thus shall he kept Vassa in those two districts. King Pasenadi of Kosala was annoyed, murmured,</p>
+<p>' How became and angry (saying), can noble Upananda Sakyaputta, after he has promised us to take up his Vassa residence (with us), break his word ? Has not reproved, and abstinence falsehood been from falsehood been praised by the Blessed One many ways?' 2. Some Bhikkhus heard king Pasenadi of Kosala, who was annoyed, &amp;c. The moderate Bhikkhus were and became angry murmured, annoyed,</p>
+<p>(saying), ' How can the venerable Upananda Sakyaputta, after he has promised to king Pasenadi of Kosala, &amp;c. ? Has not falsehood .... (&amp;c, as in § i)?' 3. Those Bhikkhus told the thing to the Blessed One. 322</p>
+<p>Ill,</p>
+<p>14, 4.</p>
+<p>consequence</p>
+<p>Blessed One, of that, after having ordered the fraternity of Bhikkhus to assem-</p>
+<p>Upananda asked</p>
+<p>Sakyaputta venerable ble, true, Upananda, that you have broken your word, having promised to king Pasenadi of Kosala to take up your Vassa residence (with him)?' ' It is true, Lord?'</p>
+<p>' How Then the blessed Buddha rebuked him you, O can one, break your word, having foolish</p>
+<p>Has not falsehood, O promised, &amp;c. ?</p>
+<p>foolish one, been reproved, and abstinence from falsehood been</p>
+<p>This will not do, O praised by me in many ways ? foolish one, for converting the unconverted, and for augmenting the number of the converted, but it will result, O in the unconverted being re-foolish one, faith) and many of the converted pulsed (from the being estranged/ Having reproved him and delivered a religious discourse, he thus addressed the Bhikkhus</p>
+<p>' In case, O Bhikkhus, a Bhikkhu has promised his Vassa to take up lay-devotee)</p>
+<p>residence earlier period, and when he goes (with him) at the district, he sees on his way two to that districts plenty of robes, and which there are thinks: " What</p>
+<p>I were to keep Vassa in these two dis-</p>
+<p>I obtain many robes ;" and he keeps</p>
+<p>; thus shall tricts Vassa in those two districts.</p>
+<p>This Bhikkhu's (entering upon Vassa), O Bhikkhus, (at the) earlier period is not valid, and as to his promise he has committed a dukka/^a offence.</p>
+<p>' In case, O Bhikkhus, a Bhikkhu has promised his Vassa residence lay-devotee) to take up (to a earlier period, and when going to (with him) at the that district, he holds Uposatha outside (on the last</p>
+<p>323 Ill, 14, 7. day of the half month), and on the first day (of the half month) he goes next to the Vihara, prepares himself a place of rest, gets (water to) drink and food, cell, and goes away that same day withsweeps the</p>
+<p>This Bhikkhu s (entering out having any business.</p>
+<p>§ 4, down upon case, O</p>
+<p>Bhikkhus, a Bhikkhu has promised case, down to and goes (&amp;c, as in the preceding away that same day having</p>
+<p>This Bhikbusiness.</p>
+<p>upon Vassa) .... (&amp;c, khu's</p>
+<p>(entering down to) .... offence.</p>
+<p>* In case, O Bhikkhus, a Bhikkhu has promised, &amp;c, and having resided there two or three days, he goes away without having any business, &amp;c.</p>
+<p>; he goes away having</p>
+<p>This</p>
+<p>Bhikkhu's</p>
+<p>(entering business. upon Vassa) .... (&amp;c, as in § 4, down to) ...</p>
+<p>case, O Bhikkhus, a Bhikkhu has promised, i In &amp;c, and having resided there two or three days, he goes away having a business which can be accomplished within seven days 1</p>
+<p>; he is absent above those seven days. This Bhikkhu's (entering uponVas sa) .... (&amp;c, as in § 4, down to) .... offence. ' In case, O Bhikkhus, &amp;c, he returns within those</p>
+<p>This Bhikkhus (entering upon Vassa), seven days. O Bhikkhus, (at the) earlier period is valid, and as to his promise he has committed no offence.</p>
+<p>* In case, O Bhikkhus, a Bhikkhu has promised, &amp;c, and goes away seven days before the Pavamatter, O ra/za 2 having</p>
+<p>Bhikkhus, business. whether that Bhikkhu comes back to that district or<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">33</a></sup> 324</p>
+<p>Ill, 14, 8. does not come back, this Bhikkhu's entering, &amp;c, valid, and as his promise he has committed no case, O</p>
+<p>Bhikkhu 8-10.</p>
+<p>Bhikkhus, has promised, &amp;c, and having gone district, he to that holds Uposatha there (on the last day of the half month), and on the first day (of the next half month) he goes to the Vihara, &amp;c. x</p>
+<p>' In case, O Bhikkhus, a Bhikkhu has promised his Vassa residence take up (to a lay-devotee) to later period, and when going to (with him)</p>
+<p>at the that district, he holds Uposatha outside, &amp;c. 2 '</p>
+<p>End of the third Khandhaka, which treats of entering upon Vassa.<sup id="fnref:p368-1"><a class="footnote-ref" href="#fn:p368-1">34</a></sup><sup id="fnref:p368-2"><a class="footnote-ref" href="#fn:p368-2">35</a></sup><sup id="fnref:p368-3"><a class="footnote-ref" href="#fn:p368-3">36</a></sup><sup id="fnref:p368-4"><a class="footnote-ref" href="#fn:p368-4">37</a></sup><sup id="fnref:p368-5"><a class="footnote-ref" href="#fn:p368-5">38</a></sup></p>
+<p><em>Scan pages 342–368 of the <a href="https://archive.org/details/wg913">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p342-1">
+<p>See</p>
+<p>About the name of Kalandaka-</p>
+<p>the note on</p>
+<p>I, 22, 17. nivapa (seeds of Kalandaka? feeding ground</p>
+<p>squirrels?), see</p>
+<p>for the story related in Beal, Romantic Legend, &amp;c, p. 315, where this place is said to be the gift of a merchant named Kalandaka. A different account is given by Spence Hardy, Manual, p. 194.</p>
+<p>Literally, living creatures which have but one organ of sense</p>
+<p>is, which have</p>
+<p>only</p>
+<p>the organ</p>
+<p>viz. the outward that</p>
+<p>feeling, form (kaya).&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-2">
+<p>Sa/rakapayissanti = sawkappayissanti ?</p>
+<p>Buddhaghosa appossukka-nibaddha-v&amp;saw vasissanti.&#160;<a class="footnote-backref" href="#fnref:p342-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-1">
+<p>They are Buddhaghosa</p>
+<p>their Vihara</p>
+<p>to look</p>
+<p>is in a</p>
+<p>after proper state), to provide food and water for themselves, to</p>
+<p>all</p>
+<p>fulfil due ceremonies, such as paying reverence to sacred</p>
+<p>shrines, &amp;c, and to say loudly once, or twice, or thrice&#160;<a class="footnote-backref" href="#fnref:p343-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-2">
+<p>I enter upon Vassa in</p>
+<p>Thus they are to enter upon this Vihara for these three months." Vassa/&#160;<a class="footnote-backref" href="#fnref:p343-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-1">
+<p>Very probably this double</p>
+<p>period</p>
+<p>in connection with</p>
+<p>stands</p>
+<p>the Brahmawas and the double period</p>
+<p>prescribed</p>
+<p>Sutras</p>
+<p>for most of the Vedic festivals.</p>
+<p>Thus the sacrifice of the varu^apraghasas, with which the Brahmans began the rainy season, was to</p>
+<p>full moon day of Asha^a or on the</p>
+<p>either on the be held</p>
+<p>full moon day of the following month, -Srava/za, quite</p>
+<p>in accordance</p>
+<p>The</p>
+<p>vassupanayika</p>
+<p>about with</p>
+<p>the Buddhistical</p>
+<p>the</p>
+<p>rules</p>
+<p>full moon Brahmawa</p>
+<p>begin</p>
+<p>day of the</p>
+<p>the year with</p>
+<p>the</p>
+<p>texts (uttara) Phalguni;</p>
+<p>Phalguni,</p>
+<p>the</p>
+<p>Sutras mention,</p>
+<p>besides the another new-year's day, the ^Taitri paurwamasi, which</p>
+<p>falls one month later.</p>
+<p>It was in connection with this dislocation of the be-</p>
+<p>festivals could be postponed ginning of the year that the annual</p>
+<p>Nachrichten von</p>
+<p>See Weber,</p>
+<p>Die</p>
+<p>den</p>
+<p>vedischen accordingly. Naxatra, II, p. 329 seq.&#160;<a class="footnote-backref" href="#fnref:p344-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-1">
+<p>See the note on II, 36, 1.&#160;<a class="footnote-backref" href="#fnref:p347-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-2">
+<p>See the note on I, 30,&#160;<a class="footnote-backref" href="#fnref:p347-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-3">
+<p>This</p>
+<p>kappiyaku/i</p>
+<p>merely</p>
+<p>conjectural;</p>
+<p>translation comp. kappiyabhumi VI, 33.&#160;<a class="footnote-backref" href="#fnref:p347-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-4">
+<p>See the note on</p>
+<p>I, 25, 12.</p>
+<p>See .ATullavagga V, 16, 1.&#160;<a class="footnote-backref" href="#fnref:p347-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-1">
+<p>The enumeration of edifices</p>
+<p>is identical with that given in [Skt.] 6, but in the cases beginning with that of the sisterhood of Bhikkhunis (according to Buddhaghosa ; we believe that the two cases referring tosamaweras ought to be excepted) three of the edifices are left</p>
+<p>privy, the ^antaghara, and the ^antaghara room, out, viz. the the use of which is forbidden to nuns; see ^ullavagga X, 27, 3, 4.&#160;<a class="footnote-backref" href="#fnref:p348-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-2">
+<p>See Abhidhanapp.</p>
+<p>213, and compare</p>
+<p>assabharada,</p>
+<p>hatthibhanda. (Mahavagga I, 61, 1).&#160;<a class="footnote-backref" href="#fnref:p348-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-3">
+<p>See Abhidhanapp. v. 209.&#160;<a class="footnote-backref" href="#fnref:p348-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>Only it is said here of the Bhikkhus, ayya, 'the noble ones/ instead of bhaddanta,&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-2">
+<p>their reverences/&#160;<a class="footnote-backref" href="#fnref:p349-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-1">
+<p>See [Skt.] 2-5.</p>
+<p>Read here and in</p>
+<p>all cases where the messenger is sent by a woman: 'Might the noble ones (ayya) come to me; I long for the noble ones' coming.'&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-2">
+<p>There</p>
+<p>When</p>
+<p>is no parivasa</p>
+<p>discipline for the Bhikkhunis. a Bhikkhuni has committed a Sa^ghadisesa</p>
+<p>offence, no matter whether she has concealed</p>
+<p>it or not, she is sentenced to manatta discipline for a fortnight.</p>
+<p>See ^ullavagga X, 1, 4&#160;<a class="footnote-backref" href="#fnref:p352-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-3">
+<p>The phrases,&#160;<a class="footnote-backref" href="#fnref:p352-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-4">
+<p>Or I will propose the resolution to the assembly, 24, 25. , a sama^era desires sick (&amp;o, as in [Skt.] 2-5) or I will help to complete the quorum&#160;<a class="footnote-backref" href="#fnref:p352-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-1">
+<p>(see [Skt.] 6 seq.), of course are</p>
+<p>if the proceeding is directed against a Bhikomitted here, because, khuni, this is to be done by a Bhikkhuni and not by a Bhikkhu. See ^ullavagga X,&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-2">
+<p>This translation of sikkha kupita hoti is merely conjectural;</p>
+<p>Comp. kuppa and akuppa. Buddhaghosa has no note here.&#160;<a class="footnote-backref" href="#fnref:p353-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>The technical meaning of vassaw pukkkitum (to ask after</p>
+<p>is unknown to us. Vassa ?)&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-1">
+<p>Buddhaghosa</p>
+<p>\: bhikkhugatika is a person that dwells in the same Vihara with the Bhikkhus.&#160;<a class="footnote-backref" href="#fnref:p356-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-2">
+<p>Compare (rataka</p>
+<p>I, 300.&#160;<a class="footnote-backref" href="#fnref:p356-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-1">
+<p>See Rh. D.'s&#160;<a class="footnote-backref" href="#fnref:p359-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-2">
+<p>Ancient Coins and Measures</p>
+<p>of Ceylon/ (' Numismata Orientalia/ vol.&#160;<a class="footnote-backref" href="#fnref:p359-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>in a cattle-pen/</p>
+<p>The cattle-pen was moved from</p>
+<p>its place.&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-2">
+<p>A number&#160;<a class="footnote-backref" href="#fnref:p361-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-3">
+<p>See [Skt.] 6-9.</p>
+<p>of Bhikkhus</p>
+<p>Instead</p>
+<p>in these&#160;<a class="footnote-backref" href="#fnref:p361-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-4">
+<p>A number of Bhikkhunis.'</p>
+<p>Instead of paragraphs, the subject is</p>
+<p>&lt; Sisters/</p>
+<p>[Skt.] 11, 13 read:</p>
+<p>or 'Sirs/ the address&#160;<a class="footnote-backref" href="#fnref:p361-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-5">
+<p>Friends' &lt; Those Bhikkhunis</p>
+<p>not</p>
+<p>of mine,</p>
+<p>but</p>
+<p>(female)</p>
+<p>are</p>
+<p>friends</p>
+<p>their friends are friends of mine, &amp;c.'&#160;<a class="footnote-backref" href="#fnref:p361-5" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p362-1">
+<p>This must be about the</p>
+<p>sense of pisa^illika (comp. -ATulla-</p>
+<p>sure how</p>
+<p>although we vagga V,</p>
+<p>not</p>
+<p>-illika</p>
+<p>are ought to be explained.&#160;<a class="footnote-backref" href="#fnref:p362-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-1">
+<p>Visakha was the most distinguished among the upasikas, and occupied a place among them similar to that which Anathapiw^ika, with whom she</p>
+<p>together, did among the</p>
+<p>frequently mentioned</p>
+<p>See Dhammapada A/Mak. p. 78, &amp;c. upasakas.&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-1">
+<p>See chap. 5 seq. I. e. before the concluding ceremony of Vassa</p>
+<p>see IV, 1,13.&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-1">
+<p>Here</p>
+<p>an exact</p>
+<p>follows</p>
+<p>the</p>
+<p>cases</p>
+<p>given</p>
+<p>repetition</p>
+<p>all</p>
+<p>tne onty difference</p>
+<p>is, that in the former cases</p>
+<p>it was said&#160;<a class="footnote-backref" href="#fnref:p368-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-2">
+<p>When going to that district, he holds Uposatha outside/ instead&#160;<a class="footnote-backref" href="#fnref:p368-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-3">
+<p>Having gone to that</p>
+<p>said now of which</p>
+<p>district, he holds Uposatha</p>
+<p>there.'&#160;<a class="footnote-backref" href="#fnref:p368-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-4">
+<p>The</p>
+<p>[Skt.] 5-10</p>
+<p>cases given</p>
+<p>are</p>
+<p>repeated here</p>
+<p>instead&#160;<a class="footnote-backref" href="#fnref:p368-4" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-5">
+<p>Before</p>
+<p>it is said here 'Later period;'</p>
+<p>instead of 'Earlier period,'</p>
+<p>the komudi Mtumasini/</p>
+<p>The</p>
+<p>PavaraTza'</p>
+<p>7), 'Before the komudi Htumasini</p>
+<p>full moon day in</p>
+<p>the month Kat-</p>
+<p>the</p>
+<p>is frequently called Kaumuda</p>
+<p>in the Epic literature tika, which the epithet Mtumasini refers to the Vedic Afaturmasya festival,</p>
+<p>falls upon</p>
+<p>For which</p>
+<p>that day (Katyayana, *Srautasutra V, those who entered upon Vassa at the later period (in the -Srava/za month), the end of Vassa fell on the Komudi day.&#160;<a class="footnote-backref" href="#fnref:p368-5" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. SECOND KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. SECOND KHANDHAKA
+</div>
+</div>
+</a>
+<a href="fourth-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. FOURTH KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. FOURTH KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

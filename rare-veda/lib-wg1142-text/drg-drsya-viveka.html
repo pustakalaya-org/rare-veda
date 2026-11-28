@@ -1,0 +1,2429 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg1142-text/drg-drsya-viveka.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="../lib-wg397-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. DRG-DRSYA VIVEKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-drg-drsya-viveka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. DRG-DRSYA VIVEKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1931 -Dragh Drashya Viveka (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drg-drsya-viveka-an-inquiry-into-the-nature-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRG-DRSYA VIVEKA / AN INQUIRY INTO THE NATURE OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. DRG-DRSYA VIVEKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="drg-drsya-viveka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. DRG-DRSYA VIVEKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-drg-drsya-viveka" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DRG-DRSYA VIVEKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-drg-drsya-viveka" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DRG-DRSYA VIVEKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-drg-drsya-viveka">Chapter 1: DRG-DRSYA VIVEKA<a class="headerlink" href="#chapter-1-drg-drsya-viveka" title="Permanent link">&para;</a></h1>
+<h2 id="11-drg-drsya-viveka">1.1 DRG-DRSYA VIVEKA<a class="headerlink" href="#11-drg-drsya-viveka" title="Permanent link">&para;</a></h2>
+<p>5P3R eye ^</p>
+<p>^ form ^4 (is) perceived</p>
+<p>(is) perceived wre mind perceiver ?T^ that mind's modifications</p>
+<p>Witness ^ ^ perceiver sftlrR*- ^^T: (are) perceived</p>
+<p>*TT#J but the perceiver 3 not ^&lt;^frf verily perceived.</p>
+<p>The form 1 is perceived and the eye is perceived and the is its perceiver.</p>
+<p>It (eye)</p>
+<p>The mind mind with its its perceiver. modifications is perceived and the Witness (the</p>
+<p>But It 7 the Self)</p>
+<p>(the perceiver, verily Witness) is not perceived</p>
+<p>(by any other).</p>
+<p>The direct and immediate knowledge of Atman is the means to attainment</p>
+<p>Liberation. Self the The understanding of the meaning ^of the</p>
+<p>Yedic great<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup></p>
+<p>The meaning of " That realise the goal of life.</p>
+<p>thou art'</p>
+<p>is correctly grasped by understanding the sense the words contained</p>
+<p>The the statement.</p>
+<p>first five slokas the treatise explain the significance of 4 Thou'.<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">2</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">3</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">4</a></sup><sup id="fnref:p16-4"><a class="footnote-ref" href="#fn:p16-4">5</a></sup><sup id="fnref:p16-5"><a class="footnote-ref" href="#fn:p16-5">6</a></sup><sup id="fnref:p16-6"><a class="footnote-ref" href="#fn:p16-6">7</a></sup><sup id="fnref:p16-7"><a class="footnote-ref" href="#fn:p16-7">8</a></sup><sup id="fnref:p16-8"><a class="footnote-ref" href="#fn:p16-8">9</a></sup></p>
+<p>ll R account such distinctions as blue, yellow, gross, subtle, srRTT^ifir various ^wr forms etc. short, long tjCTT as one the eye</p>
+<p>*fjfa perceives.</p>
+<p>The forms perception)</p>
+<p>(objects appear as various on account such distinctions as blue, yellow, gross, subtle, short, long</p>
+<p>The eye, on the other hand, sees them, etc. itself remaining one and the same.</p>
+<p>The forms which are etc.</p>
+<p>objects perception is constant and changeless</p>
+<p>That which are varying.</p>
+<p>The is the different appear, perceiver.</p>
+<p>objects from one</p>
+<p>But another.</p>
+<p>are doubt, as distinct they because with their the changes, eye, perceived one</p>
+<p>They belong all perceiver, unity.</p>
+<p>With reference</p>
+<p>3^ or the seen.</p>
+<p>namely, category, to the objects, the eye is the perceiver.</p>
+<p>The one the characteristic their objects</p>
+<p>Change only changeability.</p>
+<p>possible things which are imagined with reference substratum, the case with the snake, water-line, stick,</p>
+<p>These garland imagined rope.</p>
+<p>etc., falsely</p>
+<p>The ideas are characteristic change.</p>
+<p>subject</p>
+<p>The the</p>
+<p>Seer change unchangeability.</p>
+<p>objects</p>
+<p>The constant.</p>
+<p>their appearances, tout perceiver snake but the conthe like change rope etc., stant.</p>
+<p>III</p>
+<p>The eye, on account of its changeable is an object and its perceiver is the nature* mind.</p>
+<p>blindness, dullness and sharpness, ^rwg mind characteristics of the eye *R:</p>
+<p>a unity ^m^ cognizes ^ this to ears, skin, etc., ^ also sfteq-^r applies.</p>
+<p>Such the characteristics eye the mind blindness, sharpness dullness, because</p>
+<p>This able is a unity.</p>
+<p>cognize also applies to (whatever is perceived through) the ear, skin etc.</p>
+<p>Though the eye is the perceiver in respect the it becomes the object of various forms, yet perception</p>
+<p>The mind.</p>
+<p>the its relation to eye subject changes which are perceived by the mind</p>
+<p>; for is the<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">10</a></sup></p>
+<p>Consciousness desire s&amp;r*n determination and doubt faith and want srersRfc and of faith tpfaft steadiness its opposite vfr:</p>
+<p>^*rr&lt;fa fear modesty understanding unified qro^ illumines. and such others tprarr</p>
+<p>Consciousness illumines other</p>
+<p>(such mental states desire determination and</p>
+<p>3 and non-belief, constancy</p>
+<p>4 and its doubt, belief and fear modesty, understanding, opposite,</p>
+<p>5 because it (Consciousness) others, unity.</p>
+<p>Desire for the satisfaction sensual</p>
+<p>I Desire plccisure.</p>
+<p>Determination</p>
+<p>Determining the nature jects directly perceived by a sense-organ.</p>
+<p>Karma and</p>
+<p>Faith</p>
+<p>Faith in the the result existence of God.</p>
+<p>The mental power which sustains a</p>
+<p>Steadiness man even while he is physically or otherwise tired.</p>
+<p>Other</p>
+<p>Others etc.</p>
+<p>states functions the mind are enumerated in the Aitareya Upanhhctd (8-2).</p>
+<p>The list of the states or functions of the mind has been adopted from Brhadaranyaka Upanishad (1-5-3).</p>
+<p>That the mind these undergoes all changes is known</p>
+<p>Because all.</p>
+<p>its changeable nature, the mind is an object of perception and Consciousness the peris because all these changes</p>
+<p>This ceiver.</p>
+<p>Con-</p>
+<p>Consciousness.</p>
+<p>are perceived these states sciousness perceives all</p>
+<p>These it is a unity.</p>
+<p>though cause states, nature, become unified in Condistinct sciousness or Self.</p>
+<p>frrr</p>
+<p>(Consciousness) T s^T% does</p>
+<p>This not f s^cTH ^ does not set ire increase *r ^rftr not undergo w decay rise farfa) does not undergo ^ does shines *w on the f^TTKT itself snw aid other hand</p>
+<p>T%?TT without other</p>
+<p>^F^TR other objects Hm?i illumines. means)</p>
+<p>1 does neither rise</p>
+<p>This Consciousness nor does nor set</p>
+<p>It does not increase suffer</p>
+<p>Being self-luminous, illudecay.</p>
+<p>5 else without any other mines everything aid.</p>
+<p>Witness is the</p>
+<p>Conscion&#36;ness eternal all internal changes.</p>
+<p>' means</p>
+<p>2 Neither comrise</p>
+<p>Rising birth, ing into existence of an entity previously non-existent. This cannot be predicated of Consciousness as is the</p>
+<p>Otherwise no Witness of even previous non-existence. one will be aw'are of such non-existence.</p>
+<p>All entities from the empirical ego the perceived gross object have because their previous non-existing state, and disappearance are cognized by conappearance sciousness.</p>
+<p>3 Set means disappearance</p>
+<p>Setting its becoming non-existent again existing entity, This state, though canfor relative possible entities, not be predicated of Consciousness. No disappearance or destruction can be cognized without conscious Witness.</p>
+<p>4 Does not</p>
+<p>Every the perceived etc.</p>
+<p>entity empirical world possesses six characteristics, viz., birth</p>
+<p>), existence growth change</p>
+<p>(ffe), and destruction</p>
+<p>), decay</p>
+<p>( STT^q" )</p>
+<p>( 5TF5T ). But Consciousness has none of the characteristics of a</p>
+<p>By negating birth and the decay, perceived entity.</p>
+<p>in Conalso negated other characteristics are four</p>
+<p>Growth and decay are for sciousness.</p>
+<p>only possible those entities which have parts.</p>
+<p>But Consciousness is without parts.</p>
+<p>Comp.</p>
+<p>perceived entities.</p>
+<p>Everything else</p>
+<p>-Ail</p>
+<p>" "it shining, all else shines"</p>
+<p>Ufani*had o-lS)^</p>
+<p>(K&lt;tfha the Atman is nothing else to illumine because there it is self-luminous.</p>
+<p>Buddhi the</p>
+<p>(intelligence)</p>
+<p>sjfNrcf: on account reflection of Consciousness</p>
+<p>*TR appearance specific knowof entering</p>
+<p>*r^r happens</p>
+<p>(underintelligence ledge)</p>
+<p>two and kinds</p>
+<p>Hs^r of fercfi standing) TTSPT one wrr other egoity mind nature the</p>
+<p>(mental faculties).</p>
+<p>Buddhi appears to possess luminosity on account of the</p>
+<p>Consciousness reflection</p>
+<p>2 is of two kinds</p>
+<p>Intelligence (Buddhi) One is designated egoity (^tff^O, the other as mind</p>
+<p>The</p>
+<p>Conscious</p>
+<p>Luminosity</p>
+<p>Self self-luminous, has because manifestation, though no other from the absolute standpoint there object which can be manifested</p>
+<p>Consciousness.</p>
+<p>But on of ignorance (3T%sj[) account the superimposition a modification appears known as mind (3TcT:3RQf) which the product insentient (sre") (being though</p>
+<p>3U%3U) appears as conscious on account of the association consciousness or &gt;Uman with</p>
+<p>The Atman appears as Buddhi when associated with</p>
+<p>The</p>
+<p>Antahkarana. Buddhi, on account of its association with</p>
+<p>Consciousness, appears to be endowed with agency, will etc.</p>
+<p>2 Buddhi</p>
+<p>Buddhi or Dhlh or intelligence the internal organ which is subject to various modifications. The modification which makes and endows it with agency known or Ahamkara or egoism.</p>
+<p>Ahamkrii etc., Another modification is known as memory consisting of various faculties by means of which external objects</p>
+<p>The</p>
+<p>Buddhi, are perceived.</p>
+<p>insentient itself,</p>
+<p>But appearance and its subject, object the means of perception is possible on account of the</p>
+<p>Consciousness (f%^)</p>
+<p>This reflection of reflec-</p>
+<p>Buddhi endows with the power tion perceiving objects.<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">11</a></sup></p>
+<p>and doubt volition determining</p>
+<p>(SRtiQ, faculty and the faculty of memory (f%xf).</p>
+<p>VII the eye</p>
+<p>According to the first sloka, and the mind have been described as seers with several their respect objects</p>
+<p>But they are insentient.</p>
+<p>Thereperception.</p>
+<p>doubt to their power fore arises</p>
+<p>This doubt solved by the cognition.</p>
+<p>following sloka which says that though the mind yet on are account etc.</p>
+<p>insentient, of the reflection of Consciousness they appear to be conscious. Hence them, knowledge of objects is possible for them.</p>
+<p>and the reflection egoism like the cTH anr.ffik^ identity identity and the heated of fire iron ball wise) ^ that</p>
+<p>TOq; opinion the egoism</p>
+<p>3??*PR</p>
+<p>^ body the owing identification consciousness 3?^ has attained.</p>
+<p>In the opinion of the wise, the identity of the reflection (of Consciousness) and of ego</p>
+<p>2 of the fire and the is like the identity</p>
+<p>(heated)</p>
+<p>The been iron ball.</p>
+<p>body identified having the has with ego</p>
+<p>(which identified already with the reflection itself</p>
+<p>Consciousness) passes for a conscious entity,</p>
+<p>1 Ego</p>
+<p>It is associated with the notion of subject, case red-hot iron the ball,</p>
+<p>Identity each fire and iron appear to be identified with other.</p>
+<p>Consciousness, coming Similarly the reflection contact with ego, becomes completely with identified it and they cannot be separated from each other. This which</p>
+<p>Consciousness identifies itself reflection with the insentient Ahamkara is what is known as Jiva or embodied being.</p>
+<p>3 Body inert and</p>
+<p>Which is otherwise insentient,</p>
+<p>4 Conscious movement</p>
+<p>That are etc.</p>
+<p>enlity ascribed to the body on account of this identification.</p>
+<p>the appearance Consciousness imparts</p>
+<p>(srsn^FT^l)</p>
+<p>objects from egoism to the gross sentiency all</p>
+<p>The the innermost essence of body, because all.</p>
+<p>places where the sense-organs are the body includes is no located. Therefore there separate identification with the sense-organ.</p>
+<p>VIII</p>
+<p>Now is described the nature the of Ahamkara with different identification entities the</p>
+<p>&lt;n^Rr identification ego with the reflection of Consciousness, body and Witness</p>
+<p>^WffiC. respectively to past Karma srifhsF^f ^ and</p>
+<p>^*fcf due natural due to ignorance %fir&lt;* of three kinds (^fct is).</p>
+<p>1 with</p>
+<p>The identification of the ego the the body and reflection of Consciousness, the Witness are of three kinds, namely, natural,</p>
+<p>3 and due to (past) Karma, due ignorance, respectively.</p>
+<p>1 Rgo</p>
+<p>See ante, sloka 6.</p>
+<p>2 Natural</p>
+<p>The moment the reflection and come Consciousness the</p>
+<p>(Ahamkara)</p>
+<p>into ego become with each identified other. existence, they The ego manifests itself under the influence this</p>
+<p>Therefore this identification called reflection.</p>
+<p>The experience resulting from this natural or innate.</p>
+<p>I know " identification</p>
+<p>(3?f SfRfft).</p>
+<p>3 Karma</p>
+<p>The ego identifies itself with a particular or otherwise. body according to its past acts, virtuous determined Birth in a body always particular</p>
+<p>The experience resulting from Karma.</p>
+<p>this identifiam man " cation</p>
+<p>(3Tf *T3^:).</p>
+<p>nature the</p>
+<p>Ignorance real</p>
+<p>Ignorance.</p>
+<p>which is called here Consciousness</p>
+<p>(delusion)</p>
+<p>^ffcf</p>
+<p>* Real without beginning and cannot be described</p>
+<p>* Unreal the Ahamkara</p>
+<p>This identification (ego) with the Witness is based only upon</p>
+<p>(*T[&#36;fT%tF3r)</p>
+<p>This identification can be removed ignorance</p>
+<p>(&#36;TTfcf).</p>
+<p>Consciousness.</p>
+<p>nature only by knowing the real The experience resulting from identification this I am or exist "</p>
+<p>How different identifications the the Ahamkara come end thus described</p>
+<p>(ego and of the mutually related those of Consciousness) the reflection that are taken to be real tffsrg? natural</p>
+<p>(flWcwrer tion snfer is not possible^ the other two WOTT^ of the identification) 3 certainly frifa:</p>
+<p>annihilawith the wearing away of the (result of) Karma srturw and enlightenment SOTK^ respectively Ref^r disappear.</p>
+<p>The mutual identification the ego which and the reflection of Consciousness,</p>
+<p>2 not cease are natural, does long they</p>
+<p>5 two identifications</p>
+<p>The other taken to be real.</p>
+<p>4 out disappear after the wearing the result</p>
+<p>5 of the knowledge of Karma and the attainment of the highest Reality respectively.</p>
+<p>ego (3^R)</p>
+<p>The moment and</p>
+<p>Which etc.</p>
+<p>the come existence</p>
+<p>Consciousness into the reflection they identify themselves with each other.</p>
+<p>they can</p>
+<p>That never separate</p>
+<p>DJCS not etc. themselves from each other so long as taken are they like the reflection of the sun in the real.</p>
+<p>The can never reflection separate water pot.</p>
+<p>The reflection itself from the water.</p>
+<p>disappears only when the water pot ceases to be.</p>
+<p>The identifications of the ego with the</p>
+<p>Other two. body and the Witness</p>
+<p>The identification of the ego</p>
+<p>Wearing out etc. with the body is due to the past Karma whose effect is</p>
+<p>Karma the continues seen in this body that lasts till</p>
+<p>But when the body comes to effects.</p>
+<p>produce its an end owing to the complete wearing out of the effects of Karma its identification with the ego automatically</p>
+<p>This phenomenon is also observed at the time ceases. of swoon and deep sleep when the effects of Karma are temporarily suspended, c Attainment</p>
+<p>The the identification ego etc.</p>
+<p>due with</p>
+<p>Consciousness (SRMfcfW?)</p>
+<p>error the (srffrr) which only by the attainment destroyed</p>
+<p>Knowledge Knowledge.</p>
+<p>destroys ignorance</p>
+<p>Ahamkara (3TKR) and or the ego is the effects.</p>
+<p>its destroyed by effect of ignorance.</p>
+<p>Therefore is also</p>
+<p>Hence Ahamkara can no longer identify Knowledge.</p>
+<p>when the Witness itself with after enlightenment, disappears in Brahman.</p>
+<p>The three kinds of identification described above when the Jiva realizes itself simultaneously disappear as Brahman.</p>
+<p>Now world-bound the is ^described nature of the Atman as well as its associaare which with three tions the states, possible only when the ego identifies itself with the body when</p>
+<p>^l^Rsfr deep</p>
+<p>SHI</p>
+<p>(thesleep the body of) ego thought disappears becomes unconscious also wrs;</p>
+<p>3T%cT*n of the ego ^fr the half manifestation fJfarcrnl: dream</p>
+<p>(*RT% is) 5 but</p>
+<p>(manifestation)</p>
+<p>full</p>
+<p>\: waking state (wfcf is).</p>
+<p>In the state of deep sleep, when</p>
+<p>(the the body also bethought ego disappears</p>
+<p>The state in which comes unconscious.</p>
+<p>there is the half manifestation of the ego is called the</p>
+<p>2 and the full3 manifestation dream state the ego is the state of waking.</p>
+<p>The</p>
+<p>Disappears ego merges the itself causal ignorance which characterised the non-</p>
+<p>This state in which apprehension of empirical objects. there is no perception of duality is called the state</p>
+<p>The deep state does not identify this sleep.</p>
+<p>ego itself with the body. The result of past Karma, then, is</p>
+<p>Therefore we become unconscious of our not noticed.<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">12</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">13</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">14</a></sup></p>
+<p>The and which the internal ego non-ego organs. constitute the entire world of experience are both cogthe mind</p>
+<p>In dream the waking nized state. alone of the sleeper which appears both as the ego and the non-ego.</p>
+<p>Therefore full manifestation of the the experience covering both ego and non-ego is seen only in the waking condition.</p>
+<p>How of the waking the experiences and dream states are but the modifications of mind is described now the inner organ that is nothing but a modification (ir%0 faTcT^rSftRT identity with</p>
+<p>^TFTCTT having of Consciousness the reflection ideas ^i^ imagines ^ attained ^w in dream</p>
+<p>^WTT:</p>
+<p>with the state waking srlr:</p>
+<p>the external respect sense-organs</p>
+<p>3OT3Rt imagines. i%q^i^ objects</p>
+<p>The which inner</p>
+<p>(mind)</p>
+<p>organ but modification itself identifying with</p>
+<p>Consciousness the reflection itself</p>
+<p>And in the dream. imagines (various) ideas the same inner organ (identifying itself with the objects external to itself in the body) imagines waking stale with respect to the sense-organs.</p>
+<p>1 Inner organ</p>
+<p>This comprises mind (Jf^), mindintellect (H%</p>
+<p>\: ) an d egoism stuff (fan:), the like .the identification</p>
+<p>Identify heat</p>
+<p>(fire) with the iron ball.</p>
+<p>3 Ideas</p>
+<p>The of the ego and the non-ego as ideas well as their mutual relationship.</p>
+<p>4 ImaginesWe remember oiir dream experiences the waking</p>
+<p>The dream experiences which state.</p>
+<p>the same nature as the waking ones are known have in the waking</p>
+<p>The to be internal only waking state.</p>
+<p>also mere or thoughts the are ideas experiences perceiving mind.</p>
+<p>XII</p>
+<p>The real inner nature the organ is thus described fipra ?wr the material cause of mind and egosm TB one of the nature of insenf&amp;fr subtle sf^m the three states tiency attains wi similarly STRRT is born W*re dies.</p>
+<p>The which subtle^ body the material cause of the mind and egoism is one</p>
+<p>3 of</p>
+<p>It moves and nature of the insentiency.</p>
+<p>is born and in the three states and it dies.</p>
+<p>same</p>
+<p>Antah-</p>
+<p>This the is the</p>
+<p>Subtle body enables the karana and because called lingam* realise Biahman.</p>
+<p>This Jiva or the embodied being to</p>
+<p>Vedantic been described other has body subtle texts as composed of seventeen parts, viz., five .organs organs of knowledge, five modificaof perception, five and intellect tions of prana, mind (*W^[)</p>
+<p>body () and</p>
+<p>One</p>
+<p>-The the subtle really one and identical, from the karfina are though</p>
+<p>Like standpoint they appear different. empirical the water and the wave the Antahkirana (HWIT'O and the ideas which manifest themselves as powers of knowledge and activity (&#36;TR3n% and which are</p>
+<p>T%3ri3TT% on ly 1% or the modifications of the mind) are identical,</p>
+<p>3 Nature the Ariahkarana is is because etc. the modification of the Avidya which of the nature</p>
+<p>It appears sentient on account of of insentiency. its identification with of Consciousness the reflection</p>
+<p>The</p>
+<p>Moves with the identification three etc. states as well as birth, death etc. can be predicated of only and of Atman</p>
+<p>Self who the ego not associated with these conditions.</p>
+<p>XIII</p>
+<p>The material world existence the</p>
+<p>The is a matter of indubitable experience.</p>
+<p>arises, what is its cause ?</p>
+<p>Brahquestion is beyond man, which all causal relations, it. Therefore the scriptures cannot create postulate Maya as the cause of the appear-</p>
+<p>This Maya is extreance of the universe.</p>
+<p>It cannot be described either mely illusive.</p>
+<p>as real or unreal.</p>
+<p>The best way to describe Maya is to explain its two is done aspects, which the following sloka of Maya f^mfrarerc of the nature of</p>
+<p>^faCT two and veiling projecting</p>
+<p>(creating)</p>
+<p>ff without doubt</p>
+<p>T%lrren%:</p>
+<p>exists) powers</p>
+<p>(ztfa projecting power fosrf^ ^T^I^ from the subtle</p>
+<p>*ro^ world universe body to the (gross) creates</p>
+<p>Two are undoubtedly, pre-powers, those dicated</p>
+<p>Maya, projecting viz.,</p>
+<p>The creates and power projecting veiling.</p>
+<p>2 body to the everything from the subtle gross universe.</p>
+<p>leads one to think of the pure</p>
+<p>This</p>
+<p>Protecting</p>
+<p>Taijasa and</p>
+<p>Atman be Viswa, and attnbutelebs with the waking, associated experiences Prajna, again, under the dream and deep sleep.</p>
+<p>influence of this aspect of Maya that the non-dual Brahman appears as the manifested manifold.</p>
+<p>seventeen</p>
+<p>This</p>
+<p>Subtle body body consists</p>
+<p>See ante, sloka 12. parts.</p>
+<p>XIV</p>
+<p>From the</p>
+<p>Brahrelative standpoint, man cause the out the pointed the mind seeks a cause.</p>
+<p>because universe</p>
+<p>That</p>
+<p>Brahman not speaking, really the cause, can be seen from the following sloka which describes the true nature creation of Brahman nature of the sft^nrarin the entity which is Existence-Consciousness-Bliss arwfr in the ocean ^TT%^ like foams all names etc. *r^rro^sRn??TT the manifesting and forms efe'. creation wi is called.</p>
+<p>and</p>
+<p>14. The manifesting namesall</p>
+<p>4 which</p>
+<p>5Con-</p>
+<p>Existenceforms" in the entity same and which the sciousness-Bliss the foams in the ocean, Brahman, like etc. known as creation.</p>
+<p>1 Manifesting is due</p>
+<p>This the manifestation projecting power of Maya which in Brahpotential man from the causal standpoint.</p>
+<p>2 Names</p>
+<p>By which things are designated.</p>
+<p>3 Forms which name.</p>
+<p>That expressed by Both names and forms are mere forms of thought can be understood by the analysis of names and forms which but the are nothing dream, experienced modifications of the mind.</p>
+<p>a void or negation not</p>
+<p>Reality</p>
+<p>Entity</p>
+<p>The the contend.</p>
+<p>appearance</p>
+<p>Buddhists the based on an Absolute manifold cannot be negation. In empirical experience, every appearance has a posi-</p>
+<p>The names and forms substratum.</p>
+<p>illusion five appears from, and disappears in, Brahman.</p>
+<p>These are not positive attributes</p>
+<p>Existence etc.</p>
+<p>which cannot be described by word</p>
+<p>Brahman, what</p>
+<p>Words can describe only thought.</p>
+<p>etc. perceived in the perceptual world.</p>
+<p>This the for purpose</p>
+<p>Like illustration etc.</p>
+<p>nature creation.</p>
+<p>the indescribable showing are not separate from the bubbles Foams, waves, etc.</p>
+<p>are made the same these stuff because -ocean, all with the as water.</p>
+<p>are not identical they</p>
+<p>Again, ocean, because we do make a distinction between theocean and the waves,</p>
+<p>Similarly the manifested etc.</p>
+<p>separate from Brahman, manifold not as the Sruti" says, because no separate universe can be conceived of, which, according to the Sruti, is not the nature</p>
+<p>Again, from the Existence-Consciousness-Bliss.</p>
+<p>Sruti we know Brahman as world, which from the separate we perceive to be gross, solid, extended and time</p>
+<p>This appearance of the universe space, etc.</p>
+<p>separate from Brahman is due to Maya.</p>
+<p>Vedanta</p>
+<p>Creation explains the the origin universe by saying that is the unfolding</p>
+<p>Brahman inscrutable called</p>
+<p>Maya.</p>
+<p>through</p>
+<p>Its power, As the rope appears in the form of the snake, or as the ocean appears in the form of foams, waves or as etc.</p>
+<p>sleeping man a dream the appears living</p>
+<p>Brahman the form also the world, appears</p>
+<p>From the causal standpoint, Brahman world.</p>
+<p>is both the material and efficient cause of the world,</p>
+<p>Now described the veiling power of Maya:</p>
+<p>3TTO 5TT%: the other</p>
+<p>(of Maya)</p>
+<p>power within ^spRft: (&#36;w) (the distinction) between the outside ^ seer and the seen (objects)</p>
+<p>alsowft:</p>
+<p>distinction) between Brahman afra&amp;fc (3l5) (the and universe conceals the created amtfifir the phenomenal universe this power ^fawf of</p>
+<p>T cause (w%</p>
+<p>The other power (of Maya) conceals the distinction between the perceiver and the which are cognized within perceived objects the body between the well distinction</p>
+<p>4 and the phenomenal</p>
+<p>5 universe which Brahman outside (one's own body).</p>
+<p>This perceived the cause the phenomenal power (STTTR) is universe.</p>
+<p>is known as the Avarana Sakti power (the veiling power) of Maya.</p>
+<p>2 Perceiver</p>
+<p>The. Witness (lJT&#36;fT)which is the cause of "I" of the immediate perception sloka</p>
+<p>(see ante,</p>
+<p>It considers itself as the enjoyer etc. by identifying itself with the gross and the subtle body.</p>
+<p>Really is the relationiess Atman. speaking,</p>
+<p>It includes everything from the empirical</p>
+<p>Objects</p>
+<p>The Sakshin is distinct from the gross ego to body.</p>
+<p>But the veiling power of Maya the perceived objects.</p>
+<p>us to see the distinction and does not enable there-</p>
+<p>Sakshin have the fore appears identified itself with the empirical ego, mind, sense-organs etc.</p>
+<p>4 Brahman</p>
+<p>Brahman is said to be of the nature</p>
+<p>Existence-Consciousness-Bliss.</p>
+<p>But the through of Maya It seems to have identified Itpower veiling self with names and forms and thus appears as objects of enjoyment.<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">15</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">16</a></sup> presents the appearance of the variegated universe.</p>
+<p>perceiving dream objects with which the like just</p>
+<p>From the sleeper at that time is in no way connected. subjective standpoint a man becomes world-bound nccount the identification of the seer creature with the mind,</p>
+<p>Ignorance sense-organs etc.</p>
+<p>(object). of the distinction between the subject and the object the cause of one'* sufferings in the world.</p>
+<p>is a custom with the Vedantic writers to</p>
+<p>Though describe the veiling power (Avarana Sakti)</p>
+<p>prior the projecting power (Vikshepa Sakti), the author of this treatise makes here a departure.</p>
+<p>Strictly speaking, the Avarana Sakti cannot be said to precede the Vikshepa the effects of both are seen. Sakn rtce vosa.</p>
+<p>For,</p>
+<p>One cannot be conceived without simultaneously. the other.</p>
+<p>XVI</p>
+<p>That Maya is the cause of the appearuniverse has been ance the already</p>
+<p>The question now arises</p>
+<p>\: what stated.</p>
+<p>the nature of Jiva who suffers law the the of transmigration ?</p>
+<p>cha-</p>
+<p>It is illusory racteristic of the universe that is described later on below with a view to discuss the real nature of Jiva fllfff f&amp;T</p>
+<p>3*31 the Witness, in immediate</p>
+<p>3*cT:</p>
+<p>body ^r with few the subtle the proximity related HIM shines. (physical) body tfffl</p>
+<p>(That subtle body) f%Ri^T^T^*n^iri: on account its being affected by the reflection</p>
+<p>Consciousembodied ness sfan s^T^rffR^:</p>
+<p>empirical self becomes.</p>
+<p>The which subtle</p>
+<p>(Lingam)</p>
+<p>body exists in close proximity to the Witness(Sakshin)</p>
+<p>becomes identifying itself with the gross body the embodied empirical self, on account its being affected by the leflection of Consciousness.</p>
+<p>is that which thinks</p>
+<p>Empirical self itself the agent, enjoyer etc.</p>
+<p>is this Jiva that appears to</p>
+<p>But the Sakshin or Atman die and be re born etc. bitthless, deathless, immutable and without attributes.</p>
+<p>XVII</p>
+<p>A doubt here. The embodied arises unreal and hence liberation not self is</p>
+<p>Again the Sakshin is ever possible for free; therefore no liberation necessary</p>
+<p>There is no third entity for whom for liberation, can the scriptures, pointing be prescribed.</p>
+<p>Therefore scriptures</p>
+<p>The come stanza futile.</p>
+<p>following moves this doubt by showing that the idea of the embodied self is falsely superimposed upon the Sakshin or the Witness.</p>
+<p>aq; n</p>
+<p>*ffac4 the this</p>
+<p>(the empirical self) nature of being a</p>
+<p>STRRRJ. through superim-</p>
+<p>Jiva in the Sakshin am also position tfifafa appears Wim of the veiling power 5 but f^RSTOT by the annihilation, the difference become clear ^ that having</p>
+<p>(the idea of being</p>
+<p>Jiva), a?wr% disappears.</p>
+<p>The character an embodied self the false appears through superimposition</p>
+<p>2 also".</p>
+<p>With the disappearance of the Sakshin</p>
+<p>(between the distinction the power, veiling seer and the object) becomes clear and with the Jiva character of the Sakshin (Witness) disappears.</p>
+<p>1 False is due</p>
+<p>This the supfrtmpositton projecting powers of Maya.</p>
+<p>2 Sakshin</p>
+<p>Thereby the Witness appears the world-bound Jiva*</p>
+<p>3 Also</p>
+<p>Though the Sakshin is ever free from all taint of worldliness.</p>
+<p>4 Distinction one</p>
+<p>Through</p>
+<p>Knowledge realizes that the Sakshin is ever free from worldliness and is the eternal seer and all other ideas, from the empirical ego to the body, are mere objects and hence negatable.</p>
+<p>5 Disappears</p>
+<p>This possible only through Knowledge which one acquires from the study and the</p>
+<p>Hence scriptures are understanding of the scriptures. not futile.</p>
+<p>XVIII</p>
+<p>As in the case the subject itself the Sakshin, false through identification, appears to have become the also</p>
+<p>Jiva,</p>
+<p>Brahman appears to be identified with the objective universe.</p>
+<p>5W Scoffer *R*flIST ftft</p>
+<p>^rra: power similarly TT which cmr of'Brahman and phenomenal universe ^? distincsrric^ concealing mfo exists 3&amp;zm through tion</p>
+<p>1 as</p>
+<p>Brahman ftScK^ being of influence its</p>
+<p>STTORT appears. the nature of modification</p>
+<p>1 Brahman, through the in-</p>
+<p>Similarly,</p>
+<p>2 that conceals the fluence of the power distinc-<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">17</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">18</a></sup><sup id="fnref:p39-3"><a class="footnote-ref" href="#fn:p39-3">19</a></sup><sup id="fnref:p39-4"><a class="footnote-ref" href="#fn:p39-4">20</a></sup></p>
+<p>in this case also 3?nr%?fT^T with the destruction the power ffjRnHrr.</p>
+<p>veiling Brahman and universe the phenomenal</p>
+<p>T%*m% becomes therefore clear distinction era:</p>
+<p>the phenomenal universe fro*:</p>
+<p>change in Brahman ^i%^</p>
+<p>5T not swfa ever exists change exists).</p>
+<p>the case distinction this also, between Brahman and the phenomenal universe</p>
+<p>2 the becomes clear with the disappearance</p>
+<p>3 is perceived</p>
+<p>Therefore change veiling power. in the phenomenal universe, but never in Brahman.</p>
+<p>/;/ etc.-k&#36; in the case of the individual self.</p>
+<p>the knowledge</p>
+<p>With etc.</p>
+<p>the result the non-dual Brahman.</p>
+<p>Whose characteristics essential</p>
+<p>Change etc.</p>
+<p>decay etc. are birth, growth,</p>
+<p>In the foregoing stanzas we have seen, following the methods of agreement and difference, that the word in the Vedic statement, "That Thou Art '0 indicates the Witness (Sakshin) which is immutable and changeless arid that the word indicates</p>
+<p>The the phenomena. Brahman which is unrelated</p>
+<p>*' Thou "</p>
+<p>and with associated attributes generally "That" are mere appearances and hence unreal.</p>
+<p>Now is shown the identity of " Thou and "That":</p>
+<p>II Ro shines</p>
+<p>(becomes exists</p>
+<p>*TTirr is) dear ^f form *m name fo4 cognizable) ^ f[% af^rq^ all these five aspects</p>
+<p>(characterize</p>
+<p>W?I?R the three first every</p>
+<p>(are)</p>
+<p>entity).</p>
+<p>of Brahrnan ^^ next r characteristics the two ^^1 the universe.</p>
+<p>characteristics entity has five characteristics,</p>
+<p>Every attractiveness, existence, cognizabilily, viz.,</p>
+<p>Of these, name. form and the three first to Brahman and two to the the next' belong world.<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">21</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">22</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">23</a></sup></p>
+<p>Akasha the</p>
+<p>(ether), air, and water earth</p>
+<p>^fiwwroi^g fire, gods, animals and men attributes</p>
+<p>*TT%^ra^T:</p>
+<p>(the and</p>
+<p>Consciousness Existence,</p>
+<p>Bliss affiwr: common forms and names features</p>
+<p>^IJTORT differ.</p>
+<p>21. The attributes</p>
+<p>Consci-</p>
+<p>Existence, ousness and Bliss are in the present equally Akasha (ether), air, fire, water and earth as well as in gods, animals and men</p>
+<p>Names and etc. forms make2 one differ from the other.</p>
+<p>1 Equally</p>
+<p>All objects such as a pot, a picture etc.</p>
+<p>these common have</p>
+<p>These the etc.</p>
+<p>features.</p>
+<p>are universal characteristics.</p>
+<p>2 Make etc.</p>
+<p>one object from andistinguish</p>
+<p>Names and forms other only by their names and forms. are characteristics of the individual and hence relative. Even names and forms, the after negation there the common substratum whose nature exists istence-Consciousness-Bliss (Absolute).</p>
+<p>XXII</p>
+<p>Thus following the methods of agreedifference, we get the implied ment and of "a*"</p>
+<p>("That") and meaning</p>
+<p>(" Thou ")</p>
+<p>which to the Satchidapoints nanda Brahman.</p>
+<p>Brahman</p>
+<p>Therefore</p>
+<p>But one should with identical the</p>
+<p>Jiva.</p>
+<p>practise concentration (Samadhi)</p>
+<p>in order</p>
+<p>The methods to strengthen this conviction.</p>
+<p>of Samadhi are described below</p>
+<p>(to) name and form 5 two OT^ being indifferent being devoted</p>
+<p>^rf^^R^rRqr: Satchidananda f^ ^r either in the heart, STSRT or 3rf|: outside *f^r always *wrf3r concentration ^ft^ should practise.</p>
+<p>1 become indifferent to name-</p>
+<p>Having and form and being devoted to Satchidananda",</p>
+<p>3 either one should always practise concentration within the heart4 or outside.</p>
+<p>1 Having etc.</p>
+<p>Names and forms areimpermannte, and because they appear names</p>
+<p>Though disappear. and forms give the direct meaning of "That'*</p>
+<p>(^pEZJTST)</p>
+<p>and "Thou"</p>
+<p>(?4), yet they are negatable as found in deep sleep.<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">24</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">25</a></sup><sup id="fnref:p43-3"><a class="footnote-ref" href="#fn:p43-3">26</a></sup> word, sound, image or any other symbol.</p>
+<p>These two modes meant concentration are for different .temperaments.</p>
+<p>XXIII</p>
+<p>Samadhi with twofold division its described in the following seven stanzas.</p>
+<p>Concentration within the heart is describthe three following which the ideas are present, in which ideas do not exist ffe (to practised) within the heart swrfa: concentration (?fa) ferlR: of two kinds</p>
+<p>*rfo*7: 3*m%: concentrawhich are tion ideas present s^rssfig^Fr association with a cognizable according its object or with a sound (as an object)</p>
+<p>5*f: again firm (are) of two kinds.</p>
+<p>Two kinds of Samadhi pracare known tised in the heart (within one's self)</p>
+<p>and</p>
+<p>Savikalpa</p>
+<p>Savikalpa</p>
+<p>Nirvikalpa. Samadhi two divided into again classes, according to its association with cognizable object or a sound (as an object).</p>
+<p>1 Savikalpa this</p>
+<p>Samadhi, the practitioner concentrates his mind on Brahman without completely such distinctions the knower, knowledge losing and the known.</p>
+<p>This is the initial step in the practice of concentration.</p>
+<p>2 Nirvikalpa</p>
+<p>Samadhi the this practitioner makes free from all thought himself distinctions, as the knower, knowledge and the known.</p>
+<p>XXIV</p>
+<p>Now is described the Samadhi</p>
+<p>(Savikalpa) in which concentration is associated with an object.</p>
+<p>the mind WJTOI:</p>
+<p>centred desire objects %?R Consciousetc.</p>
+<p>(cognizable)</p>
+<p>their Witness should cJc*w%^R ness</p>
+<p>(is) combined meditate with are this sspngftss;. cognizable objects srifoeTO: in which ideas are present *wfa: concentration.</p>
+<p>1 etc.</p>
+<p>in the mind are</p>
+<p>Desire centred' to be treated as (cognizable) objects.</p>
+<p>Meditate</p>
+<p>8 as their Witness. on Consciousness</p>
+<p>This</p>
+<p>Savikalpa Samadhi what called associated with (cognizable) objects.</p>
+<p>1 Desire</p>
+<p>See an!e y 4.</p>
+<p>2 Centred etc.</p>
+<p>Because they are the modifications of the mind.</p>
+<p>They disappear with the disappearance of the mind they have as in</p>
+<p>Therefore, deep_ sleep. got nothing to do with Atman.</p>
+<p>means</p>
+<p>Consciousness</p>
+<p>Atman, that the Witness of all these mental modifications.</p>
+<p>. Witness</p>
+<p>Because of Atman, the presence the mind and its modifications are seen to be active.</p>
+<p>When- Then the process of the meditation this to be ever any thought appears in the mind, take object and be</p>
+<p>But think of the indifferent and Atman as your eternal permanent.</p>
+<p>real nature, The object which idea appears and disappears.</p>
+<p>is an This sort of concentration is always associated with an object of thought.</p>
+<p>XXV</p>
+<p>Now a higher kind described</p>
+<p>Savikalpa Samadhi, with which some sound</p>
+<p>(object) is associated:</p>
+<p>Existunattached aflfrr:</p>
+<p>self-luminous ence-Consciousness-Bliss</p>
+<p>3fl%T am ?% free from duality are this</p>
+<p>(is) associated with words ^f^Fra: *wfa: Savikalpaka Samadhi,</p>
+<p>ExistenceMTonsciousnessand free self-luminous unattached, Bliss, is known from</p>
+<p>This the</p>
+<p>(other duality.</p>
+<p>Savikalpa Samadhi with kind associated sound (object).<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">27</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">28</a></sup></p>
+<p>3 Self-luminous</p>
+<p>The</p>
+<p>Atman existence cannever be doubted even when are the relative objects</p>
+<p>Compare " 3?g 5? absent as in deep sleep.</p>
+<p>felt unheard but (That Brahman)</p>
+<p>unseen but seeing,</p>
+<p>** Thou couldst not see the Seer of sight." hearing/'</p>
+<p>* Free from etc.</p>
+<p>besides the</p>
+<p>Nothing else exists Atman, because Atman is one and without a second and and has not the nature parts</p>
+<p>Comp. insentiency. 44 He</p>
+<p>TpfiSwifert^ one without a second.''</p>
+<p>verily,</p>
+<p>While practising this concentration the practition-</p>
+<p>I am the the innermost Self". er thinks,</p>
+<p>Witness, The object of his meditation non-dual</p>
+<p>Sejf free the from the ideas of desire etc. which are foreign to Atman. There</p>
+<p>This is only current self-consciousness. sort of concentration is called Savikalpaka as is not</p>
+<p>Such from</p>
+<p>I am. fiee ideas ideas altogether.</p>
+<p>are present in this Samadhi. unattached," etc.</p>
+<p>XXVI</p>
+<p>Now is described the higher concentration free from all ideas whatsoever</p>
+<p>&lt;5 but</p>
+<p>^Tg^jRT^i^i^ on comaccount plete absorption in the bliss of realization of the and</p>
+<p>^T^T^T both Self the perceived objects sounds</p>
+<p>OT^T being to T%^rcffei^N^ indifferent like a flame in a place free from wind,</p>
+<p>\: absorption free from (subject-object) ideas.</p>
+<p>1 the Nirvikalpa Samadhi is that in</p>
+<p>But</p>
+<p>2 becomes steady which the mind like the (unflickering flame of a) light kept in a place free from wind and in which the student becomes and sounds indifferent both objects account 4 of his complete absorption in the bliss of the realization of the Self.</p>
+<p>1 But</p>
+<p>The Nirvikalpa Samadhi here distinguished from the Savikalpa Samadhi as described the foregoing slokas.</p>
+<p>2 Mind etc.</p>
+<p>Through the constant practice of the Savikalpa Samadhi, mind becomes free from all distractions which is the icsult of attachment to sense-objects. Therefore becomes competent then, practise Nirvikalpa Samadhi in which the mind becomes steady a windunflickering Jiame of a candle kept in like the</p>
+<p>Compare less place.</p>
+<p>*lcT</p>
+<p>11 As a lamp in a spot unsheltered from the wind, even such has been the simile used does not flicker, for a Yogi of subdued mind, practising concentration in the Self."</p>
+<p>3 Both</p>
+<p>These are concentrawith associated etc.</p>
+<p>Savikalpa Samadhi.</p>
+<p>Desires etc. are the the tion in</p>
+<p>J am unattached "</p>
+<p>objects and are etc. cognizable sound (objects) or ideas.<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">29</a></sup></p>
+<p>I bow to that innermost (Subjective) Self, birthembodiment the incomprehensible, less, infinite, and of the World, created by the background Bliss Mahat etc. and painted by ignorance (Maya)/'</p>
+<p>* Rasa</p>
+<p>' means the Supreme Self or</p>
+<p>The word the nature of the Highest Bliss. Comp. "^r^T: l**rMfaW</p>
+<p>(ft S. VvM). "He the</p>
+<p>Rasa,</p>
+<p>*T3TF%" flavour, tor only after perceiving a flavour can any one become blessed."</p>
+<p>The word Avesa means complete absorption. it may mean the of the Supreme</p>
+<p>'manifestation'</p>
+<p>Bliss .in the heart as the index of success the</p>
+<p>Savikalpa</p>
+<p>* coming meaning of the word Samadhi.</p>
+<p>Another</p>
+<p>Still another (Slifcr) from all directions (su)</p>
+<p>bliss.</p>
+<p>the meaning is the</p>
+<p>'possession'</p>
+<p>practitioner comes possessed, as it were, by the bliss of self-realization and can no longer control himself.</p>
+<p>The</p>
+<p>Samadhi highest kind is the</p>
+<p>Nirvikalpa in which concentration the realises his practitioner</p>
+<p>In this Samadhi the functions of the mind real Self.</p>
+<p>and the are the stopped experiences practitioner</p>
+<p>Compare Highest Bliss.</p>
+<p>Fffi</p>
+<p>" The mind, with the utter quiescence of modifications conferring upon one Supreme said</p>
+<p>Bliss,</p>
+<p>Samadhi be Asamprajnata is dear unto the that Yogis."</p>
+<p>This Samadhi is characterized by the absence of the the knowledge subject-object relationship.</p>
+<p>calmness and Apparently that like state tranquillity which pervades a stone, because the the mind</p>
+<p>Samadhi its functioning. Nirvikalpa stops it should not be mistaken for stupor or deep sleep But one absence which alone state experiences and</p>
+<p>The between deep difference sleep duality. Nirvikalpa Samadhi the former state there that in no knowledge but the there latter</p>
+<p>Self, of not knowing the Self, because in exists no feeling the Nirvikalpa Samadhi one becomes identified with the ever-Conscious Atman.</p>
+<p>Compare</p>
+<p>"The state in which desires completely disall appear which the like interior</p>
+<p>(quiescent)</p>
+<p>but which not characteiized by _swoon stone, is admitted as the real nature of Atman.'* deep sleep</p>
+<p>Nirvikalpa Samadhi which with the identical Highest Knowledge can attained result only and between the the discrimination real unreal, becomes the student indif- After this discrimination, world.</p>
+<p>Comp.</p>
+<p>the lelative ferent everything</p>
+<p>Sutra, Samadhi Pada, 16). "That which gives upis extreme non-attachment, even the qualities and comes from the Knowledge of (the real nature of) the Purusha."</p>
+<p>is possible only for him who has be-</p>
+<p>This Samadhi</p>
+<p>Comp. come renunciation.</p>
+<p>complete established<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">30</a></sup></p>
+<p>It is just like an empty the placed pitcher sky, having nothing inside and and outside again; is just like a full pitcher placed in the sea, full water) both inside and outside.</p>
+<p>XXVII</p>
+<p>By the practice of Samadhi described above the practitioner realises his own Self which of the nature</p>
+<p>Existence-Con-</p>
+<p>But sciousness-Bliss.</p>
+<p>concentration this can also be practised with the help any the external world.</p>
+<p>such object concentration one can realise the nature of</p>
+<p>Brahman and creation.</p>
+<p>Brahman and Self are identical as in the heart sn^^rsfa in the external well 11%^ *GPR&amp; in any object</p>
+<p>^gfr region of the first kind swrftwRi; conwhatsoever arra that (Samadhi) ^JTI^TT^ centration is possible Erom the Pure</p>
+<p>Existence (which</p>
+<p>Brahman)</p>
+<p>the separation of names and forms.</p>
+<p>1 kind of Samadhi is possible</p>
+<p>The first external 2 with the help of any object of an with the help internal that object.<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">31</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">32</a></sup></p>
+<p>2 External such concentration external* as the sun etc. objects,</p>
+<p>3 Internal etc.</p>
+<p>Such as desire etc.</p>
+<p>4 Separated</p>
+<p>Names and forms account and their appearance are disappearance negatable.</p>
+<p>is done by concentration This</p>
+<p>Satchidananda the factor of an entity.</p>
+<p>The</p>
+<p>Pure</p>
+<p>Existence</p>
+<p>Existence aspect object can never be negated.</p>
+<p>We have seen in concenthe</p>
+<p>24th stanza that tration can be practised with the help object can</p>
+<p>Similar concentration perceived internally. practised with the external also.</p>
+<p>help object Every object, as we have seen, has three unchangeable and</p>
+<p>Attrac-</p>
+<p>Existence, namely, aspects,</p>
+<p>Visibility,</p>
+<p>The two other changing aspects names are tiveness.</p>
+<p>The practitioner and forms.</p>
+<p>should concentrate his mind on Pure Existence which is the same as Brahman and dissociate himself from the changing aspects name and form.</p>
+<p>xxvin</p>
+<p>Now is described other kind the</p>
+<p>Savikalpaka Samadhi (^igr%[) associated with sound (object) to be practised with the help of an external object of the same and nature</p>
+<p>(always) unlimited time, space</p>
+<p>^ftr^WF^asfdr etc.) characterised by Existence-Consciousness-Bliss is Brahman) 5%</p>
+<p>(flfam that entity such reflectioa uninterrupted</p>
+<p>*T*TTT%: concentration middle,</p>
+<p>The entity which is (always)</p>
+<p>the same and nature unlimited time, space etc.) and which is characterised</p>
+<p>Existenceis verily Brahman.</p>
+<p>Such Consciousness-Bliss, reflection called the uninterrupted intermediate that the absorption,</p>
+<p>Savikalpaka Samadhi associated with sound (object).</p>
+<p>Which is etc.</p>
+<p>Which remains the same, that is, immutable in the past, present and future and which is,not limited by time, space etc.</p>
+<p>\~ Intermediate</p>
+<p>Because superior the Samadhi described in the foregoing Sloka and inferior to the Nirvikalpa Samadhi.</p>
+<p>This Samadhi similar the one described</p>
+<p>The in Sloka 25.</p>
+<p>difference is that only is associated with an external whereas idea the</p>
+<p>(objective) other one is associated with internal</p>
+<p>(subjective) idea,</p>
+<p>XXIX</p>
+<p>Now described the</p>
+<p>Nirvikalpaka</p>
+<p>Samadhi which can folpractised lowing the objective method from the</p>
+<p>Bliss experience external</p>
+<p>^ insensibility objects)</p>
+<p>as in the previous instance</p>
+<p>Samadhi the third kind of described</p>
+<p>\: q^fa: swifafo: 3Ri by the the teachers)</p>
+<p>Samadhi kinds these six</p>
+<p>T%T^FC help time *nr^ should spend. always</p>
+<p>The insensibility mind the before, on account of the external objects)</p>
+<p>is designated as the third experience" of Bliss,</p>
+<p>The kind of Samadhi (Nirvikalpaka).</p>
+<p>practi-</p>
+<p>4 spend tioner should uninterruptedly time his</p>
+<p>5 kinds of Samadhi. in these six shows mind</p>
+<p>This that the</p>
+<p>Insensibility completely absorbed in the contemplation of Brahman.</p>
+<p>\~ As before</p>
+<p>As in the case of Samadhi described in the twenty-sixth Sloka</p>
+<p>; here also the practitioner attains the Nirvikalpaka Samadhi by merging the entire illusory phenomena in Brahman and indifbeing manifested manifold</p>
+<p>(^3&#36;) and the such ferent<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">33</a></sup></p>
+<p>Samadhi</p>
+<p>This should</p>
+<p>Uninterruptedly</p>
+<p>Then only practised uninterruptedly for a long time. can the practitioner be firmly established supreme knowledge.</p>
+<p>"^t^reA^4^^R%ftd1wqftr:</p>
+<p>"It becomes firmly grounded</p>
+<p>*fflTIT7I3;, vsv). by long, constant efforts with great the end love</p>
+<p>(for to be attained). "</p>
+<p>That</p>
+<p>Six is, three subjective and three objective.</p>
+<p>XXX</p>
+<p>As a result the constant practice of Samadhi, described becomes above, and quite natural subsequently spontane-</p>
+<p>Then the student realises</p>
+<p>Brahman ous.</p>
+<p>everywhere.</p>
+<p>TfoScT attachment to the body the the Supreme with the disappearance of TOTc^fa with the Self realization</p>
+<p>(MricT mind to whatever objects</p>
+<p>^TRT goes rr^TrT^r there ?r?n&gt;w. absorptions (^r^cr are).</p>
+<p>With the disappearance of the attachment and with the realization of the body the whatever</p>
+<p>Supreme the</p>
+<p>Self, objectmind is directed one experiences Samadhi.*<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">34</a></sup> internal entities from the empirical the body ego only objects and the subject (Self) is the Witness. are to identify himself attached Therefore, he ceases and that to the objects, knowing appearance disappearance are their inevitable nature.</p>
+<p>Similarly, the external world he realises</p>
+<p>Brahthat analysis man the the permanent only universe, entity names and forms phenomena. while are changing Therefore the practitioner becomes the indifferent objects and his mind Internal and external fixes Brahman which is identical with the Self.</p>
+<p>As perceived by the senses.</p>
+<p>Objects</p>
+<p>;H Samadhi</p>
+<p>That as a result of constant piacabove, for a long tice of Yogic</p>
+<p>Samadhi, as described time and with the help of the knowledge of Truth, the practitioner realises all objects, internal and external,</p>
+<p>Even the names and forms which appear as Brahman.</p>
+<p>as devoid looked are upon to the ignorant of reality</p>
+<p>He sees everyby the Jnani as ever existent Brahman.</p>
+<p>Brahman</p>
+<p>Brahman</p>
+<p>The where knowledge only.</p>
+<p>first attainable by effort becomes, later on, which is at quite spontaneous and natural.</p>
+<p>XXXI</p>
+<p>Now described the result of this language of the supreme realization in the</p>
+<p>Mundaka Upanishad (2-8)</p>
+<p>Him who is high and low &amp; bv the heart fetters beholding i*pmfrr:</p>
+<p>firmer is broken flWswr: all doubts are solved fiteRt</p>
+<p>His Wffa ^ all works' (and their effects)</p>
+<p>wear away,</p>
+<p>1 beholding Him who</p>
+<p>2 is high and</p>
+<p>3 of the low, the heart are broken, fetters all his Karmas and all doubts are solved</p>
+<p>(activities and their effects) wear away.</p>
+<p>1 By</p>
+<p>Him</p>
+<p>That beholding realising Brahman throughout the manifested manifold.</p>
+<p>2 Who and</p>
+<p>The low word high high is known signifies Brahma, what as cause of the uni-</p>
+<p>The word low (3^) signifies the universe verse.</p>
+<p>etc. which non-dual are the the effects.</p>
+<p>Turlya Brahman alone that both exists the everywhere, cause and in the effect.</p>
+<p>This denotes ideas</p>
+<p>Fetters etc.</p>
+<p>agency etc. which falsely superimposed on the</p>
+<p>This are</p>
+<p>Self. due to ignorance.<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">35</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">36</a></sup> He who realises Brahman attains liberation the -which objective of</p>
+<p>Compare the highest life. .following Sruti passages 14 He who knows Brahman, verily, becomes Brahman/'</p>
+<p>(I. 3 Wl) "srefa^raficf TO*" 14 The knower of Brahman attains the Highest." 44 The knower of Self goes beyond grief. " "3f^q 3RcR Simtsfi-r</p>
+<p>(f. S. V-1-v) 44 Oh</p>
+<p>! You have attained fearlessness. "</p>
+<p>! Janaka ''TTrfW^ ^8ra5T^T%I% M 44 Oh, (Maitreyi), thus far goes immortality. " 44 Knowing it (Self) one goes beyond death/' "33RTSSI ^R^TS^</p>
+<p>5T. VV-^3) "When the Self only is all this."</p>
+<p>XXXII</p>
+<p>We have seen the method prescribed the the treatise for realization in this</p>
+<p>By following this method Highest Truth.</p>
+<p>understands the student real the signifiand " Thou "</p>
+<p>4&lt; That "</p>
+<p>and cance of ulti-</p>
+<p>All that these realises mately identity. have been described in their proper places. The various the attainment for helps have been such knowledge dealt with as the the result well knowledge</p>
+<p>The treatise may be said to be identity.</p>
+<p>But' a doubt may here.</p>
+<p>completed still</p>
+<p>What the mind of the student.</p>
+<p>arise</p>
+<p>Witness the nature the</p>
+<p>Jiva?</p>
+<p>(Sakshin) is really Brahman, then He can-</p>
+<p>And if He is then He not be Jiva.</p>
+<p>Jiva,</p>
+<p>Brahman.</p>
+<p>cannot the any case, of no use.</p>
+<p>Therefore, teaching student the the necessary explain real nature of Jiva.</p>
+<p>The student will be told in the following slokas that the Jiva in reality is Sakshin and identical with Brahman. The Sakshin considers</p>
+<p>Jiva owing his itself identification with the Upadhis f%^mm:</p>
+<p>limited unreal presentation of Consciousness g^fto: ^sw^cr.</p>
+<p>the third is as imagined in dream these three</p>
+<p>^KT T%iV&lt;*:</p>
+<p>embodied kinds</p>
+<p>3fa:</p>
+<p>should</p>
+<p>T%iR:</p>
+<p>being known fi^r among them one the first</p>
+<p>^rrer:</p>
+<p>(is) the real nature (of Jiva).</p>
+<p>32. There are three conceptions</p>
+<p>Jiva limited (by) (Consciousness), that namely, as that presented (in the mind) and prana etc., one the third</p>
+<p>Consciousness as imagined in dream (to have assumed the forms of man etc.)</p>
+<p>According to the</p>
+<p>Sakshin</p>
+<p>(the Seer)</p>
+<p>first theory, appears to be subject to various Upadhis</p>
+<p>(limitations)</p>
+<p>sense-organ, mind and thus jegards etc.</p>
+<p>Prana,</p>
+<p>It is like the infinite space (Akasha) himself as Jiva.</p>
+<p>of which appear to be limited by pots portions etc.</p>
+<p>second the Consciousness the According theory, (Sakshin) appears to be the presented fallaciously is known mind and this presentation</p>
+<p>Jiva.</p>
+<p>The like the reflection of the sun in water.</p>
+<p>reflection of the medium the always partakes qualities which is reflected as the reflection of the sun is seen with the movement of the water.</p>
+<p>moving etc.</p>
+<p>Consciousness in the the presentation Similarly, mind partakes of the mind, such the qualities</p>
+<p>According third volition etc. agency, desire, is the same as the nature of the nature of Jiva theory, dream.</p>
+<p>one various sees dream, beings the knowledge account the absence reality, one thinks _pf himself beggar etc.</p>
+<p>god, king,</p>
+<p>Atman, the through ignorance Similarly, its also, as man, or animal real nature, thinks etc.</p>
+<p>itself author the first According the this treatise, nature theory (3ftft3W3:)</p>
+<p>us that the real tells is Brahman.</p>
+<p>This view not acceptis, however, Jiva ed by all schools of Vedanta.</p>
+<p>XXXIII</p>
+<p>How it possible for a limited entity identical with the Absolute</p>
+<p>(Jiva)</p>
+<p>Brahman ? This is thus explained</p>
+<p>II u</p>
+<p>3 ^RPRT:</p>
+<p>^rer: w^ limitation imaginary s^lrer what but appears &lt;(illusory)</p>
+<p>TOOT rfl%?^ in that (Brahman) limited real account superimposition but the</p>
+<p>Jivahood appears</p>
+<p>(it is) of the nature of Brahman.</p>
+<p>5TO&lt;* naturally</p>
+<p>1 but that which</p>
+<p>Limitation is illusory</p>
+<p>The appears to be limited is real.</p>
+<p>Jivahood due the superimposition of the</p>
+<p>Self)</p>
+<p>But has the the illusory attributes.</p>
+<p>really nature of Brahman.</p>
+<p>The limitation idea illusory.</p>
+<p>Illusory What is the nature of the limitation that is superimposed upon Consciousness (Sakshin) which is without parts is saicHo be caused by Prana etc. etc.? This limitation limitation (3^1^:)</p>
+<p>seen of the Ordinarily,</p>
+<p>A pillar is limited by the ground on following kinds</p>
+<p>Or a part of it is covered (3TT^^) by which it stands.</p>
+<p>This limitation not roof sort etc.</p>
+<p>possible</p>
+<p>A frog Atman because It is without parts.</p>
+<p>seen be swallowed (3T^t^:)</p>
+<p>But prana etc.</p>
+<p>the snake. cannot with act</p>
+<p>Self;</p>
+<p>regard similarly for, and without always complete, without activity parts,<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">37</a></sup></p>
+<p>3 Jivahood</p>
+<p>The appearance of Jiva is not possible without</p>
+<p>The the association upadhis.</p>
+<p>following analogy of a scholiast is interesting. Rahu always exists in the firmament.</p>
+<p>But it cannot be directly perceived association with the solar or the lunar disc. except Similarly Sakshin also becomes an object of perception (Jiva) only in association with egoism, Prana etc.</p>
+<p>The is the same as Brahman.</p>
+<p>Sakshin etc. It may be contended that the idea limitation and what it (Prana etc.) be unreal, (Jivatvam)</p>
+<p>limits then Sakshin also (what appears to be limited) is unreal. But this contention is refuted thus:</p>
+<p>Sakshin not</p>
+<p>A woman is the same as Brahman. unreal because considers her wearing anklets, through feet illusion, to be entwined by a snake.</p>
+<p>With the removal the the snake idea vanishes:</p>
+<p>remain but her feet illusion, the illusion of limitation and they are.</p>
+<p>Similarly what is removed</p>
+<p>But</p>
+<p>Knowledge.</p>
+<p>the limits, Sakshin always exists.</p>
+<p>XXXIV</p>
+<p>That the theory of limitation (a better way explains in the identity</p>
+<p>Brahman and two than other the</p>
+<p>Jiva is now described theories, such Vedic statements as " That Thou Art " etc.</p>
+<p>sref^w ^RW the</p>
+<p>&lt;5*fiT swn with Brahman limited that</p>
+<p>Jiva not without parts declare i^Rrf identity with the two other Jivas.</p>
+<p>Such</p>
+<p>Vedic</p>
+<p>"That statements</p>
+<p>2 the identity of partless Thou Art" etc. declare Brahman</p>
+<p>Jiva who with the appears as such from4 the standpoint of the limit-</p>
+<p>'Theory ation' (3T^t%^r?:). But it does not agree with the5' other two views (of Jiva).</p>
+<p>The</p>
+<p>Vedic</p>
+<p>Vedic statements four stategreat ments which summarize the entire tlv teachings</p>
+<p>\: (1) "That Thou Art " Vedas are</p>
+<p>(cTr?W%) Brahman "</p>
+<p>(3) "This Atman is Brahman</p>
+<p>(3?f 5f^TI%f);</p>
+<p>Consciousness</p>
+<p>Brn (3T?F 3TRTT 3?l)</p>
+<p>(4) "(Pure) man"</p>
+<p>(siffR 5fr).</p>
+<p>The method followed arriv ifijjare etc.</p>
+<p>is known as *n*n?n*Tc5&#36;nJT' Jeis what at surDecfoclusion a method in which the both are given ir T sides all l(*el their caieful<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">38</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">39</a></sup><sup id="fnref:p63-3"><a class="footnote-ref" href="#fn:p63-3">40</a></sup><sup id="fnref:p63-4"><a class="footnote-ref" href="#fn:p63-4">41</a></sup> Brahman can demonstrated.</p>
+<p>But two other the</p>
+<p>There cannot are any identity illusory. Jivas illusory appearance and a real entity. between an</p>
+<p>XXXV</p>
+<p>That the appearance of Jiva is due the limitation (^^:) superimposed upon</p>
+<p>Brahman is thus described</p>
+<p>^[fc^J^^lf flW^^faf Sffi^rat f^qr^rrf^iWr 5TRT Maya illu character concealment ^W^ a^^man u oiection and</p>
+<p>^ra^ m wnat-J</p>
+<p>JDUt"</p>
+<p>Brahman</p>
+<p>Udirests</p>
+<p>^^itr</p>
+<p>^Ti^^r having nature concea'..</p>
+<p>c Iniagines.</p>
+<p>and the Jiva, he world sre?^</p>
+<p>Maya which has the dou6ie-v??erjt</p>
+<p>Brahman.</p>
+<p>explai'rfiP and concealment is in</p>
+<p>Brahman nature and indivisible</p>
+<p>Jiva world the is Prahman) appear as theories, being.</p>
+<p>^nte. lo.</p>
+<p>cause the for are told that it (Maya)</p>
+<p>. such v " That Thou Art "</p>
+<p>etc.</p>
+<p>* yeJ without parts tr^ri identity e?IS- ^rc ^^T; with the two other Jivas.</p>
+<p>xxxvr</p>
+<p>What is the nature of Jiva and what the nature the universe ?</p>
+<p>again,</p>
+<p>The answer is thus stated</p>
+<p>Buddhi (mind)</p>
+<p>located</p>
+<p>Consciousness fallacious presentation f^the performer of activities HTTRT (^) (as well as)</p>
+<p>f| because the enjoyer</p>
+<p>(cTOT^ therefore)</p>
+<p>*for: ^fftrai becomes</p>
+<p>^rptrraffi consisting ele-</p>
+<p>Jiva ments (^p) and their products (*ft%i)</p>
+<p>^Tnr^qthe nature of the objects of enjoyment &amp; ^ all</p>
+<p>*FKt universe is called. this,</p>
+<p>^rra:</p>
+<p>it is because the fallacious presentation of Consciousness (f%5WRp.)</p>
+<p>located the Buddhi actions and enjoys various performs</p>
+<p>And all their results, therefore it is called Jiva.</p>
+<p>and elements the their consisting this,<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">42</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">43</a></sup><sup id="fnref:p65-3"><a class="footnote-ref" href="#fn:p65-3">44</a></sup><sup id="fnref:p65-4"><a class="footnote-ref" href="#fn:p65-4">45</a></sup></p>
+<p>XXXVII</p>
+<p>Both Jiva and Jagat are the products of Maya</p>
+<p>; hence they are cognized so long as a man is in a state of ignorance.</p>
+<p>two one these attains</p>
+<p>*TWc&lt;j&lt;f till liberation aRif^rewnw from time without i^5?t K*ffi have only empirical existence ginning &lt;nwraL therefore 3^ both</p>
+<p>TRRPTO</p>
+<p>(are) pirical (in nature).</p>
+<p>These dating from time withtwo,</p>
+<p>3 existence out beginning, have (only) empirical and till 4 one exist</p>
+<p>Thereattains liberation. fore both are called empirical.</p>
+<p>1 These two</p>
+<p>The Jiva and Jagat.</p>
+<p>2 Without etc.</p>
+<p>The origin of Maya which producesand the conceptions of time, space cannot causation be proved from the relative or the empirical standpoint.</p>
+<p>in Maya because we that we cannot know aie the cause of Maya.</p>
+<p>Compare</p>
+<p>JOT M frBPRRft SKTOft<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">46</a></sup></p>
+<p>The</p>
+<p>Till one world 'disappears when one etc. attains liberation or Jnanam.</p>
+<p>Compare</p>
+<p>1 STW</p>
+<p>"Their fifteen parts enter into their elements, their Devas their (cortesponding)</p>
+<p>(the senses) into</p>
+<p>I)evas. Their deeds and with their</p>
+<p>Self his all knowledge become all one in the Highest Imperishable."</p>
+<p>The and Jagat are neither real</p>
+<p>Empirical</p>
+<p>Jiva nor illusory</p>
+<p>(SfTfavufa^). They are empirical phenomenal (2TT^[TR^).</p>
+<p>XXXVIII</p>
+<p>The following doubt arises the individual well the self, cognized universe, existing from time immemorial, till one attains liberation, how should last the possible explain scriptural with passages dealing creation, preservation and destruction and also waking, dream and deep sleep states?</p>
+<p>thus explained ftsr located</p>
+<p>(associated with)</p>
+<p>as wrongly Consciousness presented fa&#36;nrr?rof the nature of projection and concealment sleep &#36;</p>
+<p>sftwRft the first</p>
+<p>(individual)</p>
+<p>cognized universe anw self and the covering g~r new but 3***^ imagines.</p>
+<p>with said associated</p>
+<p>Sleep, Consciousness wrongly presented (in the mind) and of the nature of concealment and projection,</p>
+<p>1 self covers the individual first</p>
+<p>(empirical)</p>
+<p>but 2 then imagines and the cognized universe, them (in dream) afresh. 3</p>
+<p>1 Individual</p>
+<p>The and individual the self etc.</p>
+<p>the waking universe whose is perceived existence state.</p>
+<p>2 But to show the between</p>
+<p>This distinction and the waking the perceived state</p>
+<p>Jagat</p>
+<p>Jiva (Vyavaharika) and those of the dream state (Pratibhasika).</p>
+<p>3 Afresh</p>
+<p>That is, the Jiva and the Jagat cognized in dream which are apparently different from those of the waking state.</p>
+<p>One scholiasts explains the Sloka the the following way</p>
+<p>Nidra means Avidya, in which that state not known.</p>
+<p>This Nidra nature the reality within Avidya merges</p>
+<p>(^T^T-SffeT^F^r) everything of deep sleep or cosmic dissolution at the time</p>
+<p>Jiva, imagines them of waking.</p>
+<p>the time afresh again, The ^ord "imagines" means that they again become</p>
+<p>Jiva or the Chidabhasa being of experience. objects itself a creation of Avidya cannot properly be said from common</p>
+<p>But be the ground</p>
+<p>(3Tf9RT) of Avidya.</p>
+<p>I am ignorant "</p>
+<p>such expresexperience,</p>
+<p>(3T? 3T|F;), sion may be used, is on account of the belief that causality the mind sees a causal between relation the experiences of the waking and the dream states.</p>
+<p>XXXIX</p>
+<p>Why are the</p>
+<p>Jiva and the</p>
+<p>Jagat, cognized in dream, imaginary or illusory?</p>
+<p>TTCT these two Jftfttfara tpf rc*RRrr?t on account of their having existed only during the period experience ^1^11%% illusory (&amp;&amp;&amp;</p>
+<p>(dream)</p>
+<p>for one who because are called)</p>
+<p>*?rcrsf^ sleep ^m has woke up from dream</p>
+<p>(new)</p>
+<p>and those</p>
+<p>3?r: again f&amp;ftr: cRt:</p>
+<p>(Jiva</p>
+<p>Jagat)</p>
+<p>r not (seen). existence</p>
+<p>These two the</p>
+<p>(namely, objects self and the perceived are world) perceiving illusory on account of their having existed only during the'pferiod of (dream) experience.</p>
+<p>It is no one after because waking up from dream sees those objects when one dreams again.</p>
+<p>1 Only</p>
+<p>These objects do not during the exist subsequent waking or clienni states.</p>
+<p>From this analogy it can be said that the entire world of experiences, perceived as real during the state illusory or imaginary on of ignorance, are account</p>
+<p>Knowtheir non-perception after the attainment ledge.</p>
+<p>The following three stanzas point out the difference between the con-</p>
+<p>Jivas from ceived three standpoints stated above:</p>
+<p>D&#36;G-n&#36;&#36;YA who sifcWTftra:</p>
+<p>he) ^ that</p>
+<p>(that illusory dream) ^:</p>
+<p>Jiva perceived dream) TnftrwfM)</p>
+<p>(perceived illusory world ^Tr4</p>
+<p>*r^cf thinks g but other spar.</p>
+<p>real that) few 5%</p>
+<p>^fan</p>
+<p>Jiva ^ETSFRSJ:</p>
+<p>empirical unreal (T^fr thinks).</p>
+<p>He who is the</p>
+<p>Jiva thinks illusory the illusory world but the empirical as real Jiva thinks (that world) as unreal</p>
+<p>Imagined in dream.</p>
+<p>Illusory</p>
+<p>The world that is perceived in dream.</p>
+<p>IVorld</p>
+<p>3 fieal world exists as long as the</p>
+<p>Because such dream Jiva exists in dream.</p>
+<p>is he who consi-</p>
+<p>Jiva</p>
+<p>Zs;//^//-/^/-^Vyavciharika ders himself to be in the the waking enjoyer etc.,</p>
+<p>This Jiva is the reflection of</p>
+<p>Consciousness in state. the Buddhi.</p>
+<p>r&gt; Unreal the the waking the state</p>
+<p>Jiva and world entire dream-perceived subject object appears as unreal.</p>
+<p>The dream and the waking experiences, on mutual cannot count of their said contradictions, to be real.</p>
+<p>XLI</p>
+<p>Now is described the nature of experiences of the Paramarthika (Real) Jiva:</p>
+<p>*: who</p>
+<p>*n*roftsfc empirical</p>
+<p>Jiva that</p>
+<p>^I^TT^E world empirical sees the real srwrf real</p>
+<p>&lt;rnc*nflN&gt;:</p>
+<p>(Jiva) that) ftrwrr ?f% unreal *T-ar% thinks.</p>
+<p>He who is the sees empirical</p>
+<p>Jiva<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">47</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">48</a></sup><sup id="fnref:p71-3"><a class="footnote-ref" href="#fn:p71-3">49</a></sup></p>
+<p>?r sft&#36;r% doeiPttot see STWC^T as unreal other 5 but</p>
+<p>^faffi" sees.</p>
+<p>knows</p>
+<p>But</p>
+<p>Paramarthika the</p>
+<p>Jiva</p>
+<p>,Brahman its identity with real.</p>
+<p>(alone) He does not see the Other,</p>
+<p>(if he sees the other) he knows it to 1&gt;e ffetisory.</p>
+<p>not existence other</p>
+<p>Other see any</p>
+<p>He;doefr than Brahman. &lt;5omp. " v&amp; ^F^c^^IrT " " where one does s&#36;0t see the other".</p>
+<p>" when the Self is only all this* 3j&lt;j/'</p>
+<p>Illusory -^^fe the Paramarthika Jiva comes back to the relative plane of Consciousness knows the</p>
+<p>Consciousness world and the reflected</p>
+<p>(Jiva) unreal.</p>
+<p>know</p>
+<p>The Jiva so long as does not the distinction between the Witness (^) and the perceived world (^) thinks the aggregate of body, mind, senseand the seer the organ object</p>
+<p>(perceived etc.,</p>
+<p>The who</p>
+<p>Vyavaharika world)</p>
+<p>real.</p>
+<p>Jiva knows the ego (seer) as from distinct the aggregate of the mind, body and sense-organ etc., and thinks of the world not as real but the creation the causal</p>
+<p>He further knows Self ultimately disappearing in</p>
+<p>Self (Saguna Brahman) alone. to be this causal real. But the Paramarthika Jiva knows this causal relation</p>
+<p>The</p>
+<p>Brahman does not unreal.</p>
+<p>produce</p>
+<p>The manifest the world of ego and non-ego.</p>
+<p>idea is due to a false superimposition upon</p>
+<p>Brahman. Jiva is like the superimposition of the snake-idea on the rope.</p>
+<p>XLIII-XLIV</p>
+<p>The</p>
+<p>The doubt arises following</p>
+<p>Jivas known as VySvah&amp;rika (experiencer and the</p>
+<p>PrStibhasika waking state)</p>
+<p>(experiencer of the dream. state) on account their are being products</p>
+<p>Avidya,</p>
+<p>Then how can they insentient by nature.</p>
+<p>be described as Jiva ? For Jiva is the same</p>
+<p>" Enteras the Jivatma as the Sruti says, this self"</p>
+<p>(Chand.</p>
+<p>ing living;</p>
+<p>3). The Brahman itself has entered</p>
+<p>6-3-2, the Devata into of the</p>
+<p>(shining element), the form nature earth, water, fire, and</p>
+<p>Jivatma manifested different</p>
+<p>The names and doubt forms.</p>
+<p>thus solved ii 99</p>
+<p>Rffa*m*r% and sweetness, coldfluidity characteristics of water crfr% in the ness, tfftWT: wave m%%%ff also w f3^wr inhering in the foam which is the substratum it (wave)</p>
+<p>3?ft</p>
+<p>*nf&amp;W:</p>
+<p>inheres the inherent charac- 3?3*ffiT teristics of Sakshin ^?m-?T: Existence, Consciousness and Bliss</p>
+<p>^r?n&lt;t on account of relation 52n^flR:% in the Vyavaharika Jiva 5?gn^f?cf inhere in the Pratibhasika a^gftT through</p>
+<p>5iif^rii%% cfW Jiva</p>
+<p>(argi^fScf similarly inhere).</p>
+<p>As such</p>
+<p>43-44.</p>
+<p>of water characteristics and sweetness, coldness appear to fluidity and inhere the then waves, also in the foams of which the waves are the substratum, and</p>
+<p>Consciousness also Existence,</p>
+<p>Bliss which are the (natural characteristics of Sakshin)</p>
+<p>H inhere in the Vyavaharika appear to</p>
+<p>Jiva and account relation</p>
+<p>Sakshin)</p>
+<p>its</p>
+<p>(with similarly inhere in the Pratibhasika through Jiva.<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">50</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">51</a></sup><sup id="fnref:p74-3"><a class="footnote-ref" href="#fn:p74-3">52</a></sup><sup id="fnref:p74-4"><a class="footnote-ref" href="#fn:p74-4">53</a></sup><sup id="fnref:p74-5"><a class="footnote-ref" href="#fn:p74-5">54</a></sup></p>
+<p>XLV is how</p>
+<p>This the characteristics</p>
+<p>Atman are superimposed (srsjrcnr) upon the seer and the seen. Now comes the negation this erroneous superimposition.</p>
+<p>jq with the the disappearance foam</p>
+<p>SSRTT: such characteristics its craptff:</p>
+<p>the wave</p>
+<p>&lt;TTW% exist etc. fluidity f^sSr with its disappearance again</p>
+<p>T&#36;T these in the water fciBi% 3U as before ^T&gt; exist.</p>
+<p>With the disappearance of the foam 1 its characteristics such as fluidity (in the wave), the with the wave;</p>
+<p>disetc.</p>
+<p>merge again</p>
+<p>2 in the water, these chaappearance 61' the wave</p>
+<p>3 before, in the water. racteristics merge, as</p>
+<p>1 Foam</p>
+<p>The</p>
+<p>This wave appearance. appears as the foam.</p>
+<p>Wave</p>
+<p>This also an appearance water,. which is the ultimate substratum.</p>
+<p>8 As before</p>
+<p>Fluidity, coldness and sweetness were what constituted water before waves and foams appear-</p>
+<p>Now after the disappearance of wave and foam in the water, these characteristics are also found to exist their antecedent water from which forms, as they cannot be separated. Water always exists. Foams etc. have no existence separate from water.</p>
+<p>They appear from and disappear in water.</p>
+<p>They are nothing but water in another form.</p>
+<p>XLVI</p>
+<p>Now that we get from the meaning the illustration the applied object illustrated errsrfa</p>
+<p>^r with the disappearance of the Pratibhasika the charac-</p>
+<p>Jiva (sft^R^r: teristics of Existence, Consciousness and Bliss)</p>
+<p>the Vyavaharika</p>
+<p>(empirical)</p>
+<p>Jiva rf?R with exist the that disappearance of Existence, characteristics</p>
+<p>Consci-</p>
+<p>Bliss mqw in and</p>
+<p>Sakshin &lt;r3wn% ousness merge.</p>
+<p>With the disappearance of the Pratibhasika</p>
+<p>(in the</p>
+<p>Jiva</p>
+<p>Vyavaharika</p>
+<p>Jiva)</p>
+<p>Consciousness and Bliss (which are its istence, characteristics) merge in the Vyavaharika Jiva. When that also disappears (in Sakshin)</p>
+<p>these characteristics (finally) merge in Sakshin. 2 and</p>
+<p>Pratibhasika Jiva</p>
+<p>This the Vyavaharika Jiva include the worlds perceived by them respectively.<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">55</a></sup> mergence of the Pratibhasika Jiva and the Vyavaharika</p>
+<p>Brahman at the time of</p>
+<p>Sakshin</p>
+<p>(that Jiva deep sleep and Mukti respectively) the characteristics,</p>
+<p>Existence etc.</p>
+<p>inhering in them, disappear in such as Brahman.</p>
+<p>names and</p>
+<p>For forms well the them have characteristics other belonging from Brahman.</p>
+<p>They appear out of existence apart and disappear in Brahman</p>
+<p>Brahman or Sakshin.</p>
+<p>Its existence cannot be denied, in the past, the present or future nor in the states of waking, dream or deep the</p>
+<p>The</p>
+<p>Jiva and the world</p>
+<p>Vyavaharika that sleep.</p>
+<p>creation and non-existent before after perceives are</p>
+<p>They the period dissolution.</p>
+<p>exist only during out of Brahman,</p>
+<p>They appear inhere ignorance. Brahman and finally disappear in iiiahman.</p>
+<p>As foam and wave have no existence apart from water, so also the entire universe consisting of the ego and the non-ego have no existence apart from Brahman.</p>
+<p>Verily all that exists is Brahman.</p>
+<p><em>Scan pages 15–77 of the <a href="https://archive.org/details/wg1142">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>That thou art "</p>
+<p>one</p>
+<p>statement</p>
+<p>( cPc^WST ) enables&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Form</p>
+<p>The</p>
+<p>word</p>
+<p>objects of sense</p>
+<p>implies</p>
+<p>all perception.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Eye</p>
+<p>stands for</p>
+<p>the organs of</p>
+<p>all</p>
+<p>perception such as nose, ears etc.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>Ptrceiver</p>
+<p>The eye</p>
+<p>is perceiver only in a relative sense</p>
+<p>because</p>
+<p>the mind.</p>
+<p>perceived by</p>
+<p>itself&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-4">
+<p>Mind</p>
+<p>The sense organs, unless the mind</p>
+<p>is attached to them, cannot perceive their objects.</p>
+<p>In a state of deep sleep the sense organs do not perceive anything because the mind,</p>
+<p>at that time, ceases to function.&#160;<a class="footnote-backref" href="#fnref:p16-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-5">
+<p>With</p>
+<p>and</p>
+<p>includes</p>
+<p>-This</p>
+<p>Buddhi,</p>
+<p>Chitta,</p>
+<p>etc. Ahamkara.&#160;<a class="footnote-backref" href="#fnref:p16-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-6">
+<p>Perceivet</p>
+<p>The</p>
+<p>mind</p>
+<p>controlled by the</p>
+<p>con-&#160;<a class="footnote-backref" href="#fnref:p16-6" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-7">
+<p>aTWWWT W^Sf!^ "fa*. VV}) scious Self. Comp.&#160;<a class="footnote-backref" href="#fnref:p16-7" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-8">
+<p>My mind was</p>
+<p>not see. "</p>
+<p>elsewhere</p>
+<p>did</p>
+<p>The</p>
+<p>Atman</p>
+<p>innermost</p>
+<p>or the</p>
+<p>Self</p>
+<p>the</p>
+<p>the Atman ultimate perceiver.</p>
+<p>perceiver</p>
+<p>is known</p>
+<p>will end</p>
+<p>what sought, the enquiry regressits ad</p>
+<p>from</p>
+<p>the</p>
+<p>All</p>
+<p>entities</p>
+<p>infinitum.</p>
+<p>gross</p>
+<p>mind</p>
+<p>Avidya which</p>
+<p>the</p>
+<p>are</p>
+<p>products objects</p>
+<p>Hence they</p>
+<p>insentient</p>
+<p>also</p>
+<p>partake itself</p>
+<p>the</p>
+<p>nature</p>
+<p>Therefore</p>
+<p>are</p>
+<p>they</p>
+<p>insentiency.</p>
+<p>The</p>
+<p>subjective character of some</p>
+<p>of these objects.</p>
+<p>But the Self</p>
+<p>is the ultimate Seer because only relative.</p>
+<p>The no other seer is known</p>
+<p>exist.</p>
+<p>knowledge the Knower is never absent.</p>
+<p>The subject matter of the</p>
+<p>sloka</p>
+<p>first</p>
+<p>the following</p>
+<p>is explained</p>
+<p>detail&#160;<a class="footnote-backref" href="#fnref:p16-8" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>etc.</p>
+<p>I am blind</p>
+<p>The mind knows mind that thinks</p>
+<p>This applies to the the changes because</p>
+<p>is a unity. other sense-organs as well.</p>
+<p>Though the nose, the skin, the tongue etc. are respectively</p>
+<p>with</p>
+<p>perceivers</p>
+<p>reference</p>
+<p>their several</p>
+<p>yet they themselves are</p>
+<p>objects,</p>
+<p>the mind is perceiver perceived by the mind.</p>
+<p>Hence, and the sense-organs are objects of perception.</p>
+<p>Mind, also like other</p>
+<p>sense-organs,</p>
+<p>This is</p>
+<p>an object</p>
+<p>by another.</p>
+<p>perceived</p>
+<p>indicated in the following sloka&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Two kinds</p>
+<p>When Consciousness</p>
+<p>is reflected Buddhi</p>
+<p>two main</p>
+<p>it undergoes</p>
+<p>These</p>
+<p>modifications. are^the ego and the mind.</p>
+<p>The ego</p>
+<p>implies a subject</p>
+<p>mind</p>
+<p>The (3T?3&gt;rT) as</p>
+<p>well</p>
+<p>its</p>
+<p>inner</p>
+<p>(3tcT:3ROT). organ, according to</p>
+<p>different functions,</p>
+<p>known</p>
+<p>its&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>body</p>
+<p>that</p>
+<p>Comp.</p>
+<p>state.</p>
+<p>he who</p>
+<p>that bank)</p>
+<p>has crossed (Therefore</p>
+<p>if blind, ceases to be blind</p>
+<p>if wounded,</p>
+<p>to be wound-</p>
+<p>ceases</p>
+<p>if afflicted, ceases to be afflicted.''&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Dream</p>
+<p>the dream</p>
+<p>state the ego</p>
+<p>does</p>
+<p>state not</p>
+<p>The seer,</p>
+<p>perceive any</p>
+<p>external to itself.</p>
+<p>object the objects seen and the act of seeing which</p>
+<p>constitute the dream experiences are only the mental modifications of the ego.</p>
+<p>Compare</p>
+<p>"There</p>
+<p>state, no</p>
+<p>are</p>
+<p>(real) chariots</p>
+<p>that</p>
+<p>roads</p>
+<p>himself</p>
+<p>creates horses,</p>
+<p>(but</p>
+<p>chariots,</p>
+<p>and</p>
+<p>The dream experiences, though horses</p>
+<p>roads).*' they appear during the dream state as outside the body of the seer, are known to be only modifications</p>
+<p>the mind from</p>
+<p>the standpoint of the waking state.</p>
+<p>Therefore from the waking standpoint the dream state is only a partial manifestation of the ego.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>Full manifestation</p>
+<p>the waking state the ego</p>
+<p>objects by means of its experiences the gross</p>
+<p>external&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Phenomenal</p>
+<p>This</p>
+<p>mere</p>
+<p>appearance</p>
+<p>like that of silver in the mother-o'-pearl.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>This e1c t</p>
+<p>From the</p>
+<p>highest standpoint there</p>
+<p>Non-dual Brahman neither creation</p>
+<p>nor</p>
+<p>dissolution.</p>
+<p>The</p>
+<p>is and alone</p>
+<p>the</p>
+<p>always</p>
+<p>appearance</p>
+<p>exists.</p>
+<p>of Maya which manifold is due to</p>
+<p>the</p>
+<p>power</p>
+<p>veiling</p>
+<p>of Brahman conceals the</p>
+<p>non-dual</p>
+<p>nature</p>
+<p>real</p>
+<p>anii&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>and the phenomenal universe, tion between</p>
+<p>attributes4</p>
+<p>endowed</p>
+<p>with</p>
+<p>the appears change.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Similarly</p>
+<p>and</p>
+<p>As in</p>
+<p>Witness</p>
+<p>the case</p>
+<p>the the object, with reference to the individual</p>
+<p>self.</p>
+<p>of Maya&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-3">
+<p>Power</p>
+<p>power</p>
+<p>The</p>
+<p>concealing</p>
+<p>nature of Brahman</p>
+<p>The</p>
+<p>that</p>
+<p>real without attributes.&#160;<a class="footnote-backref" href="#fnref:p39-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-4">
+<p>Attributes</p>
+<p>The six attributes</p>
+<p>of the manifested manifold, m., birth, existence, growth,</p>
+<p>change, decay</p>
+<p>Under</p>
+<p>the</p>
+<p>influence</p>
+<p>Maya, and</p>
+<p>annihilation. Brahman appeals to possess these attributes and to be identified with the world.</p>
+<p>XIX</p>
+<p>When that veiling power is destroyed,</p>
+<p>distinction between Brahman and the</p>
+<p>the</p>
+<p>and</p>
+<p>becomes</p>
+<p>universe</p>
+<p>clear</p>
+<p>phenomenal</p>
+<p>then the changes etc. attributed to Brahman</p>
+<p>disappear.&#160;<a class="footnote-backref" href="#fnref:p39-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Cogmzabihty</p>
+<p>That</p>
+<p>which makes one</p>
+<p>aware of the existence of an object.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Belong fo etc.</p>
+<p>These three characteristics corres-</p>
+<p>Chit, and Ananda. pond to Sat,&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>Next two</p>
+<p>Names and forms are the chief charac teristics of Maya.</p>
+<p>XXI</p>
+<p>The meaning</p>
+<p>of the</p>
+<p>preceding sloka is made</p>
+<p>the</p>
+<p>the</p>
+<p>clearer</p>
+<p>following methods of agreement and difference&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Satchtdanauda</p>
+<p>This</p>
+<p>the</p>
+<p>meaning</p>
+<p>implied (e5^n^f)of all objects. The characteristics of Existence, Consciousness and Bliss</p>
+<p>and</p>
+<p>are</p>
+<p>universal</p>
+<p>therefore they form the common features of the substratum of all</p>
+<p>"That"</p>
+<p>"Thou".</p>
+<p>and</p>
+<p>comprehended objects Therefore these</p>
+<p>permanent,</p>
+<p>aspects</p>
+<p>alone,</p>
+<p>being distinguished from names and</p>
+<p>are</p>
+<p>worthy</p>
+<p>forms, concentration.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>Concentration</p>
+<p>Concentration or Samadhi means the one-pointedness of the mind by which the student feels his steady identity with Brahman.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-3">
+<p>Heart</p>
+<p>Heart</p>
+<p>is pointed out, for the</p>
+<p>facility concentration, as the seat of Paramatman,</p>
+<p>That</p>
+<p>is, concentration can be practised</p>
+<p>Outside through the help of any</p>
+<p>external</p>
+<p>such</p>
+<p>object;&#160;<a class="footnote-backref" href="#fnref:p43-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Existence</p>
+<p>Ananda</p>
+<p>and</p>
+<p>are</p>
+<p>the</p>
+<p>Sat, jChit</p>
+<p>etc. natural characteristics of Atman,&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>Unattached</p>
+<p>to Chitta or mind whose</p>
+<p>Unrelated</p>
+<p>Atman</p>
+<p>seen</p>
+<p>desire, volition functions</p>
+<p>are</p>
+<p>etc.</p>
+<p>and</p>
+<p>and ice,</p>
+<p>weal</p>
+<p>woe, also unattached</p>
+<p>virtue (relative) knowledge and ignorance etc. Comp, "S</p>
+<p>"This Purusha</p>
+<p>is unattached.''&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>On account etc.</p>
+<p>The word Anubhuti, in the</p>
+<p>text, Highest Consciousness " or "</p>
+<p>Self ". Comp. means&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Success is speedy for</p>
+<p>the</p>
+<p>extremely energetic."</p>
+<p>In this Samadhi one becomes free from all thoughts or ideas but infilled with Supreme Bliss.</p>
+<p>Compare&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>from Samadhi the name and form are separated what is Pure Existence</p>
+<p>(Brahman).&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>First kind etc,</p>
+<p>i.e. theJSavikalpa</p>
+<p>Samadhi</p>
+<p>with the help of an object&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>indivisible "</p>
+<p>same nature ideas</p>
+<p>the</p>
+<p>Concentration becomes steady (tpB?3f:) etc.</p>
+<p>the</p>
+<p>like unfiickering flame of</p>
+<p>a candle</p>
+<p>from</p>
+<p>free</p>
+<p>place wind.</p>
+<p>This bliss</p>
+<p>is due to</p>
+<p>know-</p>
+<p>Experience etc.</p>
+<p>the ledge of Brahman whom the scriptures</p>
+<p>as an</p>
+<p>describe</p>
+<p>The Self (subject) entity of Bliss.</p>
+<p>with</p>
+<p>identical Brahman.</p>
+<p>In the subjective concentration,</p>
+<p>the</p>
+<p>Self which is the Witness</p>
+<p>mental</p>
+<p>modifications</p>
+<p>all identical with Brahman.</p>
+<p>Otherwise</p>
+<p>such</p>
+<p>concentration, without</p>
+<p>a substratum,</p>
+<p>becomes</p>
+<p>mere</p>
+<p>mental abstraction and ends in nihilism.</p>
+<p>in objective</p>
+<p>Again, concentration, Brahman, the unchanging entity in</p>
+<p>all perceived objects, because of</p>
+<p>its</p>
+<p>nature,</p>
+<p>all-pervasive is identical with the Self (subject).</p>
+<p>As the knowledge</p>
+<p>Brahman</p>
+<p>associated</p>
+<p>with</p>
+<p>the</p>
+<p>also</p>
+<p>bliss knowledge of Self is accompanied by Bliss Eternal.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Attachment On account of such attachment etc. to body, a being feels that a man,</p>
+<p>a Brahmin, a so and so, Following the etc. process</p>
+<p>enquiry down the student Jaid Vedanta,</p>
+<p>realises that all&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>All doubts</p>
+<p>That</p>
+<p>the doubts regarding the nature</p>
+<p>of Self.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>AlUiis Karmas [Skt.] a Jnani the accumulated works [Skt.] as</p>
+<p>as fresh works (3Tf*nT*rar) do</p>
+<p>well not</p>
+<p>works</p>
+<p>Only</p>
+<p>the</p>
+<p>fructescent</p>
+<p>any</p>
+<p>result.</p>
+<p>yield</p>
+<p>a man</p>
+<p>result of which</p>
+<p>has</p>
+<p>his</p>
+<p>got (5tt^*'T3*T),</p>
+<p>continue to produce their result.</p>
+<p>This present</p>
+<p>body, work</p>
+<p>the body lasts.</p>
+<p>result so long as</p>
+<p>But</p>
+<p>yields its this explanation is offered only from the standpoint of</p>
+<p>ignorant who see even a Jnani the</p>
+<p>subject to disease,</p>
+<p>But a Jnani who has made misery, hunger, thirst etc. himself quite free from the body-idea does not feel the</p>
+<p>of any Karma.</p>
+<p>For him</p>
+<p>all works and effect</p>
+<p>their effects are non-existent. Comp. "</p>
+<p>arerftf n^cf ^f&amp;nfoft</p>
+<p>(ST. s. olvs^). "(But) when he</p>
+<p>is free of the *2STff:" body, then neither pleasure nor pain touches him."&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>RP^Rc5 ever</p>
+<p>STRf"</p>
+<p>peaceful, V^) without parts, without actions, tranquil.</p>
+<p>tJJTO5fr</p>
+<p>is full and that</p>
+<p>This</p>
+<p>is full. ITTfir^"</p>
+<p>(STtfcfare:)</p>
+<p>trimmed</p>
+<p>seen</p>
+<p>(wpt^:) by the elephant</p>
+<p>But Prana etc. cannot act</p>
+<p>its care-taker.</p>
+<p>likewill of</p>
+<p>to Atman</p>
+<p>being themselves of wise</p>
+<p>with</p>
+<p>for</p>
+<p>regard</p>
+<p>ej:c. are subservient to Atman. nsentient natur^, Ptana Compare "y: sn^rTCRflRfo" (l-^ V^-^)</p>
+<p>He who rules the breath within.</p>
+<p>Hence no kind</p>
+<p>Prana</p>
+<p>etc. can</p>
+<p>limitation be predicated of Atman.</p>
+<p>Therefore the limitation which appears to be superimposed upon Atman</p>
+<p>is illusory.</p>
+<p>[Skt.] Real.</p>
+<p>Sakshin or Self</p>
+<p>is real, because</p>
+<p>the same everywhere and at</p>
+<p>all times.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>Js</p>
+<p>recognized,</p>
+<p>noticing essence of</p>
+<p>pure</p>
+<p>Consr</p>
+<p>j s chj t or&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>pfl v ^ ^ 5-rW/cjj Btahman</p>
+<p>jresenta!-</p>
+<p>i.e., Pure Conscio^-j&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-3">
+<p>From the eiL</p>
+<p>That</p>
+<p>is, the Jiva as^</p>
+<p>ancj eniOVS 2 Theory</p>
+<p>limitation" which decla*</p>
+<p>J*va ' limited</p>
+<p>the</p>
+<p>Upadhis</p>
+<p>Avidy</p>
+<p>and</p>
+<p>their</p>
+<p>.eilts' appears as Jiva.</p>
+<p>\: one in which he ap- ^ (universe).</p>
+<p>*ature of the objects</p>
+<p>The other etc.</p>
+<p>There ar of Jiva and the</p>
+<p>in which</p>
+<p>other</p>
+<p>cultivation,</p>
+<p>trade, presentation of the Seik^r&#160;<a class="footnote-backref" href="#fnref:p63-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-4">
+<p>the Vedas, spiritual practi- T-f,r tjty of these Jivas,</p>
+<p>acr treatise, with Brahma&gt; For, they have no rev in this world or in heaven. mere imagination.</p>
+<p>water and</p>
+<p>her</p>
+<p>earth -</p>
+<p>air</p>
+<p>fire ' theory of limitatk</p>
+<p>.-Various animate and inanimate objects.&#160;<a class="footnote-backref" href="#fnref:p63-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>which are of the nature of the objects products of enjoyment,</p>
+<p>is called Jagat (universe).</p>
+<p>Such Various</p>
+<p>actions</p>
+<p>cultivation,</p>
+<p>trade, sacrifice, worship, study of the Vedas, spiritual practices etc.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>Enjoys</p>
+<p>Either in this world or in heaven.&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-3">
+<p>Elements</p>
+<p>fire, water and</p>
+<p>earth.</p>
+<p>Ether,</p>
+<p>air,&#160;<a class="footnote-backref" href="#fnref:p65-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-4">
+<p>Products</p>
+<p>Various animate and inanimate objects. (rftaT, "Know both Prakriti and Purusha be without beginning."&#160;<a class="footnote-backref" href="#fnref:p65-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>Empirical</p>
+<p>In the state of ignorance the ideas of knower, knowledge and known</p>
+<p>and</p>
+<p>the</p>
+<p>are</p>
+<p>possible</p>
+<p>universe as well as various activities existence</p>
+<p>the connected</p>
+<p>with</p>
+<p>these</p>
+<p>are</p>
+<p>only</p>
+<p>through</p>
+<p>possible concepts.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>world as real.</p>
+<p>But</p>
+<p>the real 4 this</p>
+<p>empirical</p>
+<p>it 3 to be unreal. Jiva knows L Empirical</p>
+<p>See ante, sloka 36.</p>
+<p>The</p>
+<p>world</p>
+<p>Empirical</p>
+<p>waking</p>
+<p>experiences created by Maya.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>Real</p>
+<p>and</p>
+<p>existing in</p>
+<p>past,</p>
+<p>present</p>
+<p>future. is because the relative world exists</p>
+<p>long as</p>
+<p>the</p>
+<p>its perceiver, exists. Jiva,</p>
+<p>The</p>
+<p>Real Jiva</p>
+<p>Jiva that is the witness of</p>
+<p>the three states,&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-3">
+<p>//The</p>
+<p>world</p>
+<p>and</p>
+<p>its</p>
+<p>experiences</p>
+<p>the waking state.</p>
+<p>Because such world and</p>
+<p>its experiences are not perceived in deep sleep.</p>
+<p>XLII</p>
+<p>The ParaiYiarthika Jiva as distinguish-</p>
+<p>from</p>
+<p>the</p>
+<p>and</p>
+<p>the</p>
+<p>Jivas</p>
+<p>waking</p>
+<p>dream</p>
+<p>is identical</p>
+<p>with Brah-</p>
+<p>experiences</p>
+<p>man.</p>
+<p>Jiva 5 but 5T&#36;M iden-</p>
+<p>the</p>
+<p>real</p>
+<p>Brahman tity with</p>
+<p>TrwnShS</p>
+<p>[Skt.]</p>
+<p>knows</p>
+<p>real&#160;<a class="footnote-backref" href="#fnref:p71-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Waves</p>
+<p>The</p>
+<p>The</p>
+<p>substratum of waves is water. characteristics of the substratum appear</p>
+<p>inhere</p>
+<p>The water appears as waves that which</p>
+<p>is substrated. and</p>
+<p>waves</p>
+<p>foams.</p>
+<p>There</p>
+<p>the</p>
+<p>difference</p>
+<p>them</p>
+<p>except in respect of names and between</p>
+<p>forms.</p>
+<p>the foams, waves and water cannot be separat- Again, ed from sweetness, fluidity and coldness. The substance is, according to Vedanta, the same as the quality.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>Existence etc.</p>
+<p>These</p>
+<p>the</p>
+<p>natural</p>
+<p>character-</p>
+<p>are istics (^T^T^^fJF) of Sakshin or Brahman.</p>
+<p>As a</p>
+<p>matter of fact, Sakshin</p>
+<p>is identical with Satchidananda.&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-3">
+<p>To</p>
+<p>because</p>
+<p>the</p>
+<p>inhere</p>
+<p>Vyavaharika</p>
+<p>the</p>
+<p>is the illusory</p>
+<p>including</p>
+<p>perceived universe, Jiva, appearance (Aropila) falsely superimposed upon</p>
+<p>Brah-</p>
+<p>Therefore the characteristics of Brahman appear man. to inhere in the Jiva and the Jagat.&#160;<a class="footnote-backref" href="#fnref:p74-3" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-4">
+<p>Jiva</p>
+<p>and</p>
+<p>Both</p>
+<p>the</p>
+<p>Vyavaharika</p>
+<p>the</p>
+<p>Jiva Pratibhasika</p>
+<p>include</p>
+<p>the worlds</p>
+<p>or the non-egos</p>
+<p>Jiva perceived in the waking and dream states.&#160;<a class="footnote-backref" href="#fnref:p74-4" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-5">
+<p>Relation</p>
+<p>is seen from t'he</p>
+<p>This</p>
+<p>relation</p>
+<p>causal</p>
+<p>From</p>
+<p>the</p>
+<p>relative</p>
+<p>standpoint.</p>
+<p>standpoint Brahman there is no Jiva, Vyavaharika or Pratibhasika and hence no relation.</p>
+<p>fl Pratibhasika Jiva</p>
+<p>Both the</p>
+<p>ego and</p>
+<p>non-</p>
+<p>the ego cognized in dream also have the characteristics of Existence, Consciousness and Bliss.&#160;<a class="footnote-backref" href="#fnref:p74-5" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>Sakshin</p>
+<p>is, Brahman which</p>
+<p>That</p>
+<p>identical</p>
+<p>Consciousness and Bliss which with Self.</p>
+<p>Existence, are imagined to be qualities of Brahman are, in reality, the same as Brahman.</p>
+<p>As with the merging of foam, wave etc. in the water,</p>
+<p>etc. disappear therein, even so with the their</p>
+<p>fluidity&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="../lib-wg397-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
