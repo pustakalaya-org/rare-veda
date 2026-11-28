@@ -1,0 +1,790 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-sankhayanaaranya00keitrich-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="the-sankhayana-aranyaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sankhayana Aranyaka (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fund-translation-oriental-new.html" class="md-nav__link">
+<span class="md-ellipsis">
+FUND TRANSLATION ORIENTAL NEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhayana-aranyaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SANKHAYANA ARANYAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>is the ceremonial performed on the second last day Aranyaka of the Gaviimayana Sattra, sacrifice extending over a year</p>
+<p>As a form of the Agnistoma the and symbolic of the year.</p>
+<p>of the day into three parts, the feature its division ritual morning, midday, and evening pressings of the Soma and their the Saman singers and accompanying</p>
+<p>Stotras</p>
+<p>Sastras</p>
+<p>The dealt with</p>
+<p>Sastras alone systematically the</p>
+<p>Hotrs.</p>
+<p>are is made</p>
+<p>Sarikhayana Aranyaka, though mention the also</p>
+<p>In the morning pressing there of the corresponding Stotras.</p>
+<p>the Bahispavamana and four Ajya correspond</p>
+<p>Stotras the Ajya and</p>
+<p>Ajja the Hotr and</p>
+<p>Praiiga three</p>
+<p>Sastras midday</p>
+<p>Hotrakas.</p>
+<p>pressing Sastras the the there</p>
+<p>Madhyandinapavamana and correspond the</p>
+<p>Stotra four Prstha</p>
+<p>Marutvatlya and</p>
+<p>Niskevalya</p>
+<p>Stotras the</p>
+<p>Sastras the Hotr and three Niskevalya Sastras of the Hotrakas. the evening pressing there correspond to the ArbhavapavamJina</p>
+<p>Saman and and</p>
+<p>Yajnayajniya</p>
+<p>Vaisvadeva the the Stotra Agnimaruta</p>
+<p>Sastras. These Sastras receive, however, very different shares of the i and the Aranyaka,</p>
+<p>After an attention of the writer the Ajya introduction devotes chapter single and and</p>
+<p>Marutvatlya</p>
+<p>Praiiga one</p>
+<p>Sastras the</p>
+<p>He then describes and explains the ceremonies Sastra preceding immediately the Niskevalya Sastra or Mahad Uktha, which forms and the highest part the essential ritual, commencing with the oblations of ghee</p>
+<p>6), interpolating and legend</p>
+<p>Visvamitra concluding with the mounting swing</p>
+<p>8), which ceremonial the the</p>
+<p>The Mahad Uktha symbolizes the sun.</p>
+<p>full itself, its</p>
+<p>Vaisvadeva and concluding with the chapter deals Agnimaruta</p>
+<p>Sastras. The Aranyaka does not go into any detailed explanation</p>
+<p>8, and to understand the ceremonies alluded to in</p>
+<p>Sahkhayana Srauta necessary the allusions refer Siitra, xvii and xviii, of which a brief summary follows.</p>
+<p>the ceremony are commenced some Preparations days for</p>
+<p>For making a swing for the Hotr there are before it begins. brought together two or three planks, preferably of Udumbara wood, an arm ^ thick, an ell long, pierced at the corners also two forked poles of over a man's height, a cross-bar and strong cords of Munja grass, more than two fathoms long.</p>
+<p>For the or Darbha Udgatr's seat Mufija and grass used, the feet</p>
+<p>The Adhvaryu parts an are a span high, the other ell. given a bundle of Munja or Kusa grass, on which he stands</p>
+<p>The and makes other priests have only his responses.</p>
+<p>brsls a hundred span high.</p>
+<p>with (mats)</p>
+<p>strings got lute of Udumbara wood, or ready, the body of Palasa, the handle is covered with a red ox-hide, hairy side upmost, vice versa and as bow a naturally crooked reed with leaves</p>
+<p>For is used. the maidens who are provided, and to dance water-jugs are of musical instruments ^ which merely there a variety are names to us.</p>
+<p>There are also four or six drums, two within and</p>
+<p>A horse and two without are ready and the</p>
+<p>Sadas.</p>
+<p>chariot a bow and three arrows for use by a king or other distinguished skin hung</p>
+<p>The target of an entirely round archer.</p>
+<p>consists</p>
+<p>Behind between two posts to the left of the</p>
+<p>Agnidlira.</p>
+<p>is dug and covered with the skin the Agnldhra a hole of the</p>
+<p>* earth-drum,' sacrificial animal, which serves as the so-called</p>
+<p>The which is beaten with the tail of the sacrificial animal.</p>
+<p>Sudra woman an Aryan<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">1</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">2</a></sup><sup id="fnref:p12-3"><a class="footnote-ref" href="#fn:p12-3">3</a></sup></p>
+<p>rite is swept, fresh grass strewed, etc., and at night of the sacrifice the Prataranuvaka litany, which has to be composed begins</p>
+<p>An animal of a full thousand is performed, verses.</p>
+<p>sacrifice either of one beast for Indra and Agni eleven,^ and in or of</p>
+<p>The the Aranyaka, beasts mentioned addition the is completed, carefully washed are, after the utensils sacrifice</p>
+<p>Yedi and brought within</p>
+<p>Sadas outside the the the after</p>
+<p>' gliding Samprasarpana, or in,' of the celebrants is completed. No peculiarities occur in the ritual which follows the Agnistoma ^ until after the Marutvatlya Sastra,^ or just after the ending of the morning pressing, when the setting up of the swing takes place. Holes * have to be dug, and the side-posts and the cross-bars are</p>
+<p>The cross-beam is placed as high carpentered.</p>
+<p>as the Hotr's</p>
+<p>The if he small, extended arms. forehead, posts are rammed hard the ground, and made secure by pressing into in twigs, etc., and the swing seat fastened firmly with the to be a span above the</p>
+<p>Grass is strewed ropes, earth. under it, and the right side may be a little elevated. After the Mahendragrahas have been drawn off", the Adhvaryu altar, and the Hotr then addresses goes in front of the Hotr's</p>
+<p>' Adhvaryu, now to him the</p>
+<p>Then the Hotr</p>
+<p>Praisa, cease.' leaves the Sadas, goes round the Agnidhra's altar, and, bending of Udumbara wood takes with a the right knee, ladle eight libations of ghee</p>
+<p>(i, 4), which he offers to the accompaniment puts down the of a Mantra apiece.</p>
+<p>and, leaving ladle, the vicinity of the Agnldhra, stands in front of the Sadas ^ to and the north the facing mutters the the</p>
+<p>Sruti, east, Parimads</p>
+<p>Then^ he pays reverence to the fire altar<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">4</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">5</a></sup></p>
+<p>The Hotr then</p>
+<p>Sadas, goes behind the retires into the swing which is there, and takes hold of it, not again to let</p>
+<p>He gives go until he has mounted on and descended from to the Adhvaryu instructions as to the exact mode of making responses, and to the Prastotr as to leaving out seven Stotriyas. The</p>
+<p>Adhvaryu</p>
+<p>Mahavrata</p>
+<p>Saman,</p>
+<p>Udgatr begins the the mounts his Udumbara stool, and the other priests sit on their the women</p>
+<p>The Udgatr lute and mats.</p>
+<p>beats the big their</p>
+<p>' earth-drum</p>
+<p>The drums, including the lutes.</p>
+<p>are beaten, and</p>
+<p>Maids with loud cries raised.</p>
+<p>water-pitchers their heads dance round thrice the the</p>
+<p>Marjaliya left, altar, and then singing sweet sweet, this thrice this</p>
+<p>The horse is yoked to the chariot on to the right in silence. the right side of the Vedi, and an armed warrior, or the king, the bow and three arrows, mounts, and, taking the encircles Vedi as he does so with his arrows the to the right, piercing so that, however, the arrows remain fixed in the hide. target, Then the horse</p>
+<p>The Prastotr, if seven Stotrij^as of is unyoked.</p>
+<p>still remain, then signals to the Hotr with the words the Stotra</p>
+<p>The Hotr thereafter drags the seat of the swing towards a veld.</p>
+<p>and out and</p>
+<p>The him, thrice breathes thrice fin.).</p>
+<p>i, 5, are spoken just before this,^ when Mantras at the end of he touches simultaneously with his right hand the earth and swing, when he lays his hand on the swing, the seat of the and when he holds air a span above the it in the seat of the touching the swing with swing.</p>
+<p>After his breast alternately the right and sides, the Hotr slides over, stretches out left of him earth, and again breathes his front the feet down, making and breathes lap, on out the sits swing seat, and with his right hand he touches the back part of the swing, repeating during the first Pratihara a Mantra,</p>
+<p>At the end and then breathes out and of the Stotra the drums, including the earth-drum, are split up, all noise ceases, the dancing maids ]3ut down their jars on the Marjaliya altar, ^ Comm. on Saiikhayana,</p>
+<p>15, 10-12 in 15, 13, the action of the xvii, Hotr as regards the swing is dealt with, there being, of course, nothing to correspond with the Aranyaka, i, 6, as a whole.</p>
+<p>The Hotr then utters Hotr to begin the Niskevalya</p>
+<p>Sastra. after the last Pratihara the Ahava, adhvaryo somsdvodin.^ The Srauta</p>
+<p>Sutras proceed, in book xviii, to give detail the Mahad Uktha.</p>
+<p>composition the parts the several to my These found the notes abstracted details will edition of the Aitareya Aranyaka and need not be repeated here. The Mahavrata section is followed by the Kausltaki Brahmana</p>
+<p>The forming books of the Aranyaka. Upanisad,- iii-vi first book with confused fashion the the deals fate soul apparently attempting the double death, reconcile after version of the fate of the dead presented in the Brhadaranyaka and Chandogya</p>
+<p>The second an exposition</p>
+<p>TJpanisads.^ the pre-eminence of Prana but the truth of the universe, is mainly devoted to showing the practical and quasi-magical</p>
+<p>The third is more philosophical, and uses of the conception.</p>
+<p>In the the real with the inner the identifies subject.</p>
+<p>self, and more fourth there elaborate version the later</p>
+<p>Balaki'* found</p>
+<p>Brhadquestioning</p>
+<p>Ajatasatru the aranyaka Upanisad. Then</p>
+<p>Samhita Upanisad and follows the</p>
+<p>(books vii viii), of the Samhita, Pada, and Krama the symbolism treating texts of the Rgveda.</p>
+<p>Then an Upanisad (book ix) dealing with the rivalry of the Pranas, one of the commonest of Upanisad book</p>
+<p>Agnihotra the following the internal topics. is minutely described for the formal as a substitute sacrifice the next book account the Pranacontains brief samvada, presages of death, and a</p>
+<p>In book xii set spells.<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">6</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">7</a></sup><sup id="fnref:p15-3"><a class="footnote-ref" href="#fn:p15-3">8</a></sup></p>
+<p>spell, Book quotations inaccurately reverts, series attributed and cited, to the pre-eminence of the self</p>
+<p>; book xiv insists on the need of knowing the meaning of the Yeda, and book XV contains the Yamsa.^ i and ii the translation follows the text of Dr. W. F. For books</p>
+<p>(Berlin, 1900), for iii-vi that of Cowell, for vii-xv Friedlander by myself.</p>
+<p>is made that published</p>
+<p>Occasional reference</p>
+<p>Berlin,2 MS. two MSS.,</p>
+<p>630 the</p>
+<p>Orient, dated fol.</p>
+<p>E-ajapura, but many Samvat 1734 pages</p>
+<p>1677), injured by water and imperfectly restored), and the Bodleian,^ MS. Sansk.</p>
+<p>Both excellent MSS., and these are most places correct each</p>
+<p>I have derived other's deficiencies. much benefit from the translations of the Upanisads, especially of work from a very remarkable piece</p>
+<p>Cowell's version, for so early a date, and from Dr. Friedlander's rendering of book Of native commentaries I have only seen that of Sahkarananda</p>
+<p>TJpanisad,* which on the Kausitaki fair interpretation text, but contains many blunders.</p>
+<p>The Upanisad the also paraphrased in part by Yidyaranya ^ in his Sarvopanisadarthawhich and nubhutiprakasa, eighth the ninth chapters, corresponding to the fifth and sixth books of the Aranyaka, are and version adopted printed</p>
+<p>Cowell's follow the edition,</p>
+<p>Sahkarananda, explained by</p>
+<p>This probably the fact that Sahkarananda is described as the teacher of Madhavacarya ^ details, see my<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">9</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">10</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">11</a></sup><sup id="fnref:p16-4"><a class="footnote-ref" href="#fn:p16-4">12</a></sup></p>
+<p>but these authors prevailed the south,^ inferior its validity is shown by the fact that Sankara ^ followed the other</p>
+<p>Ramatlrtha on MaitrayanI Upanisad,</p>
+<p>2, quotes v, text. from and upper age ordinary the the version, limit for Sankarananda's version is uncertain. A word may be said in conclusion on the philosophic merit</p>
+<p>Its contribution to thought of the Upanisad.</p>
+<p>lies where the unity interdependence of consciousness, the of the sense, the activity of sense, and the objects of sense, organs of and some miity expressed with their consciousness are and</p>
+<p>Such passages truth represent the clearness detail.</p>
+<p>the Upanisads step which highest further doctrine the identifies this unity with the Brahman and finds the macrocosm in the microcosm is conceived rather religiously or mystically is any attempt made than nor prove philosojDhically, while the unity consciousness established tolerable</p>
+<p>No doubt the Upanisad stands on a much lower arguments.</p>
+<p>thought than the</p>
+<p>Theastetus or Parmenides, or the j)lane de Anima, and ideas of Plato and Aristotle the are infinitely more and complicated but the fact remains that the subtle earlier date—does Upanisad—probably deal with philohowever much sophic problem j)hilosophic that spirit, spirit may be confused by mythology.</p>
+<p>should be noted</p>
+<p>Brahmanic and that this section origin, that the deal with pure mythology in the speculations</p>
+<p>Citra doctrine of the paths after death, a fact which led Max M tiller to the Ksatriyas a special ascribe interest this unj^hilotopic, and sophical speaks well scarcely for their theoretical devotion to pure knowledge as against ritual.</p>
+<p>; Winternitz &amp; Keith, Bodl. Catal., p. 75.</p>
+<p>Hall, p. 116<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">13</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">14</a></sup></p>
+<p>in a satisfactory</p>
+<p>The exceptions are mainly in the case condition.</p>
+<p>to the rule meaning whose which forms obvious, but contradict established grammatical rules.^</p>
+<p>It is obvious that the tradition was between</p>
+<p>Vedic forms and mere unable discriminate blunders, and no reasonable textual scholarship will hesitate to amend all the forms given by Cowell as</p>
+<p>' strange solecisms which sometimes half remind of the of the</p>
+<p>Lalita giithas</p>
+<p>' from the Upanisad, though the mode of emendation Yistara may be doubtful.</p>
+<p>is uncertain whether we</p>
+<p>In other cases have a rare usage or a text</p>
+<p>For example, in</p>
+<p>7, we error.</p>
+<p>Sarvajit KausTtaki, yad ahordtrdhhijam pdpam have said akarot sam fad vrhJde, where the imperfect ^ stands in a curious</p>
+<p>Or again, here probably relation to the present, historical.^ vd, where</p>
+<p>4, Saukariinanda reads dhunute rd cannot be is by Max</p>
+<p>He renders</p>
+<p>Miiller and ignored</p>
+<p>Deussen.</p>
+<p>and kmnpanena,</p>
+<p>Cowell regards asvd romdiii iva this</p>
+<p>Yet a mere to doubt that hardlj' possible possible.</p>
+<p>of dlmnumte, in some</p>
+<p>MSS., and actuall}^ read transposition that again an error dJuuwdte, the verb being for intransitive. Or again, in vi, 2</p>
+<p>3, we cannot accejDt a masculine nominative</p>
+<p>On the other</p>
+<p>(Berlin MS.), hrJiat, or in iv, 4, abhi vdtdt etc. hand, genuine archaisms e.g., svapnyayd in</p>
+<p>15, yojuexist, in a Re in iii, 7, and in several other cases the evidence darah for hyper-Sandhi where convincing udgltho- 2)ci(ra)sraya/i must represent ud(jU/ia upa°.</p>
+<p>Or again, in vii, 2 and genitive asya remarkable,* but the certain, viii, may perhaps be compared with fdha maJidvratasya,</p>
+<p>Aitareya Aranyaka,</p>
+<p>1, though the following words can be there</p>
+<p>Viz., nidnca praiti (read piirvd praju</p>
+<p>(si.^inca or sisikta) for pfirmh prajdh) in</p>
+<p>; samvesi/an (samvisyau or samvek^yan) in iv, 8</p>
+<p>; adudhani (uduUiam or aduduhat) in iv, 10 veti {&gt;'yeti) in v, v, 5, etc.</p>
+<p>Cf. the curious use of ajayat in Maitraj^anl Sanihita, iv, 3,</p>
+<p>1, discussed by Delbriick, Festgruss an BohtUngk-, p. 25, and Synt. Forsch., ii, 89 seq. v, 279, 577, 586. ^ This use the present historical doubtful,</p>
+<p>Delbriick,</p>
+<p>Syyit.</p>
+<p>it may here be the and ii, 90 v, 278 Forsch., true present,</p>
+<p>Sarvajit Kausltaki then being course quite possible akarot alive, vsrhich becomes even more difficult.</p>
+<p>Cf. the with vid, Synt. Forsch., v, 159</p>
+<p>Caland, Altind. Zauhergen. ritual, p. 18, n. more construed with the the easily genitive. accusative with man, subjects being the the same, is against the Vedic use observed but occurs seq., vii, The secondary character is shown the genitive hrii,'^ and of viii, 11, by the use yo 'tra vicikitset saTialcdram with rte nakaram iti, where usual Briihmana eva bfuijdd the conrequires the person, ii, 17 struction first viii, and in the parallel Aitareya version.^</p>
+<p>So in viii,</p>
+<p>1, and xi, 8, tsarmlr and Sdviirlr present apparent feminine nominatives in which may be pseudo-antiquities or merely errors of the text, as is suggested by the fact that the former word is very variously read in the parallel passages and the latter occurs only in one the other having the of the MSS., correct form.* viii, the MSS. agree in reading the accusative jyaram, which is quite impossible, and so forth.</p>
+<p>Stpit. Forsck., V, 104, 179.</p>
+<p>Ibid., p. 162.</p>
+<p>7/0 vai kdmayetdnnddah sydd iti.</p>
+<p>Cf. Maitrayani Samhita,</p>
+<p>1, 11 saballs in Taittiriya Samhita, ^iv,</p>
+<p>11, 5, but saball in Katliaka Samhita, xxxix, 10</p>
+<p>; glmtakarkarlr in Saiikhayana Srauta Sutra, xvii, 3, 12 ghdtarir, ibid., 15.</p>
+<p>Adliydya Prajapati is the year ;'</p>
+<p>the Mahiivrata is his body therefore one one should not another, place that recite for lest the Mahavrata</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0020.jpg" alt="Page 20 of the scan: a picture, a plate or a page with little text." loading="lazy" width="500" height="824">
+<figcaption><strong>Scan page 20.</strong> Page 20 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 11–20 of the <a href="https://archive.org/details/sankhayanaaranya00keitrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p12-1">
+<p>bald head *</p>
+<p>and presence mentioned</p>
+<p>as antiquated and</p>
+<p>obsolete.^ ^ None of these measures can be fixed with certainty</p>
+<p>cf. Hopkins on</p>
+<p>Z.D.M.G., Ivi, 347. Epic Measures, J.A.O.S., xxiii, 147 seq.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>Avaghatarikd,</p>
+<p>godhdvlndkd,</p>
+<p>kdndavlnd,</p>
+<p>aldbuv'ma,</p>
+<p>ghdtakarkari,</p>
+<p>Sayana's comm.</p>
+<p>on Aitareya Aranyaka, picchord,</p>
+<p>the</p>
+<p>list in</p>
+<p>etc. V, 1, 5, quoted from Apastamba.&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-3">
+<p>Sankhayana Srauta Sutra, xvii, 1-6.&#160;<a class="footnote-backref" href="#fnref:p12-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Saiikhayana Srauta Sutra, xvii, - Now</p>
+<p>most</p>
+<p>and</p>
+<p>admirably</p>
+<p>Caland</p>
+<p>Henry,</p>
+<p>fully</p>
+<p>described L''Agnisto7na, Paris, 1906,^1907. ^ For</p>
+<p>morning</p>
+<p>and</p>
+<p>the</p>
+<p>Sastras</p>
+<p>the Marutvatlya,</p>
+<p>see Sankhayana, xvii, 8 Ibid., xvii, 10-12, ^ See plan in Eggeling, S.B.E., xxvi, followed in L'Agnistmna.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>Sankhayana</p>
+<p>Srauta</p>
+<p>Other</p>
+<p>accounts</p>
+<p>Sutra,</p>
+<p>6-15,</p>
+<p>xvii, the ritual are given in Latyayana Srauta Sutra,</p>
+<p>; Katyayana</p>
+<p>iii, 10 -iv, 3</p>
+<p>xiii, 3; Tandya Mahabrahmana, v, 5, 6 Srauta Sutra,</p>
+<p>; Taittinya Samhita,</p>
+<p>; Brahmana,</p>
+<p>; Aitareya Aranyaka, v.</p>
+<p>See Hillebrandt, vii, 5, 9</p>
+<p>i, 2, 6, 7 Mom. Forsch., v, 299 seq.</p>
+<p>; below, pp. 73 seq.&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Sankhayana Srauta Sutra, xvii, 16; 17.</p>
+<p>On somsaroSm, cf. L'Agnistoma, p. 232.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>Ed.</p>
+<p>and</p>
+<p>Cowell,</p>
+<p>1861</p>
+<p>one</p>
+<p>trans,</p>
+<p>Bibl.</p>
+<p>Ind.,</p>
+<p>trans, by Max Upanisads in Anandasrama</p>
+<p>series, 1895;</p>
+<p>Miiller, S.B.E., (2nd ed., 1900)</p>
+<p>de Harlez, Louvain, 1887</p>
+<p>Deussen, Sechzig UpanishacVs</p>
+<p>I follow in my version the recension adojjted des Veda, 1897, pp. 21-58.</p>
+<p>make</p>
+<p>variants which</p>
+<p>The Cowell,</p>
+<p>noting</p>
+<p>the</p>
+<p>sense</p>
+<p>all</p>
+<p>difterent. Upanisad</p>
+<p>is analysed after Anquetil du Perron's version and a Chambers MS. by Weber, Ind.</p>
+<p>i, 392-420.</p>
+<p>usual, Anquetil's</p>
+<p>version</p>
+<p>Stud., now of no real service.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-3">
+<p>Deussen, Phil, of the Upanishads, pp. 336, 337.</p>
+<p>Four new</p>
+<p>are added Ibid., pp.</p>
+<p>definitions</p>
+<p>the</p>
+<p>original twelve.&#160;<a class="footnote-backref" href="#fnref:p15-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>For further</p>
+<p>article, J.R.A.S., 1908, pp. 363-88, which deals also with the probable date of the several parts of the Aranyaka. The relations of the Aranyaka to the Aitareya Aranyaka are fully discussed in my edition of the</p>
+<p>seq., and in the explanatory notes),</p>
+<p>latter (pp. 30</p>
+<p>names</p>
+<p>which</p>
+<p>found</p>
+<p>index</p>
+<p>proper</p>
+<p>the</p>
+<p>the</p>
+<p>will</p>
+<p>also</p>
+<p>full index to Adhyayas vii-xv, and Sahkhayana, the text of and a very</p>
+<p>Adhyayas</p>
+<p>and</p>
+<p>index</p>
+<p>Jacob's Concordance</p>
+<p>includes the full</p>
+<p>Aranyaka and Upanisad.</p>
+<p>For the</p>
+<p>of the</p>
+<p>Saiikhayana Srauta</p>
+<p>relation Sutra, see my note, J.R.A.S.,</p>
+<p>410-12</p>
+<p>Eggeling, S.B.E.,</p>
+<p>1907, pp.</p>
+<p>xliv, pp. xliv seq.</p>
+<p>The MS. was very kindly lent to me - Weber, Berlin CaiaL, by the Royal Library, through the India Office, by Prof. Pischel's suggestion.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Winternitz &amp; Keith, Bodl. CataL, p. 60.</p>
+<p>; cf Max Miiller, S.B.E.,&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>In Cowell's edition&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-4">
+<p>That is, Madhava</p>
+<p>; see Klemm, Gurupiijakaumudl, pp. 41 seq.</p>
+<p>Max</p>
+<p>; Deussen,</p>
+<p>Bibliogr.</p>
+<p>Hall,</p>
+<p>hid.,</p>
+<p>Miiller, Phil, of the Upanishads, p. 29.&#160;<a class="footnote-backref" href="#fnref:p16-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>In the Telugu</p>
+<p>edition, Madras, 1883,</p>
+<p>of 108 Upanisads, there</p>
+<p>is no Kausitaki</p>
+<p>Deussen,</p>
+<p>Sechzig</p>
+<p>Upcmishad^s,</p>
+<p>but</p>
+<p>533,</p>
+<p>534),</p>
+<p>known</p>
+<p>129</p>
+<p>Andhrika included</p>
+<p>collection</p>
+<p>Uijanisads</p>
+<p>the</p>
+<p>made Brahmanas,</p>
+<p>1850-1,</p>
+<p>Telingana,</p>
+<p>Sir</p>
+<p>Elliot, Eggeling, India</p>
+<p>and</p>
+<p>agrees with</p>
+<p>Sankarananda's</p>
+<p>Catal.,</p>
+<p>122,</p>
+<p>Office</p>
+<p>Anquetil usually follows recension.</p>
+<p>Cowell,</p>
+<p>viii.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>Cowell,</p>
+<p>Deussen,</p>
+<p>Phil,</p>
+<p>Upa7iishads,</p>
+<p>the</p>
+<p>of the</p>
+<p>gives references to Badarayana's Sutra.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="the-sankhayana-aranyaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE SANKHAYANA ARANYAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE SANKHAYANA ARANYAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

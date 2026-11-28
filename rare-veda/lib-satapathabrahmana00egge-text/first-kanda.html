@@ -1,0 +1,702 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-satapathabrahmana00egge-text/first-kanda.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="second-brahmana.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. FIRST KANDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-first-kanda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. FIRST KANDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Satapatha-brahmana, according to the text of the Madhyandina school (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. FIRST KANDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="first-kanda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. FIRST KANDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-first-kanda" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 FIRST KANDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Second BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmajva.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Fifth Brahmajva
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Fifth BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-adhyaya-first-brahmaata.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Seventh Adhyaya. First Brahmaata
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-adhyaya-first-brahmajva.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Eighth Adhyaya. First Brahmajva
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECOND KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-braiimana.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Second Braiimana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmaa-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Second Brahmaa^a
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-kanda-4-adhyaya-3-brahmaata.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. II KANDA, 4 ADHYAYA, 3 BRAHMAATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Third BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-first-kanda" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 FIRST KANDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-first-kanda">Chapter 1: FIRST KANDA<a class="headerlink" href="#chapter-1-first-kanda" title="Permanent link">&para;</a></h1>
+<h2 id="11-first-kanda">1.1 FIRST KANDA<a class="headerlink" href="#11-first-kanda" title="Permanent link">&para;</a></h2>
+<p>FIRST KAiVZ^A. THE DAR5APUR.VAMASA-ISH7i OR NEW AND</p>
+<p>FULL-MOOX SACRIFICES.</p>
+<p>First Adhyaya. First Brahmajs-a.</p>
+<p>A. The Vow of Abstdcexce. Each of the two half-monthly sacrifices, the regular performance of which is enjoined on the Brahmawical householder for a period of thirty years from the time of his performance of the ceremony of agny-adhana, or setting up of a fire of his own, — according to some authorities even for the rest of his life — usually occupies the greater part of two consecutive days. Whilst the first day — the upavasatha or fast-day — is chiefly taken up with preparatorj' rites, such as the sweeping and trimming of the fire-places and lighting of the fires ; and the formal taking of the vow of abstinence (vrata) by the sacrificer and his wife; the second day is reserved for the main performance of the sacrifice. As to the exact days of the month appointed for these ceremonies, there is some diflference of opinion among native authorities, some of them deciding in favour of the last two days of each half of the lunar month, whilst the generality of ritualistic writers consider the first day of the half-month — or the first and sixteenth day of the month respectively — to be the proper time for the main performance. The personal restrictions involved in the householder's entering on the vrata include chiefly the abstention from certain kinds of food, especially meat, and from other carnal pleasures; the cutting (optional, according to some) of the beard and hair, except the crest-lock ; the sleeping on the ground in one of the chief fire-houses ; and the obserance of silence during the ceremonies. It was, however, permitted to compress the two-days'</p>
+<p>[12] B rites of the Full-moon sacrifice into one single day, in which case some of these restrictions would of course not be applicable. The ceremonies begin with the preparation of the sacrificial fires. [First, the fivefold lustration successively of the Ahavaniya and Dakshiwagni fire-places, to render them fit for receiving the fire from the Garhapatya or householder's fire, viz. by thrice sweeping the hearths; thrice besmearing them with gomaya; drawing three lines across them from west to east, or south to north, with the wooden sword (sphya); removing the dust from the lines with the thumb and ring-finger; and thrice sprinkling the lines with water] Then the Adhvaryu performs the agny-uddhara«a, or twice taking out of the fire from the Garhapatya, and putting it successively on the forepart of the Ahavaniya and Dakshiwagni hearths. After this takes place the agny-anvadhana, or putting (fuel) on the fires, by either the householder or the Adhvaryu ; two logs being put on each of the three fires. This may be done in three different ways, viz. first on the Ahavaniya, then on the Garhapatya, and last on the Dakshiwagni, in which case the first log is put on by him whilst muttering the verse Rig-veda X, 128, i (Taitt. S. IV, 7, 14, i), ' Let there be lustre, O Agni, at my invocations !' &amp;c., the second log silently. Or the first logs are put on with one of the three mystical words 'bhiar, bhuva^, svar' on the Garhapatya, Dakshi7/agni, and Ahavaniya successively, and the second logs again silently. Or both logs may be put on silently, the order of fires being in that case the one in which they originate, viz. Garhapatya, Ahavaniya, and Dakshi«agni. In the afternoon the householder and his wife partake of the vratopaniya or fast-day food (prepared chiefly of rice, barley, or mudga beans) with clarified butter ; whereupon they take the vow in the manner prescribed in the Brahma«a. In the evening, immediately after sunset, and on the following morning just before sunrise, the householder has, as usual, to perform the Agnihotra, a burnt-offering of fresh milk, which has to be made by him twice daily, with certain exceptions, from the Agnyadhana to the end of his life.</p>
+<p>I. He who is about to enter on the vow, touches water ^, whilst standing between the Ahavaniya ^ The statements enclosed in brackets [ ] are drawn from the comments and Paddhati on Katyayana's ^rauta-siitra. "^ I. e. ' he dips his hand into water contained in a vessel,' Schol. Katy. .S'r. S. I, 10, 14. According to the general rule there given. and Garhapatya fires, with his face turned towards east. The reason why he touches water is, that man is (sacrificially) impure on account of his speaking untruth ; and because by that act an internal purification (is effected), — for water is indeed (sacrificially) pure. 'After becoming sacrificially pure, I will enter on the vow/ thus (he thinks); for water is indeed purifying. * Having become purified through the purifying one, I will enter on the vow,' thus (he thinks, and) this is the reason why he touches water.</p>
+<p>2. Looking towards the (Ahavaniya) fire^, he enters on the vow, with the text (Va^. S. I, 5 a): * O Agni, Lord of Vows ! I will keep the vow ! may I be equal to it, may I succeed in it ! ' For Agni is Lord of Vows to the gods, and it is to him therefore that he addresses these words. In the words, ' I will observe the vow ; may I be equal to it ; may I succeed in it,' there is nothing that requires explanation.</p>
+<p>3. After the completion (of the sacrifice) he divests himself (of the vow), with the text (Vaf. S. II, 28a), ' O Agni, Lord of Vows ! I have kept the vow ; I have been equal to it ; I have succeeded in the same purificatory act has to be repeated whenever, in the course of ceremonial performances, a sacrificial formula or prayer has been used, which is addressed to, or directed against, Rudra, the Rakshas and Asuras, and the Manes ; or one directed against some specified enemy of the sacrificer with the view of exorcising or averting the evil influences with which the latter is supposed to be threatened from that quarter ; or lastly, when a touching of one's self has taken place, either accidentally or as part of the ceremonial.<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">1</a></sup> it ; ' for he who has attained the completion of the sacrifice, has indeed been equal to it ; and he who has attained the completion of the sacrifice, has succeeded in it. It is in this way that most (sacrificers) will probably enter on the vow ; but one may also enter on it in the following way.</p>
+<p>4. Twofold, verily, is this, there is no third, viz. truth and untruth. And verily the gods are the truth, and man is the untruth. Therefore in saying (Va^. S. I, 5 b), 'I now enter from untruth into truth,' he passes from the men to the gods ^</p>
+<p>5. Let him then only speak what is true ; for this vow indeed the gods do keep, that they speak the truth ; and for this reason they are glorious : glorious therefore is he who, knowing this, speaks the truth.</p>
+<p>6. After the completion (of the sacrifice) he divests himself (of the vow), with the text (Va^. S. II, 28 b) : * Now I am he who I really am.' For, in entering upon the vow, he becomes, as it were, non-human; and as it would not be becoming for him to say, ' I enter from truth into untruth ;' and as, in fact, he now again becomes man, let him therefore divest himself (of the vow), with the text ' Now I am he who I really am.'</p>
+<p>7. Now then of the eating (or) fasting ^. And on this point Asha^^/^a Savayasa, on the one hand, was of opinion that the vow consisted in fasting. For assuredly, (he argued,) the gods see through the mind of man ; they know that, when he enters on this<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">2</a></sup> VOW, he means to sacrifice to them the next morning. Therefore all the gods betake themselves to his house, and abide by (him or the fires, upa-vas) in his house; whence this (day) is called upa-vasatha^</p>
+<p>8. Now, as it would even be unbecoming for him to take food, before men (who are staying with him as his guests) have eaten ; how much more would it be so, if he were to take food before the gods (who are staying with him) have eaten : let him therefore take no food at all.</p>
+<p>9. Ya^;^avalkya, on the other hand, said: 'If he does not eat, he thereby becomes a sacrificer to the Manes ; and if he does eat, he eats before the gods have eaten : let him therefore eat what, when eaten, counts as not eaten.' For that of which no offering is made, even though it is eaten, is considered as not eaten. When he therefore eats, he does not become a sacrificer to the Manes ; and by eating of that of which no offering is made, he does not eat before the gods have eaten.</p>
+<p>10. Let him therefore eat only what grows in the forest, be it forest plants or the fruit of trees. And in regard to this point Barku Varsh/^a said: 'Cook ye beans for me, for no offering is made of them !' This, however, he should not do ; for pulse ^ The primary meaning of upa-vas probably is 'to dwell or abide near (?the gods or fires);' its secondary and technical meaning being 'to fast,' whence upavasatha, 'a fasting or fast-day,' literally ' the abiding near (? or honouring, the gods or fires).' Cf III, 9, 2, 7. The term is more usually applied to the preliminary fast-day of the Soma-sacrifice; but the latter being considered the most solemn and efficacious of sacrificial rites, a strong tendency prevails to establish some kind of connection between it and the other ceremonies. Cf. Katy, ^r. S. IV, 15, 36. serves as an addition to rice and barley; and hence he increases the rice and barley by means of it : let him therefore eat only what grows in the forest.</p>
+<p>II. Let him sleep that night in the house of the Ahavaniya fire or in the house of the Garhapatya fire. For he who enters on the vow approaches the gods ; and he sleeps in the midst of those very gods whom he approaches. Let him sleep on the ground ^ ; for from below, as it were, one serves one's superior.</p>
+<p>B. The Preparation of the Offerings. After the morning's performance of the Agnihotra and the<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">3</a></sup> to some, the sacrificer) further says, ' O Lord of speech, protect the sacrifice !' after which he betakes himself to the Brahman's seat (south of the Ahavaniya), and whilst [standing north of it, with his face turned eastward and] looking on it, he mutters : ' Avaunt ! unholy one (daidhishavya, lit. son of a re-married woman)! take thee away from here and seat thee on another's seat who is less exalted (pakatara) than we !' He takes one blade of grass from the seat and flings it towards south-west (the region of the Rakshas or evil spirits) with the formula : ' Expelled is sin with him whom we detest!' and then sits down with the formula: 'Here I sit on the seat of Brzliaspati, at the command of the divine Savit;/! This I proclaim to the fire, this to the wind, this to the earth 1 ' Here he remains seated, with his face towards the Ahavaniya fire, to watch the progress of the ceremony and give directions, whenever he is appealed to. When the full or new-moon sacrifice is performed for the first time, it should be preceded by the Anvarambhawiya offering, performed in much the same way as the Paurwamasi, except that the oblations themselves consist of a rice cake on eleven potsherds for Agni and Vishwu, a potful of boiled (rice) grains (&gt;^aru) for Sarasvati; and a rice cake on twelve potsherds for Sarasvat ; the priest's fee on this occasion consisting of a cow four years old, or a pair of cattle, instead of the Anvaharya mess. Katy. Sr. IV, 5, 22-23.</p>
+<p>12. By way of his first act on the following morning he (the Adhvaryu priest) betakes himself to the water, and brings water forward ^ : for ^ He, in the first place, pours water into a jug [usually made of varawa wood (Cratasva Roxburghii), four-cornered, about a span or twelve fingers' breadths deep and four fingers' breadths square, and furnished with a handle], puts it down north of the Garhapatya fire, and touches it with the formula : ' I, the existent, will operate with thee(?tva karishyami), Oexistent one!' He then addresses himself to the Brahman : ' O Brahman ! shall I bring the water forward ? ' and to the patron or sacrificer : ' Sacrificer, restrain thy speech ! ' The Brahman, — after muttering the mantra (as he does, with certain modifications, on similar occasions when his permission is asked in the course of the performance) : ' Lead on the sacrifice ! gladden the deities ! May the sacrificer be on the vault of heaven ! Where the world of the seven pious /f/shis is. thither do thou lead this sacrifice and sacrificer !' — replies aloud : ' Hail (om) ! bring forward!' water is (one of the means of) sacrifice. Hence by this his first act he approaches (engages in) the sacrifice ; and by bringing (water) forward, he spreads out (prepares) the sacrifice.</p>
+<p>IT,. He brings it forward with those mysterious words (Va^. S. I, 6): 'Who (or Pra^apati) joins (or yokes) thee (to this fire) V He joins thee. For what (or, for Pra^cLpati) does he join thee ? For that (or him) he joins thee!' For Pra^apati is undefined^ (mysterious); Pra^apati is the sacrifice: hence he thereby yokes (gets ready for the performance) Pra^apati, this sacrifice.</p>
+<p>14. The reason why he brings forward water is, that all this (universe) is pervaded by water ^; hence by this his first act he pervades (or gains) all this (universe).</p>
+<p>15. And whatever here in this (sacrifice) the Hotr/, or the Adhvaryu, or the Brahman, or the Agnidhra, or the sacrificer himself, does not succeed in accomplishing, all that is thereby obtained (or made good).</p>
+<p>16. Another reason why he brings forward water is this : whilst the gods were engaged in performing sacrifice, the Asuras and Rakshas forbade (raksh)<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">4</a></sup> them, saying, ' Ye shall not sacrifice ! ' and because they forbade (raksh), they are called Rakshas.</p>
+<p>1 7. The gods then perceived this thunderbolt, to wit, the water : the water is a thunderbolt, for the water is indeed a thunderbolt ; hence wherever it goes, it produces a hollow (or depression of ground) ; and whatever it comes near, it destroys (lit. it burns up). Thereupon they took up that thunderbolt, and in its safe and foeless shelter they spread (performed) the sacrifice. And thus he (the Adhvaryu priest) likewise takes up this thunderbolt, and in its safe and foeless shelter spreads the sacrifice. This is the reason why he brings forward water.</p>
+<p>18. After pouring out some of it (into the jug) he puts it down north of the Garhapatya fire. For water (ap) is female and fire (agni) is male; and the Garhapatya is a house : hence a copulation productive of offspring is thereby effected in this house. Now he who brings forward the water, takes up a thunderbolt ; but when he takes up the thunderbolt, he cannot do so unless he is firmly placed ; for otherwise it destroys him.</p>
+<p>19. The reason then why he places it near the Garhapatya fire is, that the Garhapatya is a house, and a house is a safe resting-place ; so that he thereby stands firmly in a house, and therefore in a safe resting-place : in this way that thunderbolt does not destroy him, — for this reason he places it near the Garhapatya fire.</p>
+<p>20. He then carries it north of the Ahavaniya fire ^. For water is female and fire is male : hence ^ After the water has been brought forward by the Adhvaryu from the house of the Garhapatya fire, its technical name is Prawita,^, a copulation productive of offspring is thereby effected. And in this way alone a regular copulation can take place, since the woman lies on the left (or north) side of the man.</p>
+<p>2 1 . Let nobody pass between the water (and the fire), lest by passing between them he should disturb the copulation which is taking place. Let him set the water down without carrying it beyond (the north side of the fire, i. e. not on the eastern side); nor should he put it down before reaching (the north side, i. e. not on the western side). For, if he were to put the water down after carrying it beyond, — there being, as it were, a great rivalry between fire and water, — he would cause this rivalry to break forth on the part of the fire ; and when they (the priests and the sacrificer) touch the water of this (vessel), he would, by carrying it and setting it down beyond (the northern side), cause the enemy to rise (spirt) in the fire. If, on the other hand, he were to put it down before gaining (the northern side), he would not gain by it the fulfilment of the wish for which it has been brought forward. Let him therefore put it down exactly north of the Ahavaniya fire.</p>
+<p>2 2. He now strews sacrificial grass all round (the fires) and fetches the utensils, taking two at a<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">5</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">6</a></sup><sup id="fnref:p62-3"><a class="footnote-ref" href="#fn:p62-3">7</a></sup> time, viz. the winnowing basket and the Agnihotra ladle, the wooden sword and the potsherds, the wedge and the black antelope skin, the mortar and the pestle, the large and the small mill-stones. These are ten in number ; for of ten syllables consists the Vira^ (metre), and radiant (vira^)i also is the sacrifice : so that he thereby makes the sacrifice resemble the Vira^. The reason why he takes two at a time is, because a pair means strength ; for when two undertake anything, there is strength in it. Moreover, a pair represents a productive copulation, so that a productive copulation (of those respective objects) is thereby effected.</p>
+<p>Second BRAiiMAiVA.</p>
+<p>I. Thereupon he takes the winnowing basket and the Agnihotra ladle ' with the text (Va^. S. I, 6 b): 'For the work (I take) you, for pervasion (or accomplishment) you two ! ' For the sacrifice is a work hence, in saying 'for the work you two,' he says, 'for the sacrifice.' And 'for pervasion you two,' he says, the other hand, following Apastamba, interprets it to the effect that on the eastern and western sides he strews the grass with its tops turned northward, and on the southern and northern sides with the tops turned eastward. ^ Or, 'and the sacrifice also is Vira^,' as the scholiast interprets the passage on the ground that at the performance of the G^yotish/oma 190 stotriya verses are used, and that this number is dividable by ten, the number of syllables in the Vira^ metre; cf. Weber, Ind. Streifen I, 36, note 4. See also X, 4, 3, 21, where the fire is identified with the vira^ on the ground that there are ten fires, viz. eight dhishwya fires and the Ahavaniya and Garhapatya. In VIII, 4, 5, 5 vira^ is explained as ' that which rules.' ^ For the Agnihotra-havawi or ladle used for making the morning and evening milk-oblations, see note on I, 3, i, i. tor the winnowing basket (.yurpa), see I, i, 4, 19 seq. because he, as it were, pervades (goes through, accomplishes) the sacrifice.</p>
+<p>2. He then restrains his speech ; for (restrained) speech means undisturbed sacrifice ; so that (in so doing) he thinks : * May I accomplish the sacrifice!' He now heats (the two objects on the Garhapatya), with the formula (Va^. S. I, 7 a) : * Scorched is the Rakshas, scorched are the enemies!' or (Vaf. S. I, 7b):' Burnt out is the Rakshas, burnt out are the enemies ! '</p>
+<p>3. For the gods, when they were performing the sacrifice, were afraid of a disturbance on the part of the Asuras and Rakshas: hence by this means he expels from here, at the very opening^ of the sacrifice, the evil spirits, the Rakshas. 4. He now steps forward (to the cart -), with the text (Va^. S. I, 7 c) : 'I move along the wide aerial realm.' For the Rakshas roams about in the air, rootless and unfettered in both directions (below and above) ; and in order that this man (the Adhvaryu) may move about the air, rootless and unfettered in both directions, he by this very prayer renders the atmosphere free from danger and evil spirits.</p>
+<p>5. It is from the cart that he should take (the rice required for the sacrifice). For at first the cart (is the receptacle of the rice) and afterwards this hall;<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">8</a></sup> and because he thinks 'what was at first (in the cart, and hence still unimpaired by entering the householder's abode), that I will operate upon ; ' for that reason let him take (rice) from the cart.</p>
+<p>6. Moreover, the cart represents an abundance; for the cart does indeed represent an abundance hence, when there is much of anything, people say that there are ' cart-loads ' of it. Thus he thereby approaches an abundance, and for this reason he should take from the cart.</p>
+<p>7. The cart further is (one of the means of) the sacrifice ; for the cart is indeed (one of the means of) sacrifice. To the cart, therefore, refer the (following) Ya^s-texts, and not to a store-room, nor to a jar. The i?/shis, it is true, once took (the rice) from a leathern bag, and hence, in the case of the 7?/shis, the Ya^s-texts applied to a leathern bag. Here, however, they are taken in their natural application. Because he thinks 'from (or, by means of) the sacrifice I will perform the sacrifice/ let him, therefore, take (rice) from the cart.</p>
+<p>8. Some do indeed take it from a (wooden) jar. In that case also he should mutter the Ya^us-texts without omitting any ; and let him in that case take (the rice) after inserting the wooden sword ^ under 14 SATAPATIIA-BRAHMAiVA. (the jar). He does so, thinking 'where we want to yoke, there we unyoke;' for from the same place where they yoke, they also unyoke. 9. (Like) fire, verily, is the yoke of that very cart; for the yoke is indeed (like) fire: hence the shoulder of those (oxen) that draw this (cart) becomes as if burnt by fire. The middle part of the pole behind the prop represents, as it were, its (the cart's) altar^; and the enclosed space of the cart (which contains the rice) constitutes its havirdhanam (receptacle of the sacrificial food) ^.</p>
+<p>10. He now touches the yoke, with the text (Va^. S. I, 8 a) : ' Thou art the yoke (dhur) ; injure (dhtirv) thou the injurer ! injure him that injures us ! injure him whom we injure !' For there being a fire in the yoke by which he will have to pass when he fetches the material for the oblation, he thereby propitiates it, and thus that fire in the yoke does not injure him when he passes by.</p>
+<p>11. Here now Aru;^i said: 'Every half-moon^ I destroy the enemies.' This he said with reference to this point. ^ The pole of an Indian cart consists of two pieces of wood, joined together in its forepart and diverging towards the axle. Hence, as Saya«a remarks, it resembles the altar in shape, being narrower in front and broader at the back, the altar measuring twenty-four cubits in front and thirty cubits at the back. At the extreme end of the pole a piece of wood is fastened on, or the pole itself is turned downwards, so as to serve as a prop or rest (popularly called ' sipoy ' in Western India, and ' horse ' in English). ^ The havirdhana (-ma«&lt;/apa) is a temporary shed or tent erected on the sacrificial ground for the performance of the Soma-sacrifice, in which the two carts containing the Soma-plants are placed. These carts themselves, however, are also called havirdhana. Cf. IV, 6, 9, loseq. ; III, 5, 3, 7.<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">9</a></sup></p>
+<p>1 2. Thereupon, whilst touching the pole behind the prop, he mutters (Va^. S. I, 8 b-9 a) : ' To the gods thou belongest, thou the best carrying one, the most firmly joined ^, the most richly filled ^, the most agreeable (to the gods), the best caller of the gods ! ' ' Thou art unbent, the receptacle of oblations; be thou firm, waver not!' Thus he eulogises the cart, hoping that he may obtain the oblation from the one thus eulogised and pleased. He adds (Va^. S. I, 9 b), ' May thy Lord of Sacrifice not waver ! ' for Lord of Sacrifice is the sacrificer, and it is for the sacrificer, therefore, that he thus prays for firmness.</p>
+<p>13. He now ascends (the cart by the southern wheel), with the text (Va^. S. I, 9 c): 'May Vish;^u ascend thee ! ' For Vishwu is the sacrifice ; by striding (vi-kram) he obtained for the gods this all-pervading power (vikranti) which now belongs to them. By his first step he gained this very (earth), by the second the aerial expanse, and by the last step the sky. And this very same pervading power Vish;m, as sacrifice, by his strides obtains for him (the sacrificer).</p>
+<p>14. He then looks (at the rice) and (addressing the cart) mutters (Vd^. S. I, 9 d) : * Wide open (be<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">10</a></sup> thou) to the wind ! ' For wind means breath ; so that by this prayer he effects free scope for the air of the (sacrificer's) breath.</p>
+<p>15. With the text (Vaf. S. I, 9 e), 'Repelled is the Rakshas!' he then throws away whatever (grass, &amp;c.) may have fallen on it. But if nothing (have fallen on it), let him merely touch it. He thereby drives away from it the evil spirits, the Rakshas.</p>
+<p>16. He touches (the rice), with the text (Va^. S. I, 9 f), 'Let the five take!' for five are these fingers, and fivefold also is the sacrifice ^ ; so that he thereby puts the sacrifice on it (the cart).</p>
+<p>1 7. He then takes (the rice), with the text (Va^. S. I, 10 a, b): 'At the impulse (prasavana) of the divine Savitr/, I take thee with the arms of the Ai^vins, with the hands of P^ishan, thee, agreeable to Agni!' For Savitrz is the impeller (prasavitrz) of the gods : therefore he takes this as one impelled by SsLVitrz. 'With the arms of the Ai"vins,' he says, because the two A-Jvins are the Adhvaryu priests (of the gods). 'With the hands of Pdshan,' he says, because Pushan is distributer of portions (to the gods), who with his own hands places the food before them. The gods are the truth, and men are the untruth : thus he thereby takes (the rice) by means of the truth.</p>
+<p>I KANDA, I ADHYAYA, 2 BRAHMAiVA, 20. I J</p>
+<p>1 8. He now announces (the oblation) to the deity (for whom it is intended). For when the Adhvaryu is about to take the oblation, all the gods draw near to him, thinking, ' My name he will choose ! my name he will choose !' and among them who are thus gathered together, he thereby^ establishes concord.</p>
+<p>19. Another reason for which he announces (the oblation) to the deity, is this : whichever deities are chosen, they consider it as an obligation that they are bound to fulfil whatever wish he entertains whilst taking (the oblation) ; and for that reason also he announces it to the deity. After taking the oblations (to the other deities) in the same way as before^, —</p>
+<p>20. He touches (the rice that is left), with the text (Va^. S. I, II a): 'For existence (or, abundance, — I leave) thee, not for non-offering^!' He thereby causes it to increase again.<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">11</a></sup> 1 8 ^atapatha-brAhmaata.</p>
+<p>21. He now (whilst seated on the cart) looks towards east, with the text (Va^. S. I, ii b) : * May I perceive the light!' For that cart being covered up, its eye is thereby, as it were, affected with evil. Light, moreover, represents the sacrifice, the day, the gods, and the sun ; so that he thereby perceives this same (fourfold) light.</p>
+<p>2 2. He then descends (from the cart), with the text (Vi^. S. I, 1 1 c) : ' May those provided with doors stand firm on the earth ! ' Those provided with doors are the houses : for the houses of the sacrificer might indeed be capable of breaking down behind the back of his Adhvaryu, when he walks forward (from the cart) with the sacrifice, and might crush his (the sacrificer' s) family. By this (text), however, he causes them to stand firmly on this earth, so that they do not break down and crush (his family) ; for this reason he says : ' May those provided with doors stand firm on the earth ! ' He then walks forward (north of the Garhapatya fire), with the text(Va^. S. I, I I d), * I move along the wide aerial realm ;' the application of which is the same (as before ; see par. 4).</p>
+<p>23. In the case of one (viz. householder) whose Garhapatya fire they (the priests) use for cooking oblations, they place the utensils in the Garhapatya (house) ; and let him (the Adhvaryu) in that case put (the winnowing basket with the rice) down at the back (or west) side of the Garhapatya. But in the case of one whose Ahavaniya they use for cooking oblations, they place the utensils together in the Ahavaniya; and let him in that case put it (the rice) down at the back of the Ahavaniya. He should (in either case) do so, with the text (Va^. S. I, lie),' On the navel of the earth I place thee!' for</p>
+<p>I KAiVJDA, I ADHYAYA, 3 BRAHMAiVA, 2. 1 9 the navel means the centre, and the centre is safe from danger: for this reason he says, * On the navel of the earth I place thee !' And further, ' In the lap of Aditi {the boundless or inviolable earth) !' for when people guard anything very carefully, they commonly say that ' they, as it were, carried it in their lap ; ' and this is the reason why he says, ' In the lap of Aditi ! ' And further, ' O Agni, do thou protect this offering!' whereby he makes this oblation over for protection both to Agni and to this earth : for this reason he says, ' O Agni, do thou protect this offering!'</p>
+<p>Third BRAHMAiVA.</p>
+<p>1. He now prepares two strainers (pavitra) with the text (Va^. S. I, 12 a): ' Purifiers (or strainers, pavitra) are ye, and belonging to Vish;m!' For Vish?2u is the sacrifice ; so that he thereby says, * You belong to the sacrifice.'</p>
+<p>2. Two there are of them: for means of cleansing (pavitra) is this (wind) which here ventilates (pavate) ; and this, it is true, ventilates as one only; but on entering into man, it becomes a forward and a backward one, and they are these two, to wit, the pra?za (breathing out) and the udana (breathing up or in) 2. And as this (clarifying process) takes place<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">12</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">13</a></sup> in accordance with the measure of that (process of breathing), therefore there are two (strainers).</p>
+<p>3. There may also be three: for the vyana (or pervading vital air) ^ is a third (kind of breathing); but in reality there are only two. Having then strained the sprinkling water ^ with these two (strainers), he sprinkles with it. The reason why he strains it with the two (strainers) is this 4. Vr^'tra in truth lay covering all this (space) which here extends between heaven and earth. And because he lay covering {yri) all this, therefore his name is Vr/tra.</p>
+<p>5. Himlndra slew. He being slain flowed forth stinking in all directions towards the water ; for in every direction lies the ocean. And in consequence of this, some of the waters became disgusted, and, rising higher and higher, flowed over : whence (sprung) these grasses (of which the strainers are made) ; for they represent the water which was not putrified. With the other (water), however, some<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">14</a></sup> matter has become mixed up, inasmuch as the putrid Yrztra. flowed into it. This he now removes from it by means of these two strainers ; whereupon he sprinkles with the (sacrificially) pure water. This is the reason why he strains it through them.</p>
+<p>6. He strains it, with the text (Vaf. S. I, 12 b): ' By the impulse of Savitr/ I purify thee with this flawless purifier (or ventilator, pavitra), with the rays of the sun!' For Savitrzis the impeller (p rasa vit?'z) of the gods, so that he strains this (water) as one impelled by Savitr/. ' With this flawless purifier (ventilator, pavitra),' he says, because this (wind) which here ventilates (or purifies, pa vate) is a flawless purifier. ' With the rays of the sun,' he says, because they, the rays of the sun, are certainly purifying; and for this reason he says, 'With the rays of the sun.'</p>
+<p>7. Having taken it (the water with the ladle) in his left hand, he makes it spirt upwards with his right hand, and eulogises and glorifies it, with the text (Vaf. S. I, 12 c) : * Shining (or divine) waters ! ye the first-going, the first-drinking ^ ones ! ' For the waters are shining ; and for this reason he says, ' Shining waters ! ' ' First-going,' he calls them, because they flow towards the sea and are therefore going in front (or forwards). * First-drinking,' he calls them, because they are the first that drink of king Soma 2 and are therefore 'drinking first.' And further : * Forward now lead this sacrifice ^<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">15</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">16</a></sup><sup id="fnref:p73-3"><a class="footnote-ref" href="#fn:p73-3">17</a></sup> forward the Lord of Sacrifice, the Hberal, god-loving Lord of Sacrifice ! ' whereby he says, ' Well (lead) the sacrifice, well the sacrificer!'</p>
+<p>8. And further (Va^. S. I, 13 a): 'You Indra chose (for his companions) in the battle against Vr^'tra!' For Indra, when he was battling with Vr/tra, did choose them (the w^aters) and with their help he killed him; and for this reason he says, ' You Indra chose in the battle against Vmra !'</p>
+<p>9. 'You chose Indra in the battle against Vr/tra!' for they, too, chose Indra when he was battling with Vmra, and with them he killed him : therefore he says, 'You chose Indra in the battle against Vr/tra !'</p>
+<p>10. And further (Va^. S. I, 13d) : 'Consecrated by sprinkling are ye !' With these words he makes amends to them He then sprinkles the (first) oblation ^ One and the same meaning applies to the (whole process of) sprinkling, viz. he thereby makes sacrificially pure that (which he sprinkles).</p>
+<p>11. He sprinkles, with the text (Va^. S. I, 13 e) 'Thee, agreeable to Agni, I sprinkle!' Thus for whichever deity the oblation is intended, for that one he thereby renders it sacrificially pure. When he has in the same way as before sprinkled (all) the oblations, —</p>
+<p>12. He then sprinkles the sacrificial vessels '^ ^ He, in the first place, sprinkles the sprinkling water in the ladle with itself; and the guilt incurred in the act of consecrating it with itself, that is, with something unconsecrated, is made amends for by the accompanying formula, Say. Similarly Mahidhara<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">18</a></sup></p>
+<p>I KANDA, I ADHYAYA, 4 BRAHMAiy^A, I. 23 with the text (Va^. S. I, 13 g), 'Be ye pure for the divine work, for the sacrifice to J:he gods!' for it is for the divine work, the sacrifice to the gods, that he consecrates them. 'Whatever, that belongs to you, the impure have defiled by touching, that I hereby purify for you!' For whatever belonging to them some impure one — either a carpenter or some other impure person — has on this occasion desecrated by touching, that he thereby renders sacrificially pure for them by means of the water; and therefore he says, * Whatever, that belongs to you, the impure have defiled by touching, that I hereby purify for you ^ !</p>
+<p>Fourth BRAHMAivA.</p>
+<p>I. He now takes the black antelope skin 2, for completeness of the sacrifice. For once upon a time the sacrifice escaped the gods, and having become a black antelope roamed about. The gods having thereupon found it and stripped it of its skin, they brought it (the skin) away with them.<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">19</a></sup></p>
+<p>2. Its white and black hairs represent the Rikverses and the Saman-verses; to wit, the white the Saman and the black the Rik or conversely, the black the Saman and the white the Rik. The brown and the yellow ones, on the other hand, represent the Ya^us-texts.</p>
+<p>3. Now this same threefold science is the sacrifice ; that manifold form, that (varying) colour of this (science) is what is (represented by) this black antelope skin. For the completeness of the sacrifice (he takes the skin) : hence the rite of initiation (for the Soma-sacrifice) is likewise performed on the black antelope skin ; — for the completion of the sacrifice : hence it is also used for husking and bruising (the rice) on, in order that nothing of the oblation may get spilt ; and that, if any grain or flour should now be spilt on it, the sacrifice would still remain securely established in the sacrifice. For this reason it is used for husking and bruising upon.</p>
+<p>4. He thus takes the black antelope skin, with the text (Va^". S. I, 14 a): 'Bliss-bestowing (carman) art thou!' For /barman ('hide ') is the name of that (skin of the) black deer used among men, but carman (bliss) is (that used) among the gods; and for this reason he says, ' Bliss-bestowing art thou ! ' He shakes it, with the text (Vd^. S. I, 14 b), ' Shaken off is the Rakshas, shaken off are the enemies ! ' whereby he repels from it the evil spirits, the Rakshas. He shakes it whilst holding it apart from the vessels ^ ; whereby he shakes off whatever impure matter there may have been on it.</p>
+<p>I KANDA, I ADHYAYA, 4 BRAHMAiVA, 7. 25 5. He spreads it (on the ground with the hairy side upwards, and) with its neck-part turned to the west with the text (Va^. S. I, 14 c) : ' The skin of Aditi art thou! May Aditi acknowledge thee!' For Aditi is this earth, and whatever is on her, that serves as a skin to her: for this reason he says, ' The skin of Aditi art thou ! ' And ' may Aditi acknowledge thee ! ' he says, because one who is related (to another) acknowledges (him). Thereby he establishes a mutual understanding between her and the black antelope skin, (thinking) ' they will not hurt each other.' While it is still being held down with his left hand, —</p>
+<p>6. He at once takes the mortar with his right hand, fearing lest the evil spirits, the Rakshas, might rush in here in the meantime. For the priest (brihmawa) ^ is the repeller of the Rakshas therefore, whilst it is still being held down with his left hand, —</p>
+<p>7. He puts the mortar (on it), with the text (Va^. S. I, 14 d, e) : 'A wooden stone (adri) art thou!' apart from the vessels, so that no impure matter should fall on them. Some also maintain that the skin should only be shaken once, whilst others think it should be done three times. Cf. Katy. Sr. II, 4, 2. Schol. ^ Special mention is here made of this feature, since as a rule (KSty. I, 10, 4) the skin is spread with its neck-part turned eastwards. He lays it down on the north side of the sacrificial ground, either west of the utkara (the mound formed by the earth dug out in constructing the altar, and by other rubbish) or exactly north of the Garhapatya. Schol. on Katy. II, 4, 3.<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">20</a></sup> or 'A broad-bottomed stone (gravan) art thou!' For, just as there (in the Soma-sacrifice) they press king Soma out with stones (grdvan), thus here also he prepares the oblation (havirya^/^a) by means of the mortar and pestle, and the large and small mill-stones Now 'stones (adraya/^)' is the common name of these, and therefore he says, ' a stone art thou.' And ' wooden,' he calls it, because this one (the mortar) really is made of wood -. Or, he says, 'a broad-bottomed stone (gravan) art thou,' because it is both a stone and broad-bottomed. He adds : ' May Aditi's skin acknowledge (receive) thee ! ' whereby he establishes a mutual understanding between it (the mortar) and the black antelope skin, thinking: ' they will not injure each other.'</p>
+<p>8. He then pours the (two portions of) rice (from the winnowing basket into the mortar), with the text (Va^. S. I, 15 a) : 'Thou art the body of Agni, thou the releaser of speech ! ' For it is (material for) sacrifice, and hence (by being offered in the fire) it becomes Agni's body. ' The releaser of speech,' he adds, because he now releases that speech which he restrained when he was about to take the rice (from the cart). The reason why he now releases his speech, is that the sacrifice has now obtained a firm footing in the mortar, that it has become diffused;<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">21</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">22</a></sup></p>
+<p>I KANDA, I ADHYAVA, 4 BRAHMAiVA, II. 27 9. Should he, however (by some accident), utter any human sound before this time, let him in that case mutter some J^zk or Ya^is-text addressed to Vish;2u ^ ; for Vish;m is the sacrifice, so that he thereby again obtains a hold on the sacrifice, and penance is thereby done by him (for not keeping silent). He adds : ' For the pleasure of the gods I seize thee!' for the oblation is taken with the intention ' that it shall gladden the gods.'</p>
+<p>10. He now takes the pestle, with the text (Va^. S. I, 14 b), * A large, wooden stone art thou!' for it is a large stone, and made of wood, too. He thrusts it down, with the text (Va^. S. I, 14 c), 'Do thou prepare this oblation for the gods - ! do thou prepare it thoroughly!' thereby saying, 'Get this oblation ready for the gods ! get it quite ready ! '</p>
+<p>11. He then calls the Havishkr/t^ (preparer of the sacrificial food), ' Havishkr/t, come hither ! Havishkm, come hither ! ' The Havishkm ^ no doubt is speech, so that he thereby frees speech from khadira wood (Acacia Catechu). The former is to be of the height of the knee, and the latter three aratnis (cubits) long. Schol. on Katy. I, 3, 36 ; M. Miiller, Die Todtenbestattung bci den Brahmanen, Zeitsch. der D. Morg. Ges. IX, p. xl.<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">23</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">24</a></sup><sup id="fnref:p79-3"><a class="footnote-ref" href="#fn:p79-3">25</a></sup> restraint. And speech, moreover, represents sacrifices so that he thereby again calls the sacrifice to him.</p>
+<p>12. Now there are four different forms of this call, viz. 'come hither (ehi)!' in the case of a Brahman; ' approach (agahi) !' and 'hasten hither (adrava) !' in the case of a Vai^^ya and a member of the military caste (ra^anyabandhu -) ; and 'run hither (adhava) !' in that of a .Stadra. On this occasion he uses the call that belongrs to a Brahman, because that one is best adapted for a sacrifice, and is besides the most gentle : let him therefore say, 'come hither (ehi) !'</p>
+<p>13. Now in former times it was no other than the wife (of the sacrificer) who rose at this (call, to act) as Havishkrzt; therefore now also (she or) some one (priest)^ rises in answer to this call. And at the time when he (the Adhvaryu) calls the Havish- ]&lt;.rit, one of the priests ^ beats the two mill-stones.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">26</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">27</a></sup></p>
+<p>I KAiVDA, I ADHYAYA, 4 BRAHMAiVA, 1 6. 29 The reason why they produce this discordant noise, is this</p>
+<p>14. Manu was in possession of a bull K Into him had entered an Asura-killing, foe-killing voice ; and by his snorting and roaring the Asuras and Rakshas were continually being crushed. Thereupon the Asuras said to one another : ' Evil, alas ! this bull inflicts upon us ! how can we possibly destroy him ?' Now Kilata and Akuli were the two priests (brahman) of the Asuras.</p>
+<p>15. These two said, 'God-fearing, they say, is Manu : let us two then ascertain ! ' They then went to him and said : ' Manu! we will sacrifice for thee !' He said: 'Wherewith?' They said: 'With this bull!' He said: 'So be it!' On his (the bull's) being killed the voice went from him.</p>
+<p>16. It entered into Manavi, the wife of Manu; and when they heard her speak, the xA.suras and Rakshas were continually being crushed. Thereupon the Asuras said to one another : ' Hereby even greater evil is inflicted on us, for the human voice speaks more!' Kilata and Akuli then said: ' God-fearing, they say, is Manu : let us then ascertain ! ' They went to him and said : ' Manu ! we will sacrifice for thee!' He said: 'Wherewith?' They said: 'With this thy wife!' He said: 'So be it ! ' And on her being killed that voice went from her.</p>
+<p>17. It entered into the sacrifice itself, into the sacrificial vessels ; and thence those two (Asura priests) were unable to expel it. This same Asura-killing, foe-killing voice sounds forth (from the mill-stones when they are beaten with the wedge). And for whomsoever that knows this, they produce this discordant noise on the present occasion, his enemies are rendered very miserable.</p>
+<p>18. He beats the mill-stones with the wedge, with the text (Va^. S. I, 16 a) : 'A honey-tongued cock (kukku/a ^) art thou (O wedge) ! ' For honey-tongued indeed was he (the bull) for the gods, and poison-tongued for the Asuras : hence he thereby says : ' What thou wert for the gods, that be thou for us !' He adds : ' Sap and strength do thou call hither ! with thy help may we conquer in every battle ! ' In these words there is nothing that is obscure.</p>
+<p>19. Thereupon '^ he (the Adhvaryu) takes the winnowing basket, with the text (Va^. S. I, 14 b): ' Rain-grown art thou ! ' For rain-grown it is indeed, whether it be made of reeds or of cane or of rushes, since it is the rain that makes these grow.</p>
+<p>I KAiVDA, I ADHYAYA, 4 BRAHMAA'A, 22. 3 1</p>
+<p>20. He then pours out the (threshed) rice (from the mortar into the winnowing basket), with the text (V^^. S. I, 16 c) : ' May the rain-grown acknowledge (receive) thee ! ' For rain-grown also are these (grains), whether they be rice or barley, since it is the rain that makes them grow. By these words he establishes an understanding between them and the winnowing basket, in the hope ' that they will not injure each other.'</p>
+<p>21. He now winnows (the rice), with the text (Vaf. S. I, i6d): 'Cleared off is the Rakshas ! cleared off are the evil-doers ! ' The husks (which have fallen on the ground) he throws away with the text (Va^. S. I, i6 e), ' Expelled is the Rakshas!' for those evil spirits, the Rakshas, he thereby expels.</p>
+<p>22. He then separates (the husked grains from the unhusked), with the text (Vaf. S. I, i6 f): ' May the wind separate you !' For it is that wind (which is produced by the winnowing) which here purifies (or blows, pavate); and it is the wind that separates everything here (on earth) that undergoes separation therefore it also separates here those (two kinds of grain) from each other. Now when they are undergoing this process, and whilst he is separating^ (the husked, so as to drop them into a pot), — ^ He puts them into the central one of the potsherds for the Agni cake, and throws them on the utkara, or heap of rubbish (of. p. 25, note i). Schol. on Katy. Si: II, 4, 19. Before he proceeds with his work, he has to touch water; cf. p. 2, note 2.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">28</a></sup></p>
+<p>23. He addresses (those in the pot) thus (Vi^. S. I, 16 g) : 'May the divine Savitr/, the golden-handed, receive you with a flawless^ hand!' By this he says: 'May they be well received!' He then cleans them thrice - ; for threefold is the sacrifice.</p>
+<p>24. Here now some clean them with the formula: * For the gods get clean! for the gods get clean!' But let him not do so : for this oblation is intended for some particular deity ; and if he were to say, * For the gods get clean ! ' he would make it one intended for all the deities, and would thereby raise a quarrel among the deities. Let him therefore do the cleaning silently !</p>
+<p>Second Adhyaya. First BRAHMAirA.</p>
+<p>1, Now the one (viz. the Agnidhra) puts the potsherds on (the Garhapatya fire); the other (viz. the Adhvaryu) the two mill-stones (on the black antelope skin) : these two acts are done simultaneously. The reason why they are done simultaneously (is this)</p>
+<p>2. The head of this sacrifice is (represented by) the rice-cake^: for those potsherds (kapala), no doubt, are to this (rice-cake) what the skull bones (kapala) are to the head, and the ground rice is<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">29</a></sup></p>
+<p>I KAiVDA, 2 ADHYAYA, I BRAHMAiVA, 5. 33 nothing else than the brain. Now this (combination of skull and brain) certainly forms one limb : ' Let us put that (which is) one together ! Let us make it one ! ' thus they think ; and therefore the two acts are done simultaneously.</p>
+<p>3. He who puts the potsherds on (the fire), takes the shovelling-stick (upavesha), with the text(Va^. S. I, 17a): 'Bold (dhre'sh/i) art thou!' For since with it he, as it were, attacks the fire boldly, therefore it is called dhrzsh/i And since with it he touches (the coals) at the sacrifice, since with it he attends to (upa-vish) this (Garhapatya fire), therefore it is called upavesha. 4. With it he shifts the coals to the fore-part- (of the khara or hearth-mound), with the text (Vaf, S. I, 17b): 'O fire! cast off the fire that eateth raw flesh ! drive away the corpse-eating one ! ' For the raw flesh-eating (fire) is the one with which men cook what they eat ; and the corpse-eating one is that on which they burn (the dead) man : these two he thereby expels from it (the Garhapatya).</p>
+<p>5. He now pulls toward himself^ one coal, with the text (V^^. S. I, 17c): ' Bring hither that (fire) which maketh offerings to the gods!' He thinks: ' On that (fire), which makes offerings to the gods, we<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">30</a></sup> 34 S'ATAPATHA-BRAHMAJVA. will cook the oblations! on that one we will perform the sacrifice!' and for this reason he pulls (one of the coals) toward himself.</p>
+<p>6. On it he places the central potsherd ^ For</p>
+<p>I KANDA, 2 ADHYAYA, I BRAHMAiVA, 7. 35 the gods, when they were performing sacrifice, were in fear of a disturbance from the Asuras and Rakshas. They were afraid lest those evil spirits, the Rakshas, might rise from below them. Now Agni (fire) is the repeller of the Rakshas, and for this reason he thus places (the potsherd) on it. The reason why it is just this (coal) and no other (on which the potsherd is put) is, that this one, having been consecrated by the (above) sacrificial formula, is sacrificially pure : that is why he places the central potsherd on it.</p>
+<p>7. He puts it on, with the text (Vaf. S. I, 17 d) 'Thou art firm; make thou the earth firm!' For under the form of the earth he renders this same (sacrifice) firm ; by it he chases away the spiteful enemy. He adds : ' Thee, devoted to the brahman, devoted to the kshatra, devoted to the (sacrificer's) kinsmen, I put on for the destruction of the enemy ! ' Manifold, indeed, are the prayers for blessing in the sacrificial texts (ya^us) : by this one he prays for the priestly and military orders, those two towers of strength (virye, energies) ^ 'Thee, devoted to the (sacrificer's) kinsmen,' he says, because kinsmen mean wealth, and wealth he thereby prays for. When he says, ' I put thee on for the destruction of the enemy,' whether or not he wishes to exorcise, let him say, ' for the destruction of so 36 .SATAPATIIA-BRAHMAiVA. and so ! ' The moment it (the potsherd) has been put down (and while it is still being touched) with the (fore-)finger of his left hand, —</p>
+<p>8. He seizes a (second) coal, lest the evil spirits, the Rakshas, should in the meantime rush in here. For the Brahman is the repeller of the Rakshas ^ hence, the moment it (the potsherd) has been put down (and while it is still being touched) with the finger of his left hand, — 9. He pushes the coal on it, with the text (Va^. S. I, 18 a) : 'Accept, O Agni, this holy work (brahman)-!' He says this, lest the evil spirits, the Rakshas, should rush in here before ; for Agni is the repeller of the Rakshas : this is the reason why he pushes it on (the potsherd).</p>
+<p>10. He then puts on that (potsherd) which is (to stand) behind (or west of the first or central one), with the text (V^^. S. I, 18 b) : 'A support art thou! make firm the aerial region!' Under the form of the atmosphere he makes this (sacrifice) firm; by this he chases away the spiteful enemy. He adds : 'Thee, devoted to the brahman, devoted to the kshatra, devoted to the (sacrificer's) kinsmen, I put on for the destruction of the enemy !</p>
+<p>11. He then puts on that one which is (to stand) before (i. e. east of the first potsherd), with the text (Va^. S. I, 18 c) : 'A stay art thou ! do thou make firm the sky ! ' Under the form of the sky he makes this same (sacrifice) firm ; by it he chases away the spiteful enemy. He adds ; * Thee, devoted to the brahman, devoted to the kshatra, devoted to the kinsmen, I put on for the destruction of the enemy I'</p>
+<p>I KANDA, 2 ADHYAYA, I BRAHMAiVA, I 3. 37</p>
+<p>12. He now puts on the one that is (to stand) on the right (i.e. south of the first), with the text (Va^. S. I, 18 d) : ' For all the regions I put thee on !' What fourth (world) there is or is not beyond these (three) worlds, by that indeed he thereby chases away the spiteful enemy. Uncertain, no doubt, is what fourth (world) there is or is not beyond these (three) worlds, and uncertain also are all those regions ; for this reason he says, ' For all the regions I put thee on!' The remaining potsherds he puts on ^ either silently, or with the text (Vd^. S. I, i8 e) : ' Layerforming are ye! heap-forming are ye !'</p>
+<p>13. He then covers them over with (hot) coals, whilst muttering the text (Vd^. S. I, iSf): 'May ye be heated with the heat of the Bhr^'gus and ^ Viz. dividing them in the manner explained at p. 34, note i, and beginning (south)-east, and moving around from left to right (i. e. following the course of the sun). Mr. Ralph Griffith (Translation of the Ramdyan, I, p. 90) has compared this Hindu rite of pradakshiwa or dakshi«ikara«a with the Gaelic deasil, as described in the following passage of Sir W. Scott's The Two Drovers : ' " But it is little I would care for the food that nourishes me, or the fire that warms me, or for God's blessed sun itself, if aught but weel should happen to the grandson of my father. So let me walk the deasil round you, that you may go safe out into the far foreign land, and come safe home." Robin Oig stopped, half embarrassed, half laughing, and signing to those near that he only complied with the old woman to soothe her humour. In the meantime she traced around him, with wavering steps, the propitiation, which some have thought has been derived from the Druidical mythology. It consists, as is well known, in the person, who makes the deasil, walking three times round the person who is the object of the ceremony, taking care to move according to the course of the sun.' Cf. note at p. 45. Note also the etymological connection between dakshiwa and deiseil (Old Ir. dessel, from dess, Gael, deas, south or right side). For the corresponding rite (dextratio) at the Roman marriage ceremonies see Rossbach, Romische Ehe, pp. 315, 316; Weber, Ind. Stud.V, p. 221. Ahgiras^ !' for it is indeed the brightest Hght, that of the Bhr/gus and Angiras. He covers them with the view that ' they shall be well heated.'</p>
+<p>14. Now he ^ who puts the two mill-stones on (the black antelope skin), (in the first place) takes up the black antelope skin, with the text (Va^. S. I, 19) : ' Bliss-bestowing art thou ! ' He shakes it, with the text (ib.) : ' Shaken off is the Rakshas, shaken off are the enemies ! ' the import and application of which is the same (as above, I, 1, 4, 4). He spreads it (on the ground) with the neck-part turned towards west, whilst muttering the text (ib.) : ' The skin of Aditi (the inviolate or boundless earth) art thou ! MayAditi acknowledge (receive) thee! ' the import (of this formula) being the same (as before, I, i, 4, 5).</p>
+<p>15. He then puts the lower mill-stone on it, with the text (Va^. S. I, 19) : 'A rock-bowl art thou ! May the skin of Aditi acknowledge thee ! ' for it is a bowl (dhisha;^a) and a rock too ; and by saying, ' May the skin of Aditi acknowledge thee,' he establishes an understanding between it and the black antelope skin, so that 'they will not hurt each other.* This one (the lower mill-stone) represents the earth.</p>
+<p>16. He now puts upon (the west side of) it the wedge 3 with its point turned towards north, whilst<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">31</a></sup></p>
+<p>I KANDA, 2 ADHYAYA, I BRAIIMAA^A, 1 8. 39 muttering the text (Va^. S. I, 19) : ' The stay of the sky art thou!' that is to say, it represents the atmosphere ; for by means of the atmospheric region those two, the sky and the earth, are firmly kept asunder ; and for this reason he says, ' The stay of the sky art thou ! '</p>
+<p>17. He then puts the upper mill-stone on {the lower one), with the text (Va^. S. I, 19) : 'A rock-born bowl art thou ! May the rock acknowledge thee ! ' For this one being smaller is, as it were, the daughter (of the lower mill-stone) ^ ; for this reason he calls it ' rock-born.' ' May the rock acknowledge thee ! ' he says, because one of the same kin acknowledges (receives the other) : thereby he establishes an understanding between those two mill-stones, thinking ' they will not hurt one another ! ' This one, as it were, represents the sky ; (or) the two mill-stones are, as it were, the two jaws, and the wedge is the tongue : that is why he beats (the mill-stones) with the wedge ^ for it is with the tongue that one speaks.</p>
+<p>18. He now pours the rice on (the lower stone), with the text (Va^. S. I, 20): 'Grain (dhanyam)<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">32</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">33</a></sup><sup id="fnref:p91-3"><a class="footnote-ref" href="#fn:p91-3">34</a></sup><sup id="fnref:p91-4"><a class="footnote-ref" href="#fn:p91-4">35</a></sup> grain ; and it is with the intention ' that it may gratify the gods ' that the rice-oblation is taken.</p>
+<p>19. He then grinds it, with the text (Vac^. S. I, 20) : ' For out-breathing (I grind) thee ! for in-breathing thee ! for through-breathing (pervading vital air) 1 thee ! May I impart a long duration to the life (of the sacrificer) ^ ! ' He pours it (the ground rice on the skin), with the text (ib.) : ' May the divine Savitr/, the golden-handed, receive thee with a flawless hand ^ ! ' ' For his (the sacrificer's) eye (I look at) theeM'</p>
+<p>20. The reason why he thus grinds it, is that the sacrificial food of the gods is living, is amr/ta (ambrosia, or not dead) for the immortals. Now with the mortar and pestle, and with the two mill-stones they kill this rice-offering (havirya^^?la).</p>
+<p>21. When he now says : 'For out-breathing thee ! for in-breathing thee ! ' he thereby again imparts out-breathing and in-breathing (to it), and by saying ' for through-breathing thee ! ' he imparts through-breathing (to it). By ' may I impart a long duration to the life !' he bestows life on it. By 'may the divine Sa.vitrz, the golden-handed, receive thee with a flaw- ^ On the three kinds of breathing, see I, i, 3, 2-3.<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">36</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">37</a></sup></p>
+<p>I KANDA, 2 ADHYAYA, I BRAHMAA^A, 2 2. 4 1 less hand ! ' he says : ' May they be well received ! ' By ' for the eye thee ! ' he bestows eye-sight on it. Now these (attributes) are those of a living being; and thus that sacrificial food for the gods is indeed living, is amr/ta (ambrosia, or not dead) for the immortals. This is the reason why he thus grinds (the rice). (Whilst) they are grinding the (ground) grains (and whilst) they are heating the potsherds, —</p>
+<p>22. Some one ^ pours clarified butter (into the a^asthili, or butter-pot). Now whatever oblation, in being taken, is announced to a (particular) deity, that belongs to the respective deity, that he takes with a special prayer ; but in taking this oblation, to wit, the butter, he does not announce it to any particular deity, and therefore takes it with an undefined formula, viz. with (Va^. S. I, 20) : 'Juice of the great ones art thou ! ' For ' the great ones ' some (take to be) a name for the cows ; and their juice indeed it is : for this reason he says, ' The juice of the great ones art thou!' And thus, moreover, is some of that (butter) taken with a sacrificial formula : and for this reason also he says, 'The juice of the great ones art thou !' ^ Pi;?zshanti pish/ani; the grinding of the ground or grinding of flour (pish/a-pesha«a) is a common expression in later Sanskrit for doing a useless work (' carrying owls to Athens,' or<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">38</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">39</a></sup></p>
+<p><em>Scan pages 53–93 of the <a href="https://archive.org/details/satapathabrahmana00egge">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p55-1">
+<p>'Stepping between the Garhapatya and Dakshiwa fires (aparagni), and standing west of the Ahavaniya, with his face turned eastward and looking at the fire.' Katy. Sr. S. II, i, 11. ^ I. e. ' he obtains a divine body (devatSjanram),' Mahidh.;&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>man's existence is untruth on account of its perishableness,' id. ^ The discussion which here follows refers to the evening meal which the sacrificer is allowed to take after he has performed the Agnihotra. Cf Katy. Sx. S. II, i, 13.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>subsequent rising of the sun, the sacrificer chooses his Brahman, or superintending priest. [In the first place he gets six seats ready, covered with sacrificial grass : two of these, to be used by the Brahman and sacrificer during the ceremony of election, are placed somewhere on the north side of the sacrificial ground; another south of the Ahavaniya fire, to serve for the Brahman's permanent seat (brahmasadanam), and west of the latter (placed so as to be quite close to the altar to be constructed hereafter, cf. Katy. St. I, 8, 28), the sacrificer's permanent seat ; finally a seat north of each of the two fires, the Garhapatya and the Ahavaniya, to be used by the Adhvaryu on certain occasions. The sacrificer and future Brahman then having seated themselves on the two first-mentioned seats on the north side, the former with his face turned northward, and the latter looking toward east; the sacrificer, holding the wooden sword (sphya) in his left hand, touches the right knee of the Brahman with his right hand, in which he holds barley-corns and] chooses him for his Brahman with the formula : [' Thou, of such and such a family, N. N. vS'arman ! we are about to perform the Full-moon sacrifice,'] ' O Lord of the earth ! Lord of the world ! Lord of the great universe ! we choose thee for our Brahman ! ' The chosen one then mutters (cf [Skt.] S. p. 57) : ' I am the lord of the earth, I lord of the world, I lord of the great universe (mahabhuta)! earth! ether! heaven! O God Savitn", thee they choose for their Brahman, their lord of prayer (Br/haspati) !' &amp;c., ' B/7haspati is Brahman to the gods, I to the men 1' He (or, according ^ A shake-down of grass (astarawam, ? a blanket) is not for-</p>
+<p>bidden. Paddh. on Katy. Sr. II, i.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>' Ka (i. e. who? or Pra^apati) joins thee (i. e. places thee, O water, by the side of the Ahavaniya fire)?(!) . . . Kasmai (i.e. for what purpose? or, for whom? or, for Pra^^apati) does he join thee ? (!) ' Mahidh. Dark is the meaning of these words because of the ambiguity of ka, the interrogative pronoun, which speculative theology also takes for a mystic name of Pra^apati. Cf. XI, 5, 4, i seq. ; Max Miiller, History of Ancient Sanskrit Literature, p. 433.</p>
+<p>'^ Cf. also I, 6, I, 20, where Sayawa says that Pra^apati is anirukta, because he represents all deities.</p>
+<p>^ A play on the word apa^ (ap), ' water,' and the root ap, ' to obtain, to pervade.'&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>brought forward.' On putting it down north of the Ahavaniya, he covers the jug over with sacrificial grass.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Katy. St. II, 3, 6 : ' Having strewn sacrificial grass around the fires, beginning on the east side,' which the Comm. interprets&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-3">
+<p>He strews eastward and northward-pointed grass around first the Ahavaniya, then the Garhapatya, and last the Dakshi;/agni, beginning each time on the eastern side, and then moving around from left to right, and turning his right side towards the fire, so as to end on the north side ' (cf. Katy. IV, 13, 15). The Paddhati, on&#160;<a class="footnote-backref" href="#fnref:p62-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>^ Literally, ' from the very mouth,' which refers both to the mouth or hollow part of the two vessels (from which the enemies are, as it were, burnt out), and to the opening of the sacrifice. The same symbolical explanation is met with on the occasion of the heating of the sacrificial spoon, I, 3, i, 5. "^ The cart containing the rice or barley, or whatever material may be used instead, stands behind (i. e. west of) the Garhapatya, fitted with all its appliances (except the oxen). Katy. ^r. II, 3, 12. Rice-grains, as the most common material, will be assumed to con-</p>
+<p>stitute the chief havis (sacrificial food) at the present sacrifice. ^ The sphya is a straight sword (kha&lt;/ga) or knife, a cubit long, carved out of khadira wood (Mimosa Catechu). Katy. Sr. I&gt; 3j 33 } 39- It is used for various purposes calculated to symbolically insure the safe and undisturbed performance of the sacrifice. On the present occasion it represents the yoke, by touching which (par. 10) the cart is connected with the sacrifice. At the close of the sacrifice also the offering spoons are, as it were, unyoked (or relieved of their duties), by being placed on the yoke, if the rice was taken from the cart ; or on the wooden sword lying on the jar, if it was taken from the latter. See I, 8, 3, 26.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>I, e. at the time of the new and the full moon. Schol. ^ Sasni-tama (? ' the most bountiful'); sasni is explained by Mahidhara (in accordance with Yaska, Nir. V, i) by sa/«snata, from sna, 'to purify, cleanse,' or from sna (snai), 'to envelop, wrap round ; ' hence ' cleanest or purest,' or ' most firmly secured by being tied (with thongs, &amp;c.) ' The latter was probably the meaning connected with the word in this sacrificial formula; though the correct derivation is no doubt from san, 'to acquire, gain,' and 'to bestow' (Roth, Nirukta notes, p. 52). In modern Indian carts the yoke is fastened on to the pole by a string.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>Papritama,' most filled with rice,' &amp;c. Schol. ^ According to Sayawa, because there are five kinds of oblations (havish-pahkti) at the Soma-sacrifice. Cf. Ait. Er. II, 24, with Haug's translation. Compare also the distinction of five different parts in the victim at animal sacrifices : 6'at. Br. I, 5, 2, 16; Ait. Br. II, 14; III, 23; and the five kinds of victims, viz. man, horse, bullock, ram, and he-goat : Ath. V. XI, 2,9; Sat Br. I, 2, 3, 6. 7 ; VI, 2, 1, 6. 18; VII, 5, 2, 10; Taitt. S. IV, 2, 10; A7/and. Up. II, 6, I. ^ Viz. by calling out the names, since, without this being done, quarrels would arise among the deities as to whom the offering might be intended for. Mahidh. ^ Viz. as in the case of the oblation to Agni, and substituting the name of the respective deity in the formula used above (par. 17),&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Thee, agreeable to (Agni) ! ' The oblations prescribed for the full-moon sacrifice are a cake on eight potsherds for Agni, and one on eleven potsherds for Agni and Soma : for each of these cakes he takes four handfuls from the cart [and throws them into the Agnihotra ladle lying on the winnowing basket which he holds with his left hand. With each of the first three handfuls of each of the two oblations he repeats the above text, whilst the fourth handful is thrown in silently. After the oblation for Agni is taken, he pours it from the ladle into the winnowing basket so as to lie on the southern side ; and then takes out the oblation for Agni- Soma, which is afterwards poured into the basket so as to lie north of the first heap]. Katy. St. II, 3, 20-21 and Scholl. ^ Thus Mahidhara (i. e. 'to serve for future oblations, or as food for the priests'). Perhaps the meaning is, 'For a (divine or human) being thee, not for the evil spirit!' Cf. St. Petersburg Diet. s. v. bhuta. [12] C&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>^ These strainers (or clarifiers) are to consist of two blades of Kui-a grass, with unbroken or undecayed tops, and without buds on them ; and they must be severed from their roots by means of other Kuja blades, so as to be of equal length (viz. one pradeja, or span of thumb and fore-finger, long). Katy. St. II, 3, 31-&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>Thus Sayawa here takes the terms prawa (i&lt;/apihgaladina&lt;5?Tdvara bahir nirga^-/^/^an prafioJi prah) and udana (tathaiva dvara punar antaA pravii-an pratyan). In Ait. Br. II, 29, and A'^and. Up. I, 3, 3, pra7za, apana, and vyana are mentioned as the three vital airs; where prawa is taken by Professors Haug and Miiller as ' in-breathing ' (' respiration ' or ' expiration/ Roer), and apana as 'out-breathing' ('inspiration,' Roer). Five vital airs are generally enumerated (^at. Br. IX, 2, 2, 5) ; but theological speculation evidently considered these bodily processes a very convenient source of symbolism, as we find mention made in the ^at. Br. of six (XIV, 1,3, 32); seven (III, i, 3, 21; XIII, 1,7, 2); nine (I, 5, 2, 5); and ten (XI, 6, 3, 7) breaths or vital airs.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>' A combination of the out-breathing and in-breathing;' but as there is no distinction between this kind of breath and the others (combined), two must be considered as the normal number of strainers. Schol. ^ He pours water into the Agnihotra ladle (in which some of the awn of the rice remains), and after cleaning it with the two strainers, he sprinkles with it. Katy. II, 3, 33 seq. The details of this process are given in par. 6 seq.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Agrepuva//; Mahidhara allows to it the alternative meaning 'first- purifying.'&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>' Because, for the sake of extracting the juice from the Soma-plants, water is poured on them, so that the water drinks of the juice before the gods do.' Say.&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-3">
+<p>I. e. ' carry the sacrifice through without hindrance.' Mahidh.&#160;<a class="footnote-backref" href="#fnref:p73-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>The unconsecrated (water) cannot consecrate other (water).' ^ Before doing so he asks the Brahman's permission (cf. p. 7, note i), ' O Brahman ! shall I sprinkle the oblation?' when the latter, after muttering the mantra, 'Sprinkle the sacrifice! gladden the deities,' &amp;c., gives the permission by ' Om ! sprinkle!' Paddh. on Katy. II, 3, 36. ^ According to some authorities the vessels are placed together on one heap, and are then consecrated together by one sprinkling. According to others, each vessel must be consecrated separately. Katy. ^r. II, 3, 39. ^ After he has done the sprinkling, he puts the remaining water away in some place where nobody is allowed to walk [as between the pra7/itas and the Ahavaniya ; or (according to Apastamba) before, or east of, the Garhapatya, since nobody is allowed to pass between the Garhapatya and Ahavaniya. The two strainers also remain in the sprinkling water]. Katy. Sr. II, 3, 40.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>The skin of the black antelope may be regarded as one of the symbols of Brahmanical worship and civilisation. Thus it is said in Manu II, 22-23: 'That which lies between these two mountain ranges (the Himalaya and the Vindhya), from the eastern to the western ocean, the wise know as Aryavarta (the land of the Aryas). Where the black antelope naturally roams about, that should be known as the land suitable for sacrifice; what lies beyond that is the country of the MlcX'/('&gt;^as (barbarians).' ^ According to some exegetes the Adhvaryu himself must step beyond (i. e. aside from) the vessels when he shakes the skin; according to others, he should not move, but only hold the skin&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>Only a Brahman can perform sacrifice. If, as is permitted in certain ceremonies, a Kshatriya or Vai^ya officiates, he, as it were, becomes a Brahman (and is addressed as such) for the occasion, by means of the diksha, or rite of initiation. Cf. 6'at. Br. Ill, 2, I, 39; XIII' 4, I. 3and for this reason he says, ' the releaser of speech ! '&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Here, as in I, 5, 2, 11 (havirya^we 'tha saumye 'dhvare), we have the simple division of the .Srauta-sacrifices into obla-</p>
+<p>tions (of ghee, milk, rice, barley, &amp;c.) and libations (of Soma). More usually the pa^ubandhu, or animal-sacrifice, is added as a third division. See also I, 7, 2, lo.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>The mortar (ulfikhala) and pestle (m us a la) are to be made of very hard wood, viz. both of vara«a wood (Cratcega Roxburghii), or the mortar of pala^-a wood (Butea Frondosa), and the pestle of&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Katy. ^r. 11, 2, 6-7 lays down the general rule, that if the Brahman or Adhvaryu (and according to some, the sacrificer also) by some slip were to utter any sound during the time for which restraint of speech (vag-yama) is enjoined, they must atone for the transgression by muttering some mantra addressed to Vishwu, such as the couplet (Va^. S. V, 38, 41), ' Widely, O Vish;m, stride !' &amp;c., or the formula (ib. I, 4), ' O Vish;m, preserve the sacrifice !'&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>Or ' for the god,' ' for the goddess,' as the case may be.</p>
+<p>^ Or, he pronounces the havishkr/t formula, see next note. According to Katy. Sr. II, 4, 13 he calls out three separate times.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-3">
+<p>Havishkra denotes not only the person that prepares the oblation, but also this formula by which that person is called.&#160;<a class="footnote-backref" href="#fnref:p79-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>Viz. in the shape of the sacrificial formulas. ^ This inversion of the order of the second (or Kshatriya) and third (or Vai^ya) castes is rather strange. The Sutras of Bharadv., Apast., and Hirawy. assign the same formulas to the several castes as here. Cf. Hillebrandt, Neu- und Vollmondsopfer, p. 29. ^ According to the Schol. on Katy. Sr. II, 4, 13, either the wife of the patron or the Agnidhra (the priest who kindles the fire) acts as Havishkr/t. Mahidh. on Va^. S. I, 15 includes the patron (sacrificer) himself, unless ya^^am an a// patni is a misprint for ya^amanapatni. According to Apastamba, 'either a maid-</p>
+<p>servant or the wife grinds ; or the wife threshes and the 6'udra woman grinds' (cf. Schol. on Kaly. Sr. II, 5, 7). Similarly Bharadv. and Hirawy. ; cf. Hillebrandt, p. 38, n. 2. Similar cases of dif-</p>
+<p>ferences between the ritualistic practices of the present time and those of former times are very frequently alluded to in the ritualistic books ; and are of especial interest, as they afford some insight into the gradual development of the sacrificial ceremonial. Cf. Weber, Ind. Stud. X, 156 seq.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>Viz. the Agnidhra, whilst seated north of the expansion (vihara) of the fires ; he strikes with the wedge (jamya, a stick of khadira wood, usually some six or eight inches long, used for placing under the lower grindstone on the north side, so as to make it incline towards east) twice the lower and once the upper grindstone. Schol. on Katy. Sr. II, 4, 15. ^ This bull of Manu has been compared by Dr. Kuhn (Zeitschrift fur Vergl. Sprachf. IV, 91 seq.) with the INIinotaur of the Greeks. Cf. also J. IMuir, Original Sanskrit Texts, vol. i. p. 188 seq. ; and Professor Weber's Translation of the first Adhyaya, Ind. Streifen, I, p. 50. ^ Mahidhara offers the following etymological derivation of this word: i. from kva kva, 'where? where?' [' He who, wishing to kill the Asuras, roams about everywhere, crying 'where, where are the Asuras?']; 2. from kuk, 'a hideous noise,' and ku/, 'to spread;' or 3. one who, in order to frighten the Asuras, utters a sound resembling that of the bird called kukku/a (cock). Professor Weber translates it by ' Bruller' (roarer, crier). ^ Viz. when the rice has been husked (by the Havishkr/'t in the mortar). Schol. on Katy. Sx. II, 4, 16.&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>He separates them whilst holding the mouth of the winnowing basket sideways or horizontally, and makes the husked ones fall into the pot. Schol. on Katy. Sr. II, 4, 20. According to the Paddhati, he now puts the unhusked once more into the mortar and threshes them again, and then pouring them back into the basket, repeats the same process.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Viz. with the fingers joined together so as not to allow any grains to fall to the ground. INTahidh. ^ By removing the minute husks and grains (k a « a) he makes the husked grains (ta«(/ula) free from dust and shiny (this is apparently done by repeated winnowings). Schol. on Katy. Sr. II, 4, 22. ^ This idea was no doubt suggested by the derivation of the word pure^ai' (rice-cake), from puras, 'before, in front, at the head,' and daj, 'to offer' (see I, 6, 2, 5); the double meaning of kapala (shell or cup and skull) being made use of to complete the simile. ^ The upavesha, or dhrish/i, is made of fresh varawa or pal a J a wood, a cubit (aratni) or span (vitasti) long; one of its ends having the shape of a hand (hastakr/ti), to serve as a coal shovel; cf. Mahidh. and Schol. on Katy. I, 3, 36 ; II, 4, 26. Dhrz'sh/i is apparently derived from the root dhrz'sh, ' to be bold.'&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>The burning coals have been hitherto lying on the western side of the Garhapatya hearth, and as this side, which has been well heated by this time, will be used for the potsherds to be put on, he shifts the coals to the eastern or fore-part of the hearth. ^ Viz. to the centre of the cooking-place.</p>
+<p>[12] D ^ In Yai,mika Deva's commentary on Katy. II, 4, 37, full explanations are given regarding the manner of arranging the potsherds (k a pal as) on which the sacrificial cakes are spread, and which vary in number and shape. The Adhvaryu is first to describe a circle, the diameter of which is six ahgulas (an ahgula or thumb's breadth = about f inch). This circle he then divides into three parts by drawing across, from west to east, two parallel lines at a distance of two ahgulas from one another, so as to make the two outer (or southern and northern) segments of equal size. The middle division he then covers with three equal square potsherds (measuring two ahgulas on each side), by laying down first the central one, then the one behind or west of it, and lastly the front or eastern one. He then lays down another (the fourth) south of the first or central one ; after which he divides the still remaining potsherds equally between the southern and the northern segments, or, in case of that number being uneven, assigns the odd potsherd to the southern division. Thus, in the present case, where in the first place a cake on eight potsherds is to be offered to Agni; after laying down the three intermediate ones and the fourth, or central one of the southern division, he divides the remaining four equally between the southern and northern segments, beginning, in laying them down, in the south-east corner, and moving around from right to left, so as to end in the north-east. Similarly in the case of the cake on eleven potsherds for Agnishomau, after laying down the first four potsherds, he assigns four of the remaining seven to the southern, and three to the northern division. Thus with cakes requiring an uneven number of potsherds, the number of those of the southern division exceeds that of the northern one by two ; and in the case of an even number, by one only. This is the rule applying to cakes requiring at least six potsherds. When one potsherd only is required, it is to be of the size of a hand ; when two, they are to form a circle divided into two equal parts by a line drawn from south to north ; when three, the circle is divided into three sections from south to north ; when four or five, it is divided into two halves from west to east ; and in the one case three potsherds are placed in the southern and one (of half-moon shape) in the northern half; in the other case three in the northern and two in the southern division. The potsherds, though mostly irregular in shape, must always exactly fit one another, so as not to leave any space between. This is effected by rubbing the edges. The cake itself is to be of the shape of a tortoise ; the convex shield, or carapace, of the latter consisting of plates arranged in a somewhat similar way as the potsherds of most cakes, viz. in a central (dorsal) and two lateral sets. ^ For special prayers for the two highest castes, in the Va^as. Sa.mh., cf Weber, Ind. Stud. X, 27. ^ Cf. I. I, 4, 6. - Mahidhara admits the alternative interpretation, 'Receive (me) the priest I'&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>The old families of the Bhr/gus and Angiras are frequently mentioned together, and often also in conjunction with the Atharvans: it is indeed to these three families that the native authori-</p>
+<p>ties attribute the texts and ritual of the Atharva-veda, or fourth Veda, which is generally referred to in the later Vedic writings under the designation Atharvangirasas. It is probable that the Bhrz'gu- Angiras in the above formula of the Va^^as. Sa/whita are intended as equivalent to the latter term. Cf. Weber, Omina et Portcnta, p. 346.</p>
+<p>^ Viz. the Adhvaryu ; cf. I, 2, i , i.</p>
+<p>^ According to the corresponding rule of Katyayana (II, 5, 4) art thou ! do thou gratify (dhi) ^ the gods !' for it is and to his commentators (and Mahidhara on Va^'. S. I, 19) and the Black Yagur-veda, he does not lay the wedge on the lower mill-stone, but inserts it under the west or back-part of the stone, so as to make the latter incline towards east and to steady it.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>In the GobhiliyaGrzliya-sutrall, i , 1 6 the upper stone is similarly called 'the son or child' of the lower one [drzshatputra], which the editor, ^andrakanta, interprets as 'drz'shad and its son;' or option-</p>
+<p>ally, 'the son of the d/vshad.' Cf. Weber, Ind. Stud. V, p. 305 note.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>See I, I, 4, 13-&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-3">
+<p>Mahidhara derives dhanya from the root dhi; and appa-</p>
+<p>rently allows to it here the double meaning ' corn or grain,' and&#160;<a class="footnote-backref" href="#fnref:p91-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-4">
+<p>that which satisfies or pleases.'&#160;<a class="footnote-backref" href="#fnref:p91-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>According to Katyayana (II, 5, 7) and Mahidhara, this last formula (' INIay I,' &amp;c.) should be joined to the one that follows, and pronounced by the Adhvaryu whilst he pours the ground rice on the skin. INIahidhara interprets it thus : ' I put thee, (O rice ! on the black antelope skin) for (increasing) the life (of the sacrificer) with a view to a long continuance (of the sacrificial work) ; ' or ' I place thee along the long expanse (i. e. the skin) for thy (the rice's) long life 1'</p>
+<p>^ See I, I, 4, 23.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>Thus, according to Katy. or INLihidh., whilst he looks at the ground rice on the skin.&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>coals to Newcastle '). In the present passage, however, the phrase has to be understood, according to Saya«a, as meaning ' whilst they (the sacrificer's people) carry on the work of grinding begun by the Adhvaryu.'&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>The Agnidhra or somebody else, according to Sayawa ; but according to the Schol. on Katy. II, 5, 9, it is done by the sacrificer himself, who thereupon prepares the veda or bunch of sacrificial grass, tied in the middle, and cut straight at each end, and used for sweeping, &amp;c. Cf. Katy. I, 3, 21-22 ; II, 5, 9.&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="second-brahmana.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Second BRAHMANA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Second BRAHMANA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

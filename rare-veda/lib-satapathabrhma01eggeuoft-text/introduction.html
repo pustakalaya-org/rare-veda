@@ -1,0 +1,687 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-satapathabrhma01eggeuoft-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="first-kanda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Satapatha-brâhmana, according to the text of the Mâdhyandina school (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="first-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. FIFTH BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FIFTH BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-adhyaya-first-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Seventh Adhyaya. First BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-adhyaya-first-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Eighth Adhyaya. First Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECOND KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Second Brahmana (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Second BRAHMANA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Third BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>INTRODUCTION. The translator of the vSatapatha-brahma/za can be under no illusion as to the reception his production is likely to meet with at the hand of the general reader. In the whole range of literature few works are probably less calculated to excite the interest of any outside the very limited number of specialists, than the ancient theological writings of the Hindus, known by the name of Brahma;/as. For wearisome prolixity of exposition, characterised by dogmatic assertion and a flimsy symbolism rather than by serious reasoning, these works are perhaps not equalled anywhere ; unless, indeed, it be by the speculative vapourings of the Gnostics, than which, in the opinion of the learned translators of Irenasus, ' nothing more absurd has probably ever been imagined by rational beings ^.' If I have, nevertheless, undertaken, at the request of the Editor of the present Series, what would seem to be a rather thankless task, the reason will be readily understood by those who have taken even the most cursory view of the history of the Hindu mind and institutions. The Brahma;^as, it is well known, form our chief, if not our only, source of information regarding one of the most important periods in the social and mental development of India. They represent the intellectual activity of a sacerdotal caste which, by turning to account the religious instincts of a gifted and naturally devout race, had succeeded in transforming a primitive worship of the powers of nature into a highly artificial system of sacrificial ceremonies, and was ever intent on deepening and extending its hold on the minds of the people, by surrounding its own vocation with the halo of sanctity and divine inspiration. A com-<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">1</a></sup> consequent efficacy the ministrations of a highly trained priestly class, has ever been one of the most effective means of promoting hierarchical aspirations. Even practical Rome did not entirely succeed in steering clear of the rock of priestly ascendancy attained by such-like means. There, as elsewhere, ' the neglect or faulty performance of the worship of each god revenged itself in the corresponding occurrence ; and as it was a laborious and difficult task to gain even a knowledge of one's religious obligations, the priests who were skilled in the law of divine things and pointed out its requirements — the pontijiccs — could not fail to attain an extraordinary influenced' The catalogue of the duties and privileges of the priest of Jupiter might well find a place in the Talmud. 'The rule — that no religious service can be acceptable to the gods, unless it be performed without a flaw — was pushed to such an extent, that a single sacrifice had to be repeated thirty times in succession on account of mistakes again and again committed ; and the games, which formed part of the divine service, were regarded as undone, if the pre-siding magistrate had committed any slip in word or deed, or if the music even had paused at a wrong time, and so had to be begun afresh, frequently for several, even as many as seven, times in succession-,' Great, however, as was the influence acquired by the priestly colleges of Rome, 'it was never forgotten — least of all in the case of those who held the highest position — that their duty was not to command, but to tender skilled advice^.' The Roman statesmen submitted to these transparent tricks rather from considerations of political expediency than from religious scruples ; and the Greek Polybius might well say that ' the strange and ponderous ceremonial of Roman religion was invented solely on account of the multitude which, as reason had no power over it, required to be ruled by signs and wonders ^' The devout belief in the efficacy of invocation and sacri-<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">2</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">3</a></sup> ficial offering which pervades most of the hymns of the Rig-veda, and which may be assumed to reflect pretty faithfully the religious sentiments of those amongst whom they were composed, could not but ensure to the priest, endowed with the gift of sacred utterance, a considerable amount of respect and reverence on the part of the people. His superior culture and habitual communion with the divine rulers of the destinies of man would naturally entitle him to a place of honour by the side of the chiefs of clans, or the rulers of kingdoms, who would not fail to avail themselves of his spiritual services, in order to secure the favour of the gods for their warlike expeditions or political undertakings. Nor did the Vedic bard fail to urge his claims on the consideration and generosity of those in the enjoyment of power and wealth. He often dwells on the supernatural virtues of his compositions and their mysterious efficacy in drawing down divine blessings on the pious worshipper. In urging the necessity of frequent and liberal offerings to the gods, and invoking worldly blessings on the offerer, the priestly bard may often be detected pleading his own cause along with that of his employer, as Ka«va does when he sings (Rig-veda Vni, 2, 13), 'Let him be rich, let him be foremost, the bard of the rich, of so illustrious a Maghavan ^ as thou, O lord of the bay steeds ! ' Though the Danastutis, or verses extolling, often in highly exaggerated terms, the munificence of princely patrons, and generally occurring at the end of hymns, are doubtless, as a rule, later additions, they at least show that the sacerdotal office must have been, or must gradually have become during this period, a very lucrative one. Although there is no reason to suppose that the sacrificial ceremonial was in early times so fully developed as some scholars would have us believe, the religious service would seem to have been already of a sufficiently advanced nature to require some kind of training for the priestly office. In course of time, while the collection of hymns were faithfully<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">4</a></sup> Xll i-ATAPATlIA-BRAHMAiVA. handed down as precious heirlooms in the several families, and were gradually enriched by the poetical genius of succeeding generations, the ceremonial became more and more complicated, so as at last to necessitate the distribution of the sacerdotal functions among several dictinct classes of priests. Such a distribution of sacrificial duties must have taken place before the close of the period of the hymns, and there can be little doubt that at that time the position of the priesthood in the community was that of a regular profession, and even, to some extent, a hereditary one^. A post of peculiar importance, which seems to go back to a very early time, was that of the Purohita (literally<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">5</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">6</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">7</a></sup> rank in the body politic ; when they sought to perpetuate their social ascendancy by strictly defining the privileges and duties of the several classes, and assigning to them their respective places in the gradated scale of the Brahmanical community. The period during which the main body of the Vedic hymns was composed, in the land of the seven rivers, seems to have been followed by a time of wars and conquests. From the literary products of the succeeding period we can see that the centre of the Aryan civilisation had in the meantime shifted from the region of the Sindhu (Indus) to that of the Yamuna (Jumna) and Gaiiga. As the conquered districts were no doubt mainly occupied by aboriginal tribes, which had either to retire before their Aryan conquerors, or else to submit to them as 5udras, or serfs, it seems not unnatural to suppose that it was from a sense of the danger with which the purity of the Brahmanical faith was threatened from the idolatrous practices of the aboriginal subjects, that the necessity of raising an insurmountable barrier between the Aryan freeman and the man of the servile class first suggested itself to the Brahmans. As religious interests would be largely involved in this kind of class legislation, it would naturally call into play the ingenuity of the priestly order ; and would create among them that tendency towards regulating the mutual relations of all classes of the community which ultimately found its legal expression, towards the close of this period, in the Dharma-sutras, the prototypes of the Hindu codes of law. • The struggle for social ascendancy between the priesthood and the ruling military class must, in the nature of things, have been of long duration. In the chief literary documents of this period which have come down to us, viz. the Ya^ur-veda, the Brahmawas, and the hymns of the Atharva-veda some of which perhaps go back to the time of the later hymns of the Rik, we meet with numerous passages in which the ambitious claims of the Brahmans are put forward with singular frankness. The powerful personal influence exerxiv 5ATAPATHA-BRAIIMAA^A. sacerdotal order. Thus we read in the Aitareya-brahma;/a VIII, 24-25, 'Verily, the gods do not eat the food offered by the king who is without a Purohita : wherefore let the king, who wishes to sacrifice, place a Brahman at the head (puro adhita). . . .' ' Now Agni Vaiivanara, who is possessed of five destructive weapons, is the same as the Purohita. With them he constantly surrounds (protects) the king, even as the ocean surrounds the earth : the kingdom of such a ruler is undisturbed. His vital breath deserts him not before the (full term of) life, but he lives to old aee, and attains to the full measure of life : he dies not (and is not born) again, whosoever possesses such a wise Brahman for his Purohita, for the guardian of his realm.' And again, in the Atharva-veda III, 19, 'May this prayer of mine be accomplished ; may perfect vigour and strength, may perfect, unceasing, and victorious power accrue to those whose Purohita I am. I perfect their kingdom, their might, their vigour, their strength. With this oblation I cut off the arms of their enemies .... Go forth, ye men, and conquer ; may your arms be terrible ! ye sharp-shafted, smite the weak-bowed ; ye of terrible weapons and terrible arms, (smite) the feeble ! when discharged, fly forth, O arrow, sped by prayer ; vanquish the enemies ; rush forward and slay all the best of them ; let not one of them escape^.' The question as to how the Brahmans ultimatelysucceeded in overcoming the resistance of the ruling class receives but little light from the contemporaneous records. Later legendary accounts of sanguinary struggles between the two classes, and the final overthrow, and even annihilation, of the Kshatriyas can hardly deserve much credence. At best they seem to contain some small kernel of historical fact. Perseverance and tenacity of purpose were probably the chief means by which the Brahmans gained their ends. Not unfrequently, too, kings may have lent their countenance to the aspirations of the priesthood, as calculated to counteract the unruly spirit and ambitious designs of the military order. We certainly meet with not a few instances of kings<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">8</a></sup> figuring as the patrons of learned Brahmans. As the old hymns were gradually assuming the character of divinely inspired utterances, additional matter might occasionally find its way into them, almost unconsciously, which more adequately expressed the actual scope of the aspirations of their priestly depositaries. That many such additions must have been made to the old hymns, prior to the age of diaskeuasts and exegetes, cannot be doubted. Another, even more important, source of strength to the sacerdotal order was the sacrifice. The more complicated the ceremonial, the greater the dependence of the lay worshipper on the professional skill of the priests ; and the greater the number of priests required for the proper performance of these ceremonies, the larger the gains derived by the priesthood generally from this kind of occupation. What more natural, therefore, than that the highest importance should have been ascribed to these performances, and an ever-increasing attention bestowed on the elaboration of the ceremonial. From clear indications in not a few hymns of the Rig-veda it appears, as has already been remarked, that a distribution of the sacrificial functions among different classes of priests had taken place before the final redaction of that collection. As to the time when such a step may have become necessary for the due performance of sacrifices, this is a question which will probably never be decided. The sacrifice is an old Indo-Iranian, if not Indo- Germanic, institution. Some of the chief Indian sacrifices undoubtedly go back, in some form or other, to the common Indo-Iranian period, notably the Soma-sacrifice, and, if we may judge from the coincidence of name between the apri -hymns ^ and the afri-gan of the Parsi ritual, the animal sacrifice. As regards the third great division of Indian sacrifices, the havirya^was (or off'erings of milk, butter, grain-food, and similar materials), of which the present volume treats, we have hardly any evidence to fall back upon. It is, ^ See Haug's Essays, p. 241 ; Max Mliller, History of Ancient Sanskrit Literature, p. 463 seq. XVI ^ATAPATHA-BRAIIMAiS'A. however, highly probable that these sacrifices also reach at all events far back into the Vedic antiquity. Perhaps the careful preservation of the pravara-lists or lists of ancestors required at the ish/i, the normal form of offering which underlies the havirya^/7as, might he adduced in favour of the antiquity of the latter. This, however, is a point which requires further investigation. Neither has the last word been spoken regarding the traditional arrangements of the hymns. It is well known that the majority of the single collections of which the first seven Ma;/&lt;^alas (and to some extent those of the tenth) are made up, begin with hymns addressed to Agni, which, as a rule, are followed by hymns addressed to Indra. These, again, are in many cases followed by hymns to the Viive Dev^// (and Maruts)-. Now, in the later dogmatic literature we find the three Aryan castes, the Brahman, the Kshatra, and the Vis, identified with Agni, Indra, and the Vii've Devd/i (all the gods, or, as a special class, the All-Gods)'^ respectively. This identification is a very natural one. Agni, the sacrificial fire, the bearer of oblations and caller of the gods, is, like the priest, the legitimate mediator between God and man. Penetrating brilliance (te^as) and holy lustre (var/'as) are the common attributes of the Brahman. Again, Indra, the valiant hero, for ever battling with the dark powers of the sky, is a not less appropriate representative of the knightly order. According to Professor Roth, this truly national deity of the Vedic Aryans would seem to have superseded<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">9</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">10</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">11</a></sup></p>
+<p>INTRODUCTION. XVll the older Indo-Iranian god Trita^ and to have graduallyencroached on the province of Varu«a, who perhaps was originally one of the highest deities of the Aryan (Indo-Germanic) pantheon. The warlike chiefs and clansmen evidently saw in Indra a more congenial object of their adoration. It can scarcely be without significance that of all the Vedic i?/shis, Vasish///a, the priest par excellence^ has ascribed to him by far the greatest number of hymns addressed to Varuwa (and Mitra-Varuwa), while there is not a single hymn to Varuwa in the family collection of the royal i?/shi Vii-vamitra, whose religious enthusiasm is divided almost exclusively between Agni, Indra, and the Vij-ve Deva/^. Lastly, the identification of the comimon people with a whole class of comparatively inferior deities would naturally suggest itself. Hence we also find the Maruts ^, the constant companions and helpmates of Indra, the divine ruler, employed in a similar Ma«(/ala the hymns to Bn'haspati are placed immediately after those to Agni and Indra. Though the abstract conception represented by this deity may seem a comparatively modem one, it will by no means be easy to prove from the text of the hymns addressed to him, that these are modern. It would almost seem as if two different tendencies of adoration had existed side by side from olden times ; the one, a more popular and sensuous one, which, in Vedic times, found its chief expression in Indra and his circle of deities ; and the other, a more spiritual one, represented originally by Varuna (Mitra, &amp;c. ; cf., however, iS'at. Br. IV, 1,4, 1-4), and in Vedic times, when the sacerdotal element more and more asserted itself, by Bnhaspati, and especially by Agni. The identification of this god with the priestly office was as happy as it was natural ; for Agni, the genial inmate of every household, is indeed vaisvanara, the friend of all men. Shadowy conceptions, such as Br/haspati and Brahman, on the other hand, could evoke no feelings of sympathy in the hearts of the people generally. Of peculiar interest, in this respect, are the hymns in which Agni is associated with Indra (see Max Miiller's Science of Language, Second Series, p. 495; J. Muir, Original Sanskrit Texts, V. pp. 219, 220), and the passages in which Agni has ascribed to him functions which legitimately belong to Indra ; viz. the slaying of Vrftra and destraction of the enemies' cities. The mutual relation of Indra and Varuwa has been well discussed in Dr. Hillebrandt's treatise 'Varu7za and Mitra,' p. 97 seq. It is most concisely expressed by Vasish/^a, Rig-veda VII, 83, 9, ' The one (Indra) slays the enemies in battles ; the other (Varuwa) ever defends the ordinances.'<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">12</a></sup> Xvlii .SATAPATHA-BRAHMAiVA. sense. The identification of the Vis with the Vijve Deva/z, which ultimately obtained, was probably determined chiefly by etymological considerations. The same triad of divinities, as representative of the mutual relations of the social grades of the Aryan community, is repeatedly met with in the sacrificial ritual, and especially in its dogmatic exposition. This identification finds its most complete expression in the well-known passages of the Taittiriya-sa7;/hita (VII, i, 1,4-5) and the Td;/^ya-brahma«a (VI, i, 6-1 1)^ According to these authorities, Pra^apati, the lord of creatures, created from his mouth the B rah ma// a, together with Agni, the trivrzt stoma, the gayatri metre (and the rathantara saman and he-goat, according to the first source ; or the spring, according to the other). From his breast and arms he created the Ra^anya, together with Indra, the pa/7/^adai-a stoma, the trish/ubh metre (and the brzTiat saman, and the ram ; or the summer respectively). From the middle part of his body he created the Vaij-y a, together with theVij-ve Deva//, the saptadai-a stoma, the^agati metre (and the vairupa saman, and the kine ; or the rainy season respectively). Finally, from his feet he created the 6"udra, together with the ekavi;//.ya stoma and the anush/ubh metre (and the vaira^a saman and the horse, according to the Taitt. S.), but no deity, and no season. In accordance with these speculations, single objects of those here enumerated are frequently found elsewhere identified with their respective deities and castes. On the same principle, the three savanas, or morning, mid-day, and evening libations ^ at the Soma-sacrifice, as well as the first three days of the<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">13</a></sup> Dvadaj-aha', are generally assigned to Agni, Indra, and the Visve Deva/i respectively. If in the ekadajini, or traditional order of eleven victims that have to be immolated at the Soma-sacrifice, the victim sacred to Agni is placed first, while those to the Vijve Deva/i and to Indra only come sixth and seventh respectively, we have probably to assume that this order was too firmly established (just as the so-called apri-hymns are) by long usage to have been easily altered ; the more so as the privileged position of the sacerdotal class was not thereby affected. At the havirya^^Tas not less prominent a place is assigned to the divine representatives of the two leading classes. The first oblation at every ish^i belongs to Agni. The second oblation at the new-moon sacrifice is offered either to Indra, or to Indra^ and Agni ; at the full-moon sacrifice, to Agni and Soma, the latter of whom constitutes Indra's chief source of strength, Indra also plays an important part at the Seasonal offerings which indeed, according to the dogmatic, and by no means improbable, explanation of theBrahmaz/as, are performed with special reference to Indra's struggle with Vr/tra, the demon of drought. At the Agny-upasthana, or worship of the fires, which succeeds the Agnihotra, the first prayer is addressed to Agni, the second to Indra and Agni^. Indeed, while Agni appears everywhere as the Purohita, the 'yag-nasya. deva rz'tvik,' or divine priest of the sacrifice, Indra is the god of sacrifice^, the Maghavan, or munificent patron of the priest. From these indications it would appear far from improbable that the arrangement of the hymns in which the collections of the Rig-veda were finally handed down, was intended, as far as the leading deities are concerned, to<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">14</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">15</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">16</a></sup><sup id="fnref:p23-4"><a class="footnote-ref" href="#fn:p23-4">17</a></sup> XX 5'ATAPATHA-BRAHMAA'A. exhibit a social gradation of the Hindu community which was either already firmly established or was steadily kept in view by the sacerdotal class as 'a consummation devoutly to be wished.' In either case the claims of the priests could not fail to be materially strengthened by the pre-eminent position assigned to their divine prototype in the inspired utterances of the Rish'is. The question, whether the present arrangement is entirely the result of the final redaction, or whether it was already a feature of the earlier redactions, will perhaps never receive a quite satisfactory answer. It cannot, however, be denied that there is some force in Professor Ludwig's^ argument, — that, if the arrangement of the several collections had lain with the authors of the final redaction, the result would probably have been a far greater uniformity than they now present. The idea of bringing together the different family collections would seem first to have suggested itself to the priests at a time when the hitherto divided Aryan tribes had moved from the Panjab to the eastern plains and became consolidated into larger communities, and the want of a more uniform system of worship would naturally make itself felt. To the same period, then, we may refer the first attempts at a systematic arrangement of the entire ceremonial of worship, and the definitive distribution of the sacrificial duties among four classes of priests, — viz. the Adhvaryu, or performer of the material part of the sacrifice ; the Udgatrz, or chanter of hymns ; the Hot;-/, or reciter of solemn sacrificial prayers ; and the Brahman, or super-intendent of the entire performance. Though some of these offices had no doubt existed for a long time, we possess no definite information as to the exact extent of the duties entrusted to them^. The institution of the office<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">18</a></sup></p>
+<p>INTRODUCTION. XXI of Brahman, doubtless the latest of all, marks a new era in the development of the sacrificial system. While the other priests were only required to possess an accurate knowledge of their own special departments, the Brahman was to be the very embodiment of the sacrificial art and Vedic lore in general, so as to be able to advise the other priests on doubtful points and to rectify any mistakes that might be committed during the performance of sacrifices. Neither had the Hotrt priest any special manual of his formulas assigned to him. He was rather expected to have acquired a thorough knowledge of the whole of the Rik-samhita., from which the sacrificial prayers recited by him were exclusively selected. It was probably out of this class — or the Bahvr/,^as, as the followers of the Rig-veda came to be called — more than from any other^ that individual priests would fit themselves for the office of Brahman. As regards the two remaining classes of priests — the Udgatrz's and Adhvaryus — we have no means of determining in what form and to what extent the stock of chants and sacrificial formulas used by them may have existed from the time of the institution of their offices down to the formation of the collections that have been handed down, viz. the Sama-veda-sawhita and the Ya^ur-veda. From the close connection that exists between the Saman and the eighth and ninth ma;^^alas of the Rik, as well as from the fact that most of the hymns of these two ma;/^alas are ascribed to authors whose family collections (including, in several instances, hymns of their own) are contained in earlier ma;/&lt;/alas, — we may perhaps assume that already at the time when the first nine ma/zrf'alas were collected the then existing hymns of the eighth and ninth ma.nda.a.s were set apart for the purpose of being chanted at the Soma-sacrifice. In course of time — hand in hand with the fuller development of the Soma ritual and the gradual influx of new hymn material which was either incorporated with the old collections or formed into a new maWala — additional XXU ^ATAPATIIA-BRAMMAJVA. used) might be required and selected from the hymns of other ma;/^/alas. In its original connected form, the material of these chants would naturally remain all along an essential part of the 7?/k-sawhita, for the use of the Hotfi and Brahman priests ; and thus each of these two collections would henceforth have a history of its own, and discrepancies in the texts common to both would gradually become more and more numerous. The sacrificial texts used by the Adhvaryu priest are contained in the Ya^ur-veda, of which several recensions have come down to us. These texts consist, in about equal parts, of verses (rik) and prose formulas (ya^us). The majority of the former are likewise found in the Riksa;/Hiita, though not unfrequently with considerable variations, which may be explained partly from a difference of recension, and partly as the result of the adaptation of these verses to their special sacrificial purpose ^ With the prose formulas, on the other hand, save a few isolated sacrificial calls alluded to in the Rzk'-, we meet for the first time in this collection. In the older recensions of the Ya^ur-veda the texts are, as a rule, followed immediately by their dogmatic explanation. Now, these theological treatises, composed chiefly with the viev of elucidating the sacrificial texts and explaining the origin and hidden meaning of the various rites, form one of the most important departments of the literature of the period which succeeded the systematic arrangement of the sacrificial ceremonial, and in which we must place the gradual consolidation of the Brahmanical hierarchy. Such as they lie before us, they contain the accumulated wisdom and speculations of generations of Indian divines. They are essentially digests of a floating mass of single discourses or dicta on various points of the ceremonial of worship, ascribed to individual teachers, and handed down orally in the theological schools. Single discourses of this kind were called brahma;/a, — probably either because they were intended for the instruction and guidance of priests<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">19</a></sup> (brahman) generally ; or because they were, for the most part, the authoritative utterances of such as were thoroughly versed in Vedic and sacrificial lore and competent to act as Brahmans or superintending priests ^ In later times a collection or digest of such detached pieces came to be likewise called a Brahmawa. Works of this kind have come down to us in connection with all the Vedic Sa;;^hitas, generally in more than one version which, though on the whole betraying a common stock of material, often vary considerably, both in their arrangement and their treatment of these materials. Nay, owing as they do their origin to different schools of the same Veda, these recensions not unfrequently take the very opposite view of single points of ceremonial. Originally the number of such recensions, more or less differing from each other, must have been much larger ; but the practical tendencies of a later age, which led to the production of concise manuals of ceremonial rules — the Kalpa-sutras — adapted to the sacrificial practices of more than one school, were not favourable to the perpetuation of these bulky cyclopaedias of theological school-wisdom : thus only the Brahma;^as of the schools which had the greatest number of followers survived ; while others were probably never committed to writing, or at best had a precarious existence down to more recent times. While the Brahma/ms are thus our oldest sources from which a comprehensive view of the sacrificial ceremonial can be obtained, they also throw a great deal of light on the earliest metaphysical and linguistic speculations of the Hindus. Another, even more interesting feature of these works, consists in the numerous legends scattered through them. From the archaic style in which these mythological tales are generally composed, as well as from the fact that not a few of them are found in Brahmawas of different schools and Vedas, though often with considerable varia- ^ See Max Miiller, History of Ancient Sanskrit Literature, p. 172 ; Rig-vedasawhita IV, p. i. Professors Weber (History of Sanskrit Literature, p. 11), Whitney, Westergaard, and other scholars derive brahmawa from brahman,<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">20</a></sup> XXIV ^ATAPATHA-BRAIIMAiVA. tions, it is pretty evident that the ground-work of many of them goes back to times preceding the composition of the Brahrnawas. From a mythological, and to some extent from a linguistic, point of view these legends thus form a connecting link between the latter and the Vedic hymns. In the case of some of these legends — as those of Suna./ijepha^ and the fetching of the Soma from heaven^ — we can even see how they have grown out of germs contained in the Vedic hymns ; their relation to the latter being thus not unlike that of the Sagas of the younger Edda to the songs of the older Edda. The Kaushitaki Brahma;/a ^ at the end of a story of this kind about Soma, remarks that it is thus told by those versed in legend (akhyanavida//). We may perhaps infer from this passage that there was a class of people who took a special interest in such legends, and made it their business to collect and repeat them. Indeed, many of the elaborate mythical stories with which we meet in the later epical and Pura/nc literature doubtless owe their origin to simple popular legends of this kind *. Besides the genuine myths which we find in the Brahmawas, there is also a large number of stories which were evidently invented by the authors of these treatises for the purpose of supplying some kind of traditional support for particular points of ceremonial ^. However small the intrinsic merit of such passages, they, too, are not entirely devoid of interest, especially from a linguistic point of view, since the style of narrative and the archaic mode of diction which they affect, readily lend themselves to syntactic turns of expression rarely indulged in by the authors in the purely explanatory and exegetic parts of their works. And, indeed, whatever opinion the general reader may form of the Brahmawas, as purely Hterary com-<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">21</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">22</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">23</a></sup><sup id="fnref:p28-4"><a class="footnote-ref" href="#fn:p28-4">24</a></sup><sup id="fnref:p28-5"><a class="footnote-ref" href="#fn:p28-5">25</a></sup></p>
+<p>INTRODUCTION. XXV positions — and, assuredly, it cannot be a very high one — to the Sanskrit student these works (together with their supplements, the Ara;/yakas ; and their metaphysical appendages, the Upanishads) are of the highest importance as the only genuine prose works which the Sanskrit, as a popular language, has produced. For the comparative study of syntax, which has been taken up with such signal success by Professor Delbriick and other scholars, the Brahmawas offer a rich field of enquiry. Nor is the style of these compositions — with its compact grammatical forms and expressive particles, and its habitual employment of the oratio directa instead of dependent clauses — without a certain rough beauty of its own, which, however, almost entirely evaporates in a rendering into modern analytical speech. And notwithstanding the general emptiness of the speculations of the Indian theologians, 'there are,' as Professor Max Muller observes 'passages in the Brahmawas full of genuine thought and feeling, and most valuable as pictures of life, and as records of early struggles, which have left no trace in the literature of other nations.' Although the Adhvaryus, who had to perform all the manual work connected with the sacrifice, were originally looked upon as a subordinate class of priests, their office seems to have risen in the general estimation with the increasing importance that was attributed to the endless details of the ceremonial. In a passage of the Taittiriya Upanishad (2, 3), the Ya^us is said to be the head, the Ri&lt;. the right side, the Saman the left side, the Adej"a^ the soul, and the Atharvahgiras (Atharva-veda) the tail. With better reason the Ya^ur-veda might be called the body of the sacrifice, since it contains almost the entire apparatus of sacrificial formulas, while the other ritualistic works are concerned, either chiefly or entirely, with the Soma-sacrifice. As a matter of fact, no other Veda has given rise to so large a number of schools as the Ya^ur-<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">26</a></sup> XXVI .S-ATAPATHA-BRAHMAA'A. veda The numerous subdivisions of the Adhvaryus trace their origin to either of two principal schools, an older and a younger one, the latter of which is itself an offshoot of the former. The oral transmission of the large body of exegetic and legendary matter attached to the sacrificial formulas could hardly fail, in course of time, to produce considerable variations, in different localities, both as regards the wording and the arrangement of these works. Different schools would naturally arise, — each with its own approved recension of the traditional texts, — which in their turn would sooner or later become liable to the same process of disintegration. Such, indeed, has been the case, more or less, with all the Vedic texts, until mechanical means were devised to arrest this process of change. The names of many such subdivisions of the older Ya^ur-veda are recorded ; but hitherto the recensions of only three of them have come to light, — viz. the Ka///aka, the Maitrayawi-sawAita, and the Taittiriya-sawhita. The two former texts belong to subdivisions of the Ka.t/ia.s and Maitrayawiyas, two branches of the old school of the /i'arakas or A'arakadhvaryus. The Taittiriyas, on the other hand, seem to have been an independent branch of the old Ya^us^, the origin of which is ascribed to a teacher named Tittiri. Their text has come down to us in the recension of one of its subdivisions '■', the Apastambins. The chief characteristic of the old Ya^'-us texts consists, as has already been indicated, in the constant inter-<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">27</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">28</a></sup> mingling of the sacrificial formulas and the explanatory or Brahma;/a portions. It was with the view of remedying this want of arrangement, by entirely separating the exegetic matter from the formulas, that the new school of Adhvaryus was founded. The name given to this school is Va^asaneyins, its origin being ascribed to Ya^/lavalkya Va^asaneya. The result of this new redaction of the Ya^us texts was the formation of a Sawhita, or collection of mantras, and a Brahma;/a. This re-arrangement was doubtless undertaken in imitation of the texts of the Hotri priests, who had a Brahma//a ^ of their own, while their sacrificial prayers formed part of the i?z'k-sa;/?hita. Indeed, the Taittiriyas themselves became impressed with the desirability of having a Brahma;/a of their own, — and attained their object by the simple, if rather awkward, expedient of applying that designation to an appendage to their Sa7-7hita, which exhibits the same mixture of mantra and brahma/^a as the older work. They also incorporated a portion of the Ka///aka text into their Brahma;/a and its supplement, the Taittiriyara/^yaka. Of all the schools of the old Ya^us those of the Taittiriyas seem to have attracted by far the greatest number of adherents ; and in southern India their texts have continued pre-eminently the subject of study till the present day. In northern India, on the other hand, they have been largely superseded by their later rivals. On account of the lucid arrangement of their sacred texts, the Va^asaneyins called them the White (jukla) Ya^ur-veda ; the term of Black or Dark (krishna.) Ya^ur-veda being, for the opposite reason, applied to the texts of the older schools. In later times, an absurd story was invented (doubtless by followers of the White Ya^us), in which the origin of the name Taittiriya is connected with the word tittiri '^, in the sense of ' partridge.' ^ It has come down to us in two different recensions, the Aitareya and the Kanshitaki (or ^ankhayana) Brahma«a. ^ Professor Weber, however, thinks there may be some reason for this denvation ; the name of Taittiriya having perhaps been applied to this school on account of the motley (partridge-like"! character of its texts. According to the story alluded to, Yao-Ziavalkya, having been taught the old Yao-us texts by Vaisampayana, incurred the displeasure of his teacher, and was forced by him to disgorge the sacred science which, on falling to the ground, became soiled XXVlll SATAPATMA-BRAHMAiVA. The Brahma;/a of the Vafasaneyins bears the name of vSatapatha, that is, the Brahma;/a ' of a hundred paths,' because it consists of a hundred lectures (adhyayas). Both the Va^asaneyi-sa;;/hita and the 5atapatha-brahmawa have come down to us in two different recensions, those of the Madhj'andina and the Kawva schools. Of the latter recension of the Brahmawa, however, three books out of seventeen are wanting in the European libraries and have, as far as I know, not yet been discovered in India. The Madhyandina text both of the Sa/z^hita and the Brahma;/a has been edited by Professor Weber ; the former with the various readings of the Ka;/va recension. To the same scholar we owe a German translation of the first adhyaya of the first kanda.^; and he has, moreover, subjected the entire accessible literature of the White Ya^ur-veda — with the exception of the Ka«va text of the Brahma;/a — to a careful examination, and has extracted from it all that seems calculated to throw light on its history, so that in this respect little remains to those who come after him but to state the results of his enquiries. Professor Max Miiller, in his History of Ancient Sanskrit Literature,has also fully discussed the questions regarding the date and authorship of these texts, and has done much to clear up what was obscure in their relations to the older Ya^us texts and to Vedic literature generally. Many points, however, still remain doubtful ; and, above all, opinions are as divided as ever regarding the approximate date of the teacher with whose name tradition connects the origin of the modern school of the Adhvaryus. The schools of the Va^asaneyins are stated to have been either fifteen or seventeen ; and their names are given, though with considerable variations, in different works. No distinct traces, however, have as yet been discovered of any recensions besides the two already referred to. As regards the names of these two, — the Madhyandina and Ka.;/va, — the latter is the name of one of the chief families of i'^/shis (hence Black Ya^^us"), and was picked up by Yao-Ziavalkya's condisciples, who had assumed the form of partridges. This story seems first to occur in ihePurawas; see Wilson's translation of the Vishwu Pura;ia(ed. Hall), III, p. 54. Pa«ini (IV, 3, 102') and Pala/To-ali only know of the Taittiriya texts as 'promulgated byTittiri.' '■ Zeitsch. der D.M.G.,lV,p. 289 seq.; reprinted in Indische Streifen I,p.3i seq.</p>
+<p>INTRODUCTION. XXIX of the 7?zk-sa7;/hita ; and certain orthoepic peculiarities of the Ya^us texts of the Ka;2vas would seem to favour the assumption of a connection of this school with the redaction of the Rik. The name of the Madhyandinas, literally 'meridional,' on the other hand, does not occur in the older literature. Nor can we draw any definite conclusions, as to the probable date of their recension, from Lassen's identification of this name with the avbLabLvoi, mentioned by Megasthenes (as quoted by Arrian) as a people on the banks of a tributary of the Ganges ; or from Professor Weber's conjecture that the Madhyandina school may have taken its origin among that people. The Madhyandina text of the 5atapatha is divided into fourteen books (ka;/(7''a). For several reasons, however, some of these books have to be assigned to a later period than the others. In the first place, the twelfth ksiJida. is called madhyama, 'the middle one;' a fact which in itself would suggest the idea that, at the time when this nomenclature was adopted, the last five books (or perhaps books 1 1- 1 3) were regarded as a separate portion of the work^. Besides, Pata;7^ali, in a karika or memorial couplet to Pa;?. IV, 2, 60, mentions the words shash^'ipatha ('consisting of sixty paths') and datapath a, with the view of forming derivative nouns from them, in the sense of one who studies such works. Now, as the first nine books of the 5atapatha, in the Madhyandina text, consist of sixty adhyayas, it was suggested by Professor Weber that it was probably this very portion of the work to which Pata^T^ali applied the term ' shash/ipatha,' and that consequently the first nine books were at that time considered as, in some sense, a distinct work and were studied as such. This conjecture has been generally accepted. There is indeed a possibility that Pata&gt;7^ali may have been acquainted with some other<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">29</a></sup> XXX ^ATAPATIIA-BRAHMAjy^A. recension of the Brahmawa of the Va^asancyins which consisted of only forty adhyayas ; but even in that case the latter would in all probability correspond to the first nine books of the Madhyandina text. As regards the Ka//va recension, we are unfortunately not yet able, owing to the want of some of its ka.nda.s, to determine its exact extent; and have to rely on a list added by a scribe on the front page of one of the ka;/^as in the Oxford MS. according to which that text consists of 104 adhyayas. Still further evidence regarding the mutual relations of the several portions of our Brahmawa is contained in a passage of the Mahabharata (XII, 11 739), where Ya^^avalkya relates that, at the inspiration of the Sun, he composed (kakre) the vSatapatha, including^ the Rahas3^a (mystery), the Sa;«graha (epitome), and the Parij-ish/a (supplement). Now the tenth book is really called Agni-rahasya ; while the eleventh contains a kind of summary of the preceding ritual; and ka.7ida.s 12-14 treat of various other subjects. This relation between the first nine and the remaining five books is also fully borne out by internal evidence, as well as by a comparison with the Va^asaneyi-sawhita. The latter consists of forty adhyayas, the first eighteen of which contain the formulas of the ordinary sacrifices — the Havirya^/7as and Soma-sacrifice — and correspond to the first nine books of the 5atapatha-brahma;/a. The succeeding adhyayas have been clearly shown by Professor Weber ^ to be later additions. As a rule only those formulas which are contained in the first eighteen adhyayas are found in the Taittiriya-sawhita ; while those of the later adhyayas are given in the Taittiriya-brahmawa. At the end of the 5atapatha the White Ya^us is said to have been promulgated (a-khya) by Ya^y7avalkya Va^asaneya. Now the name of this teacher is indeed more frequently met with in the Brahma;/a than that of any other;<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">30</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">31</a></sup> especially in some of the later books where his professional connection with 6'anaka, king of Vidcha, and his skill in theological disputations are favourite topics. As regards the earlier portion of the work, however, it is a remarkable fact that, while in the first five books Ya^y7avalk3'a's opinion is frequently recorded as authoritative ^, he is not once mentioned in the four succeeding ia.nda.s (6-9). The teacher whose opinion is most frequently referred to in these books, is ^aw^'ilya. This disagreement in respect of doctrinal authorities, coupled with unmistakable differences^, stylistic as well as geographical and mythological, can scarcely be accounted for otherwise than by the assumption of a difference of authorship or original redaction. Now the subject with which these four kaw^as are chiefly concerned, is the agni/^ayana, or construction of the sacred fire-altar. For reasons urged by Professor Weber, it would appear not improbable that this part of the ceremonial was specially cultivated in the north-western districts ; and since the geographical allusions in these four kindas chiefly point to that part of India, while those of the other books refer almost exclusively to the regions along the Ganges and Jumna, we may infer from this that the fire-ritual, adopted by the Va^asaneyins at the time of the first redaction of their texts — that is, of the first nine ka;?^as, as far as the Brahma/^a is concerned — had been settled in the north-west of India. Here, however, we meet with another difficulty. The tenth book, or Agnirahasya, deals with the same subject as the preceding four ka;/&lt;^as ; and here also Sa^idilya figures as the chief authority, while no mention is made of Ya^;7avalkya. Moreover, at the end of that ka«(^a, a list of teachers is given in which the transmission of the sacrificial science (either in its entirety, or only as regards the fire-ritual) is traced from a teacher Tura Kavasheya — who is said to have received it from the god Pra^apati — downwards, through two intermediate teachers, to Sindi-<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">32</a></sup> XXXU DATAPATH A-BRAHMAiVA. lya; and from thence, through six intermediate teachers, to 5a w^ivi-putra. Tura Kavasheya is referred to in another passage of the tenth kawrt'a (X, 6, 5, 9) as having built a fire-altar^ to the gods at Karoti ; and in the Aitareya-brahma;/a he is mentioned as the high-priest who officiated at the inauguration- ceremony of king 6^aname^aya Parikshita, renowned in epic legend. From these indications we may, it seems to me, take it for certain that Tura Kavasheya and Saudilya. (the latter of whom is also held in high repute by the A'/zandogas or Saman-priests) were regarded by the Va^asaneyins as the chief arrangers, if not the originators, of the fire-ritual such as it was finally adopted by that school. On the other hand, we saw that the first nine books of the 5atapatha, if their identification with Pata&gt;7^ali's ' shash/ipatha ' be correct, must have been regarded as, in some particular sense, a complete work. Now this combination of the fire-ritual in kaWas 6-9 with the complete exposition of the Havirya^/7a and Soma-sacrifice, contained in the first five books, would seem to presuppose some kind of compromise between the two schools recognising Ya^/7avalkya and S^ndilya. respectively as their chief authority. What, then, are we to understand to be the exact relations between the later kandas, especially the tenth, and the earlier portion of the work ? We do not, and could not, meet with such a term as ' /^atvariw/j-at-patha,' or work of forty paths, as applying to the last five kaw^as of the vSatapatha ; their nature was too well understood for that, as we see from the passage of the Mahabharata, above referred to. The list of teachei's at the end of the tenth ka;/&lt;/a shows no sign of any amalgamation of the two schools up to the time of Sa;;/^ivi-putra, the last teacher mentioned in it : with one exception, it belongs exclusively to the 5a;/^/ilya school. It contains, however, an additional remark to the effect that from Sa;//^ivi-putra downward the list is ' identical,' — viz. with some other list. Now this remark can only refer to the vawja given at the end of the last ka;/^a. In this list the<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">33</a></sup></p>
+<p>INTRODUCTION. XXXlll transmission of the science of the Adhvaryus is traced — as far as human agency is concerned— from Kaj'yapa Naidhruvi, through nine teachers, to Ya^/lavalkya, and thence, through four other teachers, to Sa;;z^ivi- put ra^. The only name which this hst has in common with the former one, previous to Sa;;/^ivi-putra, is that of Kui'ri. According to the former hst, he was the teacher of Sandilya,, who, in his turn, taught Vatsya^. But since in the same book (X, 5, 5, 1) he is referred to as Va^ajravasa, and in the hst at the end of the wSatapatha he is set down as the pupil of Va^ajravas, the same teacher is evidently referred to in both lists ; and if we can at all rely on the authenticity of these va.7ns3is, we should have to infer from this coincidence, that there was already some connection between the two schools prior to both Ya^/^avalkya and Sandilya. The two lines of teachers meet once more in the name of Saw^ivi-putra. In the later list the succession of teachers * I here give, side by side, the lists, in inverted order, from Sam^ivi-putra upwards. For the complete lists, see Max Miiller, History of Ancient Sanskrit Literature, p. 438 seq.</p>
+<p>End of Book XIV. End of Book X.</p>
+<p>58. Aditya. (52) Brahman Svayambhu.</p>
+<p>57. Ambi«i.</p>
+<p>56. Va^. ^ (51) Pra^apati.</p>
+<p>55. Kasyapa Naidhruvi.</p>
+<p>54. 5ilpa Ka.yapa. ^^^^ ^^^^ Kavasheya.</p>
+<p>53. Harita Kasyapa.</p>
+<p>52. Asita Varshagana.</p>
+<p>51. Gihvavat Badhyoga. (49) Yag-jTavaiasRa^astambayana,</p>
+<p>50. Va^asravas.</p>
+<p>49. Kusri. (48) Kusri.</p>
+<p>48. Upavesi. (47) Sa.ndiya..</p>
+<p>47. Amna.. ^ (^6) Vatsya.</p>
+<p>46. Uddalaka (Aru«eya). Vamakakshaya«a.</p>
+<p>4;. Yae-wavalkya (Vap'asaneya). , , ,,,, . ,.</p>
+<p>ll Asuri. (44) Mahitthx.</p>
+<p>43. Asuraya^a. (43) Kautsa.</p>
+<p>42. Prasm-putra (Asuiivasin). (42) Mawrfavya.</p>
+<p>41. Kar^akeyi-putra. (41) Ma/icfukayani.</p>
+<p>40. Sa7?zg'ivi-putra. (40) Saw^ivi-putra. Follow 39 names formed by the addition (Same as elsewhere.)</p>
+<p>of 'putra' to the mother's name.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">34</a></sup> XXXIV .SATAPATriA-BRAIIMAA-A. is then continued by forty-nine more names — all of them formed by the addition of 'putra' (son) to the mother's name — which, it appears, we are to supply in the former list. According to Professor Max Muller ' Sa;«^ivi-putra seems to have united two lines of teachers.' That this must have been the case, cannot be doubted, provided, of course, that the vawwas are trustworthy ^. Nay, I should even be inclined to assign to the time of S^;;/^ivi-putra the final adjustment of the ritual and its dogmatic exposition such as we find them in the Shash/ipatha (and the first eighteen adhyayas of the Va^asaneyi-sa;//hita), and consequently the first redaction of that part of the .S'atapatha. Not that all the matter contained in the latter part of the work must necessarily be more modern. There can, on the contrary, be Httle doubt that much of it is quite as old as anything in the earlier books ; and of the Madhuka/^^a, which forms part of the BrzTiad-ara/^yaka in the last book, we know at any rate, from a reference to the Madhu-brahma;/a in the fourth ka;/^/a, that some such tract existed at that time. But such matter as, for some reason or other, was not included in the systematic exposition of the ceremonial, would naturally be in a less settled condition and more liable to modifications and additions. According to the two lists, Sa;;/^ivi-putra is removed from vS"a;/^ilya by six intermediate teachers, the three older ^ of whom are referred to in ka.uda.s 6-9 ; and from Ya^/la-<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">35</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">36</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">37</a></sup><sup id="fnref:p38-4"><a class="footnote-ref" href="#fn:p38-4">38</a></sup></p>
+<p>INTRODUCTION. XXXV valkya by four intermediate teachers, the first of whom (Asuri)^ is repeatedly quoted in the second (and once each in the first, fourth, and fourteenth) ka;/(^as. Although these indications do not, of course, supply more than a iermvms a quo for the final settlement of this part of the work, they would nevertheless seem to favour the supposition that the combination of the fire-ritual with the sacrificial system cannot have taken place at a time far removed from that of Sa;;«^ivi-putra. The custom of forming metronymics by means of 'putra' is of some interest. It first shows itself in the predecessor of Sa;;/^ivi-putra's teacher in the Ya^yTavalkya line, and continues from thence down to the very end of the va;«i"a. Unfortunately, however, we have no means of ascertaining whether this custom had already been commonly practised, in certain localities, before that time, or whether, as seems to me more probable, it was a fashion of recent date. If the latter alternative could be proved, it might help to settle the chronological relations between Ya^/lavalkya and Pa//ini, since it would appear from Pa«. IV, i, 159^ (and VI, i, 13), that the great grammarian was well acquainted, not only with the practice of forming metronymics of this kind, but also with that of forming patronymics from such metronymics. The relative date of Pacini and Ya^»avalkya has been discussed more than once by Sanskrit scholars^; but no agreement has as yet been come to on what Goldstucker justly called ' one of the most important problems of Sanskrit literature.' The chief difficulty of this problem lies in the ambiguity of Katyayana's well-known varttika<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">39</a></sup> XXXVl ^ATAPATIIA-BRAHM.ViVA. of Brahma;/as and Kalpas proclaimed by old (sages) are formed by the addition of the affix in (to the sages' names). As instances of Brahma;/as, the names of which are formed in this way, the Kaj-ika V^'ztti gives Bhallavina// (proclaimed by Bhallu), 5atyayanina//, Aitareyi//a//. In accordance with this rule the texts of the White Ya^s are called Va^asaneyina//. This name does not, however, occur in any of Pacini's rules, but follows only from the word ' va^asaneya ' being included in the ga;^a ' j-aunakadi ' to Pa;^ IV, 3, 1 06 ; and since we have no evidence as to whether any of the words in a ga;/a except the first really belong to Pa//ini, it must remain doubtful whether or not he knew of the existence of the school known by that name. Katyayana's varttika runs thus : ' Among the Brahma;/as and Kalpas proclaimed by the old, there is an exception in regard to Ya^^Aavalkya and others, on account of contemporaneousness : hence (Ya^&gt;7avalkya's Brahmawas are called, not Ya^/7avalkina//, but) Ya^;7avalkani Brahma;^^ni ; Saulabhani B.' The question, then, is, Does Katyayana mean to say that the Brahmawas proclaimed by Ya^/7avalkya do not fall under this rule, because he was contemporary with Pa;nni, — and therefore not an old sage in the sense of the rule, — or, that those works should have been excepted by Pa;/ini from his rule, because they are of the same age as those (old) Brahma^/as to which the rule applies ? The former alternative was the one generally accepted, until the late Professor Goldstiicker made known the text of Pata/7^ali's and Kaiya/a's comments^ on this varttika. He showed that Kaiya/a, at least, clearly interprets it in the sense that Pa//ini should have excepted works like the Ya^&gt;7avalkani Brahma//ani, since they, too (api), are of the same age as the 6"atyayanina/z and others. The Mahabhashya, on the other hand, is not quite so explicit. It merely says that the Ya^/7avalkani Brahma//ani &amp;c. ought to have been excepted, because they, too (api), are of the same age. Goldstiicker naturally took this explanation to convey the same meaning as that of Kaiya/a. This view was, however, controverted by<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">40</a></sup></p>
+<p>INTRODUCTION. XXXVU Professor Weber in his review of Goldstiicker's ' Pacini.' The interpretation of the varttika adopted in the Kaj-ika Vr/tti — according to which Pa;/ini's rule does not apply to those works, because Ya^»avalkya and others are not old authorities in the sense of Pa;zini's rule — is likewise rejected by him, since in that case Katyayana's exception would be no exception at all. On the other hand. Professor Weber thinks that, if we accept Kaiya^'a's interpretation, Katyayana's additional remark ' on account of contemporaneousness' would be entirely superfluous. He, therefore, proposes, in the passage of the Mahabhashya, to take "^api ' in the sense of 'even,' and to interpret the passage thus^: 'Among the Brahmawas and Kalpas proclaimed by the ancients, Pa/nni ought to have made an exception in regard to Ya^/«avalkya &amp;c., because the Brahma;/as and Kalpas proclaimed by them, though indeed going back to ancient (sages), are nevertheless contemporaneous (with Pa/zini himself).' This rather paradoxical argumentation, on the part of Pata%-ali, would have to be understood to mean, that the Ya^^avalkani Brahma;^ani and similar works, though ascribed to old authorities, are in reality modern productions; or — if we may venture to express it in somewhat different words — Pacini ought to have made an exception in regard to works which, in point of fact, are no exception at all. Now, if this be the correct interpretation, I can only say this — that, had Pata;7^ali been anxious to conceal his real meaning, he could scarcely have done so more effectually than by choosing words which, at first sight, look as clear as day. Professor Biihler^, who has recently touched upon this controversy, sides with Kaiya/a and Goldstiicker ; and I, too, can take no other view. But, like him, I see no necessity for accepting the inferences which Goldstiicker has drawn from this varttika, viz. that we have to assume so long an interval between Pa;nni and Katyayana, that authors, whom Katyayana considered as far older than Pa;nni, were in reality his contemporaries. This assumption, surely, would involve a degree of ignorance, on the part of<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">41</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">42</a></sup> XXXVIU ^ATArATIIA-ERAHMAA'A. Katyayana, regarding the age of Pa;/ini, such as would seem altogether unaccountable. The weakness of Goldstucker's argument lies in his identification of the Ya^/7avalkani Brahma//ani with the Brahma//a of the Va^asaneyins. With Professor Weber I believe that Pa//ini was perfectly well acquainted with the term ' Va^asaneyina//,' but saw no occasion for specially mentioning it in his rules. Surely, if his silence could possibly have been construed into an act of negligence, Katyayana, who was so intimately connected with the White Ya^^us that, on Goldstucker's own showing, he composed the Va^^asaneyi-pratii-akhya before he wrote his varttikas, would have been the first to notice it. The Ya^/7avalkani Brahma;/ani, in their relation to the sacred canon of the school, seem to me to stand somewhat on a par with the'Tittiri;/a prokta/^ j-loka//^,' which, in Pata/'/^ali's time, were excluded from the term ' Taittiriya/;' as uncanonical, and which Professor Weber would identify, perhaps rightly, with some portions of the Taittiriyara;/yaka. Both kinds of tracts probably belong to the last floating materials of Advaryu tradition, which had not yet been incorporated with the canon. Whether or not the Ya^/7avalkani Brahmawani form part of the text of the 5atapatha which has come down to us, and what exact portions of that text we have to understand by this designation, must remain uncertain for the present. Most probably, however, we have to look for them to certain portions of the last book (or books) in which Ya^&gt;7avalkya figures so prominently. If we had a complete copy of the Ka;/va recension, we might perhaps be in a better position for forming an opinion on this subject ; for if that version should really turn out to consist of 1 04 adhyayas, four of these adhyayas may have to be considered as a later interpolation ; and the fact might have become obscured in the Madhyandina recension by a different division of the text^. But, however this may<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">43</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">44</a></sup></p>
+<p>INTRODUCTION. XXXIX be, it appears to me quite intelligible why such portions should have been considered as of equal age to the body of the work ; in fact they would probably go back to about the same time as some of the earlier portions ; only that, owing to a longer state of uncertain transmission, they may have been more liable to changes and additions. If these tracts are not mentioned by Pa//ini, it may be an accidental omission on his part, or he may not have been aware of their existence, for geographical or other reasons : we can hardly expect Pacini to have been so intimately acquainted with the Ya^us texts as Katyayana. As regards the dates of Katyayana and Pata^T^ali, I accept with Professor Biihler and others, as by far the most probable, the fourth and the middle of the second century B.C. respectively. Under the title of Va^asaneyaka, the 5atapatha-brahma;/a is quoted once in La/yayana's 6"rauta-sutra IV, 12, 12 ; but I have not been able to find the passage either in the Madhyandina text or in that part of the Kawva text which I have hitherto had at my disposal, viz. kandas I, II, IV-VII (Ka;/va). Far more frecjuently the work is quoted, either as Va^asaneyaka or as Va^-asaneyi-brahmawa, by Apastamba, both in his 6"rauta and his Dharma-sutras. On comparing one of these quotations in the Dharma-sutras (1,4,12,3) with the corresponding passage in the Madhyandina recension. Professor Biihler found that ' its wording possessed just sufficient resemblance to allow us to identify the passage which Apastamba meant, but differed from the 5atapatha-brahma;za in many details ' From this he naturally inferred that Apastamba probably took his quotations from the Ka«va recension. Now, although I have not been able to compare this particular passage with the Kawva text^ I have done so regarding a number of other passages quoted from Apastamba in Karka's commentary on the Katiya-5rauta-sutra. The result was that in no single case did Apastamba's quota-<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">45</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">46</a></sup> xl 5'ATAPATHA-BRAHMAiVA. any more than they did with those of the Madhyandina text^ In some cases they came nearer to the one text, in others to the other. To several quotations, again, I could find nothing corresponding in either text. Now, supposing the quotations, as given by Karka, to be on the whole correct, there seem to be only two ways of accounting for these discrepancies, viz, either Apastamba did not mean to quote the passages literally, but only to give the substance of them ; or he had a third recension of the wSatapatha before him. While some passages would seem to be in favour of the former alternative, others would scarcely admit of this explanation. This question, however, requires further investigation, before it can be definitely settled. In connection with this question the fact will also have to be taken into account, that Katyayana, in composing his Va^asaneyi-pratii-akhya, seems to have had before him a different recension of the Sawhita, from those of the Kawva and Madhyandina schools^. Professor Biihler appears to be inclined to place Apastamba somewhere about the fifth century B. C. ; and though probably he himself does not consider the reasons he adduces as conclusive, they seem at any rate to show that that writer cannot have lived later than the third century B.C. From<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">47</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">48</a></sup></p>
+<p>INTRODUCTION. xH the fact that 5vetaketu, the son of Uddalaka Aruwi, the reputed teacher (and rivaP) of Ya^;7avalkya, is counted by Apastamba among the Avaras or moderns, Dr. Biihler infers that the promulgator of the White Ya^us cannot have preceded Apastamba 'by a longer interval than, at the utmost, two or three hundred years.' That the two authors may not have been separated from each other by a longer interval seems likely enough ; but, on the other hand, Apastamba, by his remark, pays no very great compliment to the inspired texts of his own school, since Aru/?a Aupavej-i, the grandfather of ^"vetaketu Aruweya, is twice referred to in the Taittiriya-sawhita^. The geographical and ethnical allusions contained in the wSatapatha-brahmaz/a have been carefully collected by Professor Weber ^. With the exception of those in ksindas 6-IO, as I have already remarked, they point almost exclusively to the regions along the Ganges and Jumna. In the legend about Videgha Mathava^, and his Purohita Gotama Rahuga;/a, tradition seems to have preserved a reminiscence of the eastward spread of Brahmanicai civilisation. Among the peoples that occupied those regions, a prominent position is assigned in the &gt;S"atapatha to the closely-allied Kuru-Pa«/^alas. The Kurus occupied the districts between the Jumna and Ganges — the so-called Madhyadej'a or middle country — and the Pan- Mlas bordered on them towards the south-east. According to vSat. Br. XIII,* 5, 4, 7, the 'Fs.nkala.s were in olden times called Krivi ; and a tribe of this name is evidently referred to in Rig-veda VIII, 20, 24 ; (22, 12)^, in connection with the rivers Sindhu and Asikni. The Kurus, on the other hand, are not directly referred to in the Rik ; but a king Kuru^rava;^a, * glory of the Kurus,' and a patron with the epithet Kaurayawa are mentioned in the hymns. In Aitar. Br. VIII, 14, the Uttara (northern) Kurus, together with the Uttara-Madras, are said to dwell beyond the Himalaya.<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">49</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">50</a></sup> xiii iSATAPATHA-BRAIBrAiVA, From these indications Professor Zimmcr infers that, in the times of the hymns, the Kurus and Krivis — whose names evidently are merely variations of the same word — may have lived together in the valleys of Kaj-mir, on the upper Indus ; and he also offers the ingenious conjecture, that we may have to look for the Kuru-Krivis in the twinpeople of the Vaikar;/au, mentioned in Rig-vedaVII, i8, ii. The names of the principal teachers of the 5atapatha mark them as belonging to the land of the Kuru-Pa/7/^alas ; and as in I, 7, 2, 8, preference is given to a certain sacrificial practice on the ground that it is the one obtaining among these peoples, it seems highly probable that the redaction of the work, or at least of the older portion of it, took place among the Kuru-Pa/7/^alas ^ A prince'^ of Pan- Hla, Pravaha;/a 6*aivali, is mentioned XIV, 9, i, i, in connection with Yao-/7avalkya's teacher, Uddalaka Aru;n. East of the Madhyade^a, we meet with another confederacy of kindred peoples, of hardly less importance than the Kuru-Pa&gt;7Mlas, at the time of the redaction of the Brahma;^a, viz. the Kosala-Videhas. In the legend above referred to they are said to be the descendants of Videgha Mathava, and to be separated from each other by the river Sadanira (either the modern Ga;/^aki or Karatoya). The country of the Videhas, the eastern branch of this allied people, corresponding to the modern Tirhut or Puraniya, formed in those days the extreme east of the land of the Aryas. In the later books of the vSatapatha, king 6"anaka of Vidcha appears as one of the principal promoters of the Brahmanical religion, and especially as the patron of Ya^;7avalkya. In XI, 6, 2, i, 6^anaka is repre-<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">51</a></sup></p>
+<p>INTRODUCTION. xllii sented as meeting, apparently for the first time, with 6'vetaketu Aru«eya, Somaj"ushma Satyaya^/7i, and Ya^''^7avalkya, while they were travelling (dhavayadbhi//). Probably we are to understand by this that these divines had then come from the west to visit the Videha country. A considerable portion of the Br/hadara;;yaka deals with learned disputations which Ya^&gt;7avalkya was supposed to have held at G^anaka's court with divers sages and with the king himself. In Brfh. Ar. II, i, i (and Kaush. Up. IV, i) kanaka's fame as the patron of Brahmanical sages is said to have aroused the jealousy of his contemporary, A^atai-atru, king of the Kaj-is ^. The name 6^anaka is also interesting on account of its being borne likewise by the father of Sita, the wife of Rama. Unfortunately, however, there is not sufficient evidence to show that the two kings are identical. With the legend of the other great epic, the 5atapatha offers more points of contact ; but on this subject also no definite results have as yet been obtained, it being still doubtful whether the internecine strife between the royal houses of the Kurus and Pa/7/^alas which, according to the late Professor Lassen, forms the central fact of the legend of the Mahabharata, had not yet taken place at the time of the vSatapatha-brahmawa, or whether it was already a thing of the past-^. In the Mahabharata, I, 4733, Pa;z^u, in speaking to his wife Kunti, mentions 5vetaketu, the son of the Maharshi Uddalaka, as having lived ' not long ago ^,' As regards the two recensions of the vSatapatha-brahma;^a, this is hardly the place to enter into any detailed discussion of their mutual relations. Nor is my acquaintance with the Kauva. text as yet sufficiently extensive to do justice to this important question. I intend, however, to publish before long a number of extracts from several ka;?.«/as of this recension, — including the text of all the<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">52</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">53</a></sup> xliv 5ATAPATHA-BRAIIMAiVA. legends as well as other portions which seemed to me of special interest, — from which Sanskrit scholars will be able to form an opinion regarding the exact nature of the variations between the two versions. In my notes to the present translation of the first two kaw^as, I have considered it desirable occasionally to notice some of the variae lectiones of the Ka7/va school ; it should, however, be understood that these readings have been given solely on the authority of the Oxford MS., for the loan of which I am deeply indebted to the liberality of the Curators of the Bodleian Library. With the aid of the Paris MS., the use of which has also just been kindly granted to me, I hope soon to be able to verify these extracts. For most of the ka;/r/as, from the fourth^ onwards, our materials have been lately enriched by a copy which Mr. Whitley Stokes has had made for Professor Weber from a Benares MS. The various readings of the Ka7/va recension of the Va^asaneyi-sa7;zhita have been given in Professor Weber's edition, at the end of each ka;/^a. They may be said to consist either of mere verbal variations or of additional mantras. In regard to these readings the Brahma;/a of the same school exhibits a feature which may have an important bearing on the textual criticism of the Sawhita. While the Brahma«a generally shows the same verbal variations in the sacrificial texts as the Sa;;/hita, it, as a rule, takes no notice whatever of the additional mantras, but agrees in this respect pretty closely with the Madhyandina text. Indeed, so far as I am able to judge, the two relations seem to coincide almost entirely, as far as the subject-matter is concerned ; the differences, considerable as they sometimes are, being rather of a grammatical and stylistic nature. Occasional omissions, which I have hitherto noticed-, may perhaps turn out to be due to the carelessness of scribes. As regards the additional mantras referred to, they may have found their way into the Sa;A!hita at the time when the Sutras<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">54</a></sup></p>
+<p>INTRODUCTION. xlv were composed ; though, it is true, they do not as a rule appear in the Katiya-sutra, and no other sutra of the White Ya^us, as far as I know, has hitherto come to light^. On the other hand, as there are also not a few mantras in the Madhyandina Sawhita^, which are not noticed in the Brahmawa of that school, this question must be left for future investigation. I have already referred to the connection which seems to have existed between the Ka;^va school of the White Ya^us and the redactors of the Rtk-sarnhha.. One of the chief points of contact between our existing recension of the Rik and the Ka«va text of the Ya^ur-veda is the use of the letters / and Ik instead of d and d/i used by the Madhyandinas. Besides, the riks of the Ka;/va text generally approach more nearly to the readings of the Rig-veda than those of the other school. Another, even more interesting, feature which the Ka/^va recension has in common with the Rik, is the constant^ employment of the ordinary genitive and ablative of feminine bases, where the other Sawhitas and Brahmawas generally use the dative ; thus the Ka;/vas read 'tasya/^' instead of 'tasyai' (M. I, i, 4, 16); 'gayatrya//' instead of ' gayatryai' (I, 7, i, i); ' pr/thivya/? ' instead of 'przthivyai' (I, 2, 5, 18) ; ' kumbhya bhastraya/?' instead of 'kumbhyai bhastrayai' (I, r, 2, 7); 'stir;zayi vede/^' instead of 'stirwayai vede/^' (IV, 2, 5, 3); 'dheno/^' instead of ' dhenvai' (III, i, 2, 21), &amp;c. Thus the Kawva text is in this respect more in accordance with the Rik-samhita. than even the Aitareya-brahma;/a ^. Again, the Kawvas seem to form the dative of feminine i-bases in accordance with the usual and older practice of the Rik ; at least I find everywhere 'ahutaye' and 'guptaye'(as also in the Atharvan) instead of 'ahutyai' and 'guptyai' as the Madhyandinas (and Taittiriyas) read^. Of minor points of grammatical<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">55</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">56</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">57</a></sup> xlvi i-ATAPATHA-BRAHMAA^A. differences may be mentioned the form ' nililyc/ which occurs once in the Madhyandina text (I, 2, 3, 1), and is otherwise only found in the Mahabharata ; while the Ka;/va recension has the periphrastic form (nilayaw/ ^akre), which the Madhyandina text also offers in the other two cases (I, 6, 4,1; IV, I, 3, 1) in which the w^ord occurs. On the other hand, the Kawvas seem to read invariably ' atmani (dha or kr/),' where the Madhyandinas have ' atman,' which is also (doubtless on metrical grounds) the more usual formation in the Rig-veda^. Of cases of material differences I can only at present adduce the passage I, i, 4, 12 (M.), where the Madhyandina text is guilty of a transposition of the second and third castes, while that of the Ka;/vas gives them in the proper order. Though most of these points of difference between the two schools would seem to tell in favour of the higher antiquity of the Kaz/va text, there will always be great difficulty in deciding this question, as it is by no means impossible that these variations are entirely due to different local or family traditions. In favour of the latter alternative one or two other points may be mentioned. The Meidhyandina text, as has already been remarked, offers not a few grammatical and other differences between the first five and the succeeding four ka;/das, or, as we may say, between the Ya^/7avalkya and the SsiudWya. books of the Shash/Ipatha. Though I cannot speak with confidence on this point, as I have not yet examined the Ka«va text of the Safidilys. ka;/^as, I may refer here to at least two points in which the Ka;/vas, in the Ya^;7avalkya portion, agree with the ^a;/&lt;^ilya portion of the Madhyandina text, viz. the use of the imperfect (aspardhanta) instead of the perfect (paspr/dhire) in the opening clause of legends ; and the frequent employment<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">58</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">59</a></sup> I need hardly say that I am fully aware of its shortcomings. My chief endeavour has been to translate as literally as seemed at all compatible with the English idiom. If, in consequence of this, many passages should be found to read somewhat awkwardly, I hope at least that the wish to follow the original as closely as possible, has not rendered them unintelligible. Those who have given any attention to the Brahma;/as and the sacrificial system of the Hindus, know how difficult the task is, and how easy it is to commit mistakes regarding the intricate minutiae of the ceremonial. The Brahma;zas presuppose a full knowledge of the course of sacrificial performance, and notice only such points as afford an opportunity for dogmatic and symbolic explanations, or seem to call for some authoritative decision to guard them against what were considered as heretical practices. In order to enable the reader to follow the course of the performance with something like completeness^ I have supplied in my notes the chief details from Katyayana's Kalpa-siltras. That not a few of these details did not belong to the sacrificial ceremonial of the wSatapatha, but were the result of later development, or of an adaptation of sacrificial practices of other schools, can scarcely be doubted. Dr. Hillebrandt^ is of opinion that sacrificial manuals, somewhat similar to the later Prayogas, must have existed as early as the time of the composition of the Brahma;/as. In the absence of any direct evidence, speculation on this point can scarcely lead to any definite results. I may say, however, that it seems to me quite sufficient to assume that the performance of sacrifices was taught as a practical art, and that the theoretic instruction, supplied by the Brahmawas, was conveyed orally in connection with such practical performances. That the latter was the case, is sufficiently evident from the constant occurrence in the Brahma/^as of demonstrative pronouns and particles of a 'deictic' forced</p>
+<p>I have occasionally referred to corresponding passages of the Taittiriyas : an exhaustive comparison of the two branches of the Ya^ur-veda, however interesting this might<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">60</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">61</a></sup> xlviii S-ATAPATHA-BRAHMAiVA. the sacrificial system might be considered desirable in this place ; but I have found it necessary to defer this part of my duty as translator to some future opportunity. Those who desire further information on this point, I may refer to Professor Weber's general survey of Hindu sacrifices, in vols. X and xiii of his Indische Studien. No other scholar has contributed so much to our knowledge of the sacrificial ceremonial of the Hindus. I need hardly say that I have also obtained much useful information from the late Professor Haug's notes to his translation of the Aitareya-brahma;/aj although on many points the practices of modern ^Votriyas, on which he chiefly relied, are manifestly at vanance with those enjoined by the old ritualistic authorities. For the first kanda, I have also been able to avail myself of Dr. Hillebrandt's careful exposition of the new and full-moon sacrifice ; and though I had already worked myself through that part of the ritual before the appearance of his treatise, his constant references to the Sutras of the Black Ya^ur-veda have been of great assistance to me. The Brahmawas and Kalpa-sutras treat of the so-called vSrauta or Vaidik sacrifices, requiring for their performance three sacrificial fires; while the Paka-ya^/7as, or simple oblations of cooked food prepared on the domestic fire, are dealt with in the Grz'hya-sutras. The present volume contains that portion of the Brahma;/a which deals with the Havirya^&gt;7as — or offerings of milk, butter, rice, barley, and similar materials — as distinguished from the animal and Soma sacrifices. The new and full-moon offering being considered as the normal type of an ish/i, or simplest form of a complete sacrificial performance, the place of honour is assigned to it in most texts of the Ya^s ; only points of difference being generally noted regarding the performance of ish/'is, as parts of subsequent sacrifices. In point of time, the Darj-apur;/amasau ought to be preceded — as indeed they are in the Ka;/va text of the Brahma;/a — by the Agnyadhana, or establishment of a sacred fire on the part of a young householder; and by the Agnihotra, or morning and evening libations.</p>
+<p><em>Scan pages 13–52 of the <a href="https://archive.org/details/satapathabrhma01eggeuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p13-1">
+<p>plicated ceremonial, requiring for its proper observance and ^ A. Roberts and W. A. Rambaut, The Writings of Irenseus, vol. i. p. xv.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Mommsen, History of Rome, translated by W. P. Dickson, vol. i. p. i8i.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>Ibid. vol. ii. p. 400. ' Ibid. vol. i. p. 179. * Ibid. vol. iii. p. 455.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Maghavan, the mighty or bountiful, is a designation both of Indra and the wealthy patron of priests. Here it is evidently intended to refer to both.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>praepositus '), or family priest to chiefs and kings. From the comparatively modest position of a private chaplain, who had to attend to the sacrificial obligations of his master, he appears to have gradually raised himself to the dignity of, so to say, a minister of public worship and confidential adviser of the king. It is obvious that such a post was singularly favourable to the designs of a crafty and am-</p>
+<p>bitious priest, and must have offered him exceptional oppor-</p>
+<p>tunities for promoting the hierarchical aspirations of the priesthood ^. In the Rig-veda there is, with the single exception of the Purusha-SLikta, no clear indication of the existence of caste in the proper, Brahmanical sense of the word. That in-</p>
+<p>stitution, we may assume, was only introduced after the Brahmans had finally established their claims to the highest&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>See J. Muir, Original Sanskrit Texts, I, p. 239 seq.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>See Max Miiller, History of Ancient Sanskrit Literature, p. 485 seq.; A. Weber, Indische Studien, X, 31 seq. In Rig-veda IV, 50, 8, Vamadeva is made to say, ' That king alone, Mith whom the Brahman walks in front (pin-a eti), lives well-established in his house ; for him there is ever abundance of food; before him the people bow of their own accord.' If Grassmann was right in excluding verses 7-1 1 as a later addition, as I have no doubt he was (at least with regard to verses 7-9), these verses would furnish a good illustration of the gradually increasing importance of the office of Purohita. Professor Ludwig seems to take the verses 7-1 1 as forming a separate hymn; but I doubt not that he, too, must consider them on linguistic grounds, if on no other, as con-</p>
+<p>siderably later than the first six verses. The fact that the last pada of the sixth verse occurs again as the closing formula of the hymns V, 55; VIII, 40; and X, 121 (though also in VIII, 48, 13, where it is followed by two more verses) seems to favour this view. cised by the Purohitas, as has already been indicated, seems to have largely contributed to the final success of the&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Cf. J. Muir, Original Sanskrit Texts, I, p. 283.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>See the present volume, p. 1 1 5 note.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>See Max Miiller, History of Ancient Sanskrit Literature, p. 461 seq.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>See especially Taitt. S. VII, i, i, 4. 5 ; Weber, Ind. Stud. X, pp. 8, 26. In iSat. Br. II, 4, 3, 6. 7, Indra and Agni are identified with the Kshatra (? power in general) and the Visve DevaA with the Vis. Sometimes Br/haspati or Brahma/iaspati, the lord of prayer or worship, takes the place of Agni, as the representative of the priestly dignity (especially Taitt. S. IV, 3, 10, 1-3 ; Ylig. S. 14, 28-30) ; and in several passages of the Rik this god appears to be identical with, or at least kindred to, Agni, the purohita and priest (see Max Miiller, Translation of Rig-veda, I, 77 ; J. Muir, Original Sanskrit Texts, V, p. 272 seq.) In Rig-veda X, 68, 9, where BWhaspafi is said to have found (avindat) the dawn, the sky, and the fire (agni), and to have chased away darkness with his light (arka, sun), he seems rather to represent the element of light and fire generally (das Ur-licht, c(.'ag. S. IX, 10-12). In the second&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>See the present volume, p. 48 note ; R. Roth, Zeitsch. der D. M. G., VI, p. 73 seq. ^ The Maruts are identified with the visa^, or clans, in 5at. Br. II, 5, i, 12; 2, 24; 27 ; 35, etc. In .Saiikh. 16, 17, 2-4 the heaven of the Maruts is assigned to the Vaisya (Ind. Stud. X, p. 26).</p>
+<p>[12] b&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>See Weber, Ind. Stud. X, p. 8. ^ 111 Ath.-veda IX, i, ii, the three savanas are assigned to the Asvins, Indra- Agni, and the /2;bhus (cf. Ait. Br. VI, 1 2) respectively; and in another passage of the same collection '1, 47, i, to a. Agni ; b. the Visve Deva*,, Maruts and Indra; and c. the Bards (kavi). InVa^. S. XIX, 26, also, the morning libation is assigned to the Asvins (? as the two Adhvaryus of the gods, cf. Sat. Br. I, i, 2, 1 7; IV, I, 6, 15 ; Ait. Br. I, 18) ; but in Taitt. S. II, 2, 3, i ; Ait. Br. Ill, 13 ; Sat. Br. II, 4. 4, 12 ; IV, 2, 4, 4-5 they are referred to Agni, Indra, and the Visve DevaA respectively. See, also, 6'at. Br. IV, 3, 5, i, where the Vasus (related to Agni III, 4, 2, 1 ; VI, 1, 2, 10), Rudras, and Adityas (cf. VI, i, 2, 10, and Ait. Br. Ill, 13) are connected with the three libations.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>See, for instance, Ait. Br. IV, 29 ; 31 ; V, i.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>The special oblations of the offering of first-fruits consist of a rice-cake to Indra and Agni, and a pap of rice-grains to theVisve DevaA.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>See Vao-. S. Ill, 12-13 ; -S'at. Br. II, 3, 4, 11-12. 'Indra-Agni are every-</p>
+<p>thing,— Brahman, Kshatra, and Vis,' .Sat. Br. IV, 2, 2, 14.&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-4">
+<p>See, for instance, S'at. Br. I, 4, 5, 4 ; II, 3, i, 38 ; 3, 4, 38 ; and especially IV, I, 2, 15,' for Indra, indeed, is the Maghavan, the mler (netn) of the sacrifice.' He is, as it were, the divine representative of the human sacrificer or patron, who is the ya^/lapati or lord of sacrifice.&#160;<a class="footnote-backref" href="#fnref:p23-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Der Rig-veda, vol. iii. p. 45. '^ Compare the following remarks of M. Ilaiig, who believed in the identity of the Vedic Adhvaryu and the Zota and Rathwi of the Zend-Avesta : — ' At the most ancient times it appears that all the sacrificial fomiulas were spoken by the Hotar alone ; the Adhvaryu was only his assistant, who arranged the sacri-</p>
+<p>ficial compound, provided the implements, and performed all manual labour. It was only at the time when regular metrical verses and hymns were introduced into the ritual, that a part of the duties of the Hotar devolved on the Adhvar)-u. chants (or more suitable ones in the place of those hitherto There are in the present ritual traces to be found, that the Hotar actually must have performed part of the duties of the Adhvaryu.' Ait. Br. I, p. 31.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>See A.Weber, History of Iiulian Literature, pp. 9, 115. ec iM. Haug, Ait. lii. I, p. 34.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>prayer, worship.'&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>See R. Roth in Weber's Ind. Stud. I, 475 seq. ; II, 11 1 seq. ; Max Miiller, History of Ancient Sanskrit Literature, p. 408 seq.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>See the present volume, p. 1S3. Compare also Professor Aufrecht's remarks on the myth of Apala, Ind. Stud. IV, p. 8.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>K. B. Ill, 25; cf. Weber, Ind. Stud. II, 313.&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-4">
+<p>Cf. Max Miiller, Upanishads, I, p. 39 note.&#160;<a class="footnote-backref" href="#fnref:p28-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-5">
+<p>See, for instance. Sat. Br. II, 4, 3, i, where a legend of this kind seems to be directly ascribed to Ya^jiavalkya.&#160;<a class="footnote-backref" href="#fnref:p28-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>History of Ancient Sanskrit Literature, p. 408. ^ That is, the Brahmawa, according to 5'ankara. In S'at. Br. IV, 6, 7, 6, the Kih and Saman are identified with Speech, and the Ya^s with the Mind.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Except, perhaps, the Sama-veda, which, in the A'ara«avyuha, is said to have counted a thousand schools ; though that work itself enumerates only seven schools, one of them with five subdivisions. The number of teachers mentioned in connection with this Veda is, however, very considerable. ^ As such, at least, the Taittiityas are mentioned in the A'arawavyuha. The term A'araka, however, is also (e. g. in the Pratig-wa-sulra) ajiplitd to the schools of the Black Ya^us generally. If the Berlin MS. of the Ka/Aaka professes, in the colophon, to contain the A'araka text of the work (which Professor Weber takes to refer to the A'araya«iya/i), the A'araka-sakha of the Kar/iaka has perhaps to be understood in contradistinction to those portions of the Ka/Aaka which have been adopted by the Taittiriyas and incorporated into their Brahma'/a.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>The Taittiriyas divide themselves into two schools, the Aukhiyas and the Kha'/f/ikiyas ; the Apastambins are a subdivision of the latter branch. We' have also the list of the contents (anakrama/n) of the Atreyas, a subdivision of the Aukhiyas.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>The Ka«va text is divided into seventeen books. Ka.nda.s 12-15 correspond to Madhyandina 10-13 &gt; ^.nd kanda. 16, which treats of the Pravarg3'a ceremony, corresponds to the first three adhyayas of the last kandz of the Madhyandinas. Thus, in the Ka«va recension the fourteenth hsLnda., called 'madhyama,' is the middle one of khidas 12-16 ; the seventeenth kanda,, or Br/hadara;zyaka, being apparently considered as a supplement. Perhaps this division is more original than that of the Madhyandinas.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>The accuracy of this list cannot be relied upon, as several mistakes occur in the number of ka^iciikas there given. It is, however, unlikely that the scribe should have committed any mistake regarding the number of adhyayas.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>Literally ' together with the rahasya (^saiahasyam),' «&amp;c. ^ Iliitory of Indian Literature, p. 107 seq.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>See, however, Sat. Br. II, 5, i, 2-3, where Ya^/7avalkya's opinion is referred to as being contrary to the Rig-veda. ^ See Weber, Ind. Stud. XIII, p. 266 seq.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>The author of this passage would seem to imply, though i.^ &gt;. .^.^ not exactly express it, ihat this was the first fire-altar built in the. proper way.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>In the Brthad-ara?2yaka (Kanva) VI, 5, 4 the order is Kusri, Vatsya, 5'awcfily a.</p>
+<p>[12] C&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>History of Ancient Sanskrit Literature, p. 437.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Professor Weber, Ind. Stud. 11, 201 note, expresses his conviction that&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>the vawsas are, on the whole, quite authentic ; though they do not of course belong to the text, but are later additions ; judging from the great number of names, some vawsas must have been added at a very late time.' It seems to me, however, that if the vawias are at all authentic — and I see no reason for doubt as far as the two lists above referred to are concerned — we have rather to assume that the lists were kept from early times and gradually added to. On the other hand, little can be made of the two vawsas at the end of the Madhu and Ya^/Tavalkiya ka«rfas. They look rather like attempts— and very unsuc-</p>
+<p>cessful ones — at throwing several independent lists into one.&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-4">
+<p>Viz.,Vatsya IX, 5, i, 62; Vamakakshayawa VII, i, 2, 11; Mahitthi VI, 2, 2, 10; VIII, 6, I, 16 seq. ; IX, 5, i, 57. Not mentioned are Kautsa, M.i«- rfavya, and Ma«r/ukayani. A Ma«(favya occurs in the twelfth book of the Mahabharata, as a contemporary of Ganaka and Ya^g'/'iavalkya. to Pa;z. IV, 3, 105. According to Pa/nni's rule the names ^ He is also the /2/shi of Vag-. S. Ill, 37. ^ This rule, which applies to the people of the north, is not explained in the Mahabhashya. The Kasika Vr/tti gives the patronyn:iics of Gargiputra and Vatsiputra, both of whom occur in our vawsa. It is worthy of remark that Kavasha Ailusha, who is mentioned in Ait. Br. II, 19, and to whom the hymns Rig-vedaX, 30-34 are ascribed, is called Kavasha Ailiishiputra in the A'a^Aaka 25, 7. Cf. Weber, Ind. Stud. Ill, pp. 459, 157, 485.&#160;<a class="footnote-backref" href="#fnref:p38-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>See especially Max Mliller, History of Ancient Sanskrit Literature, p. 360 seq. ; Goldstucker, Pa^^ini, p. 132 seq. ; Weber, Ind. Stud. V, 65 seq. ; XIII, 443; Biihler, Sacred Laws of the Aryas, I, p. xxxix note.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Pa/jini, p. 138.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Ind. Stud. V, 68 seq. ; XIII, 443.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Sacred Laws of the Aryas, I, p. xxxix note.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Mahabhashya on Pa/*. IV, 2, 66; 3, 104.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>Possibly, however, this redundancy may have been caused by the insertion of the thir.l or uddhari-ka//(fa, consisting of 1 24 ka«&lt;/ikas, to which there seems to be nothing corresponding in the Madhyandina text. We have no MS. of this parti-</p>
+<p>cular ka'/(/a. 1 may also mention that, while in the first karida. (or second Ka'jva the Madhyandinas count 9, and the Kawvas 8 adhyayas, — iu the fourth kajica. (or tions agree with the corresponding passages in the Ka;/va, fifth Ka«va on the other hand, the Karavas have 8, instead of 6 adhyayas ; and in the fifth khida. t^or sixth and seventh Ka«vas) they have together 7, instead of&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>adhyayas.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>Biihler, loc. cit. p. xxv. * The passage occurs in Madhyandina XI, 5, 6, 3.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>I select a few passages : — 1. Ap. (Katy.VII, i, 36). pragvamsasya madhj'amam sthu/jara^am alabhya ^apatiti va^asanejakam. Madhy. Ill, i, i, 11. sa purvardhyaw sthu/iara^^am abhipadyaitad yagur aha, Ka«va IV, 1,1, 7. sa yasau varshish^Aa purvardhe salasthu/ta bhavati tam abhipadya ^apati. 2. Ap. (Katy.V, 3, 6). atiapi mesham ^ameshim ka. karotiti va^asaneyakam, Madhy. II, 5, 2, 15. tatrapi meshaw ka. meshiw ka. kurvanti. Ka;jva I, 5, 1,13. mesham ka. va api meshi;« ^a kurvanti. 3. Ap. (Katy.VII, 2, 34). (vr/trasya kaninikasiti traikakudena/J^anenaiikte) yadi traikadukam nadhigaMAed yenaiva kenail^anenaii^iti vai^asaneyakam. Madhy. Ill, I, 3,12. (traikadukam bhavati; yatia va indro vr/tram ahams tasya yad akshy asit taw giriw trikakiidain akarot . . . .) yadi traikakudawi na vinded apy atraikakudam eva syat samani by eva/ij'anasya bandhuta. Kawva IV, I, 3, 10. (tat traikakudaw syat; yatra va indro vr/tram ahams tasya ha ya kaninakasa yak ^akshus tam etam giriw ^-akara trikakudaw; sa yat traikakudam bhavati iakshushy evaita* iakshur dadhati) ; yadi traikakudaw na vinded api yad eva ki/7^a syat. 4. Ap. (Katy.VII, 3, 28). ush«ishe«a pradakshi/iaw siro vesh/ayata iti va^asaneyakam. Madhy. Ill, 2, i, 16-17. sa pror/jute. Ka;iva IV, 3, i, 11-12. athainaw pror«oti, — sa pror«oti,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>See Weber, Ind. Stud. IV, p. 69. ^ See Br/h. Ar. 3, 5, where he is defeated by Ya^jlavalkya in disputation.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Taitt. S.VI, 1,9, 2 ; 4, 5, i. ^ Ind. Stud. I, 187 seq.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>See the present volume, p. 104, with note. It would have been safer to give the name as Videgha Mathava, instead of Mathava the Videgha. ^ See Ludwig, Rig-veda III, p. 205 ; Zimmer, Altindisches Leben, p. 103.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The passage III, 2, 3, 15, where the Kuru-Paiiialas are apparently placed in the north — in direct contradiction to XI, 4, i, i, where they are placed ia opposition to the Northerners (udUyaA) — seems to go against this supposition. Professor Weber, Ind. Stud. I, 191, tries to get over this difficulty by translating Kurupa/IAalalra by ' as among the Kuru-PailXalas,' instead of ' among the Kuru- PajtHlas;' so that the meaning of the passage would be that 'the same language is spoken in the northern region, as among the Kuru-Pa?T^alas.' Unfor-</p>
+<p>tunately, however, the Ka«va text of the passage is not favourable to this interpretation. It runs as follows (K. IV, 2, f , 10) :— udi/tim pathyaya svastya vag vai pathya svastis tasmad atrottaiahai vag vadalityahuA kunipa/lialeshu kurumahavishcshv ity etaw hi taya disawi pra^anann esha hi tasya dik prag'/'ata. ^ lie is styled ra^anyabandhu in A'Aandogyop. V, 3, ;.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>They occupied the country about the modern Benares (Kasi). ^ Dhntarash^ra Vai^itraviiya, whose sons and nephews form the chief parties of this great feud, is mentioned in the Ka^Aaka lo, 6. From this passage — which, unfortunately, is not in a very good condition in the Berlin MS. — it would appear that animosities had then existed between the Kurus and Pa/lHlas. It is doubtful, however, whether this part of the KaMaka is older than the bulk of the 6'atapatha. See Weber, Ind. Stud, III, 469 seq.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>See Weber, Ind. Stud. I. 176.&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Viz. ka?i(fas 4-7, 9, 10, 12, 14-17. ^ For instance, the brahma«as Madhy. I, 4, 3 ; II. 3, 2 and 3 ; IV. 5, 10 ; 6, 8 are wanting in the O.xford MS. ; see p. 338, note 3. — In the fourth (fifth Kawva) kcL'ida, the Ka«vas, on the other hand, have two brahma/ias (V, 7, 5 ; 8, 2, the latter of which treats of the adabhya graha, Va^. S. VIII, 47-50) which are not found in the Madhyandina text.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Professor Weber thinks that the sutra of Vai^avapa, of which mention is occasionally made in the commentaries on the Katiya-sutra, may belong to the White Ya^us. See History of Indian Literature, p. 142. Professor Blihler, Sacred Laws, I, p. xxvi, remarks that 'Kanva is considered the author of the still existing Kalpa-sutras of the Ka«va school ;' but I have found no notice of these sutras anywhere. ^ That is, in those adhyayas to which the Brahmawa forms a rumiing commentary.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>I have not met with any exception in the ka« Jas hitherto examined.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>See Aufrecht, Ait. Br. p. 428. ' See also the form * dhenoA ' mentioned above. of the particle 'vava' in the place of ' vai.' As regards the present translation of the first two ka;/^/as,&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Another curious feature of the Ka;n-a text is the frequent insertion of an&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>ity uva^a' in the middle of speeches, much like the colloquial ' says he.' As an instance 1 may adduce K. IV, 2, 3, 3 (M. Ill, 2, 3, 5) : — Sa hovata 'ham eva vo ya^/7am amumuham iti hova^a yad eva mayi tanvana iti maw yagnad aiitaragata tcnaiva vo ya^«am amfimuham iti te mahyam nu bhagaw kalpayatety atha vo yagna.A praroHshyata iti tathcti ho^-us, &amp;c. The Ka^ivas also insert much more frequently an ' iti ' in the middle of speeches. be, lay outside the scope of my notes. A general view of&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Das Altindische Neu- und Vollmondsopfer, p. xv.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>See, for instance, -Sat. Br. I, 3, i, 7 ; 8, 1, 14.&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="first-kanda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. FIRST KANDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. FIRST KANDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

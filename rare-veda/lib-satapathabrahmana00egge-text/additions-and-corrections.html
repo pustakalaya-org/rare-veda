@@ -1,0 +1,1572 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-satapathabrahmana00egge-text/additions-and-corrections.html">
+<link rel="prev" href="third-brahmana-2.html">
+<link rel="next" href="../lib-satapathabrhma01eggeuoft-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ADDITIONS AND CORRECTIONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#additions-and-corrections_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Satapatha-brahmana, according to the text of the Madhyandina school (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Second BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmajva.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Fifth Brahmajva
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Fifth BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-adhyaya-first-brahmaata.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Seventh Adhyaya. First Brahmaata
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-adhyaya-first-brahmajva.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Eighth Adhyaya. First Brahmajva
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECOND KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-braiimana.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Second Braiimana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmaa-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Second Brahmaa^a
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-kanda-4-adhyaya-3-brahmaata.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. II KANDA, 4 ADHYAYA, 3 BRAHMAATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Third BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="additions-and-corrections.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additions-and-corrections_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additions-and-corrections_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="additions-and-corrections">ADDITIONS AND CORRECTIONS<a class="headerlink" href="#additions-and-corrections" title="Permanent link">&para;</a></h1>
+<h2 id="additions-and-corrections_1">ADDITIONS AND CORRECTIONS<a class="headerlink" href="#additions-and-corrections_1" title="Permanent link">&para;</a></h2>
+<p>Page 15, note r. The pole of Indian carts is itself firmly bound with thongs. P. 27, paragraph 10. Read, — Va^. S. I, 15 b; I, 15 c. P. 28, par. 12, and note 2. The Kawva text has the correct order of castes:</p>
+<p>'tany etiiii ^atvari va^a ehili brahmawasyagahy adraveti ra^^anyasya Ita. vaisyasya ^adhaveti sudrasya.' P. 47, par. I. The Tailt. S. (11, 6, 6) has a somewhat different version of this legend : — Agni had three elder brothers. While carrj^ing the oblations to the gods, they perished. Agni was afraid, ' In like manner this one will meet with destruction (artim arishyati).' lie concealed himself. He entered<sup id="fnref:p504-1"><a class="footnote-ref" href="#fn:p504-1">1</a></sup></p>
+<p>453 n 5c c f^ n<sup id="fnref:p505-1"><a class="footnote-ref" href="#fn:p505-1">2</a></sup><sup id="fnref:p505-2"><a class="footnote-ref" href="#fn:p505-2">3</a></sup><sup id="fnref:p505-3"><a class="footnote-ref" href="#fn:p505-3">4</a></sup></p>
+<p>aj • N e q . r r . «-ij-^</p>
+<p>.D O " M<sup id="fnref:p506-1"><a class="footnote-ref" href="#fn:p506-1">5</a></sup><sup id="fnref:p506-2"><a class="footnote-ref" href="#fn:p506-2">6</a></sup></p>
+<p>HI CT n n 4o ^o r-l,-l,-,rtr-&gt;i-.i-i.-H,_,-,CJC^JCM(&gt;JC&lt;lCl&lt;M January 1882.</p>
+<p>BOOKS</p>
+<p>PUBLISHED FOR THE UNIVERSITY BY</p>
+<p>HENRY FROWDE, AT THE OXFORD UNIVERSITY PRESS WAREHOUSE,<sup id="fnref:p509-1"><a class="footnote-ref" href="#fn:p509-1">7</a></sup> The Book of Hebrew Roots, by Abu 'L-Walid Marwan ibn</p>
+<p>Janah, otherwise called Rabbi Y(inah. Now first edited, with an</p>
+<p>Appendix, by Ad. Neubauer. 1875. 410. cloth, 2/. fs. 6d. A Treatise on the use of the Tenses in Hebrew. By S. R.</p>
+<p>Driver, M.A. Second Edition, Revised and Enlarged. Extra fcap. 8vo.</p>
+<p>cloth, "js. 6d. Hebrew Accentuation of Psalms, Proverbs, and Job, By</p>
+<p>William Wickcs, D.D. Demy 8vo. stiff cover, 5s. Thesaurus Syriacus : collegerunt Quatremere, Bernstein, Lorsbach, Arnoldi, Field : edidit R. Payne Smith, S.T.P.R,</p>
+<p>Fasc. I-V. 1868-79. *ni- fol. eacA, l. is.</p>
+<p>Vol. I, containing Fasc. I-V. sm. fol. cloth, 5/. 5s. A Practical Grammar of the Sanskrit Language, arranged with reference to the Classical Languages of Europe, for the use of</p>
+<p>English Students, by Monier Williams, M.A., Boden Professor of Sanskrit. Fourth Edition, 1877. 8vo. cloth, 15s. A Sanskrit-English Dictionary, Etymologically and Philologically arranged, with special reference to Greek, Latin, German, Anglo-</p>
+<p>Saxon, English, and other cognate Indo-European Languages. By Monier</p>
+<p>WiIliams,M.A.,Boden Professor of Sanskrit. 1872. 410 .cloth, ^l.i.s.6d. Nalopdkhyanam. Story of Nala, an Episode of the JMaha-</p>
+<p>Bharata : the Sanskrit text, with a copious Vocabulary, and an improved version of Dean Milman's Translation, by Monier Williams, M.A.</p>
+<p>Second Edition, Revised and Improved. 1879. 8vo. c/o/A, 15s. Sakuntala. A Sanskrit Drama, in seven Acts. Edited by</p>
+<p>Monier Williams, M.A. Second Edition, 1876. Svo. cloth, 21s. An Anglo-Saxon Dictionary, by the late Joseph Bosworth,</p>
+<p>D.D., Professor of Anglo-Saxon, Oxford. New edition. In the Press. An Icelandic-English Dictionary, based on the MS. collections of the late Richard Cleasby. Enlarged and completed b3'</p>
+<p>G. Vigfiisson. With an Introduction, and Life of Richard Cleasby, by G. Webbe Dasent, D.C.L. 1874. 4to. cloth, 3/. 7s. A List of English Words the Etymology of which is illustrated by comparison with Icelandic. Prepared in the form of an Appendix to the above. By W. W. Skeat, M.A., stitched, 2s. A Handbook of the Chinese Language. Parts I and II,</p>
+<p>Grammar and Chrestomathy. By James Summers. 1863. Svo. half bound, l. 8s. Cornish Drama (The Ancient). Edited and translated by E.</p>
+<p>Norris, Esq., with a Sketch of Cornish Grammar, an Ancient Cornish</p>
+<p>Vocabulary, etc. 2 vols. 1859. Svo. cloth, il. is.</p>
+<p>The Sketch of Cornish Grammar separately, stitched, 2s. 6d. An Etymological Dictionary of the English Language, arranged on an Historical Basis. By W. W. Skeat, M.A., Eirington and Bosworth Professor of Anglo-Saxon in the University of Cambridge.</p>
+<p>4to. cloth, 2/. 4s.</p>
+<p>Part IV., completing the Work, los. 61/, Jusl Published.</p>
+<p>GREEK CLASSICS, &amp;c. Aeschyli quae supersunt in Codice Laurentiano quoad effici<sup id="fnref:p511-1"><a class="footnote-ref" href="#fn:p511-1">8</a></sup> Anecdota Graeea Oxoniensia. Edidit J. A. Cramer, S.T.P.</p>
+<p>Tonii IV. 18.^5. 8vo. cloth, l. 2s. Anecdota Graeea e Codd. MSS. Bibliothecae Regiae Parisien- Oratores Attici ex recensione Bekkeri</p>
+<p>I. Antiphon, Andocides, et Lysias. 1822. 8vo. cloth, 1&amp;. Xenophon : Opuscula Politica Equestria et Venatica cum Arriani Libello de Venatione, ex rec. et cum annotatt. L. DiiiJorfii. i866,</p>
+<p>8vo. cloth, I OS. 6c/.</p>
+<p>THE HOLY SCRIPTURES, &amp;c. The Holy Bible in the earliest English Versions, made from the</p>
+<p>Latin Vulgate by John Wycliffe and his followers: edited by the Rev.</p>
+<p>J. Forshall and Sir F. Madden. 4 vols. 1850. royal 410. cloth, 3Z. 3s.</p>
+<p>Also reprinted from the above, with Introduction and Glossary by</p>
+<p>W. W. Skeat, M.A., The New Testament in English, according to the Version by</p>
+<p>John WyclilTe, about a.d. 13S0, and Revised by John Purvey, about</p>
+<p>A.D. 138S. Extra fcap. Svo. cloth, 6s. The Books of Job, Psalms, Proverbs, Eeclesiastes, and the</p>
+<p>Song of Solomon : according to the Wycliffite Version made by</p>
+<p>Nicholas de Hereford, about a.d. 1381, and Revised by John Purvey, about A.D. 1388. Extra fcap. Svo. cloth, 3s. 6d. The Holy Bible: an exact reprint, page for page, of the Authorized Version published in the year 161 1. Demy 4to. half bound, il. is. Vetus Testamentum Graeee cum Variis Lectionibus. Editionem a R. Holmes, S.T.P. inchoatam contiuuavit j. Parsons, S.T.B.</p>
+<p>Tomi V. 1798-1827. folio, "jl. Vetus Testamentum ex Versione Septuaginta Interpretum secundum exemplar Vaticanum Romae editnm. Accedit potior varietas</p>
+<p>Codicis Alexandrini. Tomi HI. Editio Altera. iSmo. cloth, i8s. Origenis Hexaplorvun quae supersunt; sive, Veterum Interpretum Graecorum in totum Vetus Testamentum Fragmenta. Edidit</p>
+<p>Fridericus Field, A.M. 2 vols. 1S67-1S74. 4to. cloth, 5/. 5s. Iiibri Psalmorum Versio antiqua Latina, cum Paraphrasi</p>
+<p>Anglo-Saxonica. Edidit B. Thorpe, F. A. S. 1835. 8o. cloth, 10s. 6d. Libri Psalmorum Versio antiqua Gallica e Cod. MS. in Bibl.</p>
+<p>Bodleiana adservato, una cum Versione Metrica aliisque Monument! s pervelustis. Nunc primum descripsit et edidit Franciscus Michel, Phil.</p>
+<p>Doct. i860. Svo. cloth, los. 6d. The Psalms in Hebrew without points. 1879. Crown Svo.</p>
+<p>cloth, 3'i. 6d. Libri Prophetarum Majorum, cum Lamentationibus Jercmiae, in Dialecto Linguae Aegyptiacae Memphitica seu Coptica. Edidit cum Versione Lat;naH.Tattam, S.T.P. Tomi IL 1S52. Svo. c/o/2», i 7s. Libri duodecim Prophetarum Minorum in Ling. Aegypt.</p>
+<p>vulgo Coptica. EJidil H. Tattam, A.M. 1836. Svo. cloth, 8s. 6d. Novum Testamentum Graeee. Antiquissimorum Codicum</p>
+<p>Textus in ordine parallelo dispositi. Accedit coUatio Codicis Sinaitici.</p>
+<p>Edidit E. n. Hansen, S.T.B. Tomi UL 1864. Svo. half morocco, Novum Testamentum Graece. Accedunt parallela S. Scripturae loca, necnon vetus capitulorum notatio et canones Eusebii. Edidit</p>
+<p>Carolus Lloyd, S.T.P.R., necnon EpiscopusOxoniensis. iSnio. cloth, 3s. The same on ^writing paper, ^jj'itb large margin, cloth, loj. Novum Testam.entum Graece juxta Exemplar Millianum.</p>
+<p>i8mo. cloth, 2s. bd. The same on ^writing paper, ivith large margin, cloth, gs. Evangelia Sacra Graece. fcap. 8vo. limp, is. 6d. The Greek Testaraent, with the Readings adopted by the Re-visers of the Authorised Version ; —</p>
+<p>(1) Pica type. Second Edition, witk Marginal References. Dcmv</p>
+<p>8vo. cloih, los. 6d.</p>
+<p>(2) Long Primer type. Fcap. 8vo. cloth, 45. 6d.</p>
+<p>(3) The same, on writing paper, with wide margin, cloth, 15s. The JHew Testam.ent in Greek and English. Edited by</p>
+<p>E. Cardwell, D.D. 2 vols. 1837. crown 8vo. cloth, 6s. Novum. Testam.entum Coptiee, cura D. Wilkins. 17 16. 4to.</p>
+<p>cloth, I2S. 6d. Evangeliorum Versio Gothica, cum Interpr. et Annott. E.</p>
+<p>Benzelii. Edidit, et Gram. Goth, praemisit, E. Lye, A.M. 1759. 4to.</p>
+<p>cloth, 125. 6d. Diatessaron ; sive Historia Jesu Christi ex ipsis Evangelistarum verbis apte dispositisconfecta. Ed.J.Wliite. 1856. i2mo. cloth, ^s. 6d. Canon Muratorianus : the earliest Catalogue of the Books of the New Testament. Edited with Notes and a Facsimile of the MS. in the Ambrosian Library at Milan, by S.P. Tregelles, LL.D. 1868. 4to.</p>
+<p>cloth, 10s. 6d. The Book of Wisdom : the Greek Text, the Latin Vulgate, and the Authorised English Version ; with an Introduction, Critical</p>
+<p>Apparatus, and a Commentary. By William J. Deane, M.A., Oriel</p>
+<p>College, Oxford ; Rector of Ashen, Essex. Small 4to. clotk, 1 2s. 6d.</p>
+<p>Juft Published. The Five Books of Maccabees, in English, with Notes and</p>
+<p>Illustrations by Henry Cotton, D.C.L. 1833. 8vo. cloth, los. 6d. Horae Hebraicae et Talmudicae, a J. Lightfoot. ^ neiv</p>
+<p>Edition, by R. Gandell, M.A. 4 vols. 1859. 8vo. cloth, il. is.</p>
+<p>FATHERS OF THE CHURCH, &amp;c. Liturgies, Eastern and Western. Edited, with Introduction,</p>
+<p>Notes, and a Liturgical Glossary, by C. E. Hammond, M.A. 1S78.</p>
+<p>Crown Sio. cloth, los. (&gt;d. An Appendix to the abo-ve. 1879. Crown 8vo. paper covers, is. 6d. St. Athanasius : Orations against the Arians. With an Account of his Life by William Bright, D.D. 1873. Crown 8vo. cloth, (js. St. Athanasius : Historical Writings, according to the Benedictine I'ext. With an Introduction by Willi.im Bright, D D.. Regius Professor ot" Ecclesiastical History, Oxford. i88i. Crown 8vo. cloih, io&gt;. dd. St. Augustine: Select Anti-Pelagian Treatises, and the Acts of the Second Council of Orange. With an Introduction by William</p>
+<p>Bright, D.D. Crown 8vo. doth, 9s. The Canons of the First Four General Cotmeils of Nicaea,</p>
+<p>Constantinople, F-phcsus, and Ch.ilcedon. 1877. Crown Svo. c/o/A, 2s.f,d. Catenae Graecoram Patrum in Novum Testamentum. Edidit</p>
+<p>J. A.Cramer, S.T.P. Tomi VIII. 1S38-1844. Svo. cloth, 2/. 4s. dementis Alexandrini Opera, ex recensione Guil. Dindorfii.</p>
+<p>Tomi IV. 1S69. Svo. cloth, 3/. Cyrilli Archiepiscopi Alexandrini in XII Prophetas. Edidit</p>
+<p>P. E. Pusey, A.M. Tomi II. 1868. Svo. cloth, 2I. 2s. Cyrilli Archiepiscopi Alexandrini in D. Joannis Evangeliiim.</p>
+<p>Accedunt Fragmenta Varia necnon Tractatiis ad Tiberium Diaconum Duo.</p>
+<p>Edidit post Aubertum P. E. Pusey, A.M. Tomi III. 1872. Svo. 2/. 5s. Csrrilli Archiepiscopi Alexandrini Commentarii in Lucae Evangelium quae supersunt Syriace. E MSS. apud Mus. Britan. edidit R.</p>
+<p>Payne Smith, A.M. 1S58. 410. cloth, il. 25. The same, translated by R. Payne Smith, M.A. 2 vols. 1859.</p>
+<p>8vo. cloth, 14s. Ephraemi Sjvi, Rabulae Episcopi Edesseni, Balaei, alioruinque</p>
+<p>Opera Selecta. E Codd. Syriacis MSS. in Musco Britannico et Bibliotheca Bodleiana asservatis primus edidit J. J. Overbeck. 1865. ^'^0.</p>
+<p>cloth, l. IS. Eusebii Pamphili Evangelicae Praeparationis Libri XV. Ad</p>
+<p>Codd. MSS. recei.suit T. Gaisford, S.T.P. Tomi IV. 1843. Svo.</p>
+<p>cloth, il. I OS. Eusebii Pamphili Evangelicae Demonstrationis Libri X. Re-ceusuit T. Gaisford, S.T.P. Tomi II. 1S52. Svo. cloth. 15s. Eusebii Pamphili contra Hieroclem et IMarcellum Libri. Rccensuit T. Gaisford, S.T.P. 1852. Svo. cloth, ■js. Eusebius' Ecclesiastical History, according to the text of</p>
+<p>Burton, with an Introduction by William Bright, D.D. 1872. Crown</p>
+<p>Svo. cloth, Ss. 6d. Eusebii Pamphili Hist. Eccl. : Annotationes Variorum.</p>
+<p>Tomi II. 1842. Svo. cloth, 17s. Evagrii Historia Ecclesiastica, ex recensione H.Valcsii. 1844.</p>
+<p>bvo. cloth, 4s. Irenaeus: The Third Book of St. Irenaeus, Bishop of Lyons, against Heresies. With short Notes and a Glossary by H. Deane, B.D.,</p>
+<p>Fellow of St. John's College, Oxford. 1874. Crown Svo. cloth, 5s. 6d. Origenis Pliilosophumena ; sive omnium Haeresium Refutatio,</p>
+<p>E Codice Parisiiio nunc priinum edidit Eiiiniaiuiel Miller. 185 1. 8vo.</p>
+<p>cloth, I OS. Patrum Apostolieorum, S. Clementis Romani, S. Ignatii, S.</p>
+<p>Polycarpi, quae supersunt. Edidit Guil. Jacobson, S.T. P. R. Tomi II.</p>
+<p>Fourth Edition, 1863. 8vo. cloth, ll. is. Reliquiae Saerae secimdi tertiique saeculi. Recensuit INI. J.</p>
+<p>Routh, S.T.P. Tomi V. Second Edition,i^^6-iSj^%. Svo. cloth, ll. 5s, Seriptorum Ecclesiasticorum Opuscula. Recensuit M. J.</p>
+<p>Routh, S.T.P. Tomi II. Third Edition, 1858. Svo. cloth, los. Socratis Scholastici Historia Ecclesiastica. Gr. et Lat. Edidit</p>
+<p>R. Hussey, S.T.B. Tomi III. 1853. Svo. cloth, 15s. Socrates' Ecclesiastical History, according to the Text ot</p>
+<p>Hussey, with an lutroductioa by William Bright, D.D. 1S78. Crown</p>
+<p>Svo. cloth, 7s. 6d. Sozoraeni Historia Ecclesiastica. Edidit R. Hussey, S.T.B.</p>
+<p>Tomi III. 1859. Svo. cloth, 15s. Theodoreti Ecclesiasticae Historiae Libri V. Recensuit T.</p>
+<p>Gaisford, S.T.P. 1854. Svo. cloth, p. 6d. Theodoreti Graecarum Affectionum Curatio. Ad Codices MSS.</p>
+<p>recensuit T. Gaisford, S.T.P. 1S39. Svo. cloth, 7s. 6d. Dowling (J. G.) Notitia Seriptorum SS. Patrum aliorumque vet.</p>
+<p>Eccles. Mon. quae in Collectionibus Anccdotorum post annum Christ!</p>
+<p>MDCC. in lucem editis continentur. 1S39. Svo. cloth, 4s. 6d. ECCLESIASTICAL HISTORY, BIOGRAPHY, &amp;c. Baedae Historia Ecclesiastica. Edited, with English Notes, by G.H. Moberly, M.A. 1869. crown Svo. cloth, ios.6d. Bingham's Antiquities of the Christian Church, and other</p>
+<p>Works. 10 vols. iSf 5. Svo. cloth, 3/. 3s. Bright (W., D. D.). Chapters of Early English Church History.</p>
+<p>1 8 78. Svo. cloth, I2S. Burnet's History of the Reformation of the Church of England. A new Edition. Carefully revised, and the Records collated with the originals, by N.Pocock, M.A. 7 vols. 1865. Svo. 4/. 4s. Burnet's Life of Sir jNI. Hale, and Fell's Life of Dr. Hammond.</p>
+<p>1856. small Svo. cloth, 2s. 6d. Card'wreirs Tw^o Books of Common Prayer, set forth by authority in the Reign of King Edward VI, compared with each other.</p>
+<p>Third Edition, 1S52. Svo. cloth, "js. Cardwell's Documentary Annals of the Reformed Church of</p>
+<p>England; being a Collection of Injunctions, Declarations, Orders. Articles of Inquiry, &amp;c. from 1546 to 1 716. 2 vols. 1843. Svo. cloth, l8«. lO Clarendon Press, Oxford. Cardwell's History of Conferences on the Book of Common</p>
+<p>Prayer from 1551 to 1690. Third Edition, 1849. ^^''-'" '^'o''^i l^-^d. Councils and Ecclesiastical Documents relating to Great</p>
+<p>Britain and Ireland. Edited, after Spelman and Wilkins, by A. W.</p>
+<p>Haddan, B.D., and W. Stubbs, M.A., Regius Professor of Modern</p>
+<p>History, Oxford. Vols. I. and III. 1S69-71. Medium 8vo. cloth, each i/. Is.</p>
+<p>Vol. II. Part I. 1873. Medium Svo. cloth, lOs. 6d.</p>
+<p>Vol.11. Part II. 1878. Church of Ireland; Memorials of St. Patrick.</p>
+<p>stijf covers, 3s. 6d. Formularies of Faith set forth by the King's Authority during the Reign of Henry VIII. 1856. Svo. cloth, Js. Fuller's Church History of Britain. Edited by J. S. Brewer,</p>
+<p>M.A. 6 vols. 1845. Svo. cloth, il. 19s. Gibson's Synodus Anglicana. Edited by E. Cardwell, D.D.</p>
+<p>1854. 8vo. cloth, 6s. Hussey's Rise of the Papal Power traced in three Lectures.</p>
+<p>Second Edition, 1863. fcap. Svo. cloth, ^s.6d. Inett's Origines Anglicanae (in continuation of Stillingfleet).</p>
+<p>Edited by J. Griffiths, M.A. 3 vols. 1855. Svo. cloth, 15s. John, Bishop of Ephesus. The Third Part of his Ecclesiastical History. [In Syriac] Now first edited by William Cureton,</p>
+<p>M.A. 1S53. 4to. cloth, l/. I2S. The same, translated by R. Payne Smith, II.A. i860. Svo.</p>
+<p>cloth, los. Knight's Life of Dean Colet. 1823. Svo. dot/:/, jj. 6d. Le Neve's Fasti Ecclesiae Anglicanae. Corrected afid continued</p>
+<p>/rom 1715 /oiS53byT.DuffusHardy. 3 vols. 1854. Svo. c/o/A, i/. !.•?. The Liturgy and Ritual of the Celtic Church. By F. E.</p>
+<p>Warren, li.D., Fellow of St. John's College, O.xford. Svo. cloth, l^s. Missale Vetus Anglo-Saxonicum : the Liturgy of, the Anglo-</p>
+<p>Saxon Church. By the same Editor. In Preparation. Noelli (A.) Catechismus sive prima institutio disciplinaque</p>
+<p>I'ietalis Christian.ie Latine explicata. Editio nova cura Guil. Jacobson,</p>
+<p>A.M. 1S44. Svo. cloth, 5s.6d. Prideaux's Connection of Sacred and Profane History. 2 vols.</p>
+<p>1851. Svo. cloth, 10s.. Primers put forth in the Reign of Henry VIII. 1S48. Svo.</p>
+<p>cloth, 5s. Records of the Reformation. The Divorce, 1527 — 1533.</p>
+<p>Mostly now for the first time printed from MSS. in the British Museum and other Libraries. Collected and arranged by N, Pocock, M.A.</p>
+<p>1870. 2 vols. Svo. cloth, ll. 16s. Reformatio Legum Ecclesiasticarum. The Reformation of</p>
+<p>Ecclesiastical Laws, as attempted in the reigns of Henry VIII, Edward</p>
+<p>VI, and Elizabeth, Edited by E. Cardwell, D.D. 1850. 8vo. cloth,</p>
+<p>6s. dd. Shirley's (W. W.) Some Account of the Church in the Apostolic</p>
+<p>Age. Second Edition, 1S74. fcap. Svo. cloth, T,s.6d. Shuckford's Sacred and Profane History connected (in continuation of Prideaux). 2 vols. 1848. Svo. cloth, los. Stillingfleet's Origines Britannicae, with Lloyd's Historical</p>
+<p>Account of Church Government. Edited by T. P. Pantin, M.A. 2 vols.</p>
+<p>1842. Svo. cloth, 10s. Stubbs (W.). Registrum Sacrum Anglicanum. An attempt to exhibit the course of Episcopal Succession in England. 1858. small</p>
+<p>4to. cloth, 8s. 6d. Strype's "Works Complete, with a General Index, 27 vols.</p>
+<p>1S21-1843. 8vo. cloth, 7/. 13s. 6d. Sold separately as follows:—</p>
+<p>Memorials of Cranmer. 2 vols. 1840. Svo. cloth, iis.</p>
+<p>Life of Parker. 3 vols. 1828. Svo. cloth, i6j. 6d.</p>
+<p>Life of Grindal. 1821. Svo. cloth, ^s. 6d.</p>
+<p>Life of Whitgift. 3 vols. 1822. Svo. cloth, i6j. 6d.</p>
+<p>Life of Aylmer. 1S20, Svo. cloth, 5J. 6d.</p>
+<p>Life of Cheke. 1821. Svo. cloth, 5J. 6d.</p>
+<p>Life of Smith. 1S20. Svo. cloth, 5J. 6d.</p>
+<p>Ecclesiastical Memorials. 6 vols. 1S22. Svo. cloth, i/. 13J.</p>
+<p>Annals of the Reformation. 7 vols. Svo. cloth, 2/. is. 6d.</p>
+<p>General Index. 2 vols. 1S2S. Svo. cloth, lu. Sylloge Confessionum sub tempus Reformandae Ecclesiae editarum. Subjiciuntur Catechismus Heidelbergensis et Canones Synodi</p>
+<p>Dordrechtanae. 1827. Svo. cloth, 8s.</p>
+<p>ENGLISH THEOLOGY. Beveridge's Discourse upon the XXXIX Articles. The third complete Edition, 1S47. Svo. cloth, 8s. Bilson on the Perpetual Government of Christ's Church, with a</p>
+<p>Biographical Notice by R.Eden, M.A. 1842. Svo. cloth, 4s. Biscoe's Boyle Lectures on the Acts of the Apostles. 1840. Svo.</p>
+<p>cloth, 9s. 6d. Bull's "Works, with Nelson's Life. Edited by E. Burton, D.D.</p>
+<p>A new Edition, 1846. 8 vols. Svo. cloth, zl.gs. Burnet's Exposition ofthe XXXIX Articles. 1845. 8yo. cloth, 7s. Burton's (Edward) Testimonies of the Ante-Nicene Fathers to the Divinity of Christ. Second Edition, 1829. Svo. cloth, 7s. Burton's (Edward) Testimonies of the Ante-Nicene Fathers to the Doctrine of the Trinity and of the Divinity of the Holy Ghost.</p>
+<p>1 83 1. 8vo. cloth, 3s. 6rf. Butler's Works, with an Index to the Analogy. 2 vols. 1874.</p>
+<p>Svo. clolh, IIS. Butler's Sermons. Svo. doth, ^s. 6d. Butler's Analogy of Religion. Svo. cloth, 5J. 6d. Chandler's Critical History of the Life of David. 1853. Svo.</p>
+<p>cloth, 8s. 6rf. Chillingworth's Works. 3 vols. 1838. Svo. cloth, il.s.6d. Clergyman's Instructor. Sixth Edition, 1S55. Svo. c/oth,6j.6d. Comber's Companion to the Temple ; or a Help to Devotion in the use of the Common Prayer. 7 vols. 1841. Svo. cloth, il. lis. 6d. Cranmer's Works. Collected and arranged by H. Jenkyns,</p>
+<p>M.A., Fellow of Oriel College. 4 vols. 1834. ^vo. cloth, il. los. Enchiridion Theologicum Anti-Romanum.</p>
+<p>Vol. I. Jeremy Taylor's Dissuasive from Popery, and Treatise on the Real Presence. 1852. Svo. cloth, 8s.</p>
+<p>Vol. II. Barrow on the Supremacy of the Pope, with his Discourse on the Unity of the Ciiurch. 1852. Svo. cloth, ']s.6d.</p>
+<p>Vol. III. Tracts selected from Wake. Patrick, Stillingfleet, Clagett, and others. 1837. Svo. cloth, lis. [Fell's] Paraphrase and Annotations on the Epistles of St. Paul.<sup id="fnref:p520-1"><a class="footnote-ref" href="#fn:p520-1">9</a></sup><sup id="fnref:p520-2"><a class="footnote-ref" href="#fn:p520-2">10</a></sup> Hooker's Works, with his Life by Walton, arranged by John</p>
+<p>Keble, M.A. Sixth Edition, 1874. 3 vols. 8vo. cloth, ll.ils.(&gt;d.<sup id="fnref:p521-1"><a class="footnote-ref" href="#fn:p521-1">11</a></sup><sup id="fnref:p521-2"><a class="footnote-ref" href="#fn:p521-2">12</a></sup> ENGLISH HISTORICAL AISTD DOCUMENTARY</p>
+<p>WORKS. Calendar of Charters and Rolls preserved in the Bodleian</p>
+<p>Library. 1878. %o. cloth, l. s. dd.<sup id="fnref:p523-1"><a class="footnote-ref" href="#fn:p523-1">13</a></sup> Treatise on Infinitesimal Calculus. By Bartholomew Price,</p>
+<p>M.A., F.R.S., Professor of Natural Philosophy, Oxford.</p>
+<p>Vol. I. Diflerential Calculus. Second Edition, 8vo. cloth, 145.60.</p>
+<p>Vol. II. Integral Calculus, Calculus of Variations, and Diflerential</p>
+<p>Equations. Second Edition, 1865. 8vo. cloth, l8s.</p>
+<p>Vol. III. Statics, including Attractions; Dynamics of a Material</p>
+<p>Particle. Second Edition, 1868. 8vo. cloth, l6s.</p>
+<p>Vol. IV. Dynamics of Material Systems; together with a Chapter on</p>
+<p>Theoretical Dynamics, by W. F. Donkin, M.A., F.R.S. 1862.</p>
+<p>Svo. cloth, 16s. Rigaud's Correspondence of Scientific Men of the 1 7th Century, with Table of Contents by A. de Morgan, and Index by the Rev. J.</p>
+<p>Rigaud, M. A. .Fellow of Magdalen College, Oxford. 2 vols. 1841-1862.</p>
+<p>Svo. cloth. 1 3s. 6d. Daubeny's Introduction to the Atomic Theory. i6mo. cloth, 6s. Vesuvius. By John Phillips, M.A., F.R.S., Professor of</p>
+<p>Geology, Oxford. 1869. Crown Svo. cloth, 10s. 6d. Geology of Oxford and the Valley of the Thames. By the same</p>
+<p>Author. 1871. Hvo. cloth, 2is. Synopsis of the Pathological Series in the Oxford Museum.</p>
+<p>By H. W. Acland, M.D., F.R.S. , 1867. Svo. cloth, 2s. 6d. Thesaurus Entomologicus Hopeianus, or a Description of the rarest Insects in the Collection given to the University by the</p>
+<p>Rev. William Hope. By J. O. Westwood, M.A., F.L.S. With 40</p>
+<p>Plates. 1874. Small folio, AaZ/worocco, 7Z. I OS. Text-Book of Botany, Morphological and Physiological. By</p>
+<p>Dr. Julius Sachs, Professor of Botany in the University of Wiirzburg.</p>
+<p>Translated by S. H. Vines, M.A. Royal Svo. New Edition, in the</p>
+<p>Press. Johannes Miiller on Certain Variations in the Vocal Organs of the Passeres that have hitherto escaped notice. Translated by</p>
+<p>F. J. Bell, B.A., and edited with an Appendix, by A. H. Garrod, M.A.,</p>
+<p>F.R.S. With Plates. 1878. 410. paper covers, p. 6d.</p>
+<p>BIBLIOailAPHY. Ebert's Bibliographical Dictionary, translated from the German.<sup id="fnref:p525-1"><a class="footnote-ref" href="#fn:p525-1">14</a></sup></p>
+<p>MISCELIiAITEOUS. Slnccliota (Diontcn^ia. Aryan Series, Vol. I. Part I. Buddhist</p>
+<p>Texts from Jap.m. Edited by F. Max Miiller. Small 410. 3s. 6&lt;f. Bacon's Novum Organum. Edited, with English notes, by</p>
+<p>G. W. Kitchin, M.A. 1835. 8vo. clolh, 9s. dd. Bacon's Novum Organum. Translated by G. W. Kitchin,</p>
+<p>M.A. 1855. 8vo. cloth, 9s. 6rf. (See also p. 35.) The "Works of George Berkeley, D.D., formerly Bishop of</p>
+<p>Clovne ; including many of his writings hitherto unpublished. With</p>
+<p>Prefaces, Annotations, and an Account of his Life and Philosophy, by</p>
+<p>Alexander Campbell Fraser, M.A. 4 vols. 1871. 8vo. cloth, 2/. l8s.</p>
+<p>The Life, Letters, &amp;c. i so. clolh, i6s. See also p. 35. Olaf. Passio et Miracula Beati Olavi. Edited from a Twelfth-</p>
+<p>Century MS. in the Library of Corpus Christi College, Oxford, with an Introduction and Notes, by Frederick Metcalfe, M.A. small 410.</p>
+<p>stiff' cover, 6s. Just Published. The Logic of Hegel; translated from the Encyclopaedia of the Philosophical Sciences. With Prolegomena by William Wallace,</p>
+<p>M.A. 1874. 8vo. cloth, 14s. Smith's "Wealth of Nations. A new Edition, with Notes, by J. E. Thorold Rogers, M.A. 2 vols. 1880. cloth, 21s. A Course of Lectures on Art, delivered before the University of Oxford in Hilary Term, 1870, by John Ruskin, M.A., Slade</p>
+<p>Professor of Fine Art, 8vo. cloth, 6s. Aspects of Poetry; being Lectures delivered at Oxford by</p>
+<p>John Campbell Shairp, LL.D., Professor of Poetry, Oxford. Crown</p>
+<p>8vo. cloth, 10s. 6d. Just Published. A Critical Account of the Drawings by Michel Angelo and RatVaello in the University Galleries, Oxford. By J. C. Robinson,</p>
+<p>F.S.A, 1870, Crown 8vo. cloth, 4s. Catalogue of the Castellani Collection of Antiquities in the</p>
+<p>University Galleries, Oxford. By W. S. W. Vaux, M.A., F.R.S. Crown</p>
+<p>8vo. stiffs cover, is. Sturlunga Saga, including the Islendinga Saga of Lawman</p>
+<p>Sturla Thordsson and other works. Edited by Dr. Gudbrand Vigfiisson.</p>
+<p>In 2 vols. 1878. 8vr&gt;. cloth, 2I. 2s. Casauboni Ephemerides, cum praefatione et notis J, Russell,</p>
+<p>S.T.P. Tomi II. 1850. 8vo. cJo/^, 15&#36;. The Ormulum ; with the Notes and Glossary of Dr. R. M. White.</p>
+<p>Editedby Rev. R. Holt, M.A. 1878. 2 vols. Extra fcap, Svo. cZo/A, 21&#36;. The Sacred Books of the East. Translated by various</p>
+<p>Oriental Scholars, and edited by F. Max Miiller.<sup id="fnref:p527-1"><a class="footnote-ref" href="#fn:p527-1">15</a></sup><sup id="fnref:p527-2"><a class="footnote-ref" href="#fn:p527-2">16</a></sup></p>
+<p>Claitntrnn IBrjess Sotjcs* The Delegates of the Clarendon Press having undertaken the publication of a series of works, chiefly educational, and entitled the Clarcnboir ;|.1rcss Merits, have published, or have in preparation, the following. Those to which prices are attached are already published ; the others are in preparation.</p>
+<p>I. ENGLISH. A First Reading Book. By Marie Eichens of Berlin; and edited by Anne J. Clough. Extra fcap. 8vo. stiff covers, ^d. Oxford Reading Book, Part I. For Little Children. Extra fcap. 8vo. stiff covers, 6d. Oxford Reading Book, Part II. For Junior Classes. Extra fcap. 8vo. stiff covers, 6d. An Elementary English Grammar and Exercise Book.</p>
+<p>By O. W. Tancock, M.A., Head Master of Norwich School. Second</p>
+<p>Edition. Extra fcap. Svo. cloth, is.Gd. An English Grammar and Reading Book, for Lower Forms in Classical Schools. By O. W. Tancock, M.A., Head Master of</p>
+<p>Norwich School. Third Edition. Extra fcap. Svo. cloth, 3s. 6d. Typical Selections from the best English Writers, with Introductory Notices. Second Edition. In Two Volumes. Extra fcap. Svo.</p>
+<p>cloth, 3s. 6d. each. Vol. I. Latimer to Berkeley. Vol. II. Pope to Macaulay. The Philology of the English Tongue. By J. Earle, M.A., formerly Fellow of Oriel College, and Professor of Anglo-Saxon, Oxford.</p>
+<p>Third Edition. Extra fcap. Svo. cloth, 7s. 6d. A Book for the Beginner in Anglo-Saxon. By John Earle,</p>
+<p>M.A., Professor of Anglo-Saxon, Oxford. Second Edition. Extra fcap.</p>
+<p>Svo. cloth, 2s. 6d. An Anglo-Saxon Reader. In Prose and Verse, With</p>
+<p>Grammatical Introduction, Notes, and Glossary. By Henry Sweet,</p>
+<p>M.A. Third Edition. Extra fcap. Svo. cloth, 8s. 6d. Specimens of Early English. A New and Revised Edition,</p>
+<p>With Introduction, Notes, and Glossarial Index. By R. Morris, LL.D., and W. W. Skeat, M.A.</p>
+<p>Part I. In the Press.</p>
+<p>Part II. From Robert ofGIoucesterto Gower (a.d. izgStoA.D. 1393)-</p>
+<p>Second Edition. Extra fcap. 8vo. cloth, ys. 6d. Specimens of English Literature, from the * Ploughmans</p>
+<p>Crede'to the 'Shepheardes Calender' (a.d. 1394 to a.d. 1579). With</p>
+<p>Introduction, Notes, and Glossarial Index. By W. W. Skeat, M.A.</p>
+<p>Extra fcap. 8vo. cloth, "js. 6d. The Vision of William concerning Piers the Plowman, by William Langland. Edited, with Notes, by W. W, Skeat, M.A.</p>
+<p>Third Edition. Extra fcap. 8vo. clolh, 4s. 6d. Chaucer. The Prioresses Tale; Sir Thopas; The Menkes</p>
+<p>Tale ; The Clerkes Tale ; The Squieres Tale, &amp;c. Edited by</p>
+<p>W. W. Skeat, M.A. Second Edition. Extra fcap. 8vo. c/o&lt;*, 4s. 6d. Chaucer. The Tale of the Man of Lawe; The Pardoneres</p>
+<p>Tale ; The Second Nonnes Tale ; The Chanouns Yemannes Tale.</p>
+<p>By the same Editor. Extra fcap. 8vo. cloth, 4s. 6d. (See also p. 22.) Old English Drama, Marlowe's Tragical History of Dr.</p>
+<p>Faustus, and Greene's Honourable History of Friar Bacon and Friar</p>
+<p>Bungay. Edited by A. W. Ward, M.A., Professor of History and</p>
+<p>English Literature in Owens College, Manchester. 1878. Extra fcap.</p>
+<p>8vo. cloth, 5s. 6c?. Marlowe. Edward II. With Introduction, Notes, &amp;c. By</p>
+<p>O. W. Tancock, M.A., Head Master of Norwich School. Extra fcap.</p>
+<p>8vo. cloth, 3s. Shakespeare. Hamlet. Edited by W. G. Clark, M.A., and</p>
+<p>W. Aldis Wright, M.A. Extra fcap. 8vo. stiffs covers, 2s. Shakespeare. Select Plays. Edited by W. Aldis Wright, M.A.</p>
+<p>Extra fcap. 8vo. stiff covers.</p>
+<p>The Tempest, is. 6d. King Lear, is. 6d.</p>
+<p>As You Like It, is. 6d. A Midsummer Night's Dream, is. 6d.</p>
+<p>Julius Caesar, 2s. Coriolanus, 2s. 6d.</p>
+<p>Richard the Third, 2s. dd. Henry the Fifth, 2s. Just Published.</p>
+<p>(For other Plays, see p. 23.) Milton. Areopagitica. With Introduction and Notes. By</p>
+<p>J. W. Hales, M.A., late Fellow of Christ's College, Cambridge. Second</p>
+<p>Edition. Extra fcap. 8vo. cloth, 3s. Bunyan. Holy War. Edited by E. Venables, M,A. In the Press.</p>
+<p>(See also p. 23.)<sup id="fnref:p530-1"><a class="footnote-ref" href="#fn:p530-1">17</a></sup><sup id="fnref:p530-2"><a class="footnote-ref" href="#fn:p530-2">18</a></sup> 4. Shakespeare. Select Plays. Edited by W. G. Clark, M.A,;</p>
+<p>Fellow of Trinity College, Cambridge ; and W. Aldis Wright, M.A,,</p>
+<p>Trinity College, Cambridge. Extra fcap. 8vo. stiff covers.</p>
+<p>II. LATIN". An Elementary Latin Grammar. By John B. Allen, M.A.,</p>
+<p>Head Master of Perse Grammar School, Cambridge. Third Edition,</p>
+<p>Revised and Corrected. Extra fcap. 8vo. cloth, 2s. 6d, A First Latin Exercise Book. By the same Author.</p>
+<p>Second Edition. Extra fcap. 8vo. cloth, 2S. 6d. Anglice Reddenda, or Easy Extracts, Latin and Greek, for</p>
+<p>Unseen Translation. By C. S. Jerrani, M.A. Second Edition, Revised and Enlarged. Extra fcap. 8vo. cloth, 2s. 6d. Passages for Translation into Latin. For the use of Passmen and others. Selected by J. Y. Sargent, M.A., Fellow and Tutor of</p>
+<p>Magdalen College, Oxford. Fifth Edition. Ext. fcap. 8vo. clolb, 2s. 6d. First Latin Reader. By T. J. Nunns, M.A. Third Edition.</p>
+<p>Extra fcap. 8vo. cloth, 2s. Second Latin Reader. In Preparation. Caesar. The Commentaries (for Schools). With Notes and</p>
+<p>Maps. By Charles E. Moberly, M.A.</p>
+<p>Parti. The Gallic War. Third Edition. Extra, fcap. 8vo. cloth, 4S.6d.</p>
+<p>Part II. The Civil War. Extra fcap. 8vo. cloth, 3s. 6d.</p>
+<p>The Civil War. Book I. Extra fcap. 8vo. cloth, 2s, Cicero. Selection of interesting and descriptive passages. With</p>
+<p>Notes. By Henry Walford, M.A. In three Parts. Second Edition.</p>
+<p>Extra fcap. 8vo. cloth, .^s.6d. Each Part separately, litnp, is.6d.</p>
+<p>Part I. Anecdotes from Grecian and Roman History.</p>
+<p>Part II. Omens and Dreams : Beauties of Nature.</p>
+<p>Part III. Rome's Rule of her Provinces. Cicero. Selected Letters (for Schools). With Notes. By the late C. E. Prichard, M.A., and E. R. Bernard, M.A. Second Edition.</p>
+<p>Extra fcap. 8vo. cloth, 3s, Cicero. Select Orations (for Schools). With Notes. ByJ. R.</p>
+<p>King, M.A. Extra fcap. 8vo. cloth, 2s. 6d, Cornelius Wepos. With Notes. By Oscar Browning, M.A.</p>
+<p>Second Edition. Extra fcap. 8vo. cloth, 2s. 6d. Livy. Selections (for Schools). With Notes and Maps. By</p>
+<p>H. Lee-Warner, M.A. Extra fcap. 8vo. In Parts, limp, each is. 6d.</p>
+<p>Part I. The Caudine Disaster.</p>
+<p>Part 11. Hannibal's Campaign in Italy.</p>
+<p>Part III. The Macedonian War. Livy. Books V — VII. With Introduction and Notes. By</p>
+<p>A. R. Cluer, B.A. Extra fcap. 8vo. clotA, 34. 6d. Just Publtshsd. Ovid. Selections for the use of Schools. With Introductions and Notes, and an Appendix on the Roman Calendar. By W. Ramsay,</p>
+<p>M.A. Edited by G. G. Ramsay, M.A., Professor of Humanity, Glasgow. Second Editioyi. Ext. fcap. 8vo. cloth, 5s. 6c?. Pliny. Selected Letters (for Schools). With Notes. By the late C. E. Prichard, M.A., and E. R. Bernard, M.A. Secoiid Edition. Extra fcap. 8vo. cloth, 3s. Virgil. With Introduction and Notes, by T. L. Papillon, M.A.,</p>
+<p>Fellow of New College, Oxford. In the Press. CatuUi Veronensis Liber. Iterum recognovit, apparatum criticum prolegomena appendices addidit, Robinson Ellis, A.M. 1878.</p>
+<p>Demy 8vo. cloth, 16s. A Commentary on Catullus. By Robinson Ellis, M.A. 1876.</p>
+<p>Demy 8vo. cloth, i6s. Catulli Veronensis Carmina Seleeta, secundum recognitionem Robinson Ellis, A.M. Extra fcap. 8vo. cloth, 3s. 6d. Cicero de Oratore. With Introduction and Notes, by A. S.</p>
+<p>Wilkins, M. A., Professor of Latin, Owens College, Manchester.</p>
+<p>Book!. 1879. Svo. cloth, 6s. Book II. 1881. 8vo. cloth, c,s. Cicero's Philippic Orations. WithNotes. By J. R. King, M.A.</p>
+<p>Second Edition. 1879. Svo. cloth, los. 6d. Cicero. Select Letters. With English Introductions, Notes, and Appendices. By Albert Watson, M.A. Third Edition. 1S81.</p>
+<p>Demy Svo. cloth, i8s. Cicero. Select Letters. Text. By the same Editor. Extra fcap. 8vo. cloth, 4s. Cicero pro Cluentio. With Introduction and Notes. By W.</p>
+<p>Ramsay, M.A. Edited by G. G. Ramsay, M.A. Extra fcap. 8vo. cloth,</p>
+<p>3s. 6d. Horace. With a Commentary. Volume I. The Odes, Carmen</p>
+<p>Seculare, and Epodes. By Edward C. Wickham, M.A., Head Master of Wellington College. Second Edition. 1877. Demy Svo. c/o/A, 12s. Horace, yl reprint of the abo've, in a size suitable for the use of Schools. Extra fcap. Svo. cloth, 6s. 6d. Livy, Book I. With Introduction, Historical Examination, and</p>
+<p>Notes. By J. R. Seeley, M.A., Regius Professor of Modern History,</p>
+<p>Cambridge. Second Edition. 1874. So. cloth, 6s. Ovid. P. Ovidii Nasonis Ibis. Ex Novis Codicibus Edidit.</p>
+<p>Scholia Vetera Commentarium cum Prolegomenis Appendice Indice addidit, R. Ellis, A.M. Demy Svo. cloth. Just ready. Persius. The Satires. With a Translation and Commentary.</p>
+<p>By Joliii Coniiigton, M.A. Edited by Henry Nettleship, M.A. Second</p>
+<p>Edition. 1874. Svo.cloth, 75. (Sd. Selections from the less known Latin Poets. By North</p>
+<p>Pinder, M.A. 1S69. Demy 8vo. clolb, 15s. Fragments and Specimens of Early Latin. With Introductions and Notes. 1874. By John Wordsworth, M.A. 8vo. clolb, i8s. Tacitus. The Annals. Books I-VI. With Essays and Notes.</p>
+<p>Preparing- Vergil : Suggestions Introductory to a Study of the Aeneid.</p>
+<p>By H. Nettleship, M.A. Svo. sewed, Is. 6c?. Ancient Lives of Vergil ; with an Essay on the Poems of Vergil, in connection with his Life and Times. By H. Nettleship, M.A. Svo.</p>
+<p>sewed, 2s. The Roman Satura : its original form in connection with its literary development. By H. Nettleship, M.A. Svo. sewed, is. A Manual Of Comparative Philology. By T. L. Papillon,</p>
+<p>M.A., Fellow and Lecturer of New College. Second Edition. Crown.</p>
+<p>Svo. cloth, 6s. The Roman Poets of the Augustan Age. By William</p>
+<p>Young Sellar, M.A., Professor of Humanity in the University of</p>
+<p>Edinburgh. Virgil. 1877. Svo. cloth, 14s. The Roman Poets of the Republic. By the same Author.</p>
+<p>New Edition, Revised and Enlarged. 18S1. Svo, cloth, 14s.</p>
+<p>III. GREEK. A Greek Primer, for the use of beginners in that Language.</p>
+<p>By the Right Rev. Charles Wordsworth, D.C.L., Bishop of St. Andrews.</p>
+<p>Sixth Edition, Revised and Enlarged. Extra fcap. Svo. cloth, is. 6d. Graecae Grammaticae Rudimenta in usum Scholarum. Auctore</p>
+<p>Carolo Wordsworth, D.C.L. Nineteentb Edition, 1S77. J 2 mo. c/o/A, 4s. A Greek-English Lexicon, abridged from Liddell and Scott's</p>
+<p>4to. edition, chiefly for the use of Schools. Nineteentb Edition. Carefully Revised tbrougbout. 1S80. Square 12 mo. c/o/i, 7s. 6(f. Greek Verbs, Irregular and Defective; their forms, meaning, and (juantit y ; embracing all the Tenses used by Greek writers, with references to the passages in which they are found. By W. 'eitch.</p>
+<p>Fourth Edition. Crown Svo. cloth, lOs. 6d. The Elements of Greek Accentuation (for Schools): abridged from his larger work by U. W. Ch.mJIcr, M.A., Waynflete Professor of</p>
+<p>Moral and Metaphysical Philosophy, O.xford. Ext. fcap. Svo. cloth, 2s. 6d. A Series of Graduated Greek Readers ;—</p>
+<p>First Greek Beader. ByW. G. Rushbrooke, MX., formerly Fellow of St. John's College, Cambridge, Second Classical</p>
+<p>Master at the City of London School. Extra fcap. 8vo. cloth, 2s. 6(/.</p>
+<p>Second Greek Reader. By A. M. Bell, M.A. Extra fcap.</p>
+<p>Svo. cloth, 3s. dd.</p>
+<p>Third Greek Reader, hi Preparation.</p>
+<p>Fourth Greek Reader ; being Specimens of Greek</p>
+<p>Dialects. With Introductions and Notes. By W.W. Merry, M.A.,</p>
+<p>Fellowand Lecturer of Lincoln College. Extra fcap. Svo. cloth, i^s. 6d.</p>
+<p>Fifth Greek Reader. Part I. Selections from Greek Epic and Dramatic Poetry, with Introductions and Notes. By Evelyn</p>
+<p>Abbott, M. A., Fellow of BalliolCollege. E.xt.fcap. Svo. cloth, ^s.6d.</p>
+<p>Part II. By the same Editor. In Preparation. The Golden Treasury of Ancient Greek Poetry; being a Collection of the finest passages in the Greek Classic Poets, with Introductory Notices and Notes. By R. S. Wright, M.A., Fellow of Oriel</p>
+<p>College, Oxford. Ext. fcap. Svo. cloth, Ss. 6d. A Golden Treasury of Greek Prose, being a collection of the finest passages in the principal Greek Prose Writers, with Introductory</p>
+<p>Notices and Notes. By R. S. Wright, M.A., and J. E. L. Shadwell, M.A.</p>
+<p>Ext. fcap. Svo. cloth, 4s. 6d. Aeschylus. Prometheus Bound (for Schools). With Introduction and Notes, by A. O. Prickard, M.A., Fellow of New College.</p>
+<p>Extra fcap. Svo. cloth, 2s. Aeschylus. Agamemnon. With Introduction and Notes by</p>
+<p>Arthur Sidgwick, M.A., Tutor of Corpus Christ! College, Oxford; late</p>
+<p>Fellow of Truiity College, Cambridge, and Assistant Master of Rugby</p>
+<p>School. Extra fcap. Svo. cloth, 3s. Aeschylus. The Choephoroe. With Introduction and Notes by the same Editor. Preparing. Aristophanes. In Single Plays, edited, with English Notes,</p>
+<p>Introductions, etc., by W. W. Merry, M.A. Extra fcap. Svo.</p>
+<p>The Clouds, 2s. The Acharnians, 2s.</p>
+<p>Other Plays will follow. Arrian. Selections (for Schools). With Notes. By J. S. Phillpotts, B.C.L., Head Master of Bedford School. Cebes. Tabula. With Introduction and Notes by C. S.</p>
+<p>Jerram, M.A. E.tra fcap. Svo. cloth, 2s. 6d. Eviripides. Alcestis (for Schools). By C. S. Jerram, M.A.</p>
+<p>Extra fcap. Svo. cloth, 2s. 6d. Euripides. Helena (for Schools). By the same Editor. In ike Press. Herodotus. Selections from. Edited, with Introduction, Notes, and a Map, by VV. W. Merry, M.A., Fellow and Lecturer of Lincoln</p>
+<p>College. Extra fcap. 8vo. cloth, 2s. 6(f. Homer. Odyssey, Books I— XII (for Schools). By W. W.</p>
+<p>Merry, M.A. Nineteenth Thoiisa/id. Extra fcap. 8vo. cloth, s. 6d.</p>
+<p>Book II, separately, is. 6d. Homer. Odyssey, Books XIII-XXIV (for Schools). By the same F.iiitor. Extra fcap. 8vo. cloth, 5s. Homer. Iliad, Book I (for Schools). By D. B. Monro, M.A.</p>
+<p>Extra leap. 8vo. cloth, 2s. Homer. Iliad, Book XXI. Edited with Notes, etc., for the use of Schools, by Herbert Hailstone, M.A., late Scholar of St. Peter's</p>
+<p>College, Cambridge. Extr. fcap. Svo. cloth, is. 6d. Lueian. Vera Historia (for Schools). By C. S. Jerram, M.A.</p>
+<p>Extra fcap. Svo. cloth, is. 6d. Plato. Selections (for Schools). With Notes. ByB.Jowett,</p>
+<p>M.A., Regius Professor of Greek ; and J. Purves, M.A., Fellow and late Lecturer of Balliol College, Oxford. In the Press. Sophocles. In Single Plays, with English Notes, &amp;c. By Lewis</p>
+<p>Campbell, M.A., and Evelyn Abbott, M A. Extra fcap. Svo. limp.</p>
+<p>Oedipus Rex, Oedipus Coloneus, Antigone, is. gd. each.</p>
+<p>Ajax, Electra, Tracliiniae. Philoctetes, 2s. each. Sophocles. Oedipus Rex : Dindorf's Text, with Notes by the present Bishop of St. David's. Ext. fcap. Svo. lijitp. Is. 6rf. Theocritus (for Schools). With Notes. By H. Kynaston, M.A.</p>
+<p>(,late Snow), Head Master of Cheltenham College. Third Edition.</p>
+<p>Extra fcap. Svo. cloth, 4s. 6d. Xenophon. Easy Selections (for Junior Classes). With a</p>
+<p>Vocabulary, Notes, and Map. By J. S. Phiilpotts. B.C.L.. and C. S.</p>
+<p>Jerram, M.A. Third Edition. Extra fcap. Svo. cloth, Js. td. Xenophon. Selections (for Schools). With Notes and Maps.</p>
+<p>By J.S. Phiilpotts, B.C.L., Head Master of Bedford School. Fourth</p>
+<p>Edition. Ext. fcap. Svo. cloth, ^s.6d. Xenophon. Anabasis, Book II. With Notes and Map. ByC.S.</p>
+<p>Jcrraui, M.A. Extra fcap. Svo. cloth, 2s. Aristotle's Politics. By W. L. Newman, M.A., Fellow of</p>
+<p>Balliol College, Oxford. Aristotelian Studies. I. On the Structure of the Seventh</p>
+<p>Book of the Niconiachean Ethics. By J. C. Wilson, M.A., Fellow of</p>
+<p>Oriel College, Oxford. 1879. Medium Svo. s.'i/^ 5s. Demosthenes and Aeschines. The Orations of Demosthenes and /Kschines on the Crown. With Introductory Elssays and Notes.</p>
+<p>By G. A.Simcox, M.A,,and W.H.Simcox.M.A. iS;2. Svo. c/o/i, 1 2s. Homer. Odyssey, Books I-XII. Edited with English Notes,</p>
+<p>Appendices, etc. By W. W. Merry, M.A.j and the late Jnmes Riddell,</p>
+<p>M.A. 1876. Demy 8vo. c/o/^, 1 6s. Homer. Odyssey, Books XIII-XXIV. With Introduction and Notes. By S. H. Butcher. M.A., Fellow of University College. Hom.er. Iliad. With Introduction and Notes. By D. B.</p>
+<p>Monro, M.A., Vice-Provost of Oriel College, Oxford. Prepari/ig. A Homeric Gramm.ar. By D. B. Monro, M.A. In the Press. Sophocles. The Plays and Fragments. With English Notes and Introductions, by Lewis Campbell, M.A., Professor of Greek, St.</p>
+<p>Andrews, formerly Fellow of Qiieen's College, Oxford. 2 vols.</p>
+<p>Vol. I. Oedipus Tyrannus. Oedipus Coloneus. Antigone. Second</p>
+<p>Edition. 1S79. %vo. cloth, its.</p>
+<p>Vol. II. Ajax. Electra. Trachiniae. Philoctetes. Fragments. 1S81.</p>
+<p>8vo. cloth, 16s. Sophocles. The Text of the Seven Plays. By the same Editor.</p>
+<p>Ext. fcap. 8vo. cloth, 4s. 6rf. A Manual of Greek Historical Inscriptions. By E. L.</p>
+<p>Hicks, M.A., formerly Fellow and Tutor of Corpus Christi College,</p>
+<p>Oxford. Demy 8vo. cloth, los. 6i. Ju^t Published,</p>
+<p>IV. FRENCH. An Etymological Dictionary of the French Language, with a Preface on the Principles of French Etymology. By A. Brachet.</p>
+<p>Translated into English by G. W. Kitchin, M.A. Second Edition.</p>
+<p>Crown 8vo. cloth, "Js. 6d. Brachet's Historical G-ram.mar of the French Language.</p>
+<p>Translated into English by G. W. Kitchin, M.A. Fourth Edition.</p>
+<p>Extra fcnp. 8vo. cloth, ^s. 6d. Historical Outlines of French Literature. By George</p>
+<p>Saintsbury, M.A. In Preparation. A Primer of French Literature. By the same Author. Extra fcap. Svo. cloth, 2s.</p>
+<p>French Classics, Edited by GuSTAVE MaSSON, B.A. Corneille's Cinna, and Moliere's Les Femmes Savantes. With</p>
+<p>Introduction and Notes. Extra fcap. Svo. cloth, 2s. 6c?, Racine's Andromaque, and Corneille's Le Menteur. With</p>
+<p>Louis Racine's Life of his Father. E.xtra fcap. Svo. cloth, 25. 6d. Moliere's Les Fourberies de Scapin, and Racine's Athalie.</p>
+<p>With Voltaire's Life of Moliere. Extra fcap. Svo. cloth, 2s. 6d. Selections from the Correspondence of Madame de Sevign6 and her chief Contemporaries. Intended more especially for Gitls'</p>
+<p>Schools. Extra fcap. Svo. cloth, 3s. Voyage autour de ma Chambre,by Xavier de Maistre ; Ourika, by Madame de Duras ; La Dot de Suzette, by Fiev^e ; Les Jumeaux de I'Hotel Corneille, by Edmond About ; Mesaventurcs d'uii Ecolier, by Rodolphe TopfiFer. Extra fcap. 8vo. cloth, is. 6d. Regnard's Le Joueur, and Brueys and Palaprat's Le</p>
+<p>GronJeur. Extra fcap. 8vo. cloth, 2s. 6d. Louis XIV and his Contemporaries; as described in Extracts from the best Memoirs of the Seventeenth Century. With English</p>
+<p>Notes, Genealogical Tables, &amp;c. Extra fcap. 8vo. cloth, 2s. 6d.</p>
+<p>V. GERMAN.</p>
+<p>Lange's German Course. By Hermann Lange, Teacher of</p>
+<p>Modern Languages, Manchester: The Grermans at Home; a Practical Introduction to German</p>
+<p>Conversation, with an Appendix containing the Essentials of German</p>
+<p>Grammar. Second Edition. Svo. clolh, 2s. 6d. The German Manual; a German Grammar, a Reading Book, and a Handbook ot German Conversation. Svo. cloth, 7s. 6d. A Grammar of the German Language. Svo. cJoih, ^s. 6d.</p>
+<p>This 'Grammar' is a reprint of the Grammar contained in 'The German</p>
+<p>Manual,' and, in this separate form, is intended for the use of students ivho wish to make themselves acquainted with German Grammar chiefly for the purpose of being able to read German books. German Composition; Extracts from English and American writers fur 1 ransiatioii into German, with Hints for Translation in footnotes. In the Press, Lessing's Laokoon. With Introduction, English Notes, etc.</p>
+<p>By A. Hamann, Phil. Doc, M.A. Extra fcap. Svo. cloth, 4s. 6d. Wilhelm Tell. A Drama. By Schiller. Translated into</p>
+<p>English VcTse by E. Massie, M.A. Extra fcap. Svo. cloth, 5s.</p>
+<p>Also, Edited by C. A. BuCHHEIM, Phil. Doc, Professor in</p>
+<p>King's College, London: Goethe's Egmont. With a Life of Goethe, &amp;c. Third Edition.</p>
+<p>Extra fcap. Svo. cloth, 3s. Schiller's Wilhelm Tell. With a Life of Schiller ; an historical and critical Introduction, Arguments, and a complete Commentary.</p>
+<p>Fourth Edition. Extra fcap. Svo. cloth, 3s. 6d. Lessing's Minna von Barnhelm. A Comedy. With a Life of</p>
+<p>Lessing, Critical Analysis, Complete Conmientary, &amp;c. Fourth Edition.</p>
+<p>Extra fcap. 8vo. cloth, 3s. 6d. Schiller's Historische Skizzen; Egmonts Leben und Tod, and</p>
+<p>Belagerung von Antwerpen. Second Edition. Extra fcap. Svo. cloth,</p>
+<p>2s. bd. Goethe's Iphigenie auf Tauris. A Drama. With a Critical</p>
+<p>Introduction and Notes. Extra fcap. 8vo. cloth, 3s. Modern Gerraan Reader. A Graduated Collection of Prose</p>
+<p>Extracts from Modern German writers : —</p>
+<p>Part I. With English Notes, a Grammatical Appendix, and a complete Vocabulary. Extra fcap. 8vo. cloth, 2s. 6d.</p>
+<p>Parts II and 111 iti preparation.</p>
+<p>In Preparation. Schiller's Maria Stuart. With Notes, Introduction, &amp;c. Schiller's Jungfrau von Orleans. With Notes, Introduction, &amp;c. Selections from the Poems of Schiller and Goethe. Selection from Heine's Prose Works. With Introduction and</p>
+<p>Notes. Becker's (K. F.) Friedrich der Grosse. Iiessing's Nathan der Weise. With Introduction, Notes, etc.</p>
+<p>In the Press.</p>
+<p>VI. MATHEMATICS, &amp;e. rigtires Made Easy: a first Arithmetic Book. (Introductory to ' The Scholar's Arithmetic.') By Lewis Henslei', M.A., formerly</p>
+<p>Fellow and Assistant Tutor of Trinity College, Cambridge. Crown 8vo.</p>
+<p>cloth, 6d. AnsTvers to the Examples in Figures made Easy, together with two thousand additional Examples formed from the Tables in the same, with Answers. By the same Author. Crown 8vo, cloth, is. The Scholar's Arithmetic; with Answers to the Examples.</p>
+<p>By the same Author. Crown 8vo. cloth, ^s. 6d. The Scholar's Algebra. An Introductory work on Algebra.</p>
+<p>By the same Author. Crown 8vo. cloth, 4s. 6d. Book-keeping. By R. G. C. Hamilton, Financial Assistant</p>
+<p>Secretary to the Board of Trade, and John Ball (of the Firm of</p>
+<p>Quilter, Ball, &amp; Co.), Co-Examiners in Book-keeping for the Society of Arts. New and enlarged Edition. Extra fcap. 8vo. limp cloth, 2s. A Course of Lectiires on Pure Geometry. By Henry J.</p>
+<p>Stephen Smith, M.A., F.R.S., Fellow of Corpus Christi College, and</p>
+<p>Savilian Professor of Geometry in the University of Oxford. Acoustics. By W. F. Donkin, M.A., F.R.S., Savilian Professor of Astronomy, Oxford. 1870. Crown 8vo. c/o//&amp;, 7s. 6c?. A Treatise on Electricity and Magnetism. By J. Clerk</p>
+<p>Maxwell, 11.A., F.R.S., Professor of Experimental Physics in the University of Cambridge. Second Edition. 2 vols. Demy 8vo. cloth,</p>
+<p>1 1. lis. 6d. An Elementary Treatise on Electricity. By the same</p>
+<p>Author. Edited by William Garnett, M.A. Demy 8vo. cloth, 7s. 6d.</p>
+<p>Just Published. A Treatise on Statics. By G. M. INIinchin, M.A., Professor of</p>
+<p>Applii &lt;i Matliematics in the Indian Engineering College, Cooper's Hill.</p>
+<p>Second Edition, Revised and Enlarged. 1879. Svo. cloth, i^s. A Treatise on the Kinetic Theory of Gases. By Henry</p>
+<p>William Watson, M.A , formerly Fellow of Trinity College, Cambridge.</p>
+<p>1876 Svo. cloth, 3s.6&lt;f. A Treatise on the Application of Generalised Coordinates to the Kinetics of a Material System. By H. W. Watson, M.A., and</p>
+<p>S. H. Burbury, M.A. 1S79. Svo. cloth, 6s. Geodesy. By Colonel Alexander Ross Clarke, C.B., R.E. 18S0.</p>
+<p>8vo. cloth, I2s. 6d.</p>
+<p>VII. PHYSICAL SCIENCE. A Handbook of Descriptive Astronomy. By G. F.</p>
+<p>Chnmbers, F.R.A.S. Third Edition. 1S77. Demy Svo. c/oM, 28s. A Cycle of Celestial Objects. Observed, Reduced, and Discussed by Admiral W. H. Smyth, R.N. Revised, condensed, and greatly enlarged by G. F. Chambers, F.R.A.S. 18S1. Svo. cloth, 21s. Chemistry for Students. By A. W. Williamson, Phil. Doc,</p>
+<p>F.R.S., Professor of Chemistry, University College, London. A new</p>
+<p>Edition, with Solutions. 1873. E.vtra fcap. Svo. e/o/i&amp;, 8s. 6(f. A Treatise on Heat, with numerous Woodcuts and Diagrams.</p>
+<p>By Balfour Stewart, LL.D., F.R.S., Professor of Natural Philosophy in</p>
+<p>Owens College, Manchester. Fourth Edition. 1881. Extra fcap. Svo.</p>
+<p>cloth, 7s. 6rf. Lessons on Thermodynamics. By R. E. BajTie.s, M.A., Senior</p>
+<p>Student of Christ Church, 0.forJ, and Lee's Reader in Physics. 187S.</p>
+<p>Crown Svo. cloth, "js. 6d. Forms of Animal Life. By G. Rolleston, ]M.D., F.R.S.,</p>
+<p>Linacre Professor of Physiology, O.xford. Illustrated by Descriptions and Drawings of Dissections. Demy Svo. cloth, 1 6s. Exercises in Practical Chemistry. Vol. I. Elementary Exercises. By A. G. Vernon Harcourt, M.A.; and H. G. Madan, M.A.</p>
+<p>TTiird Edition. Revised by H.G. Madan, M.A. Crown Svo. cloth, 9s. Tables of Qualitative Analysis. Arranged by H. G. RIadan,</p>
+<p>M.A. Large ^io. paper covers, ^s. 6d. Just I'ublished. Crystallography. By IM. H. N. Story-iNIaskelyne, M.A., Professor of Mineralogy, Oxford ; and Deputy Keeper in the Department of</p>
+<p>Minerals, British Museum. In the Press,</p>
+<p>VIII. HISTORY. The Constitutional History of England, in its Origin and</p>
+<p>Development. By William Stubbs, D.D., Regius Professor of Modern</p>
+<p>History. Library Edition. Three vols demy Svo. cloth, 2/. 8^</p>
+<p>Also in 3 vols, crown Svo. price 12s. each. Select Charters and other Illustrations of English Constitutional History, from the Earliest Times to the Reign of Edward I.</p>
+<p>Arranged and Edited by W. Stubbs, M.A. Fourth Edition. l88i.</p>
+<p>Crown Svo. cloth, Ss.6cl. A History of England, principally in the Seventeenth Century.</p>
+<p>By Leopold Von Ranke. Translated by Resident Members of the</p>
+<p>University of Oxford, under the superintendence of G. W. Kitchin,</p>
+<p>M.A., and C. W. Boase, M.A. 1S75. 6 vols. Svo. cloth, 3/. 35. A Short History of the Norman Conquest of England. By</p>
+<p>E. A. Freeman, M.A. Extra fcip. Svo. cloth, 2s. 6d. Genealogical Tables illustrative of Modern History. By</p>
+<p>H. B. George, M.A. Second Edition. Small 410. cloth, 12s. A History of France. With numerous Maps, Plans, and</p>
+<p>Tables. By G. W. Kitchin, M.A. In Three Volumes. 1873-77.</p>
+<p>Crown Svo. cloth, each ios.6d.</p>
+<p>■ Vol.1. Down to the Year 1453. Vol.2. From 1453-1624.</p>
+<p>Vol. 3. From 1624-1793. A History of Germany and of the Empire, down to the close of the Middle Ages. By J. Bryce, D.C.L., Regius Professor of Civil</p>
+<p>Law in the University of Oxford. A History of British India. By S. J. Owen, M.A., Reader in</p>
+<p>Indian History in the University of Oxford. A Selection from the Despatches, Treaties, and other Papers of the Marquess Wellesley, K.G., during his Government of India.</p>
+<p>Edited by S. J. Owen, M.A., formerly Professor of History in the Elphinstone College, Bombay. 1S77. Svo. cloth, il. 4s. A Selection from the Despatches, Treaties, and other Papers relating to India of Field-Marshal the Duke of Wellington, K.G. By the same Editor. iSSo. Svo. cloth, 24s-. A History of the United States of America. By E. J. Payne,</p>
+<p>M.A., Barrister-at-Law, and Fellow of University College, Oxford. In the Press. A History of Greece from its Conquest by the Romans to the present time, B.C. 146 to a.d. 1864. By George Finlay, LL.D.</p>
+<p>A new Edition, revised throughout, and in part re-written, with considerable additions, by the Author, and Edited by H. F. Tozer, M. A.,</p>
+<p>Tutor and late Fellow of Exeter College, Oxford. 1S77. 7 vols.</p>
+<p>Svo. cloth, 2,1. I OS. A Manual of Ancient History. By George Rawlinson, M.A.,</p>
+<p>Camden Professor of Ancient History, formerly Fellow of Exeter</p>
+<p>College, Oxford. Second Edition. Demy Svo. c/o/i, 14s. A History of Greece. By E. A. Freeman, M.A,, formerly</p>
+<p>Fellow of Trinity College, Oxford. Italy and her Invaders, a d. 376-476. By T. Hodgkin,</p>
+<p>Fellow of University College, London. Illustrated with Plates and</p>
+<p>Maps. 2 vols. 8vo. cloth, L I 2s.</p>
+<p>IX. LAW. The Elements of Jurisprudence. By Thomas Erskine</p>
+<p>Holland, D.C.L., Chichele Professor of International Law and Diplomacy, and Fellow of All Souls College, Oxford. 1880. Demy 8vo.</p>
+<p>cloth, I OS. (sd. The Institutes of Justinian, edited as a recension of the Institutes of Gains. By the same Editor. Second Edition, 1881. E.xtra fcap. 8vo. cloth, e,s. Gail Institutionum Juris Civilis Commentarii Quatuor;</p>
+<p>or, Elements of Roman Law by Gaius. With a Translation and Commentary by Edward Poste, M.A., Barrister-at-Law, and Fellow of Oriel</p>
+<p>College. Oxford. Second Edition. 1875. ^-o. cloth, iSs. Select Titles from the Digest of Justinian. By T. E.</p>
+<p>Holland, D.C.L., Chichele Professor of International Law and Diplomacy, and Fellow of All Souls' College, Oxford, and C. L. Shadwell,</p>
+<p>B.C.L., Fellow of Oriel College, Oxford. 8vo. cloth, 14s.</p>
+<p>Also sold in Parts, in paper covers, as follows : — Parti. Introductory Titles. 2s. 6d. Part II. Family Law. is. Part III. Property Law. 2s. 6d. Part IV. Law of Obligations (No. i). is. 6d. Part IV. Law of Obligations (No. 2). 41. (sd. An Introduction to the Principles of Morals and Legislation. By Jeremy Bentham. Crown Svo. cloth, 6s. 6d. Elements of Law considered with reference to Principles of</p>
+<p>General Jurisprudence. By William Markby. M.A., Judge of the High</p>
+<p>Court of Judicature, Calcutta. Second Edition, with Supplement.</p>
+<p>1874. Crown Svo. cloth, "js. 6d. Supplement separately, 2s. Alberici Gentilis, I. C. D., I. C. Professoris Regii, De lure Belli</p>
+<p>Libri Tres. Edidit Thomas Erskine Holland I. C. D., luris Gentium</p>
+<p>Professor Chicheleianus, Coll. Onm. Anim. Socius. necnon in Univ</p>
+<p>Perusin. luris Professor Honorarius. 1S77. SmaW ^to. half morocco, 21s International Law. By William Edward Hall, INLA.,</p>
+<p>Barrister-at-Law. Demy 8vo. cloth, 2 Is. An Introduction to the History of the Law of Ileal</p>
+<p>Property, with original Authorities. By Kenelm E. DIgby, M.A., of</p>
+<p>Lincoln's Inn, Barrister-at-Law. Second Edition. 1876. Crown Svo.</p>
+<p>cloth, "js. 6d. Principles of the English Law of Contract. By Sir William</p>
+<p>R. Anson, Bart., B.C.L., V'iuerian Reader of English Law, and Fellow of All Souls College, Oxford. 1879. Crown Svo. c/oM, 9s.</p>
+<p>X. MENTAL AND MOEAI. PHILOSOPHY. Baeon. Novum Organum. Edited, with Introduction, Notes,</p>
+<p>&amp;c., by T. Fowler, M.A., Professor of Logic in the University of</p>
+<p>Oxford. 1878. 8vo. cloth, 14s. Locke's Conduct of the Understanding. Edited, with Introduction, Notes, etc., by T. Fowler, M.A., Professor of Logic in the</p>
+<p>University of Oxford. Extra fcap. 8vo. cloth, 2s. Selections from Berkeley, with an Introduction and Notes.</p>
+<p>For the use of Students in the Universities. By Alexander Campbell</p>
+<p>Eraser, LL.D. Second Edition. Crown Svo. cloth, 'js. 6d. {See aho p. 18.) The Elements of Deductive Logic, designed mainly for the use of Junior Students in the Universities. By T. Fowler, M.A.,</p>
+<p>Professor of Logic in the University of Oxford, Seventh Edition, with a Collection of Examples. Extra fcap. Svo. cloth, 3s. 6c?. The Elements of Inductive Logic, designed mainly for the use of Students in the Universities. By the same Author. Third</p>
+<p>Edition. Extra fcap. Svo. cloth, 6s. A Manual of Political Economy, for the use of Schools. By</p>
+<p>J. E. Thorold Rogers, M.A., formerly Professor of Political Economy,</p>
+<p>Oxford. Third Edition. Extra fcap. Svo. cloth, 4s. 6d.</p>
+<p>XI. ART, &amp;c. A Handbook of Pictorial Art. By R. St. J. Tyrwhitt, M.A., formerly Student and Tutor of Christ Church, Oxford. "With coloured</p>
+<p>Illustrations, Photographs, and a chapter on Perspective by A. Macdonald. Second Edition, 1875. Svo. half tnorocco, 18s. A Music Primer for Schools. By J. Troutbeck, M.A., Music</p>
+<p>Master in Westminster School, and R. F. Dale, M.A., B. Mus., Assistant</p>
+<p>Master in Westminster School. Crown Svo. cloth, is. 6d, A Treatise on Harmony. By Sir F. A. Gore Ouseley, Bart.,</p>
+<p>Professor of Music in the University of Oxford. Second Edition. 4V0.</p>
+<p>cloth, I OS. A Treatise on Counterpoint, Canon, and Fugue, based upon that of Cherubini. By the same Author, Second Edition. 4X0. cloth, l6s. A Treatise on Musical Form and General Composition.</p>
+<p>By the same Author. 4to. cloth, 10s. The Cultivation of the Speaking Voice. Bv John Hullah.</p>
+<p>Second Edition. Extra fcap. Svo. cloth, 2s, 6d.</p>
+<p>XII. MISCELLANEOUS. The Construction of Healthy Dwellings; namely Houses,</p>
+<p>Hospitals, Barracks, Asylums, etc. By Douglas Galton, late Royal</p>
+<p>Engineers, C.B., F.R.S., etc. Demy 8vo. cloth, los. 6(f. River and Canal Engineering. By Leveson Francis Vernon-</p>
+<p>Harcourt, M.A., C.E. In the Press. A System of Physical Education : Theoretical and Practical.</p>
+<p>By Archibald Maclaren. Extra fcap. 8vo. cloth, 'js. 6d. Specimens of Lowland Scotch and Northern English. By</p>
+<p>Dr. J. A. H. Murray. Preparing. English Plant Names from the Tenth to the Fifteenth Century.</p>
+<p>By J. Earle, M.A. Small fcap. 8vo. cloth, 55. An Icelandic Prose Reader, with Notes, Grammar, and Glossary by Dr. Gudbrand Vigfiisson and F. York Powell, M.A. 1879.</p>
+<p>Extra fcap. 8vo. cloth, los. 6d. Dante. Selections from the Inferno. With Introduction and</p>
+<p>Notes. By H. B. Cotterill, B. A. Extra fcap. 8vo. cloth, 4s. 6d. Tasso. La Gerusalemme Liberata. Cantos i, ii. With Introduction and Notes. By the same Editor. Extra fcap. 8vo. cloth, 2s. 6d. The Modern Greek Language in its relation to Ancient Greek.</p>
+<p>By E. M. Geldart, B.A. Extra fcap. 8vo. cloth, 4s. 6d. The Book of Tobit. A Chaldee Text, from a unique MS. in the Bodleian Library ; with other Rabbinical Texts, English Translations, and the Itala. Edited by Ad. Neubauer, M.A. 1878. Crown</p>
+<p>8vo. cloth, 6s. A Commentary on the Book of Proverbs. Attributed to</p>
+<p>Abraham Ibn Ezra. Edited from a Manuscript in the Bodleian Library by S. R. Driver, M.A. Crown 8vo. paper cover, 3s. 6d. Outlines of Textual Criticism applied to the New Testament.</p>
+<p>By C. E. Hammond, M.A., Fellow and Tutor of Exeter College, Oxford.</p>
+<p>Third Edition. Extra fcap. 8vo. cloth, 3s. 6d. A Handbook of Phonetics, including a Popular Exposition of the Principles of Spelling Reform. By Henry Sweet, M.A. Extra fcap.</p>
+<p>8vo. cloth, 4s. 6d.</p>
+<p>LONDON: HENRY FROWDE, Oxford University Press Warehouse, 7 Paternoster Row,</p>
+<p>OXFORD: CLARENDON PRESS DEPOSITORY.</p>
+<p>n6 High Street. The Delegates of the Press invite sug^^estlom and advice from all persons interested in education; and will be thankful for hints, &amp;'c. addressed to the Secretary to the Delegates, Clarendon Press, Oxford.</p>
+<p>THE OXFORD BIBLE FOR TEACHERS.</p>
+<p>THREE NEW EDITIONS, ON INDIA PAPER,</p>
+<p>EXTREMELY THIN AND LIGHT.</p>
+<p>No. 2a. Minion 8vo. THIN".</p>
+<p>and professions of obedience.</p>
+<p>(SUPERINTENDEIyrT'S EDITION.) (uicken thou me according to thy</p>
+<p>Size, 73 inches long, 5^ inches broad, and 1 inch thick. Weight 22 ounces.<sup id="fnref:p545-1"><a class="footnote-ref" href="#fn:p545-1">19</a></sup><sup id="fnref:p545-2"><a class="footnote-ref" href="#fn:p545-2">20</a></sup><sup id="fnref:p545-3"><a class="footnote-ref" href="#fn:p545-3">21</a></sup><sup id="fnref:p545-4"><a class="footnote-ref" href="#fn:p545-4">22</a></sup><sup id="fnref:p545-5"><a class="footnote-ref" href="#fn:p545-5">23</a></sup><sup id="fnref:p545-6"><a class="footnote-ref" href="#fn:p545-6">24</a></sup><sup id="fnref:p545-7"><a class="footnote-ref" href="#fn:p545-7">25</a></sup><sup id="fnref:p545-8"><a class="footnote-ref" href="#fn:p545-8">26</a></sup><sup id="fnref:p545-9"><a class="footnote-ref" href="#fn:p545-9">27</a></sup><sup id="fnref:p545-10"><a class="footnote-ref" href="#fn:p545-10">28</a></sup><sup id="fnref:p545-11"><a class="footnote-ref" href="#fn:p545-11">29</a></sup><sup id="fnref:p545-12"><a class="footnote-ref" href="#fn:p545-12">30</a></sup><sup id="fnref:p545-13"><a class="footnote-ref" href="#fn:p545-13">31</a></sup><sup id="fnref:p545-14"><a class="footnote-ref" href="#fn:p545-14">32</a></sup><sup id="fnref:p545-15"><a class="footnote-ref" href="#fn:p545-15">33</a></sup><sup id="fnref:p545-16"><a class="footnote-ref" href="#fn:p545-16">34</a></sup><sup id="fnref:p545-17"><a class="footnote-ref" href="#fn:p545-17">35</a></sup><sup id="fnref:p545-18"><a class="footnote-ref" href="#fn:p545-18">36</a></sup><sup id="fnref:p545-19"><a class="footnote-ref" href="#fn:p545-19">37</a></sup><sup id="fnref:p545-20"><a class="footnote-ref" href="#fn:p545-20">38</a></sup><sup id="fnref:p545-21"><a class="footnote-ref" href="#fn:p545-21">39</a></sup><sup id="fnref:p545-22"><a class="footnote-ref" href="#fn:p545-22">40</a></sup><sup id="fnref:p545-23"><a class="footnote-ref" href="#fn:p545-23">41</a></sup><sup id="fnref:p545-24"><a class="footnote-ref" href="#fn:p545-24">42</a></sup><sup id="fnref:p545-25"><a class="footnote-ref" href="#fn:p545-25">43</a></sup><sup id="fnref:p545-26"><a class="footnote-ref" href="#fn:p545-26">44</a></sup></p>
+<p>Six Editions p'inted on test Bx.{g-made printing paper.</p>
+<p>No. 1. Minion Small 4to. of obedience.</p>
+<p>(9| X 7 X 1| inches.) 0 thy u ver. 40.</p>
+<p>A Superb Edition, xoith Wide Margiiu for Manur</p>
+<p>Ft. 143. IL script Xotes. thou</p>
+<p>— "Width of Margin. —</p>
+<p>Cloth boards, red edges .... 0<sup id="fnref:p546-1"><a class="footnote-ref" href="#fn:p546-1">45</a></sup><sup id="fnref:p546-2"><a class="footnote-ref" href="#fn:p546-2">46</a></sup><sup id="fnref:p546-3"><a class="footnote-ref" href="#fn:p546-3">47</a></sup><sup id="fnref:p546-4"><a class="footnote-ref" href="#fn:p546-4">48</a></sup><sup id="fnref:p546-5"><a class="footnote-ref" href="#fn:p546-5">49</a></sup><sup id="fnref:p546-6"><a class="footnote-ref" href="#fn:p546-6">50</a></sup><sup id="fnref:p546-7"><a class="footnote-ref" href="#fn:p546-7">51</a></sup><sup id="fnref:p546-8"><a class="footnote-ref" href="#fn:p546-8">52</a></sup><sup id="fnref:p546-9"><a class="footnote-ref" href="#fn:p546-9">53</a></sup><sup id="fnref:p546-10"><a class="footnote-ref" href="#fn:p546-10">54</a></sup><sup id="fnref:p546-11"><a class="footnote-ref" href="#fn:p546-11">55</a></sup><sup id="fnref:p546-12"><a class="footnote-ref" href="#fn:p546-12">56</a></sup><sup id="fnref:p546-13"><a class="footnote-ref" href="#fn:p546-13">57</a></sup><sup id="fnref:p546-14"><a class="footnote-ref" href="#fn:p546-14">58</a></sup><sup id="fnref:p546-15"><a class="footnote-ref" href="#fn:p546-15">59</a></sup><sup id="fnref:p546-16"><a class="footnote-ref" href="#fn:p546-16">60</a></sup><sup id="fnref:p546-17"><a class="footnote-ref" href="#fn:p546-17">61</a></sup><sup id="fnref:p546-18"><a class="footnote-ref" href="#fn:p546-18">62</a></sup><sup id="fnref:p546-19"><a class="footnote-ref" href="#fn:p546-19">63</a></sup><sup id="fnref:p546-20"><a class="footnote-ref" href="#fn:p546-20">64</a></sup><sup id="fnref:p546-21"><a class="footnote-ref" href="#fn:p546-21">65</a></sup><sup id="fnref:p546-22"><a class="footnote-ref" href="#fn:p546-22">66</a></sup><sup id="fnref:p546-23"><a class="footnote-ref" href="#fn:p546-23">67</a></sup><sup id="fnref:p546-24"><a class="footnote-ref" href="#fn:p546-24">68</a></sup><sup id="fnref:p546-25"><a class="footnote-ref" href="#fn:p546-25">69</a></sup><sup id="fnref:p546-26"><a class="footnote-ref" href="#fn:p546-26">70</a></sup></p>
+<p>OXFOED BIBLE FOR TEACHERS</p>
+<p>CO^^ TAINS THE FOLLOWING HELPS TO THE STUDY OF THE BIBLE. I. NOTES ANALYTICAL, CHRONOLOGICAL, HISTORICAL, GEOGRAPHICAL,</p>
+<p>ZOOLOGICAL, BOTANICAL, AND GEOLOGICAL. 1. Notes on the Old Testament:—</p>
+<p>15. Paul's Missionary Journeys. i. Title of the Bible.</p>
+<p>16. „ Voyage to Rome. ii. Hebrew Divisions of the Bible :—</p>
+<p>17. Geography and Topography of Palestine.</p>
+<p>(a) The Law.</p>
+<p>(b) The Prophets.</p>
+<p>18. Mountains of Scripture, with their Associations.</p>
+<p>(c) The Scriptures. iii. Divisions of the English Bible :—</p>
+<p>19. KiVERS AND Lakes of Scripture, and</p>
+<p>(a) The Pentateuch.</p>
+<p>Et;nts connected with each.</p>
+<p>(6) The Historical Books.</p>
+<p>20. Ethnology of Bible Lands.</p>
+<p>(c) The Poetical Books.</p>
+<p>21. Quadrupeds named in the Bible, with</p>
+<p>Description of each.</p>
+<p>(d) The Prophetical Books.</p>
+<p>Analysis and Summary of each.</p>
+<p>22. Summary of Mammalia of the Bible. 2. Summary of the Intervai, between the</p>
+<p>23. Fisheries of Palestine, with their Products.</p>
+<p>Old aj^d New Testaments. 3. Family of the Herods.</p>
+<p>24. Aquatic Animals mentioned in the Bible. 4. Jewish Sects, Parties, &amp;c.</p>
+<p>25. Birds found in Palestine. 5. Chronology of the Old Testament.</p>
+<p>26. Reptiles of Scripture. 6. Chronology of the Acts and Epistles.</p>
+<p>27. Insects of Palestine. 7. Historical Summary.</p>
+<p>28. Trees, Plants, Flowers, &amp;c., of Palestine. 8. Miracles and Parables of the Old Tes-</p>
+<p>29. Geology of Bible Lands :— tament.</p>
+<p>i Mineral Substances, &amp;c.</p>
+<p>ii. Metals. 9. Miracles and Parables of Our Lord.</p>
+<p>Iii. Precious Stones. 10. Names, Titles, and Offices of Christ. 11. Prophecies relating to Chri.st.</p>
+<p>30. Music and Musical Instruments :— 12. Special Prayers found in Scripture.</p>
+<p>i. Stringed Instrimients. 13. Notes on the New Testament :— ii. Wind Instruments, i. Early Copies.</p>
+<p>iii. Instruments of Percussion. ii. Divisions of the New Testament :—</p>
+<p>31. Tables op Weights, Measures, Time, and</p>
+<p>Money.</p>
+<p>(a) Constitutional and HistoricaL</p>
+<p>(b) Didactic.</p>
+<p>32. The Jewish Year.</p>
+<p>(o) Prophetic.</p>
+<p>33. Words Obsolete or Ambiguous.</p>
+<p>Analysis and Summary of each.</p>
+<p>34. Words used Symbolically. 14. Harmony of the Gospels.</p>
+<p>35. Blank Leaves for MS. Notes.</p>
+<p>IL AN INDEX TO THE HOLY BIBLK</p>
+<p>III. THE NEW OXFORD CONCORDANCE.</p>
+<p>IV. DICTIONARY OF SCRIPTURE PROPER NAMES, WITH THEIR</p>
+<p>PRONUNCIATION, MEANINGS, AND REFERENCES.</p>
+<p>V. SCRIPTURE ATLAS (INDEXED). THE OXFORD BIBLE FOR TEACHERS.</p>
+<p>dBytvacl^ from (©piufon^. "The large collection of varied information which j'oi have appended to the Oxford BiHLB FOR Teacheus, in a form so readily available for reference, has evidently been com-<sup id="fnref:p548-1"><a class="footnote-ref" href="#fn:p548-1">71</a></sup></p>
+<p>©jftractS from ©pini'onjJ {continued). "I have examined with some care a considerable portion of the 'Helps to the Study of the Bible,' -which are placed at the end of the Oxfg'::b Bible for Teachers, and have been much struck with the vast amount of really useful information which has there been<sup id="fnref:p549-1"><a class="footnote-ref" href="#fn:p549-1">72</a></sup><sup id="fnref:p549-2"><a class="footnote-ref" href="#fn:p549-2">73</a></sup> THE OXFORD BIBLE FOR TEACHERS.</p>
+<p>^ytxncti from (©pinions (continued). "The OxFOED Bible fob Teachers is the most valuable help to the study of the Holy Scriptures, within a moderate compass, which I have ever met with. I shall make constant<sup id="fnref:p550-1"><a class="footnote-ref" href="#fn:p550-1">74</a></sup><sup id="fnref:p550-2"><a class="footnote-ref" href="#fn:p550-2">75</a></sup><sup id="fnref:p550-3"><a class="footnote-ref" href="#fn:p550-3">76</a></sup><sup id="fnref:p550-4"><a class="footnote-ref" href="#fn:p550-4">77</a></sup></p>
+<p>IS RECOMMENDED BY The ARCHBISHOP of CANTERBURY.</p>
+<p>The EARL of SHAFTESBURY.</p>
+<p>Db. ANGUS. The ARCHBISHOP of YORK,</p>
+<p>De. STOUGHTON. The BISHOP of LONDON.</p>
+<p>The Rev. C. H. SPURGEON. The BISHOP of WINCHESTER. The BISHOP of BANGOR.</p>
+<p>Be. RIGG, of the Westminster Normal InstUution.</p>
+<p>Db. KENNEDY. The BISHOP of CARLISLE. The BISHOP of CHICHESTER.</p>
+<p>The Rev. EDWIN PAXTON HOOD. The BISHOP of ELY.</p>
+<p>The Rev. W. MORLEY PUNSHON, LL.U.</p>
+<p>Just Ready, Pica Qmo.</p>
+<p>Four Light Volumes, in Finger Case, from £l 3 o.</p>
+<p>THE HOLY BIBLE,</p>
+<p>FOR THE USE OF INVALIDS.</p>
+<p>(1 X 5| X 4 inches)</p>
+<p>4 He that hath clean THE Lord is my shepherd;</p>
+<p>t shall not want.</p>
+<p>and a pure heart ; wh( 2 He niakcth me to lie down not lifted up his soul i in green pastures : he leadeth vanity, nor sworn dec( me beside the still waters.</p>
+<p>5 He shall receive the</p>
+<p>In Various Bindings, from 3s. 6d.</p>
+<p>THE SMALLEST BIBLE IN THE WORLD.</p>
+<p>(42 X 21 X I inches.)</p>
+<p>DUtincUon 0/ meatt LEVITICUS, XI. cUan and unclean, for a W.T6 (ifferlni; before the Loud; CHAPTER XI.</p>
+<p>»nd it shuU be tfiine, and thy i,oni&gt;' 1 fVhat beasts may, 4 nod «hal mati be eaten. 9 tyUatJisha with thee, by a otatute for e the I,OKD hath commanded.</p>
+<p>Ifhal/ofcls. 29 The ereefing Ihiags</p>
+<p>IG And Mo«e&gt; d&gt;lii;enlly the goat of the nio offering, i</p>
+<p>A ND the Loan spake unto Mom.</p>
+<p>hold, it was burnt: and he wa</p>
+<p>■TV and to .^aion, savini; unto them, with Eleatar and Itharaar, lli&lt;</p>
+<p>■i Speak unto Uie children of Israel,</p>
+<p>Aaron which u-erc left alive, »a saying, These ore the beasts which y.</p>
+<p>"The type of this dainty little volume, though necessarily very minute, is clear and legible." — The Times.</p>
+<p>" It is printed on tough India paper of extreme thinness, and is wonderfully clear." — T/ie Guardian.</p>
+<p>"When bound in lim^j morocco leather it weighs less than 3^ oz." — • The AtJienceum,</p>
+<p>" It will pass through the post for a penny, and yet contains the whole of the Authorised Version from Genesis to Eevelation." — The Graphic.</p>
+<p>" It is not only a curiosity, but so convenient as not to encumber an ordinary waistcoat pocket."^ — 7/te Globe.</p>
+<p>"It is smaller than an orduiary Prayer-Book, and can bo read easily enough. * * * * It is a curiosity of the Binder's as well as of the Printer's art." — T/ie Spectator.</p>
+<p>"Besides being a marvel as regards size, the little volume is a model^ of printing, highly ti editable to the Oxford University Press." — 2'he /Standard.</p>
+<p>LONDON: HENRY FROWDE,</p>
+<p>OXFORD UNIVERSITY PRESS WAREHOUSE,</p>
+<p>7, PATEKNOSTER ROW.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0553.jpg" alt="Page 553 of the scan: a picture, a plate or a page with little text." loading="lazy" width="530" height="910">
+<figcaption><strong>Scan page 553.</strong> Page 553 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0554.jpg" alt="Page 554 of the scan: a picture, a plate or a page with little text." loading="lazy" width="530" height="910">
+<figcaption><strong>Scan page 554.</strong> Page 554 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0555.jpg" alt="Page 555 of the scan: a picture, a plate or a page with little text." loading="lazy" width="530" height="910">
+<figcaption><strong>Scan page 555.</strong> Page 555 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0556.jpg" alt="Page 556 of the scan: a picture, a plate or a page with little text." loading="lazy" width="530" height="910">
+<figcaption><strong>Scan page 556.</strong> Page 556 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 504–556 of the <a href="https://archive.org/details/satapathabrahmana00egge">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p504-1">
+<p>the waters. The gods wished to find him. A fish betrayed him. He cursed it, ' May (people) kill thee by whatever means they can devise (dhiya-dhiya), who hast betrayed me !' Hence they kill the fish by whatever means they can devise, for he is accursed. They found him, and said to him, 'Come back to us and carry our oblation !' He said, ' I will ask a boon : whatever portion of the taken (ghee) shall fall outside the enclosing-sticks, before it is offered, that shall be my brothers' portion !' Hence whatever portion of the taken (ghee) falls outside the enclosing-sticks, that is their portion: with that he satisfies them. P. 47, par. 2. The Ka«va text reads, — ' They followed Indra even as now-a-days also a Brahman follows a Kshatriya blessing him (a.'awsamano'nu^arati).' P. 85, par. 6. Read, — for this represents the fringe (of the Sacrificer's nether garment), and it is on the right side that the fringe (is tucked in) .... for the fringe also is covered (by being tucked in). Cf. below to p. 36S. P. 118, line 18. Read, — 'Thine' instead of 'Your.' P. 164, par. 2. Professor Delbriick, Syntaktische Forschungen II, p. 118, trans-</p>
+<p>lates, ' And from the mouth which had been drinking sura, the sparrow sprang: hence the latter sings so merrily, for indeed he sings so merrily as if it had drank sura.' Differently, however, ibid. Ill, p. 64. P. 175, par. I. Compare also the corresponding legend in Taitt. Br. I, 6, 7, 4 : — Indra, having slain Vr/tra, went to the farthest distance, thinking ' I have committed a sin (aparadham, ? I have missed him).' He said, ' Who will find this out ?' The Maruts said, ' We will choose a boon, then we shall know let the first offering be made to us ! ' They sported on him (, Vr/tra), &amp;c. (According to Sayawa, on Taitt. S. I, 8, 4, Indra flees from fear and says, within the Marut's hearing, ' Is VWtra dead or not ? Who will go near him and find it out?' &amp;c.) P. 183, par. I. According to Saya^a, on Taitt. Br. I, i, 3, 10, it was the Soma-plant (soma-valli) that was carried off by Gayatri devata, and one of its leaves (par«a) was broken off, and on falling to thegroiand became a pala.^a tree. See also Taitt. S.VI, 1,6; 6'at. Br. Ill, 2,4, i seq. ; Weber, Ind. Stud. II, 312 seq. P. 184, note 4. Add, — Compare Max Rlliller, Hist, of Anc. Sansk. Lit., p. 352. P. 206, par. 19. Correct, — ' Bhallaveya' (also II, 1, 4, 6). P. 288, note 2. On the etymology of nakshatra, see also Max Miiller, Rig-veda- Sawhita IV, p. Ixvi note. P. 310, pars. 8-9. Correct, — 'And whichever (of the Asuras) they (the gods) slew, he indeed remained the same (viz. alive). In consequence of this the gods were left inferior.' r*- 313) par. 20. The paragraph should have been rendered thus: — To Aru«a Aupave.'i his kinsmen said,' Thou art advanced in years: establish thou the fires!' He replied, 'Thereby ye tell me, "keep silence!" he who has estab-</p>
+<p>lished his fires must not speak an untruth, and only by not speaking at all one speaks no untruth: to that extent the service (of the consecrated fire) consists in truth.' Similarly the Ka/(va text, — aru«aw haupave.n;« ^/"iataya iikuh sthaviro va asy agni adhatsveti. — sa hova^a tan maitad brutha va^awyama evaidhiti ma brutheti na by agni adhaya mr/'sha vaden no va^a vadato 'mr/shodyam asti tasmdd u satyara eva vivadishet. See Delbriick, Syntak-</p>
+<p>tische I'orschungen HI, p. 29. P. 368, par. 24. Read, — He (the Sacrificer) then pulls down the tuck of his (nether garment) and performs obeisance. Cf. p. 435, note 2.&#160;<a class="footnote-backref" href="#fnref:p504-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p505-1">
+<p>- Ut&gt;J»J&#160;<a class="footnote-backref" href="#fnref:p505-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p505-2">
+<p>— UoJ-L)</p>
+<p>Jw tu^</p>
+<p>If I^ K- py</p>
+<p>i«j r»r J*' IT</p>
+<p>M ^ Xi [Skt.]</p>
+<p>^ ;^ bc-g, cr&#160;<a class="footnote-backref" href="#fnref:p505-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p505-3">
+<p>-S .H</p>
+<p>[Skt.] 00 4J W [Skt.] CO</p>
+<p>CI CO</p>
+<p>r}&lt; lO</p>
+<p>t&gt;. CO C5 O — ' &lt;M •o D-o •o D-o fr 12 J8 re p rv- 5T is 9&#160;<a class="footnote-backref" href="#fnref:p505-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p506-1">
+<p>r:&#160;<a class="footnote-backref" href="#fnref:p506-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p506-2">
+<p>oj 2 a&gt; &lt;u</p>
+<p>£1, c c c- cy^ 5J/ fr ff fr tg Xi J3 ert -"■^-ik Co o c3 .2 &lt;D bf) c-" -^ ^ CO en H 125 W CO C5 O t-H (&gt;1 CO It&lt; i.O iO P^ OOC50T-i(MC«5'*l»OeDb.COCS&#160;<a class="footnote-backref" href="#fnref:p506-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p509-1">
+<p>PATERNOSTER ROW, LONDON.</p>
+<p>ALSO TO BE HAD AT THE</p>
+<p>CLARENDON PRESS DEPOSITORY, OXFORD.</p>
+<p>LEXICOISrS, [Skt.] &amp;c.</p>
+<p>{See also Clarendon Press Series pp. 24, 26.) A Greek-English Lexicon, by Henry George Liddell, D.D.,</p>
+<p>and Robert Scott, D.D. Sixib Edition, Revised and Augmented.</p>
+<p>1870, 4to. cloth, l. i6s. A copious Greek-EngHsh Voeabtdary, compiled from the</p>
+<p>best authorities. 1850. 24010. bound, 3s. A Practical Introduction to Greek Accentuation, by H.W.</p>
+<p>Chandler, M.A. Second Edition, Nearly ready. Etymologicon Magnum. Ad Codd. [Skt.] recensuit et notis</p>
+<p>variorum instruxit Thomas Gaisford, S.T.P. 1848. fol. cloth, l/. 12s. Suidae Lexicon. Ad Codd. [Skt.] recensuit Thomas Gaisford,</p>
+<p>S.T.P. Tomi III. 1834. fol. cloth, 2/. 2s. Scheller's Lexicon of the Latin Tongue, with the German ex-</p>
+<p>planations translated into English by J. E. Riddle, M.A, 1835. fo'-</p>
+<p>cloth, il. IS. A Latin Dictionary, founded on Andrews' edition of Freund's</p>
+<p>Latin Dictionary, revised, enlarged, and in great part rewritten by</p>
+<p>Charlton T. Lewis, Ph.D., and Charles Short, LL.D., Professor o'f</p>
+<p>Latin in Columbia College, New York. 1879. 4to. cloth, il. 5s. Scriptores Rei Metrieae. Edidit Thomas Gaisford, S.T.P.</p>
+<p>Tomi II L 8vo. c/o/,&amp;, 15s.</p>
+<p>Sold separately:</p>
+<p>Hephaestion, Terentianus Maunis, Proclus, cum annotationibus, etc.</p>
+<p>Tomi II. los. Scriptores Latini. ks.&#160;<a class="footnote-backref" href="#fnref:p509-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p511-1">
+<p>potuit et ad cognitionem necesse est visum typis descripta edidit</p>
+<p>R. Merkel. 1861. Small folio, cloth, l. is. Aeschylus: Tragoediae et Fragmenta, ex recensione Guil.</p>
+<p>Dindorfii. Second Edition, 1851. Svo. cloth, 5s. 6&lt;f. Aeschylus: Annotationes Guil. Dindorfii. Partes II. 1841.</p>
+<p>8vo. cloth, I OS. Aeschylus : Scholia Graeca, ex Codicibus aucta et emendata a</p>
+<p>Guil. Dindorfio. 1851. Svo. cloth, 5s. Sophocles : Tragoediae et Fragmenta, ex recensione et cum</p>
+<p>commentariis Guil. Dindorfii. Third Edition, 2 vols. i860, fcap. Svo.</p>
+<p>cloth, l. IS.</p>
+<p>Each Play separately, limp, 2s. 6J.</p>
+<p>The Text alone, printed on writing paper, with large</p>
+<p>margin, royal i6mo. cloth, 8s.</p>
+<p>The Text alone, square i6mo, cloth, is.6d.</p>
+<p>Each Play separately, limp, 6d. (See also pp. 28, 29.) Sophocles : Tragoediae et Fragmenta cum Annotatt. Guil.</p>
+<p>Dindorfii. Tomi II. 1849. Svo. cloth, los.</p>
+<p>The Text, Vol. I. 5s. 6d. The Notes, Vol. II. 4s. 6d. Sophocles : Scholia Graeca</p>
+<p>Vol. I. ed. P. Elmsley, A.M. 1825. Svo. cloth, 4s. 6d.</p>
+<p>Vol. II. ed. Guil. Dindorfius. 1852. Svo. cloth, 4s. 6d. Euripides : Tragoediae et Fragmenta, ex recensione Guil. Din-</p>
+<p>dorfii. Tomi 11. 1S34. Svo. cloth, los. Euripides : Annotationes Guil. Dindorfii. Partes II. 1840.</p>
+<p>8vo. cloth, los. Euripides: Scholia Graeca, ex Codicibus aucta et emendata a</p>
+<p>Guil. Dindorfio. Tomi IV. 1863. Svo. cloth, il. i6s. Euripides: Alcestis, ex recensione Guil. Dindorfii. 1834. Svo</p>
+<p>sewed, 2s. 6d. Aristophanes: Comoediae et Fragmenta, ex recensione Guil.</p>
+<p>Dindorfii. Tomi II. 1835. Svo. cloth, lis. {See page 27.) Aristophanes: Annotationes Guil. Dindorfii. Partes II. 1837.</p>
+<p>8vo. cloth, [Skt.] Aristophanes : Scholia Graeca, ex Codicibus aucta et emendata</p>
+<p>a Guil. Dindorfio. Partes III. 1839. Svo. cloth, ll. Aristophanem, Index in: J.Caravellae. 1S22. Svo. cloth, -^s. Metra Aeschyli Sophoelis Euripidis et Aristophanis. De-</p>
+<p>scripta a Guil. Dindorfio. Accedit Chronologia Scenica. 1842. Svo.</p>
+<p>cloth, 5s. sii. f:di(lit J. A. Cramer, S.T.P. Tomi IV. 1S39. 8vo. c/o/i, l/. 2s. Apsinis at Longini Ehetorica. E Codlcibus [Skt.] recensuit Job. B.ikius. 1849. 8vo. cloth, 3s. Aristoteles ; ex recensione ImmanuelisBekkeri. Accedunt Indices Sylburgiani. Tomi XI. 1837. 8vo. cloih, 2/. los. The volumes (except vol. IX.) may be had separately, price 5s. dd. each. Aristotelis Ethica Niconiachea, ex recensione Immanuclis Bekkeri. Crown 8vo. clolh, 5s. Choerobosei Dictata in Theodosii Canoncs, necnon Epimerisnii ill Psalmos. E Codicibus [Skt.] edidit Thomas Gaisford, S.T.P. Tomi III. 1S42. Svo. cloth, 15s. Demosthenes : ex recensione Guil. Dindorfii. Tomi 1. II. III. IV. 1846. 8vo. cloth, l. IS. Demosthenes: Tomi V. VI, VII. Annotationes Interpretum. 1849. 8vo. cloth, 15s. Demosthenes: Tomi VIII. IX. Scholia. 1851. Svo. r/of/', loj. Harpocrationis Lexicon, ex recensione G, Dindorfii. Tomi II. 1S54. 8vo. cloth, IOS.6J. Heracliti Ephesii Reliquiae. Recensuit I. Bywater, M.A. Appeiidicis loco additae sunt Diogenis Lat-rtii Vita Heracliti, Particulae Hippocratei De Diaeta Libri Primi, Epistolae Heracliteae. 1877. Svo. cloth, price 6s. Herculanensium Voluminum Partes II . 1824. Svo.dotb, loj. Homervis: Ilias, cum brevi Annotatione C. G. Heynii. Accedu it Scholia mi.iora. Tomi II. 1834. Svo. cloth, 15s. Homerus: Ilias, ex rec. Guil. Dindorfii. 1856. Svo. c/oib, 5J. 6^. Homerus : Scholia Graeea in Iliadem. Edited by Prof. W. Dindorf, alter a new collation of the Venetian [Skt.] by D. B. Monro, M.A., Fellow of Oriel College. Vols. I. II. 1S75. Svo. c/o(A, 24s. Vols. III. IV. 1877. Svo. c/o/A, 26s. Homerus: Odyssea, ex rec. Guil. Dindorfii. 1855. Svo. cloth, 5.V. 6d. Homerus: Scholia Graeea in Odysscam. Edidit Guil. Dindorfius. Tomi II. 1S55. Svo. cloth, 15s. 6d. Homervim, Index in : Seberi. 1780. io. cloth, 6s. (&gt;d. Homer: A Complete ConcorJance to the Odyssey and Hymns of Homer; to which is added a Concordance to the Parallel Passages in the Iliad, Odyssey, and Hymns. By Henry Di.nbar, M.D., Member of the General Council, University of Edinburgh. iSSo. ^o. cloth, l/. Is. II. Isocrates. 1S22. 8vo. doth. "js. III. Isaeus, Aeschines, Lycurgus,Dinarchus,etc. 1823. 8vo. cloth, 75. Scholia Graeea in Aeschinem et Isocratem. Edidit G. Dindorfius. 1852. 8vo. cloth, 4s. Paroemiographi Graeci, quorum pars nunc primum ex Codd. [Skt.] vulgatur. Edidit T. Gaisford, S.T.P. 13^6. Svo. cloth, ^s. 6d. Plato : The Apology, with a revised Text and English Notes, and a Digest of Platonic Idioms, by James Riddell, M. A. 1878. 8vo. cloth, 8s. 6d. Plato: Philebus, with a revised Text and English Notes, by Edward Poste, M.A. i860. 8vo. clo/h, 7s. 6d. Plato : Sophistes and Politieus, with a revised Text and English Notes, by L.Campbell, M.A. 1866. 8vo. cloth, i8s. Plato : Theaetetus, with a revised Text and English Notes, by L.Campbell, M.A. 1861. 8vo. cloth, gs. Plato : The Dialogues, translated into English, with Analyses and Introductions, by B. Jowett, M.A., Regius Professor of Greek. A new Edition in 5 volumes, medium 8vo. 1875. cloth, 3Z. los. Plato : The Republic, translated into English, with an Analysis and Introduction, by B. Jowett, M.A. Medium 8vo. cloth, 12s. 6d. Plato : Index to. Compiled for the Second Edition of Professor Jowett's Translation of the Dialogues. By Evelyn Abbott, M.A. 1875. 8vo. paper covers, 2s. 6d. Plotinus. Edidit F. Creuzer. Tomi III. 1835. 4to. i/. Ss. Stobaei Florilegium. Ad MSS.fidem emendavit et supplevit T. Gaisford, S.T.P. Tomi IV. 1822. 8vo. cZo/Z?, i/. Stobaei Eclogarum Physicarum et Ethicarum libri duo. Accedit Hieroclis Commentarius in anrea carmina Pythagoreorum Ad [Skt.] Codd. recensuitT. Gaisford, S.T.P. Tomill. 1850. 8vo.cloth,iis. Thucydides : Translated into English, with Introduction, Marginal Aiialy.-is, Notes, and Indices. By B. Jowett, M.A., Regius Piofessor of Greek. 2 vols. 1881. Medium Svo. cloth, il. 12s. Xenophon : Historia Graeea, ex recensione et cum annotationibus L. Dindorfii. Second Edition, 1852. Svo. cloth, los.6d. Xenophon: Expeditio Cyri, ex rec. et cum annotatt. L. Dindorfii. Second Edition, 1855. Svo. cloth, lOs.6d. Xenophon: Institutio Cyri, ex rec. et cum annotatt. L. Dindorfii. 1857. 8vo. cloth, ios.6d. Xenophon: Memorabilia Socratis, ex rec. et cum annotatt. L. Dindorfii. 1862. Svo. cloth, p.6d.&#160;<a class="footnote-backref" href="#fnref:p511-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p520-1">
+<p>85 2. Svo. cloth, 7s. Greswell's Harmonia Evangelica. Fifth Edition, 1856. Svo.</p>
+<p>cloth, 9s. 6d. Greswell's Prolegomena ad Harmoniam Evangelicam. 1S40,</p>
+<p>Svo. cloth, Cfs. 6d. Greswell's Dissertations on the Principles and Arrangement</p>
+<p>of a Harmony of the Gospels. 5 vols. 1837. Svo. cloth, 7,1. 3s. Hall's (Bp.) Works. A neiv Edition, by Philip Wynter, D.D.&#160;<a class="footnote-backref" href="#fnref:p520-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p520-2">
+<p>vols. 1863. Svo. cloth, 3/. 3s. Hammond's Paraphrase and Annotations on the New Testa-</p>
+<p>ment. 4 vols. 1845. Svo. cloth, il. Hammond's Paraphrase on the Book of Psalms. 2 vols. 1850.</p>
+<p>Svo. cloth, los. Heurtley's Collection of Creeds. 1858. Svo. cloth, 6s. 6d. Homilies appointed to be read in Churches. Edited by J.</p>
+<p>Griffiths, M.A. 1859. Svo. cloth, 7s. 6d. Hooker's Works; the text as arranged by John Keble, M.A.&#160;<a class="footnote-backref" href="#fnref:p520-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p521-1">
+<p>vols. 1875. Svo. cloth, [Skt.] Hooper's (Bp. George) Works. 2 vols. 1855. Svo. cloth, Sj. Jackson's (Dr. Thomas) Works. 12 vols. 1844. Svo. cloth,</p>
+<p>3/. 6s. Jewel's Works. Edited by R. W. Jelf, D.D. 8 vols. 1847.</p>
+<p>8vo. clolh, il. los. Patrick's Theological Works. 9 vols. 1859. Svo. cloth, il.is. Pearson's Exposition of the Creed, Revised and corrected by</p>
+<p>E. Burton, D.D. Sixth Edition, 1877. Svo. cloth, lo.i. 6c?. Pearson's Minor Theological Works. Now first collected, with</p>
+<p>a Memoir ot the Author, Notes, and Index, by Edward Churton, M.A.&#160;<a class="footnote-backref" href="#fnref:p521-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p521-2">
+<p>vols. 1844. Svo. cloth, los. Sanderson's Works. Edited by W. Jacobson, D.D. 6 vols.</p>
+<p>1854. 8vo. cloth, il. los. Stanhope's Paraphrase and Comment upon the Epistles and</p>
+<p>Gospels. A new Edition. 2 vols. 1851. Svo. cloth, los. Stillingfleet's Origines Saerae. 2 vols. 1837. Svo. cloth, 9J. Stillingfleet's Rational Account of the Grounds of Protestant</p>
+<p>Religion; being a vindication of Abp. Laud's Relation of a Conference,</p>
+<p>&amp;c. 2 vols. 1844. Svo. cloth, 10s. Wall's History of Infant Baptism, with Gale's Reflections, and</p>
+<p>Wall's Defence. A new Edition, by Henry Cotton, D.C.L. 2 vols.</p>
+<p>1862. Svo. cloth, il. IS. Waterland's Works, with Life, by Bp. Van Mildert. A neiv</p>
+<p>Edition, with copious Indexes. 6 vols. 1857. Svo. cloth, 2/. lis. Waterland's Review of the Doctrine of the Eucharist, with a</p>
+<p>Preface by the present Bishop of London. 1880. crown Svo. clot/i,</p>
+<p>6s. 6d. Wheatly's Illustration of the Book of Common Prayer, yl</p>
+<p>new Edition, 1S46. Svo. cloth, 5s. Wyclif. A Catalogue of the Original Works of John Wyclif, by</p>
+<p>W. W. Shirley, D.D 1865. Svo. cloth, is. 6d. Wyclif. Select English Works. By T. Arnold, M.A. 3 vols.</p>
+<p>1871. Svo. cloth, 2/. 2s. Wyclif. Trialogus. IVith the Supplement no&lt;w first edited. By</p>
+<p>Gotthard Lechler. 1869. Svo. cloth, 14s. British Barrows, a Record of the Examination of Sepulchral Mounds in various parts of England. By William Greenwell, M.A., F.S.A. Together with Description of Figures of Skulls, General Remarks on Prehistoric Crania, and an Appendix by George Rolleston, M.D., F.R.S. 1877. Medium 8vo. c/o/A, 25s. Two of the Saxon Chronicles parallel, with Supplementary Extracts from the Others. Edited, with Introduction, Notes, and a Glossarial Index, by J. Earle, M.A. 1865. 8vo. cloth, i6s. Magna Carta, a careful Reprint. Edited by W, Stubbs, M.A., Regius Professor of Modern History. 1879. 4'°- ^t'*^t&lt;^i&gt;^d, is. Britton, a Treatise upon the Common Law of England, composed by order of King Edward I. The French Text carefully revised, with an English Translation, Introduction, and Notes, by F. M. Nichols, M.A. 2 vols. 1865. royal 8vo. cloth, l. l6s. Burnet's History of His Own Time, with the suppressed Passages and Notes. 6 vols. 1833. 8vo. cloth, 2I. los. Burnet's History of James II, with additional Notes. 1852. Svo. cloth, gs. 6d. Carte's Life of James Duke of Ormond. A neiv Edition, carefully compared with the original [Skt.] 6 vols. 1851. Svo. cloth, ll. 5s. Clarendon's (Edw. Earl of) History of the Rebellion and Civil Wars in England. To which are subjoined the Notes of Bishop Warburton. 7 vols. 1S49. medium 8vo. cloth, 2I. 10s. Clarendon's (Edw. Earl of) History of the Rebellion and Civil Wars in England. 7 vols. 1839. iSmo. cloth, ll. is. Clarendon's (Edw. Earl of) History of the Rebellion and Civil Wars in England. Also His Life, written by Himself, in which is included a Continuation of his History of the Grand Rebellion. With copious Indexes. In one volume, royal Svo. 1842. cloth, ll. 2s. Clarendon's (Edw. Earl of) Life, including a Continuation of his History. 2 vols. 1857. medium Svo. cloth, ll. 2s. Clarendon's (Edw. Earl of) Life, and Continuation of his History. 3 vols. 1827. Svo. cloth, i6s.6d. Calendar of the Clarendon State Papers, preserved in the Bodleian Library. In three volumes. 1S69-76. Vol.1. From 1523 to January 1649. Svo. cloth, iSs, Vol. IL From 1649 to 1654. Svo. cloth, 16s. Vol. III. From 1655 to 1657. Svo. cloth, 14s. Freeman's (E. A.) History of the Norman Conquest of England; its Causes and Results, hi Six Vohimes. 8vo. cloth, 5/. 9s. 6d. Vols. I-II together, 3rd edition, 1877. ll. l6s. Vol. Ill, and edition, 1874. 1/. is. Vol. IV, 2nd edition, 1875. iZ. is. Vol. V, 1876. ll. IS. Vol. VI. Index. 1879. 8vo. cloth, los. 6d. Freeman (E. A.). The Reign of William Rufus and the Accession of Henry the First. 2 vols. 8vo. Nearly ready. Gaseoigne's Theological Dictionary (" Liber Veritatum ") Selected Passages, illustrating the condition of Church and State, 1403- 1458. With an Introduction by James E. Thorold Rogers, M.P. Small 4to. cloth, lOs. 6d. Lloyd's Prices of Corn in Oxford, 1583-1830. 8vo. served, is. Luttrell's (Narcissus) Diary. A Brief Historical Relation of State Affairs, 1678-1714. 6 vols. 1857. ^^o- cloth, ll.^^. May's History of the Long Parliament. 1854. 8vo. cloth, 6j. 6d. Rogers's History of Agriculture and Prices in England, a.d. 1259-1793. Vols. I and II (1259-1400). 8vo. cloth, 2I. 2s. Vols. Ill and IV. Nearly ready. Sprigg's England's Recovery ; being the History of the Army under Sir Thomas Fairfax. 1854. 8vo. cloth, 6s. Whiteloek's Memorials of English Affairs from 1625 to 1660.&#160;<a class="footnote-backref" href="#fnref:p521-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p523-1">
+<p>vols. 1853. 8vo. cloth, ll. los. Protests of the Lords, including those which have been</p>
+<p>expunged, from 1624 to 1874 ; with Historical Introductions. Edited</p>
+<p>by James E. Thorold Rogers, M.A. 1875. 3 vols. 8vo. cloth, 2I. 7s. Enactments in Parliament, specially concerning the Universi-</p>
+<p>ties of Oxford and Cambridge. Collected and arranged by J. Griffiths,</p>
+<p>M.A. 1869. 8vo. cloth, 12s. Ordinances and Statutes [for Colleges and Halls] framed or</p>
+<p>approved by the Oxford University Commissioners. 1863. 8vo. cloth,</p>
+<p>12s. — Sold separately (except for Exeter, All Souls, Brasenose, and</p>
+<p>Corpus), at Is. each. Statuta Universitatis Oxoniensis. 1881. 8vo. cloth, 5s. The Student's Handbook to the University and Colleges</p>
+<p>of Oxford. Sixth Edition. 1S81. Extra fcap. 8vo. cloth, 2s. 6d. Index to Wills proved in the Court of the Chancellor of the</p>
+<p>University of Oxford, &amp;c. Compiled by J. Griffiths, M.A. 1862.</p>
+<p>royal 8vo. cloth, 3s. 6d. Catalogue of Oxford Graduates from 1659 to 1850. 1851.</p>
+<p>8vo. cloth, "J s. 6d. CHRONOLOGY, GEOGRAPHY, &amp;c. Clinton's Fasti Hellenici. The Civil and Literary Chronology of Greece, from the LVIth to the CXXIIIrd Olympiad. Third edition, 1841. 4to. clolb, i/. 14s. 6rf. Clinton's Fasti Hellenici. The Civil and Literary Chronology of Greece, from the CXXIVth Olympiad to the Death of Augustus. Second edition, 185 1. 4to. cloth, ll. 12s. Clinton's Epitome of the Fasti Hellenici. 1851. 8vo. cJotb, 6s. 6d. Clinton's Fasti Romani. The Civil and Literary Chronology of Rome and Constantinople, from the Death of Augustus to the Death of Heraclius. 2 vols. 1845, 1850. 4to. cloth, 3/. gs. Clinton's Epitome of the Fasti Romani. 1854. Bvo. cloth, yj. Cramer's Geographical and Historical Description of Asia Minor. 2 -vols. 1832. Bvo. cloth, lis. Cramer's Map of Asia Minor, 15J. Cramer's Map of Ancient and Modern Italy, on two sheets, 15J. Cramer's Description of Ancient Greece. 3 vols. 1828. 8vo. cloth, 1 6s. 6d. Cramer's Map of Ancient and Modern Greece, on two sheets, 1 5/. Greswell's Fasti Temporis Catholici. 1852. 4 vols. 8vo. r/o//^, 2/. 10s. Greswell's Tables to Fasti, 4to., and Introduction to Tables, 8vo. 1852. cloth, 15s. Greswell's Origines Kalendarise Italicce. 1854. 4 vols. Bvo.c/o//', 2I. 2S. Greswell's Origines Kalendariae Hellenicsp. 6 vols. 1862. 8vo. cloth, 4/. 4s. MATHEMATICS, PHYSICAL SCIENCE, &amp;e. Archimedis quae supersunt omnia cum Eutocii commentariis ex recensione Joseph! Torelli, cum nova, versione Latina. 1792. fol. cloth, ll. 5s. Bradley's Miscellaneous Works and Correspondence. With an Account of Harriot's Astronomical Papers. 1S32. 410. cloth, 17s. Reduction of Bradley's Observations by Dr. Busch. 1 838. 4to. cloth, ^s. Astronomical Observations made at the University Observatory, Oxford, under the direction of C. Pritchard, MA., Savilian Professor of Astronomy. No. 1. 1878. Roya 8vo. paper covers, ^s. 6d.&#160;<a class="footnote-backref" href="#fnref:p523-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p525-1">
+<p>vols. 1S37. 8vo. cloth, il. los. Cotton's List of Editions of the Bible in English. Second Edition,</p>
+<p>corrected and enlarged. 1852. Svo. cloth, 8s. 6d. Cotton's Typographical Gazetteer. 183 1. Svo. cloth, 12s. 6d. Cotton's Typographical Gazetteer, Second Series. 1866. Svo.</p>
+<p>cloth, I 2s. dd. Cotton's Rhemes and Doway. An attempt to shew what has</p>
+<p>been done by Roman Catholics for the diffusion of the Holy Scriptures</p>
+<p>in English. 1855. Svo. cloth, gs.&#160;<a class="footnote-backref" href="#fnref:p525-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p527-1">
+<p>Vol. I. The Upanishads. Translated by F. Max Muller. Part I. The A'Aandogya-upanishad, The Talavakara-upanishad, The Aitareya-arawyaka, The Kaushltaki-brahnia/ja-upanishad, and The Va^asaneyi-sawthita-upanishad. 8vo. cloth, los. dd. Vol. II. The Saored Laws of the Aryas, as taught in the Schools of Apastamba, Gautama, Vasi?h//ia, and Baudhayana. Trans-</p>
+<p>lated by Georg Biihler. Part I, Apastamba and Gautama. 8vo. cloth, los. dd. Vol. III. The Sacred Books of China. The Texts of Con-</p>
+<p>fucianism. Translated by James Legge. Part I. The Shu King, The Religious portions of the Shih King, and The Hsiao King. 8vo. cloth,&#160;<a class="footnote-backref" href="#fnref:p527-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p527-2">
+<p>2s. 6af. Vol. IV. The Vendidad. Translated by James Darmesteter. 8vo. cloth, I OS. 6c?. Vol. V. The Bundahij, Bahman Yajt, and Shayast-la- Shayast. Translated by E. W. West. 8vo. cloth, i is. 6d. Vols. VI and IX. The Qur'an. Parts I and II. Trans-</p>
+<p>lated by Professor E. H. Palmer. Svo. cloth, 2s. Vol. VII. The Institutes of Vishnu. Translated by Pro-</p>
+<p>fessor Julius Jolly. Svo. cloth, los. 6d. Vol. X. The Dhammapada, translated by Professor F. Max Miiller ; and The Sutta Nipata, translated by Professor Fausboll; being Canonical Books of the Buddhists. Svo. cloth, los. 6d. Vol. XI. The Mahaparinibbana Sutta, The Tevigga Sutta, The Mahasudassana Sutta, The Dhamma-A'akkappavattana Sutta. Translated by T.W. Rhys Davids. Svo. cloth, ios.6d.</p>
+<p>The following Volumes are also in the Press, viz : — Vol. VIII. TheBhagavadglta,Sanatsu^atiya,andAnugita,. Translated by Kashinath Trinibak Telang. Vol. XII. The 5atapatha-Brahma«a, by Professor Eggeling. Vol. XI II. The Patimokkha, by T. W. Rhys Davids. The Mahavagga, by Dr. H. Oldcnberg. Vol. XIV. The Sacred Laws of the Aryas, as taught in the Schools of Vasish^/ia and Baudhayana, by Professor Georg Biihler.&#160;<a class="footnote-backref" href="#fnref:p527-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p530-1">
+<p>Ijocke's Conduct of the Understanding. Edited, with Intro-</p>
+<p>duction, Notes, etc., by T. Fowler, M.A., Professor of Logic in the</p>
+<p>University of Oxford. Extra fcap. 8vo. cloth, 2s. Addison. Selections from Papers in the Spectator. With</p>
+<p>Notes. By T. Arnold, M.A., University College. Second Edilion.</p>
+<p>Extra fcap. 8vo. cloth, 4s. 6d. Burke. Four Letters on the Proposals for Peace with the Regi-</p>
+<p>cide Directory of France. Edited, with Introduction and Notes, by</p>
+<p>E. J. Payne, M.A. E.xtra fcap. 8vo. cloth, 5s. (See also p. 23.)</p>
+<p>Also the following in paper covers : — Goldsmith. The Deserted Village. 2d. Gray. Elegy, and Ode on Eton College. 2d. Johnson. Vanity of Human Wishes. With Notes by E. J.</p>
+<p>Payne, M.A. 4^. Keats. Hyperion, Book I. With Notes by W. T.Arnold, B.A. 4^. Milton. With Notes by R. C. Browne, M.A.</p>
+<p>Lycidas, 3d. L'Allegro, 7,d. II Penseroso, ^d. Comus, 6d.</p>
+<p>Samson Agonistes, 6d. Pamell. The Hermit. 2d.</p>
+<p>A SERIES OF ENGLISH CLASSICS, Designed to meet the quants of Students in English Literature, by the late Rev. J. S. Brewer, M.A., of Queen's College, Oxford, and Professor of English Literature at King's College, London. 1. Chaucer. The Prologue to the Canterbury Tales; The</p>
+<p>Knightes Tale ; The Nonne Prestos Tale. Edited by R. Morris,</p>
+<p>Editor of Specimens of Early English, &amp;c., &amp;c. Sixth Edition. Extra</p>
+<p>fcap. Svo. cloth, 2s.6d. (See also p. 21.)&#160;<a class="footnote-backref" href="#fnref:p530-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p530-2">
+<p>. Spenser's Faery Queene. Books I and II. Designed chiefly</p>
+<p>for the use of Schools. With Introduction, Notes, and Glossary. By</p>
+<p>G. W. Kitchin, M.A.</p>
+<p>Book I. Eighth Edition. Extra fcap. Svo. cloth, 2s.6d.</p>
+<p>Book II. Third Edition. F.xUa fczyi. Svo. cloth, 2s. 6d. J. Hooker. Ecclesiastical Polity, Book I. Edited by R. W.</p>
+<p>Church, M.A., Dean of St. Paul's ; formerly Fellow of Oriel College,</p>
+<p>Oxford. Second Edition. Extra fcap. Svo. cloth, 2s. I. The Merchant of Venice, is. II. Richard the Second, is. 6d. III. Macbeth, is, 6d. (For other Plays, see p. 21.) 5. Bacon. I. Advancement of Learning. Edited by W. Aldis Wright, M.A. Second Edition. Extra fcap. 8vo, cloth, 4s. 6d. II. The Essays. With Introduction and Notes. By J. R. Thursfield, M.A., Fellow and formerly Tutor of Jesus College, Oxford. 6. Milton. Poems. Edited by R. C. Browne, M.A. 2 vols. Fourth Edition. Extra fcap. 8vo. cloth, 6s. 6d. Sold separately. Vol. I. 4s.: Vol. II. 3s. (See also p. 22,) 7. Dryden. Select Poems. Stanzas on the Death of Oliver Cromwell ; Astraea Redux ; Annus Mirabilis ; Absalom and Achitophel; Religio Laici; The Hind and the Panther. Edited by W. D. Christie, M.A. Seco?id Edition. Ext. fcap. 8vo. cloth, 3s. 6d. 8. Bunyan. The Pilgrim's Progress, Grace Abounding, Relation of the Imprisonment of Mr. John Bunj'an. Edited, whh Biographical Introduction and Notes, by E. Venables, M.A. 1879. Extra fcap. 8vo. cloth, 5s. 9. Pope. With Introduction and Notes. By Mark Pattisori, B.D., Rector of Lincoln College, Oxford. I. Essay on Man. Sixth Edition. Extra fcap. 8vo. is. 6d. II. Satires and Epistles. Third Edition. Extra fcap. 8vo. 2s. 10. Johnson. Rasselas ; Lives of Pope and Dryden. Edited by Alfred Milnes, B.A. (London), late Scholar of Lincoln College, Oxford. Extra fcap. 8vo. cloth, 4s. 6c?. 11. Burke. Select Works. Edited, with Introduction and Notes, by E. J. Payne, M.A., of Lincoln's Inn, Barrister-at-Law, and Fellow of University College, Oxford. I. Thoughts on the Present Discontents ; the two Speeches on America. Second Edition. Extra fcap. 8vo. cloth, 4s. 6d. II. Reflections on the French Revolution. Second Edition. Extra fcap. 8vo. cloth, 5s. (See also p. 22.) 12. Cowper. Edited, with Life, Introductions, and Notes, by H. T. Griffith, B.A., formerly Scholar of Pembroke College, Oxford. I. The Didactic Poems of 1 782, with Selections from the Minor Pieces, a.d. i 779-1 783. Extra fcap. Svo. cloth, 3s. II. The Task, with Tirocinium, and Selections from the Minor Poems, A.D. 1 784-1 799. Extra fcap, Svo, cloth, 3s.&#160;<a class="footnote-backref" href="#fnref:p530-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-1">
+<p>I have declared my ways, and thou</p>
+<p>X ver. 12.</p>
+<p>Paste grain morocco, limp</p>
+<p>Ps. 25. 4. ardest me : ''' teach me thy statixtes.</p>
+<p>Persian morocco, limp&#160;<a class="footnote-backref" href="#fnref:p545-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-2">
+<p>27. 11.&#160;<a class="footnote-backref" href="#fnref:p545-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-3">
+<p>Make me to understand the way</p>
+<p>Turkey morocco, limp&#160;<a class="footnote-backref" href="#fnref:p545-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-4">
+<p>86. 11. thy precepts : so V shall I talk of</p>
+<p>Turkey morocco, flap edges.</p>
+<p>y Ps. 145. y wondrous works.</p>
+<p>Levant morocco, lined calf, flap edges.</p>
+<p>I P3. 107.</p>
+<p>Ditto, very flexible, silk sewed, red)&#160;<a class="footnote-backref" href="#fnref:p545-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-5">
+<p>3 My soul 2 melteth for heaviness&#160;<a class="footnote-backref" href="#fnref:p545-5" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-6">
+<p>n 6</p>
+<p>under gold in the round— the most Jrengthen thou me according unto thy</p>
+<p>durable binding extant j</p>
+<p>2Heb.</p>
+<p>droppeih.</p>
+<p>With Apocryplia, extra ....&#160;<a class="footnote-backref" href="#fnref:p545-6" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-7">
+<p>Remove from me the way of lying</p>
+<p>With Prayer-Book, extra . ., d grant me thy law graciously.&#160;<a class="footnote-backref" href="#fnref:p545-7" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-8">
+<p>I have chosen the way of truth:</p>
+<p>No. 5A. Ruby 16mo. THIN".</p>
+<p>(POCKET EDITION".) PSALMS.</p>
+<p>and professions of obedience.</p>
+<p>Size, 6 J inches long, 44 inches broad, and 1 inch thick</p>
+<p>Weight 15 ounces including binding. 1456 pp. I Lord;&#160;<a class="footnote-backref" href="#fnref:p545-8" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-9">
+<p>quicken thou me according to thy word. endur-</p>
+<p>Paste grain morocco, limp . . . 0 9 (&#160;<a class="footnote-backref" href="#fnref:p545-9" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-10">
+<p>I have declared my ways, and</p>
+<p>Persian morocco, limp . . . . 0 11 C thou heardest me: "^ teach me thy</p>
+<p>Pa. 25. 4. statutes.</p>
+<p>Turkey morocco, limp . . . . 0 12 (&#160;<a class="footnote-backref" href="#fnref:p545-10" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-11">
+<p>27. 11. 'ayer&#36;f&#160;<a class="footnote-backref" href="#fnref:p545-11" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-12">
+<p>Make me to understand the way</p>
+<p>Turkey morocco, flap edges . . . 0 15 (&#160;<a class="footnote-backref" href="#fnref:p545-12" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-13">
+<p>86. 11. of thy precepts: so * shall I talk of</p>
+<p>»P8.145.5,B.</p>
+<p>Levant morocco, lined calf, flap edges . n -la r thy wondrous works.&#160;<a class="footnote-backref" href="#fnref:p545-13" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-14">
+<p>Ps. 1U7. 26.</p>
+<p>Ditto, very flexible, silk sewed, red) Sled in&#160;<a class="footnote-backref" href="#fnref:p545-14" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-15">
+<p>'My soul 2 melteth for heavi-</p>
+<p>2Heb.</p>
+<p>under gold in the round — the most [ ness : strengthen thou me according the law</p>
+<p>durable binding extant j unto thy word.</p>
+<p>dropyeth.</p>
+<p>With Apocrypha, extra .... 0 2 3&#160;<a class="footnote-backref" href="#fnref:p545-15" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-16">
+<p>Remove from me the way of eep his m with lying: and grant me thy law gra-</p>
+<p>With Prayer-Book, extra . . . 0 2 3 ciously. r. they&#160;<a class="footnote-backref" href="#fnref:p545-16" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-17">
+<p>I have chosen the way of</p>
+<p>No. 6A. Pearl 16mo. THIN".</p>
+<p>[Skt.] EDITION.) PSALMS.</p>
+<p>and professions of obedience.</p>
+<p>Size, 5i inches long, S'i inches broad, and 1 inch</p>
+<p>thick. Weight 12j ounces.&#160;<a class="footnote-backref" href="#fnref:p545-17" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-18">
+<p>quicken thou me according to thy word.&#160;<a class="footnote-backref" href="#fnref:p545-18" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-19">
+<p>I have declared my ways, and</p>
+<p>Paste gr.ain morocco, limp thou heardest me : ' teach me thy</p>
+<p>Persian morocco, limp .... statutes.</p>
+<p>p.. 25. 4.</p>
+<p>Turkey morocco, limp ....&#160;<a class="footnote-backref" href="#fnref:p545-19" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-20">
+<p>27.11.&#160;<a class="footnote-backref" href="#fnref:p545-20" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-21">
+<p>10&#160;<a class="footnote-backref" href="#fnref:p545-21" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-22">
+<p>Make me to understand the way</p>
+<p>et&amp;6. 11.</p>
+<p>Turkey morocco, flap edges.&#160;<a class="footnote-backref" href="#fnref:p545-22" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-23">
+<p>12 of thy precepts : so ^ shall I talk of thy wondrous works.</p>
+<p>t Ps. U5. 5, 1</p>
+<p>Levant morocco, lined calf, flap edges.&#160;<a class="footnote-backref" href="#fnref:p545-23" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-24">
+<p>'My soul 2 melteth for heavi-</p>
+<p>Ditto, very flexible, silk sewed, red)</p>
+<p>ness : strengthen thou me according unto thy word.</p>
+<p>under gold in the round — the most [•&#160;<a class="footnote-backref" href="#fnref:p545-24" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-25">
+<p>Remove from me the way of</p>
+<p>(luralile binding extant j lying: and grant me thy law graciously.</p>
+<p>With Apocrypha, extra ....&#160;<a class="footnote-backref" href="#fnref:p545-25" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p545-26">
+<p>1 nave chosen the way of truth</p>
+<p>With Prayer-Book, extra . ,. Specimen leaves ivill he sent on application. way X Ter. I?. ites. Persian morocco, limp, red under gold edges 0&#160;<a class="footnote-backref" href="#fnref:p545-26" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-1">
+<p>27. 11.</p>
+<p>Best Turkey morocco, limp ... 1 Ik of</p>
+<p>Bitst Turlcey morocco, circuit edges . 1 K Ps. 145.</p>
+<p>Levant Morocco, lined calf, with Hap edges 1 ness:&#160;<a class="footnote-backref" href="#fnref:p546-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-2">
+<p>Ps. 107.</p>
+<p>No. 2. Minion Crown 8vo.</p>
+<p>and professions of obedience.</p>
+<p>[Skt.] X [Skt.] X If inches.) luicken thou me according to thy</p>
+<p>Cloth boards, red edges.&#160;<a class="footnote-backref" href="#fnref:p546-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-3">
+<p>10</p>
+<p>French morocco, gilt edges&#160;<a class="footnote-backref" href="#fnref:p546-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-4">
+<p>I have declared my ways, and thou&#160;<a class="footnote-backref" href="#fnref:p546-4" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-5">
+<p>10</p>
+<p>Paste Grain morocco, limp</p>
+<p>I T«r. 12.</p>
+<p>Pa. If,. 4.</p>
+<p>French morocco, circuit edges ardest me: ^ teach me thy statutes.&#160;<a class="footnote-backref" href="#fnref:p546-5" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-6">
+<p>27. U.&#160;<a class="footnote-backref" href="#fnref:p546-6" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-7">
+<p>15</p>
+<p>Best Turkey morocco, Urap&#160;<a class="footnote-backref" href="#fnref:p546-7" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-8">
+<p>Make me to understand the way</p>
+<p>*S6. 11.</p>
+<p>Best Turkey morocco, circuit edges thy precepts: so » shall I talk of</p>
+<p>Levant morocco, calf lined, with flap edges</p>
+<p>y Ps. 146. y wondrous works.</p>
+<p>&gt; Ps. 107.&#160;<a class="footnote-backref" href="#fnref:p546-8" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-9">
+<p>2 My soul 2 melteth for heaviness lALMS.</p>
+<p>and professions of obedience.</p>
+<p>No. 3. Nonpareil 8vo.</p>
+<p>[Skt.]</p>
+<p>I p.. H. 35.&#160;<a class="footnote-backref" href="#fnref:p546-9" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-10">
+<p>ver. 40.</p>
+<p>(7 X [Skt.] X lA inches.)&#160;<a class="footnote-backref" href="#fnref:p546-10" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-11">
+<p>' My soul cleaveth unto the dust</p>
+<p>Ps. U3. 11.</p>
+<p>Cloth boards, red edges. "quicken thou me according to ttiy word.</p>
+<p>French morocco, gilt edges&#160;<a class="footnote-backref" href="#fnref:p546-11" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-12">
+<p>I have declared my ways, and</p>
+<p>Paste Grain morocco, limp&#160;<a class="footnote-backref" href="#fnref:p546-12" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-13">
+<p>0</p>
+<p>French morocco, circuit edges thou heardest me: * teach me thy statutes.</p>
+<p>Best Turkey morocco, limp&#160;<a class="footnote-backref" href="#fnref:p546-13" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-14">
+<p>. 0 13 6&#160;<a class="footnote-backref" href="#fnref:p546-14" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-15">
+<p>Make me to understand the way</p>
+<p>Best Turkey morocco, circuit edges of thy precepts : so " shall I talk of</p>
+<p>Levant morocco, calf lined, with flap edges 0 18 6 thy wondrous works. 2S ' lly soul 2 melteth for heaviness</p>
+<p>No. 4. RED Line Edition. 3ALMS.</p>
+<p>and professions of obedience.</p>
+<p>Nonpareil 8vo. (,7 x [Skt.] x Ij inches.) "quicken thou me according to thy word.</p>
+<p>Persian morocco, red under gold edges 0 12 0 2fi I have declared my ways, and</p>
+<p>Best Turkey morocco . . . . 0 15 0 thou heardest me: 'teach iue thy</p>
+<p>Pa. 25. 4.</p>
+<p>Best Turkey morocco, circuit edges . 0 19 0 statutes.</p>
+<p>*27. 11.</p>
+<p>Levant morocco, calf lined, with flap edges 110</p>
+<p>i 86. 11.&#160;<a class="footnote-backref" href="#fnref:p546-15" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-16">
+<p>Make me to understand the way</p>
+<p>»PB.H0.5.e. of thy precepts: so "'shall I talk of thy wondrous works.&#160;<a class="footnote-backref" href="#fnref:p546-16" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-17">
+<p>'My soul 2 melteth for heaviness</p>
+<p>. No. 5. Ruby 16mo. PSALMS.</p>
+<p>and professions of obedience Lord;</p>
+<p>[Skt.] X 41 X li^ inches.)&#160;<a class="footnote-backref" href="#fnref:p546-17" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-18">
+<p>quicken thou me according to thy</p>
+<p>Cloth boards, red edges. word. endur-</p>
+<p>French morocco, gilt edges.&#160;<a class="footnote-backref" href="#fnref:p546-18" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-19">
+<p>I have declared my ways, and</p>
+<p>Paste Grain morocco, limp. thou heardest me ; " teach me thy stntutes.</p>
+<p>French morocco, circuit edges</p>
+<p>Best Turkey morocco, limp.&#160;<a class="footnote-backref" href="#fnref:p546-19" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-20">
+<p>Make me to understand the way of tUy precepts: so !&lt; shall I talk of</p>
+<p>Best Turkey morocco, circuit edges&#160;<a class="footnote-backref" href="#fnref:p546-20" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-21">
+<p>16 0 thy wondrous works.</p>
+<p>Levant morocco, lined uilf, with flap edges&#160;<a class="footnote-backref" href="#fnref:p546-21" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-22">
+<p>'My soul 2 melteth for heavi-</p>
+<p>No. 6. Pearl 16mo. PSALMS.</p>
+<p>and professions of obedience.</p>
+<p>[Skt.] X 1^ inches.)</p>
+<p>Cloth boards, red edges.&#160;<a class="footnote-backref" href="#fnref:p546-22" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-23">
+<p>quicken thou mo accurding to thy</p>
+<p>word.</p>
+<p>French morocco, gilt edges&#160;<a class="footnote-backref" href="#fnref:p546-23" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-24">
+<p>I have declared my ways, and</p>
+<p>Paste Grain morocco, limp</p>
+<p>thou heardest me ; * teach me thy</p>
+<p>statutes.</p>
+<p>French morocco, circuit edges&#160;<a class="footnote-backref" href="#fnref:p546-24" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-25">
+<p>Make me to understand the nay</p>
+<p>Best Turkey morocco, limp</p>
+<p>■ r&gt;. 107. 3B.</p>
+<p>of thy precepts: so Ksliall I talk of</p>
+<p>thy wondrous works.</p>
+<p>Best Turkey morocco, circuit edges</p>
+<p>2d 'lly soul 3 melteth for beavi-&#160;<a class="footnote-backref" href="#fnref:p546-25" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p546-26">
+<p>Hall.</p>
+<p>Levant morocco, lined calf, with flap edges 0 -The Kingdoms of Judah and Israel. 1.— The Nations of the Ancient World. 2.— Armenia, Assyria, Babylonia, Syria, &amp;o., -Assyria and the Adjacent Lands, illus- IN the Patriarchal Ages. trating the Captirities. -Jerusalem and its Environs. 3.— Canaan in the Patriarchal Ages. ■Palestine in the Time of Our Saviour. -.—Egypt and the Sinai Peninsula, illustrating the Journeys of the Israelites to the The Roman Empire in the Apostolio Age. Promised Land. Map illustrating the Travels or St. 6.— Canaan as divided among the Tribes. Paul. 6.— Dominions o&gt;f David and ."tolomon. piled with the gi-eatest care; and the testimony which you have received to its accuracy is a guarantee of its high value. I cannot doubt that the volume, in its various forms, will be of gi-eat service." — The Archbishop of Canterbury. "The notion of including in one volume all the helps that a clergyman or teacher would be likelj' to want for the study of the Bible has never been realised before with the same success that you have attained in the Oxford Bible fob TEACHERa In the small edition (Ruby 16mo. thin), by the use of paper very skilfully adapted to the purpose, there is a Bible with an Atlas, a Concordance, an Index, and several Tractates on various points of Biblical antiquity, the whole, in a very solid binding, weighing a pound and an ounce : no great weight for what is really a miniature library. The clergy will probably give the preference to the larger book, marked No. 4. Tins includes the Apocrypha, with all the helps to the use of the Bible that distinguish the series. Its type is excellent. Many clergymen are obliged to write sermons when travelling from place to place. This volume would serve as a small library for that purpose, and not too large for the most moderate portmanteau. I think that this work in some of its forms should be in the hands of every teacher. The atlas is very clear and well printed. The explanatory work ami the indices, so far as I have been able to examine them, are very carefully done. I am glad that my own University has, by the preparation of this series of books, taken a new step for the promotion of the careful study of the Word of God. That such will be the effect of the publication I cannot doubt." — The Archbishop of York.&#160;<a class="footnote-backref" href="#fnref:p546-26" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p548-1">
+<p>It would be difficult, I think, to provide for Sunday-School Teachers, or indeed for other students of the Bible, so much valuable information in so convenient a form as is now comprised in the Oxford Bible iob Teachers." — The Bishop of London. "The idea of a series of Bibles in different types, corresponding page for page with one another, is one which the Dean has long wished to see realised for the sake of those who find the type of their familiar copies no longer available .... The amount of information com-</p>
+<p>pressed into the comparatively few pages of the Appendix is wonderful. And the Dean is glad to hear that the help of such eminent contributors has been available for its com-</p>
+<p>pilation. The Concordance seems to be sufficiently full for reference to any text that may be required." — The Dean of Rochester. "Having by frequent use made myself acquainted with this edition of the Holy Scrip-</p>
+<p>tures, I have no hesitation in saying that it is a most valuable book, and that the ex-</p>
+<p>planatory matter collected in the various appendices cannot but prove most helpful, both to teachers and learners, in acquiring a more accurate and extensive knowledge of the Word of God." — The Bishop of Lichfield. "I have examined the Oxford Bible for Teacheks with very great care, and con-</p>
+<p>gratulate you upon the publication of so valuable a work. It contains within a reason-</p>
+<p>able compass a large mass of most useful information, arranged so conveniently as to bo easily accessible, and its effect will be not merely to aid, but also, I think, to stimulate the studies of the reader. The book is also printed so beautifully, and is so handsome in every way, that I expect it will be greatly sought after, as a most acceptable present to any who are engaged in teaching in our Sunday Schools and elsewhere." — The Dean of Canterbury. brought together in a small compass, as well as the accuracy with which it has been compiled. Tlie botanical and geological notices, the account of the animals of Scripture, &amp;c., seem to be excellent, and the maps are admirable. Altogether, the book cannot fail to be of service, not only to teachers, but to all who cannot afford a large library, or who have not time for much independent study." — The Dean of Peterborough.&#160;<a class="footnote-backref" href="#fnref:p548-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p549-1">
+<p>I have been for some time well aware of the value of the Oxford Bible for Teach-</p>
+<p>ers, and have been in the habit of recommending it, not only to Sunday-School Teachei"s, but to more advanced students, on the ground of its containing a large mass of accurate and well-digested information, useful and in many cases indispensable to the thoughtful reader of Holy Scripture ; in fact, along with the Bible, a copious Index, and a Concor-</p>
+<p>dance complete enough for all ordinary purposes, this one volume includes a series of short but comprehensive chapters equivalent to a small library of Biblical works." — The Bishop OF Limerick. "Having examined the Oxford Bible for Teachers carefully, I am greatly pleased with it. The 'Helps to the Study of the Bible' at the end contain a great amount of most valuable information, well calculated not only to lead to a good understanding of the text, but to stimulate the student to further efforts. It differs from many publications in this, that the information is so admirably arranged, that it is well suited for reference, and is easily available for the student. The edition would be most useful to Sunday-School Teachers, a great help to those who desire that the young shall have a real knowledge of the Word of God." — The Bishop of Cork. "The Oxford Bible for Teachers may, I think, without exaggeration, be described as a wonderful edition of the Holy Scriptures. The clearness and beauty of the type, and the convenient shape of the volume, leave nothing to be desired. I know nothing of the same compass which can be compared to the 'Helps to the Study of the Bible' for fulness of information and general accuracy of treatment. It is only real learning which can ac-</p>
+<p>complish such a feat of compression." — The Bishop of Derrt and Raphob. "I consider the Oxford Bible foe Teachers to be simply the most valuable edition of the English Bible ever presented to the public."— The Ven. Archdeacon Eeichel.&#160;<a class="footnote-backref" href="#fnref:p549-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p549-2">
+<p>The Oxford Bible for Teachers is in every respect, as regards type, paper, binding, and general information, the most perfect volume I have ever examined." — The Rev. Pre-</p>
+<p>bendary Wilson, of the National Society's Bejoository. "The essence of fifty expensive volumes, by men of sacred ! ".rning, is condensed into the pages of the Oxford Bible for Teachers." — The Rev. Andrew Thomson, D.D., Edinburgh- "The latest researches are laid under contribution, and the Bible Student is furnished with the pith of them all." — Dr. Stoughton. "The whole combine to form a Help of the greatest value."— Dr. Angus. "I cannot imagine anything more complete or more helpful."— Dr. W. Morlet Punshon. "I congratulate the teacher who possesses it, and knows how to turn its 'Helps' to good account." — Dr. Kennedy. use of it ; and imagine that few who are occupied with, or interested in the close study of the Scriptures, will allow such a' companion to be far from their side." — The Eev. Baldwin Brown. "I do not think I shall ever leave home without the Oxford Bible foe Teachers, for one can scarcely miss his ordinary books of reference when this Bible is at hand. I know no other edition which contains so much valuable help to the reader." — The Rev. A. H. Chahteris, D.D., Dean of the Chapel Royal.&#160;<a class="footnote-backref" href="#fnref:p549-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p550-1">
+<p>Tlie Oxford Bibles foe Teachers are as good as ever we can expect to see." — The Eev. C. H. Spurgeon. "The modest title of the work scarcely does justice to the range of subjects which it comprehends, and the quality of their treatment. As a manual of Biblical information and an auxiliary of Biblical study, it is unrivalled. It is as exhaustive as it is concise, — no irrelevant matter has been introduced, and nothing essential to Biblical study seems to have been omitted, — and in no instance, so far as I can judge, has thoroughness or accuracy been sacrificed to the necessities of condensation." — The Rev. Robert N. Young, of Eeadingley College, Leeds.&#160;<a class="footnote-backref" href="#fnref:p550-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p550-2">
+<p>The Oxford Bible fob Teachers is really one of the greatest boons which in our day has been offered U&gt; the reading public. The information given is so various, and so com-</p>
+<p>plete, as scarcely to leave a single desideratum. To Christians, in their quiet researches at home, or in the course of extensive journeys, or in preparation for the duties of tuition, it is simply invaluable, and constitutes in itself a Biblical Library. The range of topics which it seeks to illustrate is very great, while the care and accuracy manifest in the articles deserves the highest praise. It is no exaggeration to say, that to the mass of Christian people it saves the expense of purchasing and the toil of consulting a library of volumes. At the same time, I know no book more likely to stimulate enquiry, and to give the power of appreciat-</p>
+<p>ing further research into the history, structures, and meaning of the Sacred Oracles." — Db. Goold, of Edinburgh. "I have only recently possessed one of the Oxford Bibles for Teachers; and after a most patient examination of it, am astonished at the immense amount of accurate and carefully digested matter it contains : and that, too, of a kind precisely adapted to the Teacher's needs. Would that such a Bible had been within my reach when I first began my teaching life ; and would that I had possessed one earlier, since I began to write for Teachers. As I look at its upwards of 300 pages of ' Helps to the Study of the Bible,'&#160;<a class="footnote-backref" href="#fnref:p550-2" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p550-3">
+<p>recall my toilsome pilgrimage through many volumes, at much expenditure of time, for what is here so distinctly stated and tabulated. With such a desk companion I might have done so much more, and done it so much better. All I can do now is to entreat all Teachers who need a perfectly reliable Bible for study or class purposes, to procure one of the Oxford Bibles for Teachers. This I do most earnestly. And I would add that as a , presentation volume by a class to its Teacher, or by a School to its Superintendent, no gift would be better appreciated or more appropriate than the small quarto size with its wide margin, and magnificent type, and superb flexible binding." — The Rev. James Comper Gray, Author of "Class and Desk," " Topics for Teachers,"&#160;<a class="footnote-backref" href="#fnref:p550-3" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p550-4">
+<p>Biblical Museum," ^c, ^c.</p>
+<p>"Tliese admirable Bibles must tend to extend the fame even of the Oxford Press." — The Right Hon. W. E. Gladstone, M.R The Rev. [Skt.] D.D. The BISHOP of GLOUCESTER and BRISTOL. The BISHOP of LICHFIELD. Db. [Skt.] of Edinburgh. The BISHOP of [Skt.] BINNIE, D.D. The BISHOP of MANCHESTER. PROFESSOR [Skt.] D.D. The BISHOP of OXFORD. De. ANDREW THOMSON, of Edinburgh. The BISHOP of PETERBOROUGH. Db. DAVID BROWN, Principal of Free Church Col- The BISHOP of [Skt.] lege, Aberdeen. The BISHOP of ROCHESTER. PROFESSOR [Skt.] of Fiee Church College, Aberdeen. The BISHOP of SALISBURY. De. W. LINDSAY ALEXANDER. The BISHOP of St. AI^BANS. The BISHOP of St. [Skt.] Db. ALEXANDER [Skt.] The Rev. PRINCIPAL RAINY, D.D., of New Col- The BISHOP of St. DAVID'S. The BISHOP of WORCESTER. lege, Edinbtirgh. The BISHOP of [Skt.] and MAN. Db. JAMES MACGREGOR, of Edinburgh. The BISHOP of BEDFORD. Db. [Skt.] Principal of the Theological Insti- The DEAN of CANTERBURY. tute, Sunderland. The DEAN of DURHAM. Db. [Skt.] of New College. The DEAN of BANGOR. The Rev. E. E. JENKINS, M.A., President of the Wesleyaii Conference. The DEAN of WELLS. The DEAN of ELY. The Rev. M. C. [Skt.] Secretary of the Wesleyan Conference. The DEAN of EXETER. The DEAN of HEREFORD. Db. GEORGE OSBORN, qf the Theological InstUution, Richmond. The DEAN of LICHFIELD. The Rev. R. GREEN. The DEAN of [Skt.] The Rev. W. HUDSON. llie DEAN of MANCHESTER. The Rev. F. [Skt.] The DEAN of NORWICH. The DEAN of PETERBOROUGH. Db. W. p. pope, Professor of Theology, Didsbury. Db. GERVASE SMITH. The DEAN of [Skt.] The Rev. GEORGE MARTIN. The DEAN of ROCHESTER. De. [Skt.] The Late DEAN of WORCESTER. De. CHARLES STANFORD. CANON [Skt.] Db. [Skt.] CANON GREGORY. The Rev. JOHN H. GODWIN. The ARCHBISHOP of ARMAGH. The Rev. J. C. HARRISON. The ARCHBISHOP of DUBLIN. The Rev. JOSEPH WOOD, M.A. The BISHOP of MEATH. De. CUMMING. The BISHOP of DOWN and CONNOR. The Rev. COLIN CAMPBELL McKECHNIE. The BISHOP of [Skt.] The Rev. R. TUCK, B.A. The BISHOP of LIMERICK. The Rev. PRINCIPAL McALL, ofHachiey College. The BISHOP of [Skt.] The BISHOP of DERRY and [Skt.] The Rev. ROBERT N. YOUNG, o/ifead)»^7ey College, Leeds. The BISHOP of [Skt.] The Rev. R. VAUGHAN PRYCE. M.A, LL.D.. of The BISHOP of [Skt.] Clieshunt College. The BISHOP of CORK. The Rev. PROFESSOR REYNOLDS, B.A., D.D., of The BISHOP cf [Skt.] Cheshunt College. The Ven. ARCHDEACON [Skt.] The Late De. JOSEPH [Skt.] Foreign Secretary The PRINCIPAL of the THEOLOGICAL COLLEGE, of the London Missionary Society. GLOUCESTER. The Rev. T. G. [Skt.] B.A., President of the Bap- The PRINCIPAL of the NATIONAL SOCIETY'S tist College, Rawdon, Leeds. TRAINING COLLEGE, [Skt.] The rev. CHARLES CHAPMAN, M.A, &lt;if Western The CANON IN CHARGE of the DIVINITY SCHOOL, TRURO. College, Plymouth. The Rev. ALEXANDER [Skt.] Secretary of the The PRINCIPAL of St. [Skt.] COLLEGE. Congregational Union of England and Wales. The PRINCIPAL of the THEOLOGICAL COLLEGE, WELLS. The Rev. W. H. GRIFFITH, M.A.. Principal of In- The PRINCIPAL of LICHFIELD THEOLOGICAL dependent College, Taunton. COLLEGE. Db. ALEXANDER THOMSON, Professor of Hebrew M( the Lancashire IndeiKndent College. The PRINCIPAL, St. DAVID'S COLLEGE. The BIGHT HON. WILLIAM EWART GLADSTONE, The Rev. JAMES [Skt.] GRAY, Author of "Class M.P., LL.D. and Desk," " Topics for Teachers," "Biblical Mu- The Rev. A. H. [Skt.] D.D., Professor of Bibliseum," &lt;i:c., &lt;i:c. cal Criticism in the University of Edinburgh. The Rev. J. BALDWIN BROWN, B.A. Db. LEE, Professor of Ecclesiastical History in the SlE CHARLES REED, Chairman of the London School University of Glasgow. Board. W. H. [Skt.] Chairman of the Publication Com' The RIGHT HON. JOHN INGLIS, D.C.L., LL.D., Chancellor of the University of Edinburgh. mittee of the Sunday School Union,&#160;<a class="footnote-backref" href="#fnref:p550-4" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="third-brahmana-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. Third BRAHMANA (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. Third BRAHMANA (2)
+</div>
+</div>
+</a>
+<a href="../lib-satapathabrhma01eggeuoft-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
