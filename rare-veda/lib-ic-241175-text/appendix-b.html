@@ -1,0 +1,549 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-241175-text/appendix-b.html">
+<link rel="prev" href="appendix-a.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX B. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-b_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">History of the Brahmo Samaj Vol. II (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-the-brahmo-samaj.html" class="md-nav__link">
+<span class="md-ellipsis">
+HISTORY OF THE BRAHMO SAMAJ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-new-dispensation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE NEW DISPENSATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sadharan-brahmo-samaj.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SADHARAN BRAHMO SAMAJ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sadharan-brahmo-samaj-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SADHARAN BRAHMO SAMAJ (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-provincial-samajes.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PROVINCIAL SAMAJES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-samajes.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF SAMAJES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-b.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-b_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-b_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-b">APPENDIX B.<a class="headerlink" href="#appendix-b" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-b_1">APPENDIX B.<a class="headerlink" href="#appendix-b_1" title="Permanent link">&para;</a></h2>
+<p>Tlse Trust Deed ©f the Sadharan Brafemt©</p>
+<p>Samaj Prayer Hall Building.</p>
+<p>This Indenture made this Seventh day of Srabun in the Fifty-first year of Brahmo Sambut corresponding to the twenty-first day of July, one thousand eight hundred and Date of the Deed.</p>
+<p>eighty-</p>
+<p>Between Baht Shib Chunder</p>
+<p>Dev of Konnagar in the District of Hughly Secretary of the Sadharan Brahmo Somaj, herein­ after mentioned, son of Brajakisor Dev, deceased of the on© part and Iiabu Ananda Mohun Bose of Calcutta, son of Poclmalochun Bose, deceased, Dr. Prasanna Kumar Roy of Dacca, son of Shyam Sunder Boy deceased, Sirdar Doyal Sing of Umritsar in the Punjab, son of Sirdar</p>
+<p>Lena</p>
+<p>SinS Majethia deceased, Babu</p>
+<p>Umesh Name of the vendor.</p>
+<p>Chandra I)uit of Calcutta, son of Horo Moium Dutt deceased, Babu Docouri Ghosh of Calcutta, son of Holodhur Ghosh deceased, Babu Bkagavan Chundra Bose of Calcutta, son of Ramtanu Bose deceased, Babu Sasipodo Banerji of Barahanagore in the Suburbs of Calcutta, son of Rajkumar Banerji deceased, Pandit Beejoy Krishna Gosvamy at present of Dacca, son of Gopee Prosad Gosvamy deceased, and Pandit Sivanarayun Agnihotri of Lahore, son of Pandit</p>
+<p>Rameswar Agnihotri (hereinafter called Trustees.lm“s °f the the Trustees) of the other part. Whereas the Sadharan Brahmo Somaj is a re­ ligious Society established in Calcutta on the Fifteenth day of May one thousand eight hundred Somajfe- the S' B'</p>
+<p>an&lt;l seventy-eight and regulated certain rules passed on the nineteenth day of September one thousand eight hundred' and seventy-eight and with certain objects hereinafter referred to A nd whereas the property hereby conveyed<sup id="fnref:p590-1"><a class="footnote-ref" href="#fn:p590-1">1</a></sup></p>
+<p>xii unto the said Ananda</p>
+<p>Mohun</p>
+<p>Bose,</p>
+<p>Dr, Prasanna kvimar Roy, Sirdar Doyal Sing, Umesh Convey to I rustees.</p>
+<p>Chunder Dutt, Docouri Ghosh, Bhagavan Chundra</p>
+<p>Bose,</p>
+<p>Sasipodo</p>
+<p>Banerji,</p>
+<p>Pandit</p>
+<p>Beejoy Krishna Gosvamy and</p>
+<p>Pandit</p>
+<p>Sivanarayan Agnihotri their heirs, executors, administrators and assigns all that piece or parcel of land or ground containing by estimation six Cottabs ten Description of the property conveyed.</p>
+<p>Chittacks and twenty-seven feet be the ■same a little more or less situate lying and being in Cornwallis Street in the town of Calcutta aforesaid within the</p>
+<p>Registration Districts of Calcutta and recorded as formerly No. 168-rat present No. 211-2 in the books dt the Calcutta Municipality and butted and bounded as follows (that is to say) on the North by the passage of the tenants on the said land of Debiprasad Khettry, on the East by the said Comwaiis Street and on th e West by the tank of Grish Ghunder Ghose and L.ickhimoney Dassee, also all that piece or parcel of land or ground containing by estima­ tion seven Gottahs and one Chittack and one and half Kacha be the same a little more or less situate lying and being in Cornawaiiis Street aforesaid in the Registration Town of Calcutta aforesaid and recorded as formerly No. I at present iNo.</p>
+<p>i in the books of the Calcutta Municipality and butted and bounded as follows (that is to say) on the North by the tenanted land of Madliub Chunder Sen on the East by the Cornwaliis Street on the South partly by the tenanted land and tank formerly belonging to</p>
+<p>Hern Chunder Ghose and partly by the purchased land</p>
+<p>Sonamoney Bewah and on the west by the passage belonging to Grish Chunder</p>
+<p>Ghose, and also all that piece or parcel of land messuage tenement and premises situate lying and being No. 211 Cornwallis Street aforesaid within the Registration District of Calcutta aforesaid containing by estimation ten Cottahs seven Chittacks and twenty-five square feet be the same a little more or less and butted and bounded as follows (that is to say) on the North partly by the purchased land of Madhub Chunder Sen and partly by the land of Nobogopal Mitteron the West by the Municipal Drain on the South partly by the ryots land of Debi Prosad and partly by the purchased land of Sonatnoney Dassee or howsoever otherwise the said pieces or</p>
+<p>Statement of ail the parcels of lands or any part thereof were accompaniments of the property.</p>
+<p>was butted or bounded situated tenanted called known described or dis­ tinguished together with all houses, out houses, buildings, roads, ways, water courses, paths, passages, privileges, profits, conditions, advantages, and appurtenances whatever to the said pieces or parcels of land hereby granted and conveyed belonging or in any wise appertaining or reputed to belong or be appurtenant thereto and all reversions, remainder and remainders, rents, issues, and profits of and in the same. A nd all the Estate, right, title, claim and demand whatso­ ever of the said Shibchunder Dev into and upon the said premises and every part thereof. And All deeds, documents, and writings whatsoever relating solely to the said heredita­ ments now in the possession or power of the said Shib­ chunder Dev to have and to hold the The Trustees to ho’, i pieces or parcels of land and the premise in trust ior the S. P&gt;. Samaj.</p>
+<p>hereby granted and conveyed or express­ ed or intended so to be and the buildings to be erected thereon or on the part and parcel of stich together with any property that may hereinafter be acquired by the said Trustees or the survivor of them, their or</p>
+<p>Iris heirs executors administrators or assigns or the Trustee or Trustees for the time being under the power and trust hereinafter contained unto the said Trustees their heirs executors administrators or assigns in trust lot the said Sadharan -Brabnio Samaj but to the uses nevertheless upon the trusts and to and for the ends, intents and purposes hereainfter declared and expressed of and concerning the same and subject to such powers, and provisoes as are hereafter declared or expressed of and concerning the same and to and for no other ends intents or purposes whatsoever that is to say to the use of the said Trustees their heirs executors administrators and assigns as such Trustees as aforesaid upon trust that the said trustees and the survivor of them and his heirs exe­ cutors administrators and assigns and the trustee or trustees * for the time being hereof shall and do from time to time and at all time hereafter permit and suffer a</p>
+<p>Pmyer Hall or building to be erected on ^ K n d s“ urS«4 the said pieces or parcels of land or on such portion thereof as may be deemed necessary for that purpose by the said trustees but subject, to the rules framed or to be framed with respect to such intended building by the Executive Committee of the said Sadharan Brahmo Sornaj for the worship and adoration under the guidance of any Minister or Ministers or persons who may be appointed by the said Society for. that purpose, of the Eternal and</p>
+<p>Immutable Being CMhvithout asUon'</p>
+<p>who is the Author and Preserver of the is to be worshipped in universe but not under or by any other the Mandir and that no name designation or title used or applied kind ofidotatrousceremonies or worship are to any particular being or beings by any to be permitted.</p>
+<p>man whatsoever and that no graven image, statue or sculpture, carving, painting, picture, portrait or the likeness of any thing shall be admitted within the said Prayer Hall or building and, no sacrifice, offering or IP— -oblation of any kind or thing shall ever be permitted therein and that no animal or living creature shall within or on the said Prayer Hail be deprived of life and no eating and drinking permitted except in cases where it may necessary for the preservation of life or smoking, feasting or rioting be permitted therein or thereon and that no sermon preaching, discourse, prayer or hymn or lecture be delivered made or used in such worship calculated to ridicule or will any other Sect which shall have any mixture of idolatrous ceremonies or symbols of any sort or kind, or having a tendency to extol any book or person or number of books or persons as infallible or to invest any man or any number of men or persons with special particular or peculiar claim as means of salvation but such only as have a tendency to the promotion of the contemplation of the Author and Preserver of the universe, to the promotion of charity, morality, piety, benevolence, virtue and the strengthening of the bonds of union between men of all reli­ gious persuasions and creeds.</p>
+<p>And upon the further Trust that they the said trustees and the shin also^S^swmfor superior survivors of them their or his h-Pi™gmoS°rl™KiPus bell's executors administrators or assigns an(j the trustee or trustees hereof for the or philanthropic objects in view.</p>
+<p>time being may m their discretion and with the permission of the said Executive Committee of the said Sadharan Brahmo Somaj allow the said Prayer Ball to be used for lectures or public meetings having moral, religious, or philanthropic objects in view or for the perfor­ mance of domestic religious ceremonies or Anusthans</p>
+<p>Ptovided that the power of appointing a minister or ministers for conducting The . power ^ Sdact"Irike the service in the said Prayer Hall, of SomajWUh the S' B’</p>
+<p>dismissing such minister or ministers shall be and remain vested in the said Sadharan Brahma Samaj and shall not belong to or be exercised by the said</p>
+<p>Trustees.</p>
+<p>And upon the further</p>
+<p>Trust that tire said trustees or the survivor or toTt’e appropriated" 10 survivors of them their or his heirs exot mlssioiariesmlU1SterS ecutors administrators or assigns shall permit or suffer whatever land shall re­ main after building the Prayer Hall hereinbefore metioned, or any portion of the said land to be used for the purposes of building offices for the said Sadharan Brahmo Somaj or for building houses for the residence of the minister or ministers or missionaries of the said Sadharan Brahmo Somaj or for other useful and necessary purposes of the said Sadharan Brahma Somaj or should the said Prayer Hall be more than one storied then such other flat or flats not used for the purposes of worship as hereinbefore mentioned for any use­ ful or necessary purpose of the said</p>
+<p>Sadharan</p>
+<p>Brahmo</p>
+<p>Samaj.</p>
+<p>Provided buftLy wUiteaW^'to tdways and it is hereby agreed and exercise, this power only t],al shall be lawful for the</p>
+<p>Said at the request and with theconsentofthe Secre- trustees and the survivor or survivors of tary and President for the time being uf the S. them their or his heirs executors adrninis- 8 . Samaj.</p>
+<p>trator or assigns or the trustee or trustees hereof for the time being at the request in writing of the Secretary and President for the time being of the said Sadharan Brahmo Samaj and with the permission of the said Society but not otherwise to grant leases of the land -which may from time to time remain after such buildings shall be erected (but not of the said Prayer Hall) to any person or persons for any term or terms of years in possession either at a rack rent or other yearly or monthly rent accord­ ing to circumstances or subject to the payment of any fine or premium on the part of the lessee and under any such -stipulations for repairs improvements building or any other purposes as are usual or may be thought reasonable or expedient by die said Secretary and President of the said</p>
+<p>Sadharan Brahmo Samaj.</p>
+<p>Provided J S ffiZ 3£,£yS) also and it is hereby agreed and declared only if they be author- ,h t ;£ sj£aji be lawful for the said trustees ized so to do by a reso- lA1CJ,v Union passed l&gt;y a ma- anti the Survivor Or SlirVlvOtS 01 tneil), j'ority ut an ordinary or specmi general meet- their orhis heirs executors, aarnirustrators ing of the Executive Committee which reso- anc| assigns, or the trustee or trustees hereof for the time being if they shall tiarette but not other- be authorized so to do by a resolution passed at a general meeting whether ordinary or special, of the Executive Committee of the sard Sadharan Brahmo Samaj, and published for two weeks successively in the Calcutta Gazette or any other Official Gazette for the time being of the Government of Bengal (such publication being deemed sufficient evidence of such authority having been duly given) but not otherwise to sell mortgage -or exchange all or any part of the said pieces of land remain­ ing from time to time unbuilt upon either by public auction or private contract under such stipulations and conditions as to title and otherwise and generally in such manner and upon such terms in all respects as the said trustees or trustee shall think fit with full power to buy in and to rescind or vary any contract for sale or exchange and re-sell or re-exchange without being answerable for any loss that maybe occasioned thereby and upon any such exchange to give or re-eive any money for equality of exchange and to execute and to register ail requisite conveyances and assurances for vesting any land •so sold or exchanged in the purchaser or purchasers theieof ■or otherwise as he or they shall direct and such purchaser or purchasers shall not be bound to see to the application of the sale proceeds or be in any way responsible for the non-</p>
+<p>XVU1 k j l J '^plication or mis-application of the same and it is hereby agreed and declared that any fines or The money to arise fey premiums taken upon any leases and sale or seiamies taken for granting leases to fee of the also the net proceeds (remaining after the property payment of expenses)</p>
+<p>of any sale or exchange under the respective powers of leasing sale and exchange herein before contained shall be and remain the property of the said Sadharan Brahmo Samaj and be held by the said trustees or the survivors or survivor of them, their or his heirs, executors, administrators or assigns or the trustee or trustees hereof for the time being in Trust for the said Sadharan Brahmo Somaj to be applied in the manner and for the purposes hereinafter mentioned.</p>
+<p>And it is hereby agreed and declared that it shall The Trustees are to pay all the taxes, costs be lawful for the said trustees or the of repairs &amp;e„ and to survivor or survivors of them, their or hand over the balance, and’5Presiderr''forthe his heirs, executors, administrators or fca|f"s °f *he S'</p>
+<p>assigns respectively out of the annual income of the hereditaments and premises if any, and out of the hereinbefore mentioned fund to pay and discharge any expenses and outgoings for repairs improvements or insurance or for taxes rates or assessments or for any other or proper purpose in respect for the said trust state and pay the balance, if any, to the Secretary andPresident for the time being of the said Sadharan Brahmo Samaj to be applied by Trustees empowered them as they may think proper. And it ne“ i^ s’ out‘aofSthef « hereby fm ther agreed and declared bS” he"same^sbalfte that &gt;* shall be lawful for the said trustees Somaf "mTdened wah or tlle survivor or survivors of them, their all the trusts.</p>
+<p>or his heirs, executors, administrators or assigns or the trustees or trustee hereof for the time being as the case may be, out of funds in their hands or out of any sum or sums of money which may be placed in their hands ; € 2 ? M i p k</p>
+<p>X IX by the said Sadharan Brahrao Samaj to make purchases of new. lands and premises and hold the same upon the same trusts on behalf of the said Sadharan Brahmo Samaj, as are herein declared of and concerning- the lands and premises hereby conveyed or intended so to be.</p>
+<p>Provided always if .-my or ail of the and it is hereby declared and agreed by and between the parties to these presents that in case the Trustees in and by sbB 0Soma?sha]fh *e these presents named and appointed or the power at a general fuly Gf them or any other succeeding meeting by vote of a majority to appoint a Trustees or Trustee of the said trust •substitute or substitutes in his or their place and</p>
+<p>Estate and premises for the time being the last Trustee or Thistecs shall have to exe- to be nominated or appointed as hereincute a conveyance to the new Trustee or after is mentioned shall die or desire to Trustees on the same be discharged of or from the said I rusts terms. or shall refuse or neglect or become incapable to act in the said trusts or any of them and in such case and from time to time as often and as soon as any such occasion shall happen it shall be lawful for the Secretary for the time being of the. said Sadharan Brahmo Samaj to convene a general meeting •of the said Samaj in accordance with the rules of the said Society and the said meeting by a vote of a majority of the members thereof may nominate a substitute and appoint ■some other fit person or persons to supply the place of the trustees or trustee respectively so dying or desiring to be discharged or refusing or neglecting or becoming incapable to act as aforesaid and that immediately after such appoint­ ment shall be made all and every the lands messuages tenements hereditaments and all other property which under and by virtue of these presents shall be then vested in the trustees or trustee so dying or desiring to be discharged or refusing or neglecting or becoming incapable to act as afore­ said his or their heirs executors administrators or assigns shall be by hi in or them respectively as the case may be conveyed transferred assigned assured and delivered so that the same shall and may be legally fully and absolutely vested in the trustees or trustee so to be appointed their or his heirs executors administrators and assignc in their or his room Or stead either solely or jointly with the surviving continuing or other acting Trustees or Trustee in such and the like manner as if such new Trustees or Trustee had been original* appointed by these presents. Provided</p>
+<p>One Trustee shall not be responsible for lastly and it is hereby further declared the acts of the other and agreed by and between the parties or ethers of them but each shall he responto these presents that no one or more of sibie for his own acts, defaults neglects or<sup id="fnref:p599-1"><a class="footnote-ref" href="#fn:p599-1">2</a></sup><sup id="fnref:p599-2"><a class="footnote-ref" href="#fn:p599-2">3</a></sup> ^ T jya resolution duly passed at a General Meeting duly con­ vened by a majority of not less than two thirds of the members actually voting at such meeting to dismiss all or any of the said Trustees, and to appoint new Trustee or Trustees in his or their place for any reason or reasons which to them may seem fit and proper. Provided also that it shall be lawful at any time hereafter by a resolution passed at a special general meeting ot the Sadharan Brahmo Somaj by .a majority consisting of not less than four-fifths of members voting either personally or by proxy, to make any additions or alterations, in the several conditions, powers, stipulations .and provisoes contained in this deed save and except those relating to the powers which have been hereby conferred upon the trustees to sell, mortgage exchange or otherwise alienate the residue, lands and the said Shib Chancier Deu doth hereby for himself his heirs execu- State that s. G, Dev tors and administrators covenant and tofh?TriKtees."°n agree with the said Trustees their heirs executors administrators and assigns that notwithstanding any acts deed matter or thing by the said Shib Chunder Dev made done committed or willingly ■omitted or suffered to the contrary.</p>
+<p>He the said Shib ■Chnnder Deb at the time of sealing and delivery of these presents is lawfully rightfully and absolutely seized of the .said pieces or parcels of lands tenements and hereditaments mentioned and intended to be granted and released with the •appurtenances both at Law and, in Equity as of in and for a good perfect and indefeasible estate of inheritance in possession without any condition trust or uses whatever which can or may alter change defeat prejudicially affect ox make void the trusts hereby declared and expressed and that the said Shib Chander Dev hath in himself full power and •absolute authority by these presents to grant and convey</p>
+<p>XXII j l j the said land tenements and hereditaments mentioned and intended to be hereby granted and conveyed with the appurtenances and the possession reversion inheritance there­ of unto and to the use of the Said Trustees their heirs exe- •cutors administrators and. succeeding Trustees to the uses upon the trusts and for the ends intents and purposes herein­ before expressed concerning the same according to the true intent and meaning of these presents and further that the said messuages pieces The Trustees shall ^ p e a c e f u l posr.us-</p>
+<p>!a n d s te n e m e n tS a n d hereditaments and premises with their appurtenances shall and may be peaceably and quietly hplden and enjoyed and appropriated without hindcrance or denial claim or demand of the said Shib Chander Dev or his heirs representatives or of any other person or persons now or hereafter claiming any estate right title or interest of in to or out of the same or any part or parcel thereof and that free and clear and dearly and absolutely acquitted, exonerated and discharged or otherwise by said Shib Chander Dev his heirs executors administrators well and sufficiently saved harmless and kept indemnified of and from and against all and all manner of former and other gifts grants bargains sales arrears of rents estates title scharges and other incumbrances whatsoever made done committed by the said Shib Chander Dev or his heirs executors admi­ nistrators or and moreover he the said totes Cto °*«u™dSi</p>
+<p>Shib Chander Dev his heirs executors administrators and assigns shall and will the TrustfS*1 tide *° from time to time and at all times here­ after at the reasonable request of the said Trustees or the survivors or survivor of them their his heirs executors administrators or assigns or the trustee or trustees hereof for the time being as the case may make acknowledge suffer execute and perfect all and every such further and other lawful and reasonable acts things deeds convey­ ances and assurances whatsoever for the further better more perfectly absolutely and satisfactorily granting conveying releasing confirming- and assuring the premises mentioned to be hereby granted and released and every part and parcel thereof and the possession reversion and inheritances the same with their and every of their appurtenances unto the said trustees or the survivor or survivors of them their or his heirs executors administrator and assigns or the Trustee or Trustees hereof for the time being for the uses upon the trusts and to and for the ends intents and purposes hereinbefore declared as by the said Trustees or the survivors or survivor of them their or hk heirs executors administrators or assigns or the trustee or trustees hereof for the time being shall be reasonably devised or advised and required and so as such further assurances or assurance contain or imply in them no further or other warrant or covenants on the part of the person who shall be required to make or execute the same than for or against the acts deeds omissions or defaults of him or his heirs executors and administrators.</p>
+<p>In witness whereof the said parties to these present have hereunto subscribed and set their hands and seals the day and year first above written.</p>
+<p>SJIIB CHUNDER DEB.</p>
+<p>Signed Sealed and delivered at Calcutta in the presence of</p>
+<p>BHGOBUN MOHUN DAS,</p>
+<p>Attorney-at-I.aw.</p>
+<p>A PPE N D IX C. F o rm of a p p lic a tio n fo r m e m b e rsh ip o f th e S a d h a ra n B ra h m a Sam aj. TH E s e c r e t a r y , s a d h a r a n b r a h m a s a m a j</p>
+<p>Calcutta.<sup id="fnref:p603-1"><a class="footnote-ref" href="#fn:p603-1">4</a></sup></p>
+<p><em>Scan pages 589–603 of the <a href="https://www.indianculture.gov.in/rare-books/title=History_of_the_Brahmo_Samaj_Vol._II/nid=241175">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p590-1">
+<p>* « h a ' X E</p>
+<p>or expressed or intended so to be was Shiv cimndra Dev's</p>
+<p>bought by the said Shiv Chunder Dev</p>
+<p>at the request and with the funds and on b e h a lf o f and in trust for the said Sadharan Brahmo Somaj,</p>
+<p>but in his own name And whereas the S. C. DeA title and</p>
+<p>^id Shiv Chunder Dev is now absolutely profession.</p>
+<p>seized and possessed of or otherwise well, and sufficiently entitled to the tenements and premises more particularly mentioned and described and hereby conveyed or expressed OS' intended so to be A nd whereas the said</p>
+<p>Shib Chunder Dev, as such purchaser That S. c Dev is</p>
+<p>j trust as aforesaid, has been requested willing to convey to Trustees upon certain</p>
+<p>anci j,as asrreed to convey</p>
+<p>the</p>
+<p>said trusts set out after-</p>
+<p>property and premises unto the said wards for the benefit of</p>
+<p>Trustees for the intents and purposes and to the uses and upon the trusts hereafter more parti­</p>
+<p>cularly described and set forth.</p>
+<p>Now</p>
+<p>^.ts indenture witnessed* that for and Consideration of the Deed.</p>
+<p>in consideration of the premises and ot the sum of Rupees Five of lawful money of Bengal to the said Shibchunder Dev in hand truly paid at or before the sealing and delivery of these presents (the receipt whereof he the said Shibchunder Dev doth hereby acknowledge) and for the purpose of setting' and assuring the propei ty hereinafter mentioned to be hereby conveyed to, for and upon such uses, trusts, intent? and purposes as are herein­ after expressed and declared of and concerning the same and for divers other good causes and consideration hereunto specially moving him.</p>
+<p>He the said Shibchunder Dev doth hereby at the request of the said Society grant and convey&#160;<a class="footnote-backref" href="#fnref:p590-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p599-1">
+<p>the said I rustees their or his heirs .execuomissions. tors administrators or assigns shall be answerable or account­ able for the other or others of them nor for the acts,defaults or Omissions of the other or others of them notwithstanding any consent permission or privity by any or either of them to any act deed or thing, by the other or others, of them done with an intent and for the purpose only of facilitating the exe­ cution of the Trusts of these presents; nor shall any new Trustees or Trustee to be appointed under the power herein contained for that purpose their or his heirs executors admin­ istrators or assigns be answerable or accountable for the acts deeds neglects defaults or omissions or any Trustees or Trustee in or to whose place or places they and he shall or may succeed but each of them the saidTrustees his heir Sexecutors</p>
+<p>administrators</p>
+<p>and</p>
+<p>assigns shall be answerable accountable and responsible for his own respective acts deeds Ah or any of the Neglects defaults or omissions only. Pro- Tmstees shall be dis-</p>
+<p>vided. however and it is hereby expressly nussible but not unless&#160;<a class="footnote-backref" href="#fnref:p599-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p599-2">
+<p>majorityof two third declared to be the true intent and meanactually present at a 'General Meeting of the fag of these presents that it shall be laws. B. Samaj</p>
+<p>should sanction such dismissal,</p>
+<p>fa] for the said Sadharan Brahma Samaj.&#160;<a class="footnote-backref" href="#fnref:p599-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p603-1">
+<p>D ear Sir,</p>
+<p>I believe in the existence of God, m the immortality ana eternal progress of the human soul, in the necessity o worship ; and, on the other hand, I do not believe any crea­ ted object or person to be God, or a mediator between God and the human soul for its salvation, nor consider any person or book as infallible and as the only means of salvation.</p>
+<p>I arn in sympathy with the object of the Sadharan Brahma Samaj and ana prepared to help it, to the best ot my ability, in the furtherance of its object.</p>
+<p>Object- -T o worship the One True God m love and service, to propagate the principles of Bratootsm, to help Bralimos and others in the attainment of higher spiritual tile and in their general welfare and to conduct the business oi the church in a constitutional method.]</p>
+<p>I am earnestly trying to improve my character and to worship God regularly.</p>
+<p>I am prepared to perform all domestic and other ceremonies according to Brahmic rites, discarding idolatry and the distinction of caste.</p>
+<p>My age is</p>
+<p>years.</p>
+<p>I subscribe for the furtherance of the object of the S. B’ Samaj :—</p>
+<p>Monthly.</p>
+<p>Yearly.</p>
+<p>To the General fund</p>
+<p>Mission fund</p>
+<p>Kindly enlist my name as a member of the S. B. Samaj.</p>
+<p>Name</p>
+<p>Father’s name</p>
+<p>Husband’s name (in case of married ladies.)</p>
+<p>Occupation</p>
+<p>Native town or village</p>
+<p>Present address</p>
+<p>Date</p>
+<p>Proposed by</p>
+<p>Seconded by</p>
+<p>Date of election&#160;<a class="footnote-backref" href="#fnref:p603-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-a.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX A.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX A.
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
