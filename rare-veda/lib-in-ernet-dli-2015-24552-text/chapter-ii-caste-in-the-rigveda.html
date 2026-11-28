@@ -1,0 +1,498 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-24552-text/chapter-ii-caste-in-the-rigveda.html">
+<link rel="prev" href="chapter-i-the-caste-system.html">
+<link rel="next" href="chapter-iii-caste-during-the-brahmana-period.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. CHAPTER II: Caste in the Rigveda - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-chapter-ii-caste-in-the-rigveda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. CHAPTER II: Caste in the Rigveda
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Origin And Growth Of Caste In India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="origin-and-growth-of-caste-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ORIGIN AND GROWTH OF CASTE IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-the-caste-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I: The Caste System
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. CHAPTER II: Caste in the Rigveda
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-ii-caste-in-the-rigveda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. CHAPTER II: Caste in the Rigveda
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-chapter-ii-caste-in-the-rigveda" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 CHAPTER II: Caste in the Rigveda
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-caste-during-the-brahmana-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III: Caste during the Brahmana Period
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-caste-in-the-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV: Caste in the Sutras
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-caste-in-the-sutras-continued.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V: Caste in the Sutras (continued)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-verifications-from-non-brahmanical-caste-ideas.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI: Verifications from non-Brahmanical Caste Ideas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="caste-in-greek-accounts-c-b-c-300.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Caste in Greek accounts (c. B. C. 300)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-chapter-ii-caste-in-the-rigveda" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 CHAPTER II: Caste in the Rigveda
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-chapter-ii-caste-in-the-rigveda">Chapter 2: CHAPTER II: Caste in the Rigveda<a class="headerlink" href="#chapter-2-chapter-ii-caste-in-the-rigveda" title="Permanent link">&para;</a></h1>
+<h2 id="21-chapter-ii-caste-in-the-rigveda">2.1 CHAPTER II: Caste in the Rigveda<a class="headerlink" href="#21-chapter-ii-caste-in-the-rigveda" title="Permanent link">&para;</a></h2>
+<p>CHAPTER II</p>
+<p>Caste in the Rigveda</p>
+<p>(c. B.C. 2000 — 1400)* Fourfold Division in the Rigveda</p>
+<p>Brahmano ’ sya mukham asid bdhu rujanyah kritah Uru tad asya yad vaisyah padbhyarn sudro ajayata 11 (Rig. X. 90. 12). “The Brahman was his (Purusha’s) mouth ; the Rajanya was made his arms; the being (called) the Vaisya, he was his thighs ; the Sudra sprang from his feet.” On reading this hymn, the Magna Carta of the caste system, one gets an idea that the varna institutions were the same in the Rigvedic society as in that of the later law-books or the Dharmasastras and the Puranas, and hence the orthodox belief that the caste system had been in existence from the earliest times. But according to competent scholars the above Purusha hymn is a comparatively later composition and so does not represent the state of affairs prevailing during the greater part of the Rigvedic age. Earlier European scholars of the subject be-<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">1</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">2</a></sup> representation, some even suggesting that the hymn was a later interpolation, and tried to show that the Rigvedie society was practically free from caste institutions, which according to them were a later development (Zimmer, Altindisches Leben, 185-203). The tendency of modern scholarship, however, is to concede a little more to the Indian orthodox views and to acknowledge the existence of caste, though not of a rigid type, even in the earlier part of the Rigvedie age. There are traces of the division of the people into brahma, kshatram, and visah in several passages besides the Purusha hymn, as in VIII. 35. 16—18, and even of fourfold division of society, as in 1. 113. 6 “One to high sway (i.e., Brahman), one to exalted glory (i.e., Kshatriya), one to pursue his gain (i.e., Vaisya), and one his labour (i.e., Sudra), all to regard their different vocations, all moving creatures hath the Dawn awakened.” Haug thus expresses his views on the origin of Brahmanism : “It has been of late asserted that the original parts of the Vedas do not know the system of caste. But this conclusion was prematurely arrived at without sufficiently weighing the evidence. It is true the caste system is not to be found in such a developed state; the duties assigned to the several castes are not so clearly defined as in the law-books and Puranas. But nevertheless the system is already known in the earlier parts of the Vedas, or rather presupposed. The barriers only were not so insurmountable as in later times.”*</p>
+<p>There are, however, some grounds for believing that the fourfold division of society can be traced to pre-Vedic. times when the Iranian and Indian branches of the Aryan race had not separated. In the earliest Iranian society known to us there were four classes, viz., Athrava, Rathaestha, Vastriya Fshouyant and Iluiti, corresponding to the Brahman, Kshatriya, Vaisya and Sudra of the Indian society. The Athravas or priests in particular formed something like a caste. “They had their secrets which they were prohibited from divulging; they were the spiritual guides of their nation, and none but the son of a priest could become a priest, a rule which the Parsis still maintain.” When we notice two such parallel institutions in the two countries in a high state of development we may expect to find the beginnings at the time when the two peoples lived together, as is the case with many of the religious ideas contained in the Rigveda having similarities in the Zend A vesta. Hence if we argue that caste in the sense of class distinction was unknown in the early part of the Rigvedic age we are bound to presume that the Aryans had at one time possessed such ideas, then lost them, and<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">3</a></sup> subsequently got them again in an inexplicable way. Brahman or priestly class</p>
+<p>The word Brahman in the neuter gender is generally used in the Rigveda to denote either a hymn or an author or reciter of hymn. Brahman in the masculine gender found only in a few places in the Rigveda appears at first to be equivalent to “the son of a Brahman,” and then a priest. This, together with the use of the word Brahmaputra, son of a Brahman (II. 43. 2), seems to prove that by that time the function of a Brahman had already become a profession. “Various are the thoughts and endeavours of us different men. The carpenter seeks something broken, the physician a patient, the Brahman some one to offer sacrifices.” (IX. 112.1). “The speaking Brahman (i.e., the priest who duly discharges the task of recitation for which he is engaged) earns more than the silent Brahman” (X. 117.7). In Rig. I. 164. 45 and X. 71. 8-9, a distinction is drawn between intelligent and unintelligent Brahmans, between those that intelligently performed their duties and those that mechanically carried on the ceremonial of worship without understanding the meaning. This certainly presupposes the existence of a sacerdotal class. It is wrong to think that the early Vedie religion consisted of simple rituals which did not require the services of a professional priesthood, and which enabled the king himself to sacrifice as the high priest for his people, as is found in many of the ancient countries of the world. Even in the early Vedic age the ceremonial of worship had become so developed and complicated that different classes of priests, hota, pota, neshta, agnidha, prasasta, adhvaryu, brahma, were required for the proper performance of a sacrifice. Thus we read in Rig. II. 1. 2, ‘Thine, Agni, is the office of hota, thine the function of pota, thine the duty of neshta, thou art the agnidha of the sacrificer; thine is the office of the prasasta, thou doest the work of the adhvaryu, thou art the brahma and the lord of the house in our dwellings.” There are references to sacrifices lasting for nine and ten months at a stretch (V. 45. 7 and 11). All these show that the priesthood had already become an hereditary profession and that their functions required considerable skill which could only be acquired by long training and practice.</p>
+<p>“In so developed a condition of religious practice it is not surprising to find that the priests had already made themselves indispensable at the Srauta offerings : the householder might perform many of the domestic services himself, if he preferred to do so, and the poor man must have been in this position, but the Srauta sacrifices demanded a priest or often several priests. It is beyond doubt that in the time of the Rigveda the priesthood was normally hereditary; we have no material for a history of the growth of the special connexion of the families mentioned in the Rigveda, such as Viswamitras, Vasisthas, Atria, Bharadvajas, with the sacrifice : we may assume that at a period when the simpler relations of life prevailed, some family became associated with the ritual through the skill of one of its members or some possession of unusual powers, but that period lies far behind the Rigveda, especially if we believe, as is quite possible, that a priesthood arose in the Indo-European period. But these families differ essentially in some respects from parallel institutions in other Indo-European lands, showing that the Indo-European idea of priesthood cannot have been highly developed. There is no trace among them of the characteristics of the sacred colleges of the Romans, like the Arval Brothers or the Salii, charged with the oversight of definite parts of the public services, for there were no public sacrifices. Nor again are they like the Greek families which had hereditary priesthoods, often recognised by the state as at Eleusis, for these again had definite gods or rites to care for, while the Vedic families in the main dealt with the same kinds of rites, the differences between families in the times of which we know being in detail rather than in general aspect. Doubtless the different families were originally marked out by much more serious differences in cult, than those which we can verify : the whole process of the relation of the Rigveda and of the ritual suggests syncretism on a large basis, but the possibility of the development of the distinct priesthoods of Greece and Rome was in all probability hampered and finally prevented by the lack of the temple, and of the organisation of public worship by the state.” (Keith, Religion and Philosophy of the Veda 1. pp. 290-91). Office of Purohita</p>
+<p>Whatever handicaps there were to the growth of priestly power by the absence of public worship and of the temple in Rigvedic India, they were more than compensated by the development at an early date of the office of Purohita or domestic priest generally attached to the king and less often to other rich and influential persons — an institution peculiar to India. He looked after the performance of ordinary household ceremonies, and at special sacrificial rites he engaged the services of others. But even on those special occasions he was the general superintendent and acted as the most important of the priests. At first when the function of the Hotri priest was the most important one the Purohita would naturally take that office (Rig. 1. 1. 1 ; V. 11. 2), but in later times when on account of the increased complications of the ritual the office of Brahma became more important than that of Hota the Purohita took upon himself the function of Brahma instead of Hota (Rig. II. 24. 9 and X. 141. 3</p>
+<p>; Ait. Br. VII. 26; Tait. Sam. III. 5. 2. 1). As a rule there was only one Purohita attached to a king, who probably acted for life, though special occasions might arise involving the change of one Purohita for another, as that of Viswamitra for Vasistha (VII. 18 and 33). In the Rigvedic period the office does not seem to have become hereditary, as it was in later times. The Purohita was a very important member of the state because he had to accompany the king to battles to secure his victory by means of his prayers (VII. 18), to perform sacrifices to remove such evils as epidemics and droughts (X. 98), and to help the king out of difficulties (Panch. Br. XV. 3. 7). The exaltation of the office of Purohita could not but accelerate the development of the priestly power in society. Four stages of life</p>
+<p>We know from later literature that a long period of study and apprenticeship was insisted upon for a Brahman boy for the acquisition of knowledge and requisite proficiency in religious learning and practices. The traditional stages of life are Brahmacharya (life of study), Garhastya (life of a householder), Vanaprastha (life of an ascetic after middle age), Yati (life of a hermit). Such stages of life are to be met with even in the Rigveda, though they were not probably so rigidly enforced as in later times. We learn that even in those early days teachers of hymns taught boys to commit them to memory. “The teacher recited the hymns, and the disciples repeated them after him as frogs croak one after another.” (VII. 103. 5). A Brahmachari is called “a member of the god’s own body.” (X. 109. 5). From its description in the Atharvaveda (XI. 5) the ceremony of Upanayana* or initiation for study must be regarded as a long established custom, which existed no doubt among the Rigvedic people. Munis or Sannyasis are described some as being “wind-clad” or naked, and some wearing “soiled garments of brown colour,” and “one long-haired Muni, clad in dirty garments,” is mentioned as flying through the air like a semi-divine creature (X. 136). Pretensions and exclusiveness of Brahman class</p>
+<p>— Viswamitra and Devapi</p>
+<p>Even in early Rigvedic times the Brahmanical profession had begun to set up claims of superiority and sacredness for itself. “To<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">4</a></sup> him the people with free will pay homage, the king with whom the Brahman hath precedence.” (IV. 50. 8). “For whomsoever a Brahman acts, him, o king, we deliver” (X. 97. 22). The Brahmans are the progenitors of the Soma (VI. 75. 10) ; are even invoked for protection, perhaps because of their influence with the gods. Hymns like VII. 83. 4 ascribe the highest efficacy to the intercession of the priestly families. The Vedic king is not the high priest as in Egypt and Babylon in as much as there is an acknowledged distinction between a king and a priest. There are few instances which can be cited of a person other than a Brahman exercising priestly functions. The cases of Viswamitra, who was a rajanya of the Bharata and Kusika families (Rig. lil. 53. 9-12; Ait. Br. VII. 17. 18), and also the author of numerous Vedic hymns, including the holiest hymn Gayatri, the priest of Sudas (III. 53) and hotri-priest at a sacrifice of king Harishchandra (Ait. Br. VII. 16) ; and of Devapi, the priest of king Santanu, and the author of hymn X. 98,* who is rightly or<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">5</a></sup> wrongly represented by Yaska and later Pauranie tradition as the elder brother of Santanu, are exceptions, which only prove that the Brahman caste in the Rigvedic period had not yet become separated from all others by insurmountable barriers, and that persons of exceptional abilities might still be admitted lo the priestly class from other classes, especially the Kshatriya class. Other cases of promotion from Kshatriya rank</p>
+<p>According to Pauranie tradition the Kanvas were the descendants of Ajamidha, Kshatriya qualities. The dishes, however, were through some misapprehension exchanged, and the result was that the wife of the Brahman sage gave birth to a son with Kshatriya qualities, the renowned Parasurama, while the Kshatriya lady had a son with Brahman qualities, Viswamitra. Such were the childish stories which later writers obsessed with caste prejudices had to invent in order to explain away the inconvenient fact of a Kshatriya becoming a Brahman as if the rigidity of the caste system with its insuperable barriers had been in existence since the earliest age of human history. It may be noted here that Parasurama is not for once mentioned in the whole Vedic literature.</p>
+<p>Yaska in the Nimkta II. 10 states, “Here they relate a story. Devapi, son of Ristisena, and Santanu belonged to the family of Kuru and were brothers. Santanu, the younger brother, caused himself to be installed as king, and Devapi began to practise austerities. Then the god did not rain for twelve years in the kingdom of Santanu. At this the Brahmans said to him, ‘you have committed sin as you have caused yourself to be installed as king passing by your brother. It is for this reason that the god does not rain., Santanu then sought to give the crown to Devapi. But the latter said to him, ‘Let me be your priest and perform a sacrifice for you.* This hymn, X. 98, expressing a prayer for rain, is his.” This story is repeated in some of the Puranas and the Mahabharata. who was a king of the Puru line (Vishnu Parana IV. 19). They became Brahmans and from them were descended the Kanvayana Brahmans. Among others promoted to Brahinanhood from the Kshatriya rank according to the Puranas may be mentioned the names of Garga, who was born in the line of Bharata (Vishnu Pur. IV. 19); of Mudgala, who was a son of Bharmyasva of the Lunar dynasty (Bhag. Pur. IX. 21); and of Harita, son of Yuvanasva of the Solar dynasty (Vayu, 88; Vishnu, IV. 3). Gritsamada, the author of many hymns in the Rigveda, and the founder of a family of famous Brahman sages, is described in the Mahabliarata (Anushasana, ch. 30) as the son of king Vitahavya, who had become a Brahman bv the declaration of the sage Bhrigu in order to save his life from the pursuing enemy. Many of these were regarded as Pravara Rishis and many Brahmans to-day suppose themselves to be descended from them. Though no confirmation is obtained about these cases from the Vedic literature, the fact that they were recognised by the later-day Brahman writers, inspite of their strong hierarchical bias and with all their efforts to explain away by the introduction of miraculous elements, proves that such cases were not unknown in the Vedic society. Later tradition in the Vedic literature ascribes the authorship of many hymns to kings like Ambarisha, Rijrasva, Trasadasyu, Tryaruna, Aj amid ha, Sudas, Mandhatri, Prithi Vainya, Sibi, Pratardana, etc. In some of these cases the kings mentioned were probably not authors themselves, but patrons of the actual authors. But in some others the authorship seems to be well-established by the tenor of the hymns themselves, as those of the Varshagiras (I. 100), or of Prithi (X. 148). Of the two functions of a Vedie rishi or sage, the composing of hymns and the acting at sacrifices as a priest, the former could not easily become the exclusive monopoly of the Brahman caste as poetical genius could not be shut out of other ranks in society. So long as the period of hymn-making lasted there could not be rigid exclusion, though, as the Brahmans, with the exception of the kingly families, were the only educated class in society, the bulk of the hymns were composed by them. But greater exclusion was exercised with regard to the function of a priest in which birth, and not genius, came to be the determining factor. So while it is a more common occurrence for a king to compose hymns which found their way into Brahmanical liturgies, it is very rare to find a king acting as a priest at a sacrifice either for himself or for others. At least this is certain that a member of the kingly class had to give up his Kshatriya life and be raised into the Brahman caste before he was allowed to act as a priest. Struggle between Brahmans and Kshatriyas</p>
+<p>It is interesting to speculate as to what would have happened in mediaeval Europe if there had been no rule of celibacy for the priests and monks preventing the transmission of acquired power and position from father to son, and if the Church had not been feudalised with the result that the bishops in their feudal capacity had to belong to the community of ordinary barons. The Brahmans in ancient India were shrewd enough to keep themselves aloof from the Kshatriya interests, i.e., the work of go verning, and thus could build up their spiritual domination unhampered by the necessity of mixing and jostling with the ruling class for everyday existence. The European Kshatriyas could not remain indifferent to the growth of ecclesiastical power which meant to them the acquisition by the Church of more fiefs, of more exemptions from public duty, and of more power over the state administration. Hence while there were widespread conflicts in Europe between the lay nobles and the spiritual lords, between the State and the Church, between national spirit and papal domination, which eventually led to the defeat of the Church, in India the struggle never assumed the shape of a class warfare, but was confined to individual efforts to assert the power of the king over the priest, each defeat, though personal, only serving to ensure greater pretensions and prerogatives for the community of the victor Brahman.</p>
+<p>It must be admitted that the temporal rulers in ancient India did not differ much in their pride and ambition from their brethren in other parts of the world, and that they did not tamely submit with a reverent spirit to the growing power and pretensions of the priesthood. Unfortunately the stories of such struggles are almost entirely lost, or are embellished with such elements of fancy and miracle to show off the might of spiritual weapons like curses and anathemas that it is hopeless to get at the kernel of truth. In the Rigvedic hymns no such story is recorded, if we except the struggle between Vasistha and Viswamitra, which, too, is represented as a quarrel between two rival priestly families rather than one between Brahmans and Kshatriyas. The echoes, however, of such struggles happening in Vedic times are found in the Pauranic literature, which in its earlier form represented the history of kings and kingdoms as distinguished from the history of sacrifices in the Vedic literature. But such handlings have the Pauranic texts received from time to time from interested parties, and particularly in the post-Buddhist period from Brahman writers with their sacerdotal motives, that no reliable or even consistent description can be gleaned about the parties concerned in the struggles, or the points at issue between them, or the nature of the contests.</p>
+<p>The story of Vasistha and Viswainitra, as given in different Puranas, the Ramayana and the Mahabharata, shows how Viswamitra, the king, was vanquished by the Brahman Vasistha with the aid of several barbarian tribes, and how it was only when Viswamitra relinquished his crown and Kshatriva power and attained to the position of a Brahman that he could contend more successfully with his rival with the latter’s weapons. A different picture is given in the story of Parasurama who, though born a Brahman, adopted the Kshatriya profession in order to avenge himself on the persecuting Kshatriya princes, but, though successful for a time, was in the end convinced of his mistaken policy, gave up temporal lordship and betook himself to penances and austerities. It was better for the Brahman ical cause that Parasurama gave up his military life or that many Parasuramas did not arise in the rank of the Brahmans, as otherwise the Brahmans would have courted and received more defeats like that sustained by Parasurama at the hands of the Kshatriya Rama, which would have reacted disastrously upon the relationship between the two orders. A Brahman king or a Brahman general like Dronacharya cannot take shelter under the armour of inviolability and spiritual superiority, and cannot exploit the superstitious feelings of the ignorant masses by posing as an oppressed saint under the uplifted arms of worldly pride and sacrilegious lust. Besides, for an occupational caste that the Brahmans had been in their origin, any straying out of their sphere of action and encroachment upon other peoples’ fields was sure to invite reciprocity of treatment and weaken the barrier which was sought to be made insurmountable between the Brahmans and the non- Brahmans.</p>
+<p>Among less known stories are those of Vena, Nahusha and Nimi, who, as Manu says in VII. 41, came to their destruction on account of their haughtiness and irreverence to Brahmans. Vena was a heretic who wanted to upset the Brahinanical rule of life and who claimed to be superior even to the Brahman priests, for which he was dethroned, if not killed, in favour of his son Prithu who declared, “The great Brahmans, the chief of men, shall be reverenced by me.” (Mhb. Santi, 59). Nahusha was guilty of insulting Brahmans by making them draw his car and even violating the sacredness of a Brahman’s body by kicking the sage Agastya for which he was cursed to become a serpent. It is admitted that he was so established in power that most of the Brahmans and their champion gods had failed to do anything and tamely submitted to his will for a long time (Mhb. Udyoga, 10-16). Nimi did not challenge the superiority of the Brahman caste, but had the presumption to assume the master’s right of employing and dismissing his priest according to his own convenience. In this case the king and his priest Vasistha cursed each other to destruction, and as Nimi was supported by his newlyappointed priest the question of right was not definitely decided. (Bhag. Pur. IX. 13).</p>
+<p>It would be risky to build up any history on the materials of these stories. In fact, some of the names are very confusing. Vena, for instance, unless we suppose a different person to be meant there, is celebrated in Rig. X. 93. 14 as a liberal patron of the Brahman author. Allowing for all confusion of names, misrepresentation of facts, and introduction of miraculous elements, we must admit that these stories represent a distant echo of the bitter, and often tragic, contests which marked the early history of the Vedic society when the priestly caste was being formed and establishing superiority at the expense of other classes. Many of the causes which led to the exaltation of the Church and the Pope in Europe during the 11th and 12th centuries A.D. must have operated also in India, and the fate of Vena and Nahusha may be compared to that of the Hohenstaufen Emperors in their honest and strenuous, though fruitless, efforts to keep down the priestly hierarchy under the control of the crown. But while in Europe the Church after overcoming emperors and kings received its death-blow from the growth of national spirit and the spread of Renaissance ideas, the priestly class in India obtained a permanent lease of their prerogatives and pretensions on account of the causes noticed above in Chapter I. Kshatriya and Vaisya</p>
+<p>While the distinction between the priests and other classes was more or less clearly defined, there must be very few references in a book like the Rigveda about the distinctions between the other classes in society. The word Rajanya, which is a synonym of the word Kshatriya in the Sanskrit literature, is found only in the Purusha Sukta, and Kshatriya or Kshatra in the sense of a ruler or a person belonging to the ruling class, is found in a few places, as in IV. 42. 1; VIII. 104. 13; X. 109. 3. The term Vaisya occurs only in the Purusha Sukta, although the word Vis, meaning common people, is of frequent occurrence. There is nothing to indicate that a separate warrior caste (later-day Kshatriya) had been formed with distinctions between military and non-military. It was still the custom for all freemen to bear arms for the state in times of necessity, and the later rule that none lower than the rank of Kshatriya should bear arms for fighting had not come into force. There are passages in the Rigveda (I. 69. 3 ; IV. 24. 4; VI. 26. 1; VII. 79. 2) in which the common people, Vis, also are said to fight. But a sharp line of distinction had arisen between the members of the ruling families and the ordinary people. We need not be surprised at this if we consider the sacredness and reverence with which the ruling families, say, of Amal, Baiting and Merowing, were regarded among the early Ostrogoths, Visigoths and Franks respectively, in fact, among the whole Teutonic race. The Vedic kingship was normally hereditary, and so we may believe that the Rajanyas, or the men of kingly families, formed a practically hereditary ruling class. Even if there were any election it was confined to a few ruling families in the tribe or state, and never open to the whole community at large. In a monarchical state, therefore, there was separation between those who had royal blood in their veins and those who had not. In a republican state the oligarchical principle prevailed and the right of governing belonged to a number of ruling families. If we add to it the institution of an order, like the thegnhood of the Anglo-Saxons, which living more or less upon the support and bounties of the king formed an efficient nucleus of the fighting force and which in case of a general levy furnished the experts and leaders of the horde, the separation between the Rajanyas and the Vaisyas becomes complete. The beginnings of the process, whatever might be their nature, are lost to our view, as when the curtain of darkness is for the first time lifted with the advent of the Rigvedic bards, the ruling class is sharply distinguished from the commonalty. The Brahman hymn-makers and priests no doubt claimed pre-eminence, but the power and wealth of the ruling families, together with their culture, were things not to be ignored, and the latter could not be relegated to a decidedly inferior position. Some sort of give and take must be made between the possessors of spiritual power and those of temporal power so that the two combined might lord it over the people at large. Thus Rishi Kutsa declares in Rig. T. 108. 7 that the gods Indra and Agni delight to live in his own house or in that of a Brahman or a Raj an (but not in those of other classes). Rig. V. 54. 7 states, “That man, whether a rishi or a prince, whom ye, O Maruts, support, is neither conquered nor killed, he neither decays nor is distressed, nor is injured; his riches do not decline, nor his supports.” The constant association of the names of priests and kings in the hymns bespeaks a somewhat closer relation between the two higher classes, while a much wider gulf divides the Brahmans from the commoners, the Vaisyas. There is no instance recorded in the Vedic literature of a Vaisya rising to the Brahman rank, except perhaps Vatsapri, son of Bhalandana. The Matsya Parana mentions two other Vaisya names, Vasasva and Sankila, as hymn-makers (145. 116), with what authority it is not known, but distinctly calls them Vaisvas and not Brahmans. The Harivamsa XI relates that two sons of Nabhagarista, who was a Vaisya, became Brahmans. Professional classes</p>
+<p>One cause of the gradual lowering of the status of the Vaisyas was that while the Brahman and Kshatriya classes were somewhat homogeneous units with more or less defined functions'’ the Vaisyas were a unit only in name, being formed of a conglomeration of diverse classes with diverse functions and with different rules and regulations guiding them in their respective guilds and corporations. The Rigvedic society had far advanced from the primitive stage when one man could till his land, weave his cloth, make his own earthen pots and crude weapons, and keep his flock. Division of labour had become a necessity, and various professional classes had arisen in society. Among the various classes mentioned in the Rigveda are Rathakara (chariot-maker), Taksan (carpenter), Kulala (potter), Karmara (blacksmith), Vapta (barber), Suravata (vintner), Charmamna (leather-dresser), etc. The artisan classes, who were regarded in later times as Sudras and more frequently as worse than Sudras, being mixed castes, were respectable citizens of the state in the Rigvedic society, and evidently belonged to the community of Vis. In fact, no occupation was regarded as degrading for an Aryan freeman, though the positions of a priest and a ruler conferred upon their holders the highest status in society.) The physicians, for instance, in later times formed a caste of their own, and a Brahman professing the function of a physician would be degraded. But in Rig. X. 97. 22 we find Brahmans exercising the functions of a physician without dishonour. “With Soma as their sovereign lord the Plants hold colloquy and say : 0 king, we save from death the man whose cure a Brahman undertakes.” Diseases were believed to be caused by the displeasure of gods or possession by demons; hence a physician had to be well-versed in mantras for propitiating gods and driving away demons as well as in the science of medicine. The physicians were generally Brahmans, and, like the witch-doctors in primitive societies, were held in high respect, so much so that many gods, such as Asvins (I. 116. 16), Varuna (I. 24. 9), Rudra (II. 33. 4-7), are frequently called physicians. That different occupations did not impart any blemish even to Brahman families is indicated in IX. 112. 3, where the rishi sings, “I am a poet, my father is a physician, my mother a grinder of corn. With our different views, seeking after gain, we run as after cattle.”* The Ribhus were supposed to have been skilful artisans who were exalted to divine honours (I. 161. 1-5). Some of the descendants of the great sage Bhrigu were expert chariot-makers (X. 39. 14). Dasa — Sudra</p>
+<p>Whatever differences there were between the three classes, Brahman, Kshatriya and Vaisya in the Rigvedic society, they were nothing compared with those which distinguished ethnically and culturally the Aryans, whiteskinned, good- featured, making sacrifices and worshipping gods like Agni, Indra, Varuna, etc., from the Dasas or Dasyus, who were blackskinned (krishnatvach), noseless or flat-nosed (anas), of unintelligible speech (mridhravach), not sacrificing (ayajnan), worshipping no god (adevayu), and following strange customs (anyavrata). At first little quarter was given to the resisting natives of the soil. But gradually a milder policy was adopted, and large numbers of the Dasas were taken as slaves instead of being massacred. In the Rigveda we often find mention of slaves, sometimes in large numbers, and wealth was already to some extent made up of ownership of slaves. As the word Dasa became in the later literature synonymous with slave, we may suppose that the slaves were taken almost entirely from wft *i*it i among the conquered non-Aryans. In the Vedic hymn-literature Dasa originally denoted an enemy and secondarily a slave, but Dasi or female Dasa from the beginning of its use bore the meaning of slave-girl and not the wife of an enemy. This shows that at first captives were taken of women only, the males not being spared, and that at a later stage male Dasas were also acquired as slaves. The Purusha Sukta, which describes practically the creation of the universe and its inhabitants, does not mention the Dasa but gives the name of Sudra instead. The word Sudra does not occur anywhere else in the Rigveda. In the later period Sudra denoted a slave. Thus the Aitareva Brahmana (VII. 29) says, “One like a Sudra shall be born in thy line, the slave of another, who may be driven away or slain at will.” The term Sudra has no obvious explanation, and a fantastic derivative meaning is given in later literature from the roots such, to grieve, and dru, to run (Vavu Pur. VIII. 165). Probably it was originally the name of some prominent Dasa tribe conquered and reduced to slavery by the Aryans, as Karian became synonymous with slave at Athens. By the time the Purusha Sukta was composed the Dasa slaves of the Aryan conquerors had begun to be called Sudras, and hence the occurrence of the word therein t instead of Dasa. The Aryan community was complete with the Brahmans, Kshatriyas and Vaisyas, and no particular work was assigned to the Sudras except to serve their masters as slaves. The rights and obligations of their masters did not attach to them, and they were certainly not admitted into the rites and ceremonies of the Aryan folk. On the other hand, though they were treated with contempt because of their colour, creed and enslavement, there is no indication that they were regarded as “unclean” or “impure”, and were prevented from having association with their masters in the course of daily work. The Dasas, as painted in the Rigveda in the darkest colour by their conquering enemies, cannot be shown to have a low state of culture or a low standard of living which might cause a feeling of abhorrence in the minds of the Aryans.* Indeed, a Brahman rishi is found to associate himself with a Dasa king, Balbutha, and celebrate his generosity in VIII. 46. 32. So though there were hatred and contempt, there was no touch-me-notisrn in the relation between the Aryan masters and the Dasa or Sudra slaves. Apparently there were no Dasa or Sudra freemen in the country conquered by the Aryans, and so no code of laws, like that of Theodorie the Ostrogoth in Italy, was necessary to guide the relations between the two races of men. The lot of the Sudras was not worse than that<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">6</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">7</a></sup> in America before their emancipation. The Aryans of the Rigvedic age resembled, however, the people of the Northern States of America rather than of the Southern, generally doing their own work of husbandry and industrial art themselves, and depending on slave labour occasionally for assistance in menial capacities. There might have been even Aryan slaves who were either taken captive in war, or who had lost their liberty by failing to repay debts or pledging their services to avoid starvation. But all these remained slaves for a limited period, and, at all events, the lawful son of such an acquired slave became a freeman. Such must have been the traditional custom of the Aryans, and so no instance is recorded of a Brahman, Kshatriya or Vaisya slave being engaged in menial work, or of such a person becoming a Sudra because of his slavery. Kautilya lays down the rule clearly when he states, “It is no crime for Mlechchlias to sell or mortgage the life of their own offspring. But never shall an Arya be subjected to slavery. The offspring of a man who has sold himself to slavery shall be an Arya.” (Arthasastra III. 13). Similar is the dictum of Manu (VIII. 412) : “A Brahman who, because he is powerful, out, of greed makes initiated men of the twice-born castes against their will do the work of slaves, shall he fined by the king six hundred panas.” Food and Drink regulations</p>
+<p>In chapter I it has been noticed that the restrictions of food and drink and the rigidity of marriage rules are not to a small extent responsible for widening the gulf between the higher and the lower castes, and also creating new subcastes among one group of men. Thus the Brahmans as a rule are expected not to eat fish and flesh, not to speak of beef, and to drink wine, while the greater is the indulgence of any caste in these things the lesser is the rank assigned to it? in society by the Brahmans. Similarly, the Brahmans must not think of the remarriage of their widows, and ought to give their daughters in marriage as early as possible, certainly before they attain puberty. But greater freedom is in an increasing degree allowed to the lower castes, the understanding being that the discarding of the undesirable practices by the members of any caste or a section of a caste would lead to their being regarded as purer and therefore higher in rank than their fellows. This factor was absent in the Bigvedic society, and the question of purity and impurity as regards these practices had not yet arisen.</p>
+<p>The Rigvedic people, including the Brahmans, were fond of meat-eating, and practically all the important ceremonies and sacrifices were attended with slaughter of animals. The principle of Ahimsa or non-injury to animals was then unknown to the rishis. Offerings of flesh were frequently made to the gods, and the worshippers, including the priests, ate the offerings. Thus Agni is described as “fed on ox and cow” (VIII. 43. 11). “Indra will eat thy bulls... Fifteen sacrificers then prepare a score of bullocks for me, and I devour the fat thereof ; they fill my belly full with food.” (X. 86. 13-14). “When'thou hadst eaten three hundred buffaloes’ flesh and drunk as Maghavan three lakes of Soma, all the gods raised as it were a shout of triumph to Indra because he slew the Dragon.” (V. 20. 8). Horse-sacrifice is described in I. 162, where the immolators are asked to “dress the sacrifice with perfect cooking.” The custom of entertaining a distinguished guest with the meat of a bull or a barren cow, as we find in the time of the Brahmanai (S. P. Br. III. 4. 1. 2; Ait. Br. I. 3. 4), must have been in existence in the time of the Rigveda. Then at wedding ceremonies “oxen were slain,” evidently for the feeding of |the invited guests (X. 85. 13). From the Brahmanas we learn that the sage Agastya slaughtered one hundred bulls at a sacrifice (Tait. Br. II. 7. 11. 1; Panch. Br. XXI. 14. 5). Ya jnavalkya, the greatest sage and philosopher of his time, was fond of eating the flesh of f milch-cows and bullocks if it was tender (S. P. Br. III. l. 2. 21). The Rigvedic Indians, however, were conscious of the great usefulness of the cow as a giver of milk and as a medium of exchange, and so were loathe to make indiscriminate destruction of this useful animal. Hence the name aghnya, not to be slain, was sometimes given to the cow in the Rigveda and some sanctity was attached to her, as in VIII. 90. 15 : “The Mother of the Rudras, Daughter of the Vasus, Centre of Nectar, Sister of the Adityas, to folk who understand I will proclaim it — injure not Aditi, the Cow, the sinless.” In some passages there is mention of the Cosmic Cow, as “in the Cow’s home was born the Great Eternal” (III. 55. 1), of cows as Heaven and Earth (I. 146. 3</p>
+<p>; IX. 70. 6), of cows as rain-clouds (III. 1. 7</p>
+<p>; 55. 16), of cows as rays of light (V. 45), etc., etc. In fact, the beginnings of such tender feeling for the cow can be traced to Indo-Iranian times (Macdonell, Hist, of Sanskrit Literature, p. 68).</p>
+<p>As regards drink, the Rigvedic sages had a great fondness for the fermented juice of Soma plant, which was a highly favourite drink both of gods and men. The whole of the ninth book of the Rigveda is devoted to the praise of Soma. A rishi thus sings of Soma “These glorious drops that give me freedom have I drunk. Closely they knit my joints as straps secure a car. Let them protect my foot from slipping on the way : yea, let the drops I drink preserve me from disease.” (VIII. 48. 5). The rishis had also little aversion to the drinking of Sura, a kind of spirituous liquor made by vintners probably from barley or rice and kept stored in jars and skin vessels (I. 116. 7; 191. 10). “First have the liberal gained a fragrant dwelling, and got themselves a bride in fair apparel. The liberal have obtained their draught of Sura wine and conquered those who, unprovoked, assailed them.” (X. 107. 9). At the same time they were alive to the evil effects of drunkenness and so classed wine with dice as an evil temptation (VII. 86. 6). While Soma was associated with religious ceremonies, Sura was essentially a drink of ordinary life (Tait. Br. I. 3. 3. 2). Rules of Marriage</p>
+<p>In the Rigveda restrictions on marriage seem to have been of the simplest kind. The rules of exogamy in respect of Gotra, etc., which were rigidly laid down in the Grihya and Dharma Sutras, were not evidently in existence in the Rigvedic age. The word Gotra occurs several times in the Rigveda in the sense of a cowstall or herd, but never to denote a clan or gens as in the later literature. Only two kinds of marriage were directly forbidden, of brothers and sisters, and of parents and children. Thus the wooing of Yama by his sister Yami (X. 10), the wedding of Prajapati and his daughter (X. 61), the sexual connections between Pushan and his mother (VI. 55) are noticed with disapproval. Such incestuous connections are explained mythologically or allegorically in the Brahmanas (e. g. S. P. Br. I. 7. 4. 1 , Panch. Br. VIII. 2. 10); which is probably true. At the most, it may be conceded that these legends are reminiscences of a long past primitive age, but they certainly do not refer to practices current in the time of the Rigveda. Yama’s refusal is emphatic because “they call it sin when one does approach his sister for intercourse” (X. 10.</p>
+<p>There were no definite restrictions on intermarriage between the different classes of the Aryan race ; in fact there was no necessity, as the different groups in society, whatever might be their occupations, were by complexion, features, language and creed practically homogeneous. Nowhere in the Rigveda is any mention of a Vaisya being regarded as less pure than a Brahman, and of social intercourse between the two as degrading to the latter. Actual examples of mixed marriage are not found in the body of the Rigveda because caste in its present sense did not exist at the time. But from the later traditions about many of the Rigvedic persons making such marriages, as we learn from the Brahmanas and the Epics, it is inferred that such marriages, especially between Brahman and Kshatriya, were very common in Rigvedic times. Some of the names like Yayati and Devayani, Dushyanta and Sakuntala, might or might not be historical, but the currency of their stories indicates the prevalence of the custom alluded to therein. Other cases like Rishi Syavasva marrying the daughter of king Rathaviti, as told by the commentator on Rig. V. 61; king Asanga having as wife a lady of the Angirasa family (VIII. 1. 34); and the sage Kakshivan marrying the daughters of king Svanaya and celebrating the liberality of his father-in-law (I. 126), appear to be historical. As the non-Aryans, Dasas or Sudras, came into contact with the Aryan people in general either as hated enemies or despised slaves and not as friends or fellow-citizens, and as the number of slaves captured and retained for service was yet small, the colour question, the fear of the whites being tainted and swamped by the blacks, did not become acute. Hence there was no necessity for stringent regulations in this period, unlike in the following, to prevent intermixture between the Aryans and the Dasas or Sudras. It must be imagined that the colour and culture differences existing between the two races were a sufficient barrier against regular unions between the two, though not against irregular connections between the white masters and the black female slaves producing cross-breeds, who remained unrecognised among their mothers’ people. That even priests, not to speak of kings and nobles, kept numbers of slave girls as concubines in the Rigvedic age is clearly indicated by passages like VIII. 19. 36, which states that king Trasadasyu gave fifty slave girls as badhus to the sage Sobhari-Kanva. This probably accounts for the fact that even the lowest classes in the Punjab have finer noses than those of some of the highest castes in other provinces. Mixed castes produced by the unions of persons belonging to different castes are not to be met with in the Rigveda, because such marriages, particularly among the three higher castes, were freely allowed, and the children invariably took the ranks of their fathers. There is no mention of a fifth caste or untouchable caste like the Nishadas, Chandalas, etc.* Child marriage not the practice</p>
+<p>Child marriage or the compulsory marriage of a girl before the age of puberty seems to be unknown to the Rigvedic people. There is no text in the Rigveda speaking approvingly of such a custom. On the contrary, the profuse allusions to amours between young men and maidens (kanyas), to the right of selection of a husband which was sometimes allowed to a maiden, to unmarried girls who grew old in the house of their parents, indicate that marriage normally took place between grown-up young men and women. Elopement with a lover and subsequent marriage with him, sometimes even against the wishes of her<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">8</a></sup> parents, as in the case of Purumitra’s daughter Kamadyu with Vimada, was not a rare occurrence, and is not disapprovingly spoken of in the hymns (I. 117. 20 ; X. 39. 7). The wedding hymns (X. 85.) and the ritual described therein clearly presume a real marriage, and not a nominal one, in which the brides have their desires fully awakened, and join their husbands as willing partners for shouldering the responsibilities of life and for bearing children. An essential feature of the wedding was the going of the bride with the bridegroom and her taking over the responsibilities of her husband’s household on the second day, the consummation usually taking place on the third day after marriage. The bride was asked to “go to the house to be the household’s mistress and speak as lady to the gathered people... and closely unite thy body with this man, thy lord.” “0 Pushan, send her on as most auspicious, her who shall be the sharer of my pleasures ; her who shall twine her loving arms about me and welcome all my love and my embraces.” (X. 85. 26, 37).</p>
+<p>The following verses are to be recited by the bridegroom in the course of the wedding ceremony : “Hirst, Soma had thee for his bride; the Gaftidharva obtained thee next; Agni was th|p third husband ; thy fourth husband ami I, a son of man. Soma gave thee to the Gandharva; the Gandharva gave thee to (Agni, and Agni has given thee to me, for wealth and sons.” (Rig. X. 85. 40-41). Sayana’s commentary on these verses runs as follows : “Soma possesses a girl so long as the desire for sexual intercourse has not arisen in her; when it has begun the Gandharva takes her and then transfers her to Agni from whom man obtains possession of her for producing wealth and sons.” The explanation is more clear in the Atrisamhita : “When hair has appeared Soma (i.e. the Lord of the Vegetable world) enjoys a maiden; the Gandharva (i.e. the Spirit of Graces) enjoys her when the breasts are developed; and Agni (i.e. Fructifier) enjoys her when she has had the menstrual discharge.” The verses would lose all their meaning in case of marriage before puberty. Remarriage of woman</p>
+<p>No aversion is expressed anywhere in the Rigveda to the remarriage of widowed women. Probably the custom of a widow marrying the brother of her deceased husband was general, and hence the word Devara, literally meaning second husband, according to Yaska’s Nirukta, coming to denote a woman’s brother-in-law. When the dead body was going to be burnt or buried, the dead man’s brother seized the widow with the following verse : “Arise, woman, thou art lying by one whose life is gone ; come to the world of the living away from thy husband, and become the wife of him who grasps thy hand and woos thee as a lover.” (X. 18. 8).* This custom is again referred to in X. 40. 2, where a widow is said “to draw her husband’s brother in bed.” Some scholars seek to find from certain passages in the Rigveda, especially X. 85. 37-38, where husbands in the plural number are mentioned in connection with a single wife, the sanction of polyandry at that time, but specific instances are not mentioned. The case of Rodasi (Lightning) being the common wife of the Maruts (I. 167) is probably an allegory. The Epic literature, however, supplies us with several instances, which indicates that probably at some time or other some form of polyandry had been in existence among the Indo-Aryans. Besides Hie later case of the five Pandavas marrying one wife, the Mahabharata records the stories of a Brahman lady, Jatila Gautami, marrying seven rishis; of Marisa becoming the common wife of the ten Prachetas (I. 197); and of<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">9</a></sup> Madhavi of the family of Yayati being married by four different kings, Haryasva, Divodasa, Usinara and Viswamitra (V. 110). Brahman husbands did not think that their wives became impure and unacceptable in case of their abduction by others of any caste. In fact, they piteously clamoured for the restoration of their abducted wives, whoever might be the outragers and whatever the period of detention (Rig. X. 109). Children born of illicit unions were not outcasted. One such child left by his mother, an “unwedded damsel,” in an ant-hill was saved by Indra and became a rishi of fame (IV. 19. 9; 30. 16). Position of woman in the Rigveda</p>
+<p>One of the causes of the caste system becoming so rigid and assuming so much of its dark complexion in later times was the want of respect for the feelings and. rights of the female sex. If women had been allowed to enjoy more liberty in the matter of the choice of their husbands, the formation of water-tight compartments of caste would have been prevented, a Brahman husband treating his Sudra wife as “a corpse” and her . fellows as unclean would have been impossible, a decrepit Kulin Brahman of Bengal marrying one hundred wives would have been unimaginable. The beginnings of this mental attitude, the arrogance of the male sex, however, like those of many other factors associated with the growth of caste, can be traced back to the Rigveda. The Rigvedic society is essentially patriarchal. Among scores of deities the only important female was Ushas. The whole Vedic literature emphasises the necessity for women to give birth to male children in preference to female, as a son was “the cancellor of his father’s debt to his forbears.” (Rig. VI. 61. 1). Indra is besought to give ten sons to the newly-wedded bride (X. 85. 45). ‘Sonlessness’ was regarded as equivalent to want of property, and prayers were made to gods “not to give us up to poverty, want of brave sons, and lack of cattle, but to help us to strength, wealth in progeny, abundance in sacrifice.” (III. 16. 5-6). This was because sons served not only to defend the interests of the family against enemies and to keep up the continuity of the lines but to prevent the dead ancestors from starving in the next world, as sons alone could offer oblations to the manes. A woman is supposed to be never able to take care of herself so that after her father’s death she had to live under the guardianship of her brother till her marriage, as otherwise she would go astray (I. 124. 7).</p>
+<p>While polyandry was going out of fashion, polygamy was very common. Thus the rishi Chyavana married, a number of maidens in old age (I. 116. 10). There is mention of rival wives in ordinary families in many passages (I. 105. 8</p>
+<p>; I. 62. 11; X. 101. 11). The result was sometimes very bitter for the husband (I. 105. 8), and charms were often used by women “wherewith one quells the rival wife and gains the husband for oneself Blow thou the rival wife away and make my husband only mine. . . And she who is my rival wife is lower than the lowest dames. Her very name I utter not.” (X. 145. 1-4). A wife was regarded as property over whose person the husband (called Pati or lord) had complete control, and possession of whom could be obtained by others in war (V. 31. 2; VIII. 46. 33) and gambling (X. 34). The cruelty, neglect and desertion by husbands was sometimes requited by wives proving faithless to their ‘lords’ and entertaining secret lovers (IV. 5. 5). The mentality of the Brahman hymn-makers towards their womenfolk can be judged from remarks like the following : “With women there can be no lasting friendship; hearts of women are like those of hyenas.” (X. 95. 15). “Indra himself hath said, The mind of woman brooks not discipline, her intellect hath little weight.” (VIII. 33. 17). Such remarks, however, which only reflect the eternal sex antagonism throughout the world and which could meet with fitting retorts had the pen been in the hands of the other sex, do not imply any ritual contempt or ceremonial impurity for woman. On the other hand, the encomiums bestowed on women in the Bigveda are very liberal, and more frequent than flippant remarks. The fact that “a wife is home and dwelling... Thy joy is in thy home, thy gracious consort” (III. 53) was well understood by the husband of the time, to whom his wife was ever dear (I. 73. 3).</p>
+<p>As compared with that in later times, the position of woman in the Rigvedie period was not degraded. Side by side with instances of polygamy and moral laxness, monogamy is help up as an ideal (1. 124. 7 ; IV. 3. 2; X. 71. 4), and a large part of the wedding hymns treats of the marriage-tie with great reverence, and lays down the rule of conjugal fidelity on both the husband and the wife. After marriage the wife went “to the husband’s house to be the mistress of his household... to bear full sway over the husband’s father, the husband’s mother, and rule supreme over his sister and over his brothers.” (X. 85. 26, 46). The wife could take part, in religious ceremonies as an equal partner (Patni) of her husband, and offer joint libations to the gods. “Praiseworthy blessing hast thou laid upon the pair who with uplifted ladle serve thee, man and wife.” (I. 83. 3). “Couples desirous of thy aid are storming thee, pouring their presents forth to win a stall of kine, pouring gifts, Indra, seeking thee.” (I. 131. 3). “0 gods, with constant draught of milk, husband and wife with one accord press out and wash the Soma juice.” (VIII. 31. 5). Agni, in whose worship the wife of the sacrifice!’ bore an important part, is called “the lord of matrons.” (I. 66. 4). From Rig. V. 28 we learn that ladies, like Visvavara, could not only compose verses but even perform the function of a priest at a sacrifice. Ghosha (X. 39), Loparnudra (I. 179) and Apala (VIII. 80) composed hymns and rose to the rank of rishis. The last-named lady also offered the Soma libation to India and was cured of her skin disease for which she had been abandoned by her husband. Women also took active part as companions to their husbands in fighting. Thus Mudgalani, wife of the sage Mudgala, drove the car of her husband, and fought successfully with arms against robbers (X. 102). Vispala, a queen, lost her leg in a battle and obtained an iron leg through the grace of the Asvins (I. 116. 15; X. 39. 8). Women were not debarred from attending public assemblies and festivals' 'as “from olden time the matron goes to feast and general sacrifice” (X. 86. 10), and “dames come to an assembly.” (X. 168. 2). When out of the house probably they had to cover themselves with some cloak which veiled them from the gaze of strangers (VIII. 33. 19).</p>
+<p>While a woman could not share with her brother the paternal inheritance (III. 31. 2). she possessed the right of being maintained in the house of her brother till marriage. After the death of her husband she could either produce children by the system of Niyoga or levirate to inherit his property or remarry to find a fresh maintenance and shelter. Besides, the practice of adoption of a male child was looked upon with disapproval, as it is declared, “No son is he who springs from others; lengthen not out the pathways of the foolish. Unwelcome for adoption is the stranger, one to be thought of as another’s offspring, though grown familiar by continual presence.” (VII. 4. 7-8). In case of failure of male heirs of the body daughters’ sons were regarded good heirs (III. 31. 1). In these circumstances and in view of the fact that a daughter could live a life of maidenhood in her father’s house till death without any reproach, the legal position of a daughter in the family was certainly not unfavourable.</p>
+<p><em>Scan pages 56–98 of the <a href="https://archive.org/details/in.ernet.dli.2015.24552">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p56-1">
+<p>littled the significance of the Purusha Sukta&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>For a discussion of the chronology, vide the author’s f A ry an isat ion of India” ch. iii.&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>See also Oldenberg, Religion des Veda, 373 et seq, and Geldner, Vedische Studien II.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>In modern times the Upanayana practically means the investment with the sacred thread or Yajnopavita. According to Tilak (Orion, 146) the earliest reference to Yajnopavita is found in the Taittiriya Aranyaka (II. 1), where it is described as consisting of a piece of skin or cloth worn in a certain manner and not a thread twisted in a particular manner as in Manu (II. 44).&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>The Mahabharata (Anushasana, 4) and several Puranas repeat an amusing story to account for Viswamitra’s rising to Brahmanhood from the Kshatriya rank. Satyavati, a daughter of Kshatriya parents, had been married to a Brahman sage, Richika. Both she and her mother desired to bear male children of good merits and requested Richika to exercise his supernatural powers for that purpose. He prepared two dishes with magical powers, one for his wife which would make her give birth to a son with the highest qualities of a Brahman and another for his mother-in-law to obtain a son with high&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>of the helots in ancient Greece or of the Negroes&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>Vide the author’s "Aryanisation of India,” Ch. V.&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>This state of things is remembered in the Mahabharata (Anushasana, 44) which declares —</p>
+<p>“fag 4M fa srsmsrgfaT wtg</p>
+<p>gvift «nfari*fa 11”&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>See Sayan a* s commentary on this verse in the Taittiriya Samhita VII. i. 4. Rig. X. 40.2 Sayana’s commentary on the second part of the verse</p>
+<p>t mk Yaska here explains Devara (husband’s brother) as srr; or second husband.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-i-the-caste-system.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. CHAPTER I: The Caste System">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I: The Caste System
+</div>
+</div>
+</a>
+<a href="chapter-iii-caste-during-the-brahmana-period.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. CHAPTER III: Caste during the Brahmana Period">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. CHAPTER III: Caste during the Brahmana Period
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
