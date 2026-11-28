@@ -1,0 +1,867 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg941-text/satapatha-brahmana.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="fifth-kanda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. SATAPATHA-BRAHMANA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-satapatha-brahmana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. SATAPATHA-BRAHMANA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books Of East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. SATAPATHA-BRAHMANA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="satapatha-brahmana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. SATAPATHA-BRAHMANA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-satapatha-brahmana" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 SATAPATHA-BRAHMANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fifth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIFTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SIXTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SEVENTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="plan-of-fire-altar-agnikshetra.html" class="md-nav__link">
+<span class="md-ellipsis">
+PLAN OF FIRE-ALTAR (AGNIKSHETRA)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-satapatha-brahmana" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 SATAPATHA-BRAHMANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-satapatha-brahmana">Chapter 1: SATAPATHA-BRAHMANA<a class="headerlink" href="#chapter-1-satapatha-brahmana" title="Permanent link">&para;</a></h1>
+<h2 id="11-satapatha-brahmana">1.1 SATAPATHA-BRAHMANA<a class="headerlink" href="#11-satapatha-brahmana" title="Permanent link">&para;</a></h2>
+<p>a manner superabundant.</p>
+<p>It is probably in this sense that calls the overnight performance La/y.</p>
+<p>of the last day of an ahina (e. g. the Dvada^aha) the ya^Tzapu^Ma, is to fall beyond the month sacrifice, which tail of the which, from the time the the ahina for initiation, last. The A ptorya ma-sacrifice represents an amplified form sho&lt;fa.ri-stotra and of the the</p>
+<p>Atiratra.</p>
+<p>requires the ceremonies connected with it as a necessary element of its performance whilst its distinctive feature consists in four and and additional chanted</p>
+<p>(atirikta-)</p>
+<p>stotras</p>
+<p>^astras,</p>
+<p>A^vina-i-astra, the concluding recited the after recitation</p>
+<p>These four chants are arranged of the Atiratra.</p>
+<p>in such a manner each that successive chanted stotra different tune, and in a more advanced form of composition, trivrzt (nine-versed) up to the ekavi^^a (twenty-from the one-versed) stoma.</p>
+<p>In the liturgical manuals, the Aptoryama, moreover, performs the function of serving as the<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">1</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">2</a></sup><sup id="fnref:p22-3"><a class="footnote-ref" href="#fn:p22-3">3</a></sup><sup id="fnref:p22-4"><a class="footnote-ref" href="#fn:p22-4">4</a></sup><sup id="fnref:p22-5"><a class="footnote-ref" href="#fn:p22-5">5</a></sup><sup id="fnref:p22-6"><a class="footnote-ref" href="#fn:p22-6">6</a></sup><sup id="fnref:p22-7"><a class="footnote-ref" href="#fn:p22-7">7</a></sup><sup id="fnref:p22-8"><a class="footnote-ref" href="#fn:p22-8">8</a></sup></p>
+<p>XXI Aitar. Ar. IV), and Raivata 1 samans.</p>
+<p>These six samans are employed during the six days'</p>
+<p>sacrificial period called Przsh^ya-sha^/aha, in such a way that one of them, in the in which they are here enumerated, is used for the order first, or Hotrz's, Pr/sh/^a-stotra on the successive days of<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">9</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">10</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">11</a></sup><sup id="fnref:p23-4"><a class="footnote-ref" href="#fn:p23-4">12</a></sup><sup id="fnref:p23-5"><a class="footnote-ref" href="#fn:p23-5">13</a></sup><sup id="fnref:p23-6"><a class="footnote-ref" href="#fn:p23-6">14</a></sup><sup id="fnref:p23-7"><a class="footnote-ref" href="#fn:p23-7">15</a></sup><sup id="fnref:p23-8"><a class="footnote-ref" href="#fn:p23-8">16</a></sup><sup id="fnref:p23-9"><a class="footnote-ref" href="#fn:p23-9">17</a></sup><sup id="fnref:p23-10"><a class="footnote-ref" href="#fn:p23-10">18</a></sup><sup id="fnref:p23-11"><a class="footnote-ref" href="#fn:p23-11">19</a></sup><sup id="fnref:p23-12"><a class="footnote-ref" href="#fn:p23-12">20</a></sup> XX11 the Br /hat forms the 'garbha/ or enclosed saman, of the the Vairupa the 'garbha' of the Agnishzbma-saman third, the Vaira^a that of the first, the S&amp;kvara that of the second, and the Raivata that of the fourth, Przshz7zais doubtless this feature which gives to certain stotra. Soma-days the name of<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">21</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">22</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">23</a></sup><sup id="fnref:p24-4"><a class="footnote-ref" href="#fn:p24-4">24</a></sup><sup id="fnref:p24-5"><a class="footnote-ref" href="#fn:p24-5">25</a></sup><sup id="fnref:p24-6"><a class="footnote-ref" href="#fn:p24-6">26</a></sup><sup id="fnref:p24-7"><a class="footnote-ref" href="#fn:p24-7">27</a></sup><sup id="fnref:p24-8"><a class="footnote-ref" href="#fn:p24-8">28</a></sup></p>
+<p>XX111 composition, the</p>
+<p>Hotri's this tripartite illustrate Przsh//za-stotra, performed in the twenty-one-versed stoma, may be taken</p>
+<p>For example.</p>
+<p>the</p>
+<p>'pr/sh^a,'</p>
+<p>the manuals give the Bnhat-saman, on its original text (Samas tvam id dhi havamahe,' arranged so as to veda II, 159, 160, the Rathantara may be used form verses), though three</p>
+<p>' garbha/</p>
+<p>For the saman, on instead 1 enclosed the</p>
+<p>Vaira^a-saman other hand, the</p>
+<p>(with original text, its</p>
+<p>277-9, *piba somam indra mandatu tva')</p>
+<p>is to be used, a most elaborate tune 2</p>
+<p>, with long sets of stobhas, the musical inserted the ejaculations, text.</p>
+<p>of which stoma twenty-one the seven verses, consists,<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">29</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">30</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">31</a></sup><sup id="fnref:p25-4"><a class="footnote-ref" href="#fn:p25-4">32</a></sup><sup id="fnref:p25-5"><a class="footnote-ref" href="#fn:p25-5">33</a></sup><sup id="fnref:p25-6"><a class="footnote-ref" href="#fn:p25-6">34</a></sup><sup id="fnref:p25-7"><a class="footnote-ref" href="#fn:p25-7">35</a></sup><sup id="fnref:p25-8"><a class="footnote-ref" href="#fn:p25-8">36</a></sup><sup id="fnref:p25-9"><a class="footnote-ref" href="#fn:p25-9">37</a></sup><sup id="fnref:p25-10"><a class="footnote-ref" href="#fn:p25-10">38</a></sup><sup id="fnref:p25-11"><a class="footnote-ref" href="#fn:p25-11">39</a></sup> XXIV below—all the preceding chants, from the Bahishpavamana onward, are remodelled accordance with</p>
+<p>Besides, over and above the three victims of the Sho^a^in-sacrifice, the Va^apeya requires, not only a fourth one, sacred Sarasvati, the goddess of speech, but also a set of seventeen victims for Pra^apati, the god of creatures and procreation. As regards other rites peculiar to the Va^apeya, the most interesting, doubtless, is the chariot-race in which the sacrificer, who must be either of the royal or of the priestly order, is allowed to carry off the palm, and from which this sacrifice perhaps name.</p>
+<p>Professor</p>
+<p>Hillebrandt 1 derives its indeed, would claim for this feature of the sacrifice the character of a relic of an old national festival, a kind of Indian Olympic games;</p>
+<p>and though perhaps there hardly sufficient evidence to bear out it cannot this conjecture, at least be denied that this feature has a certain popular look about Somewhat peculiar are the relations between the V%apeya and the Ra^asuya on the one hand, and between the Va£*apeya and</p>
+<p>BnTiaspatisava on the the other.</p>
+<p>In the first chapter of the fifth book, the author of this part of our Brahma^a at some pains to impress the that the fact is a ceremony of superior value and import to Vag-apeya</p>
+<p>; and hence Katyayana (XV, the Ra§*asuya i, 1-2) has two rules to the effect that the Ra£*asftya may be performed by a king who has not yet performed the Va^apeya.</p>
+<p>These authorities would thus seem to consider the drinking of the a more Va^apeya-cup than sufficient equivalent for the</p>
+<p>; they do not, how- Ra^-asftya, or inauguration of a king ever, say that the Ra^asuya must be performed prior to the Va^apeya, but only maintain that the Va^apeya cannot be</p>
+<p>The Ra^asuya, according performed after the Ra^asuya. to the Brahma^a, confers on the sacrificer royal dignity (ra^ya), and the Va^*apeya paramount sovereignty (sam-</p>
+<p>It might almost seem as if the relatively loose posira^ya). tions here assigned to the Ra^asuya were entirely owing to it is a purely Kshatriya ceremony to which the the fact that<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">40</a></sup></p>
+<p>XXV Brahma^a has no right, whilst the Va^apeya may be performed by Brahma/zas as well as Kshatriyas.</p>
+<p>But on whatever grounds this appreciation of the two ceremonies may be based, it certainly goes right in the face of the rule laid down by A^valayana (IX, 9, 19) that,</p>
+<p>' after performing the Va^iapeya, a king may perform the Ra^asuya, and a Brah-</p>
+<p>With this rule would seem to ma/za the Brzhaspatisava.' accord the relative value assigned to the two ceremonies in the Taittiriya Sa/^hita (V, 6, 2, 1) and Brahma^a (II, 7, 6, 1),</p>
+<p>' samr^sava/ or conaccording to which the Va^apeya is a secration to the dignity of a paramount sovereign, while the Ra£*asuya is called a i.e., according to Saya^a,</p>
+<p>' varu/zasava,' a consecration to the universal sway wielded by Varu/za 1 In much the same sense we have doubtless to understand in which Lazyayana the the rule defines the object<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">41</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">42</a></sup><sup id="fnref:p27-3"><a class="footnote-ref" href="#fn:p27-3">43</a></sup><sup id="fnref:p27-4"><a class="footnote-ref" href="#fn:p27-4">44</a></sup> XXVI The R&amp;^asuya, or inauguration of a king, is a complex ceremony which, according to the Srauta-sutras, consists of a long succession of sacrificial performances, spread over a period of upwards of two years.</p>
+<p>It includes seven distinct Soma-sacrifices, viz. i,the Pavitra, an Agnish/oma serving as the opening sacrifice, and followed, after an interval of a year (during which the seasonal sacrifices have to be performed), by</p>
+<p>3, the Abhishe^antya, an Ukthya-sacrifice, being the consecration (or anointing) ceremony. Then follows i drink of ten/ an Agnishfoma, 3, the Da^apeya, or priests take part in drinking the Somacalled because ten liquor contained in each of the ten cups.</p>
+<p>After another interval during which monthly</p>
+<p>' offerings to the year's beams (i.e. the months)' are made, takes place 4, the Ke^avapaniya, or hair-cutting ceremony, an Atiratra-sacrifice a month fortnight, by</p>
+<p>5, and the followed, after Vyush/i-dviratra, two ceremony the nights'</p>
+<p>of an Agnish/oma and an Atiratra dawning, consisting and</p>
+<p>7, the Kshatra-dhrzti,</p>
+<p>'the wielding finally the (royal) power,' an Agnish/oma performed a month later. The round of ceremonies concludes with the Sautrdmaan, is to make amends object of which for any ish/I the excess committed in the consumption of Soma-liquor. The fifth book completes the dogmatic discussion of the ordinary circle of sacrifices, some less common, or altogether</p>
+<p>A^vamedha such obsolete, ceremonies, the</p>
+<p>(horse-</p>
+<p>Purushamedha (human</p>
+<p>Sarvamedha sacrifice), sacrifice), rule), being dealt with, by way of universal (sacrifice for supplement, in the thirteenth book. With the sixth Ka^ia, we enter on the detailed planation of the Agni^ayana, or building of the fire-altar, a very solemn ceremony which would seem originally to have stood apart from, not actual opposition ordinary the system, but which, the end, sacrificial apparently by some ecclesiastical compromise, was added<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">45</a></sup></p>
+<p>XXV11 the Soma as an important, though not ritual</p>
+<p>The avowed element dispensable, object this ceremony is the super-exaltation of Agni, the</p>
+<p>Fire, who, in the elaborate cosmogenic legend with which this section is identified with Pra^apati, the lord of Generation, begins,</p>
+<p>As the present volume and the source of life in the world.</p>
+<p>Agni^ayana however, only portion the contains, ritual, any further remarks on this subject may be reserved for a future occasion.</p>
+<p>the time when this volume went Since the press, of the Soma myth enriched by the has been literature appearance of an first volume important book, the Professor A.</p>
+<p>Hillebrandt's Vedische</p>
+<p>Mythologie, dealing with Soma and cognate gods.</p>
+<p>is impossible for me discussion of the numerous here to enter into a detailed</p>
+<p>I must content myself for the points in the work, raised present with the remark that I believe Professor Hillebrandt to have established the main point of his fully position, viz. the identity of Soma with the Moon in early Vedic mythology.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="946">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 22–30 of the <a href="https://archive.org/details/wg941">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p22-1">
+<p>prishthas V model for a sacrificial performance with all the Though this mode of chanting has been repeatedly referred</p>
+<p>in the translation and</p>
+<p>notes, a few additional remarks</p>
+<p>subject may</p>
+<p>When</p>
+<p>not</p>
+<p>out</p>
+<p>this</p>
+<p>place</p>
+<p>here.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>form, the stotra performed in&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-3">
+<p>prisht/ia.</p>
+<p>is so arranged</p>
+<p>its</p>
+<p>certain saman that</p>
+<p>(or chanted</p>
+<p>enclosed,</p>
+<p>triplet)</p>
+<p>(embryo), within some other saman the</p>
+<p>'garbha'</p>
+<p>which,</p>
+<p>is chanted a number&#160;<a class="footnote-backref" href="#fnref:p22-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-4">
+<p>prisht/ia.</p>
+<p>(i. e. back, or flanks), as its of times before and</p>
+<p>after the verses of the central saman. The tunes most commonly used for forming the enclosing</p>
+<p>the Rathantara and samans</p>
+<p>Przsh^a-stotra</p>
+<p>are Brz'hat;</p>
+<p>and along with these, four others are singled out to make up the</p>
+<p>Prz*sh//£a-samans</p>
+<p>six</p>
+<p>kut</p>
+<p>viz. the</p>
+<p>igoxnv, Vairupa (with the text Sama-veda</p>
+<p>II, 312-13), Vaira^a (II, 277-9), ^Vakvara 2 (chanted on the Mahanamni verses,&#160;<a class="footnote-backref" href="#fnref:p22-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-5">
+<p>From Ai-valayana's rule (IX, u, 4),</p>
+<p>&lt; If they chant in forming the garbha&#160;<a class="footnote-backref" href="#fnref:p22-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-6">
+<p>form),&#160;<a class="footnote-backref" href="#fnref:p22-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-7">
+<p>prishtka.</p>
+<p>let him (the Hotrz or Hotraka) recite in the same (i. e. in the way the</p>
+<p>stotriyas and anuriipas,'</p>
+<p>it seems, however, clear that the Aptoryama may also be performed without the P^'sh/^as.&#160;<a class="footnote-backref" href="#fnref:p22-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-8">
+<p>The original</p>
+<p>text of the 6akvara-saman is stated (by Sayawa on Aitar. Br.</p>
+<p>; Mahidhara on Va^-. S. X, 14, &amp;c.) to be Sama-veda IV, 13</p>
+<p>II, 1151-3, 'pro shv asmai puroratham,' but the Sama-veda Ganas do not seem to give the tune that period. In that case, however, these stotras are not&#160;<a class="footnote-backref" href="#fnref:p22-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>form 2 performed in the proper&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>przsht/ia.</p>
+<p>i. e. they have no other saman inserted within them, but they are treated like any other</p>
+<p>according to the particular stoma,</p>
+<p>triplet or mode of composition, prescribed for them.</p>
+<p>But, on the&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>with other hand, in the Aptoryama, when performed</p>
+<p>all the Przsh/^as,' not only are a number of stotras chanted in</p>
+<p>{ przsh//£a' element the proper</p>
+<p>form,</p>
+<p>but</p>
+<p>the</p>
+<p>'przsh//£a'</p>
+<p>viz. by the appearance</p>
+<p>itself in yet another way, asserts&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-4">
+<p>Przsh//za-samans</p>
+<p>the</p>
+<p>six</p>
+<p>the</p>
+<p>course</p>
+<p>the</p>
+<p>all</p>
+<p>\:—the</p>
+<p>this way performance</p>
+<p>the</p>
+<p>different</p>
+<p>stotras, Rathantara-tune</p>
+<p>forms</p>
+<p>middlemost</p>
+<p>the</p>
+<p>the</p>
+<p>seven triplets of which the Madhyandina-pavamana is composed;</p>
+<p>the Mahan&amp;mni verses with</p>
+<p>text, but with</p>
+<p>that</p>
+<p>Bibl.</p>
+<p>Ind.</p>
+<p>371). The TaWya Br. XIII, 4 (and comm.), gives minute directions as to the particular padas of the</p>
+<p>first three Malianamni triplets which are</p>
+<p>singled out as of a jakvara (potent) nature, and are supposed to form the</p>
+<p>three stotriya verses of the jakvara-saman, consisting of seven, six, and five padas respectively.</p>
+<p>The ajakvara padas are, however, likewise chanted in their respective places, as is also the additional tenth verse, the five padas of which are treated as mere supplementary (or&#160;<a class="footnote-backref" href="#fnref:p23-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-5">
+<p>filling in ') matter.&#160;<a class="footnote-backref" href="#fnref:p23-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-6">
+<p>That&#160;<a class="footnote-backref" href="#fnref:p23-6" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-7">
+<p>Revati</p>
+<p>The Vara-</p>
+<p>is, the Varavantiya-tune adapted to the&#160;<a class="footnote-backref" href="#fnref:p23-7" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-8">
+<p>verses.&#160;<a class="footnote-backref" href="#fnref:p23-8" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-9">
+<p>awaw na tva</p>
+<p>is named after its original text, Rig-veda I, 27, 1, vantiya-tune</p>
+<p>When used as one of the varavantam* (Sama-veda, ed. Bibl. Ind. I, p. 121). Przsh//£a-samans it</p>
+<p>is not, however, this, its original text, that</p>
+<p>is chanted to it, but the verses Rig-veda I, 30, 13-15, 'revatir n&amp;k sadhamada' (Sama-veda II, 434-6, ed. vol. iv, p. 56), whence the tune, as adapted to this triplet, is usually called Raivata.</p>
+<p>The Raivata-saman, thus, is a signal instance of the use of&#160;<a class="footnote-backref" href="#fnref:p23-9" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-10">
+<p>saman the term&#160;<a class="footnote-backref" href="#fnref:p23-10" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-11">
+<p>in the sense of a chanted verse or triplet.&#160;<a class="footnote-backref" href="#fnref:p23-11" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-12">
+<p>The statement, in part</p>
+<p>ii, p. 403 note (and repeated in the present part, p. 6, note 2), that, while the Pr*sh/&gt;&amp;a-stotras of the Abhiplava-shadaha are performed in the ordinary (Agnishfoma) way, the PrzshMya-shaakha requires their performance</p>
+<p>proper</p>
+<p>In both kinds of</p>
+<p>the</p>
+<p>Yrishtfta.</p>
+<p>form,</p>
+<p>not</p>
+<p>correct.</p>
+<p>in the ordinary way sha^/aha, the PrzshMa- stotras are performed</p>
+<p>(viz. in the Agnish/oma</p>
+<p>or Ukthya way, see</p>
+<p>p. 4 note)</p>
+<p>but whilst,</p>
+<p>the</p>
+<p>Abhiplava, the Rathantara and Brz'hat samans are used</p>
+<p>for the Hotrz's Przsh/^a-stotra on</p>
+<p>different P/Vsh^a-saman on alternate days, the P^z'sh/^ya-shaafaha requires a</p>
+<p>The two kinds of sha^/ahas also differ entirely in regard each of the six days. to the sequence of stomas prescribed for the performance of the stotras.&#160;<a class="footnote-backref" href="#fnref:p23-12" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>sarvaprzsh^a,' or one performed</p>
+<p>Then, as regards with</p>
+<p>the</p>
+<p>the</p>
+<p>par-</p>
+<p>(six)</p>
+<p>PrzshzVzas.</p>
+<p>all</p>
+<p>are chanted</p>
+<p>in the proper</p>
+<p>that ticular</p>
+<p>stotras</p>
+<p>'pr/sn^Zza' form, these include not only the four so-called</p>
+<p>Przsh//za-</p>
+<p>of the midday</p>
+<p>four A^ya-</p>
+<p>service, but</p>
+<p>the stotras</p>
+<p>also stotras of the morning service, as well as the Agnish/oma-saman and the three Uktha-stotras of the evening service,</p>
+<p>first fifteen stotras with the exception of</p>
+<p>all the in short,</p>
+<p>Of the stotras which succeed the three Pavamana-stotras.</p>
+<p>other hand—viz.</p>
+<p>Ukthas, on the</p>
+<p>the</p>
+<p>the</p>
+<p>Sho^a^in, the twelve chants of the three night-rounds, the Sandhi-stotra, and the four Atirikta-stotras—not one</p>
+<p>is performed in the</p>
+<p>How&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>przshz7za</p>
+<p>form.</p>
+<p>the</p>
+<p>several</p>
+<p>verses</p>
+<p>the</p>
+<p>often&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>garbha&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-4">
+<p>przsh/^a-saman/</p>
+<p>and</p>
+<p>to be</p>
+<p>those</p>
+<p>the</p>
+<p>are chanted, of course depends, in each case, not only on the particular stoma which has to be performed, but also on the particular mode</p>
+<p>(vish/uti) prescribed, or</p>
+<p>selected,</p>
+<p>for</p>
+<p>Thus,</p>
+<p>Agya-stotras the</p>
+<p>stoma.</p>
+<p>while</p>
+<p>the</p>
+<p>four</p>
+<p>are</p>
+<p>all chanted</p>
+<p>the</p>
+<p>the</p>
+<p>pa;?^ada^a,</p>
+<p>fifteen-versed-stoma four Pr/sh/Zza-stotras are to be performed in the ekavimsa.</p>
+<p>twenty-one</p>
+<p>katurvimsa</p>
+<p>twenty-four</p>
+<p>the</p>
+<p>verses),</p>
+<p>ka.tuska.tva,n7nsa. (of forty-four verses), and the verses), the</p>
+<p>Now ash/a^atvaw/zi-a (of forty-eight verses)</p>
+<p>respectively. whenever, as in the case of the pa/z^adaj-a and the ekavi//^astomas, the number of verses is divisible by three, one third of the total number of verses is usually assigned to each of</p>
+<p>stotra, and</p>
+<p>over the the</p>
+<p>three</p>
+<p>distributed</p>
+<p>parts</p>
+<p>the respective (three or sometimes four) verses of that saman 2&#160;<a class="footnote-backref" href="#fnref:p24-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-5">
+<p>Either the Rathantara or the Brz'hat also forms the&#160;<a class="footnote-backref" href="#fnref:p24-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-6">
+<p>przsh^a,' or enclosing saman, of the first PmhMa-stotra.&#160;<a class="footnote-backref" href="#fnref:p24-6" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-7">
+<p>Whenever the stotra is not performed in the&#160;<a class="footnote-backref" href="#fnref:p24-7" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-8">
+<p>przsh///a ' form, but consists</p>
+<p>triplet, the repetitions required to make up the number of of a single saman or verses implied in the respective stoma, are distributed over the three verses of</p>
+<p>in such a way that the whole saman</p>
+<p>is chanted thrice, each time the saman</p>
+<p>The usual form in which with various</p>
+<p>repetitions of the</p>
+<p>the</p>
+<p>single verses.&#160;<a class="footnote-backref" href="#fnref:p24-8" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>garbha/ and verses would</p>
+<p>thus</p>
+<p>to the share of the</p>
+<p>fall&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>as chanted before seven verses to that of the&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>prishtfta,,&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-4">
+<p>garbha/ and after the</p>
+<p>Thus, in accordance with the formula set forth in p. xxii, note 2, the three verses (a, b, c) of the Br/hat would be chanted in the form aaa-bbb-c ; then&#160;<a class="footnote-backref" href="#fnref:p25-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-5">
+<p>garbha ') in the form the verses of the Vaira^*a-saman (as</p>
+<p>and</p>
+<p>form a-^bbb-ccc</p>
+<p>again</p>
+<p>the</p>
+<p>the</p>
+<p>Brz'hat</p>
+<p>finally</p>
+<p>total number of verses of which aaa-b-ccc.</p>
+<p>Stotras, the</p>
+<p>divisible by</p>
+<p>not</p>
+<p>course</p>
+<p>three,</p>
+<p>require</p>
+<p>slightly</p>
+<p>Thus, of the third Pr/sh/^a-stotra, different distribution. the stoma of which consists of forty-four verses, the two&#160;<a class="footnote-backref" href="#fnref:p25-5" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-6">
+<p>obtain parts of the&#160;<a class="footnote-backref" href="#fnref:p25-6" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-7">
+<p>prisht/ia.</p>
+<p>fifteen verses each, whilst&#160;<a class="footnote-backref" href="#fnref:p25-7" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-8">
+<p>garbha&#160;<a class="footnote-backref" href="#fnref:p25-8" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-9">
+<p>has only fourteen verses for its share. the The Va£*apeya, the</p>
+<p>last of the seven forms of a com-</p>
+<p>independent</p>
+<p>Soma-sacrifice,</p>
+<p>occupies plete</p>
+<p>position beside the Atiratra and Aptoryama, whose special</p>
+<p>features it does not share.</p>
+<p>Like them,</p>
+<p>starts from the Sho^/a^in,</p>
+<p>(sixteenth) chant (and recitation) of to the characteristic which it adds one more stotra, the Va£*apeya-saman, chanted</p>
+<p>Saptada^a (seventeen-versed)</p>
+<p>the</p>
+<p>Brzhat-tune,</p>
+<p>in the</p>
+<p>followed by the stoma, and</p>
+<p>recitation of the Va^apeya-</p>
+<p>The Saptada^a-stoma, indeed, is so ^astra.</p>
+<p>characteristic</p>
+<p>sacrifice that—as has been&#160;<a class="footnote-backref" href="#fnref:p25-9" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-10">
+<p>note</p>
+<p>set forth at</p>
+<p>this ekavi//wa is performed may be represented by the formula aaa-bbb-c</p>
+<p>; a-bbb-</p>
+<p>; aaa-b-ccc, making together twenty-one verses. cec&#160;<a class="footnote-backref" href="#fnref:p25-10" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-11">
+<p>Ajval.</p>
+<p>.Sr. IX, 3, 4-5.</p>
+<p>It is given somewhat imperfectly in the ed. Bibl. Ind. V, p. 391.&#160;<a class="footnote-backref" href="#fnref:p25-11" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Vedische Mythologie, p. 247.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Whomsoever the Brahma/zas Va^apeya (VIII, 11,</p>
+<p>1), viz. and kings (or nobles) may place at their head, let him perform the Va^apeya/</p>
+<p>All these authorities, with the exception of the .Satapatria-Brahma/za and Katyayana, are thus</p>
+<p>in making the Va^*apeya a preliminary ceremony, agreed performed by a Brahma^a who is raised to the dignity of a Purohita, or head-priest (so to speak, a minister of worship,</p>
+<p>court-priest), or by a king who and</p>
+<p>is elected paramount sovereign by a number of petty ra^as</p>
+<p>sacrifice being</p>
+<p>this in due time</p>
+<p>followed by</p>
+<p>installation and</p>
+<p>the</p>
+<p>respective consecration ceremony, viz. the BrzTiaspatisava, in the case</p>
+<p>; and the Ra^asuya, of the Purohita</p>
+<p>in that of the king.</p>
+<p>Brzliaspatisava, which these</p>
+<p>regard</p>
+<p>the</p>
+<p>authorities place on an</p>
+<p>R&amp;g-asuya, our Brahma/za</p>
+<p>equality with the</p>
+<p>in a somewhat awkward</p>
+<p>position, and finds</p>
+<p>it gets</p>
+<p>itself</p>
+<p>1, 19) by simply out</p>
+<p>difficulty</p>
+<p>identifying</p>
+<p>its</p>
+<p>the Va^apeya, and making the the</p>
+<p>BrzTiaspatisava with Va^apeya&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>the</p>
+<p>itself to be</p>
+<p>consecration</p>
+<p>of BrzTiaspati and Katyayana (XIV,</p>
+<p>r, 2) compromises matters by combining the two ceremonies in this way that he who performs the Va£*apeya is to perform the Bnhaspatisava</p>
+<p>for a</p>
+<p>fortnight before and after the Va^apeya.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-3">
+<p>Cf. £ankh. *Sr. XV, 13, 4,&#160;<a class="footnote-backref" href="#fnref:p27-3" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-4">
+<p>for it is Varuwa whom they consecrate.'&#160;<a class="footnote-backref" href="#fnref:p27-4" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>The Brahma/za (V. 5,</p>
+<p>2), however, would rather seem to dispense with this interval by combining the twelve oblations so as to form two sets of six each.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="fifth-kanda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. FIFTH KANDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. FIFTH KANDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
