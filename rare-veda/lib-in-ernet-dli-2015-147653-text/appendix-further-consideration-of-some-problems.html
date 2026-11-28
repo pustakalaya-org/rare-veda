@@ -1,0 +1,1677 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-147653-text/appendix-further-consideration-of-some-problems.html">
+<link rel="prev" href="chapter-xi-the-schools-of-buddhism.html">
+<link rel="next" href="notes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-further-consideration-of-some-problems_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Philosophy Vol.1 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-vedic-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I: THE VEDIC PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-hymns-of-the-rg-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II: THE HYMNS OF THE RG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-transition-to-the-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III: TRANSITION TO THE UPANISADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-philosophy-of-the-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV: THE PHILOSOPHY OF THE UPANISADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-materialism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V: MATERIALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-the-pluralistic-realism-of-the-jainas.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI: THE PLURALISTIC REALISM OF THE JAINAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-the-ethical-idealism-of-early-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII: THE ETHICAL IDEALISM OF EARLY BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-epic-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII: EPIC PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-the-theism-of-the-bhagavadgita.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX: THE THEISM OF THE BHAGAVADGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-buddhism-as-a-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X: BUDDHISM AS A RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-the-schools-of-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI: THE SCHOOLS OF BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-further-consideration-of-some-problems.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-further-consideration-of-some-problems_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-further-consideration-of-some-problems_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-further-consideration-of-some-problems">APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS<a class="headerlink" href="#appendix-further-consideration-of-some-problems" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-further-consideration-of-some-problems_1">APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS<a class="headerlink" href="#appendix-further-consideration-of-some-problems_1" title="Permanent link">&para;</a></h2>
+<p>The Method of Approach—The Comparative Standpoint—The Upani- 9ads—Early Buddhism—The Negative, the Agnostic and the Positive Views—Early Buddhism and the Upani^ads—^The Schools of Buddhism —NagSrjuna’s</p>
+<p>Reality—SunyavSda</p>
+<p>Theory and</p>
+<p>Advaita the Vedanta.</p>
+<p>book on has been</p>
+<p>Indian</p>
+<p>Philosophy kindly received, thank my critics for their and take opportunity this appreciation and sympathy.</p>
+<p>propose to deal here with a few controversial issues that the first volume has raised, such the value as the method philosophical interpretation,</p>
+<p>^ theO te^hing the</p>
+<p>Upanisads, the comparative studies, ojf alleged atheism of Bude^a) mi^he mefapl^sics of N§^rjun^^</p>
+<p>The historian of philosophy must approach his task, not as a mere philologist or even as a scholar but as a philosopher who uses his scholarship as an instrument to wrest from words</p>
+<p>A mere regards them.</p>
+<p>linguist underlie thoughts that the the views of ancient Indian thinkers as so many fossils lying scattered throughout the upheaved and faulty strata of the history of philosophy, and from his point of view any interis dismissed pretation which makes them alive and significant</p>
+<p>A philosopher, on the other hand, as far-fetched and untrue. realises the value of the ancient Indian theories which attempt to grapple with the perennial problems of life and treats them not as fossils but as species which are remarkably persistent. The reactions of the human mind to the problems of philosophy</p>
+<p>Dialogues</p>
+<p>Upanisads the the which recorded are Buddha are to be met with in a reincarnated form in some of</p>
+<p>Though the the most flourishing systems of the present day. sayings of the ancient Indians may be scattered, ambiguous<sup id="fnref:p672-1"><a class="footnote-ref" href="#fn:p672-1">1</a></sup> and unco-ordinated, there is no reason to assume that then logic was as full of lacunae as are their literary remains. is the task of creative logic, as distinct from mere linguistic together the analysis, piece scattered data, interpret for us the life they harbour and thus free the soul from the body. Max Muller wrote: “ What I feel is, that it is not enough simply to repeat the watchwords of any ancient philosophy, which are that we must but easily accessible in the</p>
+<p>Sutras, least make an attempt to bring those ancient problems near to us, to make them our own, and try to follow the ancient thinkers along the few footsteps which they left behind.”</p>
+<p>Collection of facts and the accumulation of evidence are an important part, but only a part, of the task of the historian who attempts to record the manifold adventures of the human spirit.* must pay great attention to the logic of ideas, draw inferences, and which would explanations formulate suggest theories introduce some shapeless mass order into the unrelated</p>
+<p>If the history of philosophy is to be more than a bare facts. catalogue of facts about dead authors and their writings, if it is to educate the mind and enthral the imagination, the historian should be a critic and an interpreter and not a mere mechanical “ ragpicker.”</p>
+<p>The cultivated in both east and west desire now a mutual understanding, and nothing is so useful for it as comparative<sup id="fnref:p673-1"><a class="footnote-ref" href="#fn:p673-1">2</a></sup><sup id="fnref:p673-2"><a class="footnote-ref" href="#fn:p673-2">3</a></sup><sup id="fnref:p673-3"><a class="footnote-ref" href="#fn:p673-3">4</a></sup> ligious Quest of India ” series written by European missionaries living in India, though they mark an advance on the publications of the missionaries of a previous generation, arc not unprejudiced accounts of Indian thought, since they are written with the explicit aim of presenting Christianity as the final goal</p>
+<p>Many of the Western students of Indian thought and quest. of Indian culture are convinced that Indians have been stunted in soul from the beginning and that is quite beyond them to find out for themselves anything worth while in philosophy</p>
+<p>They or religion, not to speak of science, art and literature.</p>
+<p>the Western nations had held all time for that are certain</p>
+<p>They effective culture and philosophising. the monopoly of and superiority estabUsh the higher antiquity attempt of the European civilisation and trace everything great and</p>
+<p>They declare good in Indian thought to the Christian era. that many of the achievements for which the ignorant give</p>
+<p>They credit to the Indian are really borrowings from Greece. are inclined to date the hymns of the Rg-Veda and the civilisation reflected in them much later than Babylonian and Egyptian cultures.</p>
+<p>is inclined to dismiss as unfair</p>
+<p>WTiile the Western scholar</p>
+<p>’’ speculaall attempts to compare the " crude and primitive tions of ancient India with the mature systems of the West, there are not wanting critics in India who feel a sort of old pride injured when they find Indian thought compared with and</p>
+<p>They think matters religion the Western.</p>
+<p>that, far superior to the West, at any</p>
+<p>India philosophy, rate, is jejune and primitive when comand that Western thought pared with the Indian.</p>
+<p>With these judgments one sympathises or not according to</p>
+<p>But mutual understanding is not possible without one’s taste.</p>
+<p>If we are true to mutual respect and sympathy born of it.</p>
+<p>its own share history, we shall see that each nation has had cultural of the inner light and discovery.</p>
+<p>spiritual settled, conviction that he religious imperialist, who has the alone has all the light and others are groping in darkness, can be a safe guide in comparative studies. 1 he reliable interpreter with a empirical method investigation should adopt the</p>
+<p>Whi e imagination.</p>
+<p>and intelligence reasonable exercise in terms of modem thoug he should discuss Indian views and relate them to the problems of the day, he must be cautious and careful in the use of his terms, which may be really different</p>
+<p>He must avoid though apparently equivalent.</p>
+<p>substituting modem arguments for ancient lines of thought.</p>
+<p>In an enterprise of this kind, one is always liable to be accused of reading the one into the other, but there is this difficulty in all historical</p>
+<p>The only safeguard work.</p>
+<p>against is through the this risk</p>
+<p>We should then be able adoption of the comparative method. to bring out what is characteristic of each tradition and appreciate its value.</p>
+<p>Ill</p>
+<p>Many of my critics were puzzled by my discussion of the</p>
+<p>I did not fly a banner and fix a label to my Upanisads, since</p>
+<p>“ illusion,”</p>
+<p>the theory view.</p>
+<p>criticism generally supported by and with</p>
+<p>Saihkara’s metaphysics associated Deussen, led some of my critics to imagine that I was opposed</p>
+<p>My indifference to personal theism made to Saihkara’s view.</p>
+<p>clear to some others that</p>
+<p>I was not equally friendly</p>
+<p>But Ramanuja’s interpretation.</p>
+<p>if one is not a follower of Samkara or of Ramanuja or any other interpreter, classical is assumed that one can only be a reveller in strange un-</p>
+<p>I submit that my interpretation of philosophical confusion. the Upanisads is not an unreasonable one, though it may seem to differ from this or that tradition in this or that point.</p>
+<p>of any explanations overwhelm the teaching</p>
+<p>Scholastic</p>
+<p>We tend</p>
+<p>Socrates with the eyes original genius.</p>
+<p>see</p>
+<p>The Plato, or Plato with the eyes of Aristotle or Plotinus. Upanisads are generally interpreted in the light of one or the endeavour was commentators. other the great show how the Upanisads lent themselves to divergent developments and whether it was not to give a coherent possible account of their teaching which would do justice to the main principles of the two chief interpreters, Samkara and Ramanuja. If we can find a single point of view from which the different interpretations can be reconciled and understood— it may be that no such point of view exists—but if one can be found, it is likely that we can understand the teaching of the Upanisads most the coherent philosophical interpretation, better. view is the most true. (The Upanisads speak with a double voice describing the nature of ultimate reality.</p>
+<p>They sometimes make it the absolute which cannot be characterised by the phenomenal at other times they identify categories;</p>
+<p>it with the supreme person whom we are to adore and worship.</p>
+<p>As the result of this, we have two views about the nature of the world. some passages, the world is regarded as an accident of Brahman (the absolute) and in others as organic to God. A careful these two reader running through perceives tendencies the one which Upanisads, regards the absolute pure being and makes the world an accidental appearance</p>
+<p>(vivarta) it, and the other which looks upon the absolute as a concrete person of whom the world</p>
+<p>The is the necessary expression.* former view is nearer ^amkara*s and the latter nearer Rama-</p>
+<p>I confess that “ it difficult to decide whether it nuja's. the Advaita non-dualism)</p>
+<p>Sarhkara modified the position of Ramanuja that is the final teaching of the parent two only between such reconciliation intelligible apparently discordant notes seems to be through the device</p>
+<p>When we above the duality standpoints.</p>
+<p>rise reality, we tellectual level and intuit the nature of see that is nothing but the absolute, and the world is only the there absolute, and the problem of the relation between the two does not arise, since the absolute and the world are not two distinct</p>
+<p>When we envisage the entities which require to be related. absolute from the human end, through the logical categories, we tend to view it as a whole which binds together the different is looked upon</p>
+<p>The elements absolute as a personal God by whose power of self-expression or maya the world and</p>
+<p>The as pure being the absolute</p>
+<p>(^arhkara) sustained.</p>
+<p>are the intuitional and the absolute as a person (Ramanuja)</p>
+<p>supreme the one representations fact. 3 intellectual these two lines of thought cross and re-cross in the Upanisads, Saihkara and Ramanuja were able to support their views from</p>
+<p>As we shall see, Sarhkara adopts this device of a duality them. of standpoints in attempting to harmonise the different texts of the Upanisads.<sup id="fnref:p676-1"><a class="footnote-ref" href="#fn:p676-1">5</a></sup><sup id="fnref:p676-2"><a class="footnote-ref" href="#fn:p676-2">6</a></sup></p>
+<p>In my account of early Buddhism,</p>
+<p>I attempted to make out that^t of the thought only restatement the with a new emphasis.* In spite of the absence iJpan4ads of any specific reference to the Upanisads, it is admitted that of Buddha influenced by the teaching considerably the thought of the Upanisads.^</p>
+<p>Indifference to Vedic authority 3 and ceremonial piety, 4 in the law of karma, rebirth 5 belief and the of attaining moksa or nirvana^ and the possibility doctrine of the non-permanence of the world and the individual are common</p>
+<p>Upanisads and</p>
+<p>Buddha.</p>
+<p>While the self 7 Buddha adopts the position of the Upanisads in holding that absolute reality is not the property of anything on earth, that the world of samsara is a becoming without beginning or end, he does not definitely affirm the reality of the absolute, the self</p>
+<p>He does not tell us about the state and the state of liberation. of the enlightened after death, whether existent, non-self and existent, both neither, about the nature of the world, whether they both the are non-eternal, eternal, neither, whether they are self-made, made by another, both</p>
+<p>As a matter of fact these questions were reserved or neither. issues on which Buddha did not allow any speculation.</p>
+<p>While is no doubt that Buddha refused to dogmatise on these there problems, it is still an interesting question, if it can be answered at all, what exactly the implications of this refusal are.</p>
+<p>The three questions, whether there is an absolute reality exempt from the changes world, whether is a of the there and permanent changing the aggregates, distinct self fro^ad<sup id="fnref:p677-1"><a class="footnote-ref" href="#fn:p677-1">7</a></sup><sup id="fnref:p677-2"><a class="footnote-ref" href="#fn:p677-2">8</a></sup><sup id="fnref:p677-3"><a class="footnote-ref" href="#fn:p677-3">9</a></sup><sup id="fnref:p677-4"><a class="footnote-ref" href="#fn:p677-4">10</a></sup><sup id="fnref:p677-5"><a class="footnote-ref" href="#fn:p677-5">11</a></sup><sup id="fnref:p677-6"><a class="footnote-ref" href="#fn:p677-6">12</a></sup> whether nirv5^ia is a state of positive being, are different sides of the one fundamental problem of metaphysics.</p>
+<p>If there is an ultimate reality which is not subject to the laws of the world of change, then nirvana is the attainment of this sphere of reality and the enlightened one is the permanent self.</p>
+<p>is not an absolute there reality, then there is no permanent self and nirvana</p>
+<p>The former view is nothingness.</p>
+<p>is nearer the religious idealism of the Upanisads and the latter is nearer the negative rationalism of scientific metaphysics.</p>
+<p>views may have</p>
+<p>Whatever Buddha’s personal beer declined to engage discussions about metaphysical questions on the ground that they were not helpful to the seeker</p>
+<p>His avoidance metaphysical themes salvation.</p>
+<p>all irritating in its vagueness to the modern historian of philosophy, who is anxious to give a label to every thinker and system of</p>
+<p>Was</p>
+<p>But Buddha thought.</p>
+<p>eludes his grasp.</p>
+<p>his silence for uncertainty? Was he a mentally timid man an apology afraid of speaking out, or was he merely sitting on the fence? Was his mind vague and hazy, or was he attempting to avoid</p>
+<p>Was he the danger facing both ways, being deceived? indifferent to the positive and the negative implications of his</p>
+<p>There open teaching?</p>
+<p>only three are alternatives Buddha admitted the reality of the absolute, or did not admit or did not know the truth about</p>
+<p>Let us try its reality, to determine whether his thought was negative, positive or agnostic in character.</p>
+<p>At once we are confronted by the difficulty that we do not</p>
+<p>The possess any written record of Buddha’s teachings.</p>
+<p>Pali Canon came into after the death present shape long its</p>
+<p>It contains matter, some very old and some rather Buddha.</p>
+<p>It is therefore difficult to say with certainty how much late.</p>
+<p>himself and to Buddha</p>
+<p>Canonical Buddhism is due the</p>
+<p>In ancient India, many of how much is later development. the discourses and utterances of the teachers were preserved in memory by their disciples and transmitted to the genera-</p>
+<p>Such has been the case with the great tions that followed.</p>
+<p>is true of Buddha, who founded</p>
+<p>The same Vedic literature. in his lifetime a regular order and gathered round himself a body of disciples who became the representatives of his teach-</p>
+<p>Though we cannot be sure that we have the ipsissima ing. verba of Buddha, there is no doubt that we possess, to a considerable extent, the substance and the profound depth of his</p>
+<p>If we doubt of Buddha’s teaching.</p>
+<p>the authenticity great deliverances on the four noble truths, the eightfold path, and in the Mahdparinihhana the exhortations attributed to him Sutta and Sutta Nipdta, we may as well doubt the authenticity and</p>
+<p>Yajnavalkya,</p>
+<p>Sandilya the teachings attributed</p>
+<p>Attempts are made to date the agnostic or the Uddalaka.i earlier and assign them negative or the positive passages as to Buddha and treat others as the contributions of his followers, in the interests of this or that interpretation of early Buddhism. But all passages which start with idea that the conflict with one’s reading of Buddha’s silence is to argue are later,</p>
+<p>; for the ground on which they are regarded as later in a circle that they contain of a different outlook.</p>
+<p>indications just Taking our stand on the texts which are generally acknowledged to be Buddha’s, let us try to find out what metaphysical standpoint they suggest.</p>
+<p>The most negative interpretation silence the his and many</p>
+<p>Hindu popular</p>
+<p>Buddhists one.</p>
+<p>early thinkers, modern students of Indian thought adopt this view.*</p>
+<p>Buddhist studies aroused much interest in the West during the second half of the nineteenth century, when men’s minds were swayed by scientific metaphysicians like Herbert Spencer and Auguste</p>
+<p>Buddhist Comte.</p>
+<p>Naturally that the scholars silence felt of Buddha was a</p>
+<p>Buddha negative cloak rationalism.</p>
+<p>for shrank from confessing his faith for fear that he might startle</p>
+<p>If we accept his followers out this view, not of their wits. only does Buddha’s philosophy become incoherent, but his<sup id="fnref:p679-1"><a class="footnote-ref" href="#fn:p679-1">13</a></sup><sup id="fnref:p679-2"><a class="footnote-ref" href="#fn:p679-2">14</a></sup> character compromised.</p>
+<p>also</p>
+<p>There so many are eve* admittedly Buddha's, which passages, cannot be accounted for on this view.</p>
+<p>Besides, the success of Buddha's teaching at a time when the great gods Visnu and ^iva were rising</p>
+<p>We have evidence into prominence will be difficult to explain. to show that the early converts to Buddhism were religiously</p>
+<p>The Mahdstidassana and CakkavattisihamSji Sultanminded. tas reveal to us that the minds of the early Buddhists were</p>
+<p>A negative creed was filled with the legend of the Sun-God. not likely to impress the Jatilas or fire-worshippers who were</p>
+<p>A philosophy which among the early converts to Buddhism.* denies the reality of an ultimate spirit, repudiates the reality self and promises men annihilation as the reward of a of the is not likely to kindle in the human heart any virtuous life, enthusiasm its founder or fervour for for teaching.</p>
+<p>his assume that such a barren rationalism appealed to the Indian heart of the sixth century b.c. is to ignore all laws of psychology. So careful a scholar as Professor Berriedale Keith declines to that Buddha was believe holds the negativist.</p>
+<p>that passages of the Pali Canon which interpret the practical agnosticism of Buddha as a definite negativism are not to be taken as a serious account of Buddha’s teaching.*</p>
+<p>The which does not agnosticism, second alternative apparently commit us to any definite view, has had the valu-</p>
+<p>He says: " It able and impressive support of Professor Keith.</p>
+<p>to hold that the Buddha was a genuine quite legitimate that he had various systems of ideas the studied agnostic, prevalent in his day, without deriving any greater satisfaction from them than any of us to-day do from the study of modern that he had no or other conviction and reasoned systems,</p>
+<p>From philosophical poverty the matter.</p>
+<p>the general constructive power exhibited by such parts of the system as prefer this one appear</p>
+<p>Buddha’s, inclined essentially based<sup id="fnref:p680-1"><a class="footnote-ref" href="#fn:p680-1">15</a></sup><sup id="fnref:p680-2"><a class="footnote-ref" href="#fn:p680-2">16</a></sup> clear conclusion on the truth on these issues, but is convinced that disputation on them will not lead to the frame of mind which is essential for the attainment of nirvana.”</p>
+<p>“ agnostic ”</p>
+<p>The which makes out interpretation that Buddha refused give answers to metaphysical questions simply because he had none to give, is hardly fair to Buddha’s</p>
+<p>If Buddha had himself no theory it would genius.</p>
+<p>life, have been impossible for him to give a larger meaning and a that Buddha voyaged greater depth</p>
+<p>It cannot life.</p>
+<p>his system would be through life without a for then chart, unintelligible and for humanity his passion inexplicable. Buddha had no clear convictions on the nature of the ultimate goal of if he had no light on the mystery all striving, of nirvana, how could he say that by perfecting one’s nature one would attain the bliss inexpressible?</p>
+<p>The designation of " Buddha,” “ the enlightened,” which he assumed leads us to infer that he had some definite views, right or wrong, on the</p>
+<p>The which comes depth ultimate questions.</p>
+<p>conviction out in many exhortations to his disciples to follow the Norm is hardly intelligible on the hypothesis of to reach the truth,</p>
+<p>” Let a man of intelligence come to me,” says agnosticism.</p>
+<p>” honest, him, candid, straightforward;</p>
+<p>instruct will teach him the Norm, and according as he if he practice taught, then to know for himself, and to realise that supreme religion and goal for the sake of which clansmen go forth from the household life into the homeless state will take him—only</p>
+<p>Buddha must impostor seven days.” * either deluded man to talk in this strain, if he had no clear views on the ultimate questions.</p>
+<p>reckon with does not the</p>
+<p>Besides, this interpretation passages where Buddha says that he does not give out all the truths known to him.</p>
+<p>In the Pasadika SuUanta.'i he tells us possession, which that he does not reveal the truths in his are not likely to help one in one’s moral growth.</p>
+<p>Samyutta Nikaya relates an incident, where Buddha, taking a bunch of leaves in his hand, explained to the assembled monks that, as the leaves in the forest outnumbered the leaves in his hand, so the truths which he knew but had not taught, outnumbered<sup id="fnref:p681-1"><a class="footnote-ref" href="#fn:p681-1">17</a></sup> the truths which he had taught.</p>
+<p>While Buddha taught less than he knew and believed, his disciples seem to have believed rather less than what he had taught them.</p>
+<p>Professor Keith is not inclined to regard the agnosticism of Buddha as a reasoned one.</p>
+<p>Though it is not logically argued out, the view that difficult to solve ultimate problems by empirical understanding thinkers who familiar to the</p>
+<p>If Buddha preceded Buddha.</p>
+<p>refused say whether the world had a beginning or not, it may well be that either alter-</p>
+<p>If Buddlia “ had native seemed to him to be unsatisfactory. studied the various systems of ideas prevalent in his time,” the somewhat reasoned agnosticism of the Upanisads would leap up to his eyes.</p>
+<p>is admitted the of Buddha, that agnosticism absolute and not merely pragmatic the the case Upanisads, is not and creditable philosophic power, his those who adopt this view of Buddha’s silence are inclined to rate him as a philosopher of indifferent quality.</p>
+<p>But this a matter</p>
+<p>Buddha’s purely personal opinion.</p>
+<p>critical attitude to the different metaphysical theories—the sixty-two described in the Brahmajata Sutta and the ten raised only to the PoUhapada as not tending to aside</p>
+<p>Sedvation set</p>
+<p>'—as w'ell as to the religious practices of his time, shows Sutta that Buddha of no mean order.</p>
+<p>is a thinker and critic imagine that he was not a close thinker would be to deny disputed many who one metametaphysical capacity would physical schemes.</p>
+<p>strange insensibility for</p>
+<p>Besides, no thinking man, which there not, proof.</p>
+<p>little at any rate, one of Buddha’s intellectual and moral stature, without some about transcendent could sort belief live values.</p>
+<p>Those scholars who support the hypothesis of agno.sticisra do so since that view alone fits in with their faith that Buddha’s</p>
+<p>They teaching is emphatically a species of primitive thought. reject other interpretations on the ground that they arc too</p>
+<p>We need not say that the view which logical to be primitive. pictures Buddha as a narrowminded rationalist, an indifferent and bad hardly calculated psychologist philosopher, those who do the not share even convince trouble</p>
+<p>' DIgha N..</p>
+<p>i. 187 fi.</p>
+<p>Such a vague dreamer is obviously assumptions of the critics. one who could never have had any large religious influence even in the India of the sixth century b.c.</p>
+<p>If we believe that Buddha was not a vague dreamer or a hypocrite, but a sincere and earnest soul of an anti-dogmatic turn of mind, then a chance phrase or a significant touch may contain, to the careful observer, the clue to his general position which is the permanent background of his life and thought. The spirit of this metaphysics will be all-pervading though may be seldom expressed.</p>
+<p>The emphasis laid by Buddha on the impermanence and in harmony with the world non-substantiality plainly all empirical existence which we the depreciation find</p>
+<p>The is, whether Buddha's the Upanisads.* question crucial condemnation of the world of experience is the result of his acceptance of an absolute reality, as in the case of the Upani-</p>
+<p>When that one one says does not sads.</p>
+<p>believe reality or God, one only means that one does not believe in the popular</p>
+<p>When</p>
+<p>Buddha them.</p>
+<p>scrapped inadequate ideas conit can only be in comparison with a more adequate ceptions, did Buddha</p>
+<p>As a matter fact, nowhere one.</p>
+<p>repudiate of Brahman, the absolute. the Upanisad conception</p>
+<p>In the Kathdvattu, where different controversial points are discussed, there is no reference to the question of the reality of an immuif anything, Buddha's accepttable being.</p>
+<p>All this indicates, ance of the Upanisad</p>
+<p>Besides, the famous sermon position. at Benares suggests strongly the reality of an absolute realm. The descriptions of the absolute as neither existent nor non-existent, nor both nor neither, remind us of similar passages in non-Buddhist texts where they are used to deny not the absolute but empirical descriptions of it.* did Buddha not admit in express terms then,</p>
+<p>W'Tiy, the</p>
+<p>Buddha the absolute?</p>
+<p>refused reality describe the<sup id="fnref:p683-1"><a class="footnote-ref" href="#fn:p683-1">18</a></sup><sup id="fnref:p683-2"><a class="footnote-ref" href="#fn:p683-2">19</a></sup></p>
+<p>683 absolute, for that would be to take a step out of the world of relativity, the legitimacy of which he was the first to contest</p>
+<p>The absolute is not a matter of empirical observain others.</p>
+<p>The world of experience does not reveal the absolute tion. anywhere within</p>
+<p>The Upanisads admit as much its limits. and warn us against applying the categories of the phenomenal world to the ultimate reality.</p>
+<p>The seer of the Upanisads, when called upon to describe the nature of the absolute, kept silent, and when the question was repeated, he persisted silence and</p>
+<p>“ the Atman his ultimately declared that</p>
+<p>“ WTiere silence ”</p>
+<p>(Ssnto’yam atma).» the eye goes not, speech goes not, nor the mind; we know not, we understand not how one would teach it.” &gt;</p>
+<p>It is “ other than the known and above the unknown.” 3</p>
+<p>Often the Upanisads give negative</p>
+<p>But descriptions the absolute.4 the conception the absolute as something unknown and incomprehensible, without beginning or end, without shape, substance or dwelling-place, is too exalted for ordinary people.</p>
+<p>So the Upanisads indulge in positive descriptions to satisfy the interests of religion and make known that the unutterable is none absolute the less</p>
+<p>While the Upanisads did not dare to positive in character. be loyal to the tremendous admission of the incomprehensibility of the absolute, Buddha, more consistently, refuses to apply any category of the empirical world to the absolute</p>
+<p>While he makes out that the absolute is not the world reality. of change, that the self is not the empirical determinations of dispositions, and bodily form, perceptions, feelings, intellect, that nirvana is not empirical being, he docs not say what these since they are incapable</p>
+<p>Their are,5 logical verification.</p>
+<p>is intuited by the freed, and others have to accept reality on authority.</p>
+<p>But when once authority is admitted, there is no reason why the authority of the Vedas should not be accepted</p>
+<p>There is no reason why Buddha's in favour of the Vedic gods. view should rank higher than ever so many dreams the human heart and shadows of the human mind which people<sup id="fnref:p684-1"><a class="footnote-ref" href="#fn:p684-1">20</a></sup><sup id="fnref:p684-2"><a class="footnote-ref" href="#fn:p684-2">21</a></sup><sup id="fnref:p684-3"><a class="footnote-ref" href="#fn:p684-3">22</a></sup></p>
+<p>called upon to accept on the authority</p>
+<p>The are others. Upanisads assert and Buddha agrees, that is not possible for us to attain theoretical certainty on the ultimate questions, those who and to have profess attained are charlatans</p>
+<p>While Buddha destroyed anxious to impose on the vulgar. the dogmatism of his predecessors he did not wish to substihis own tute any dogmatism such place;</p>
+<p>for its procedure would encourage disputations which hinder spiritual</p>
+<p>Buddha declares that he does not reveal the truths growth. he knows, not only because they are not helpful to the seeker because men liberation but hold opinions also different had regarding them.* his time, discussions fruitless become almost a mental disease.</p>
+<p>The Hindu thinkers seemed to Buddha to be neglecting the deeper needs of life in their anxiety grapple with the bottomless thought.</p>
+<p>issues So Buddha exhorted his followers to withdraw from the strife of systems and as the their attention to direct religion life and the way leading to the attainment of truth.</p>
+<p>Truth will work itself out in us, when we free ourselves from prejudices, let reality reflect itself in us and modify our very being.</p>
+<p>Truth is to be found in life itself.</p>
+<p>It is not a matter of learned controversy but a</p>
+<p>In view of the obvious spiritual necessity. limits to the logical investigation of reality, Buddha did not it his duty to satisfy the metaphysical craving, though think he had definite views on the metaphysical questions.</p>
+<p>logic, Buddha describes the</p>
+<p>Within the limits allowed by of the universe as the law or the dharma. ultimate principle The precise significance of the concept ofjlharma will become if we look into its previous MTstory in Vedic literature. ^lear We have in the Rg-Veda the conception of rta as moral and of God but physical is not the order.</p>
+<p>creation itself of the gods who divine and independent to be are said its</p>
+<p>The moral world order the the custodians.</p>
+<p>controlling spheres of law, custom and I problems its different life is called Dharma.</p>
+<p>In the Brhadaranyaka Upanisad jmorality v. 437; Digha N.,</p>
+<p>To impress the<sup id="fnref:p685-1"><a class="footnote-ref" href="#fn:p685-1">23</a></sup> it is said that, after creating the classes of ^§atriyas, VaiS3?as and Sudras, the supreme " created a better form, the law of</p>
+<p>There is nothing righteousness</p>
+<p>(dharma).</p>
+<p>higher than the law of righteousness (dharmat param nasti).</p>
+<p>Verily, that which the law of righteousness truth</p>
+<p>(satyam). Verily both these (satyam and dharma) are the same thing.” The Vedic fta stands for both satya and dharma.* the Taittinya Upanisad, the perfected soul who has felt the unity of his soul with that of the world sings, ” I am the firstborn of rta (or the Real), earlier than the gods and the centre of tJpani^ad, where a</p>
+<p>Similarly, in the Katha the immortal.” 3</p>
+<p>Rg-Veda &lt;</p>
+<p>from substantially repeated, rta passage the</p>
+<p>The suprem^B^man' is identified with the supreme spirit.5</p>
+<p>The</p>
+<p>(fliarma and "rta both rta and identity "of satya.®</p>
+<p>Rg-Veda and the the old satya doctrine</p>
+<p>The one itself to the absolute reveals philoso- Upani§ads. phically minded as Eternal Truth or Reality, and the way to it is through wisdom (jnana) and faith (^raddha).</p>
+<p>This is the those view which the Upanisads emphasise.</p>
+<p>religiously inclined, the absolute seems to be Eternal Love and the way</p>
+<p>This view</p>
+<p>(priti) and devotion (bhakti). to it is through love is stressed by some of the later Upanisads, the Bhagavadgiid</p>
+<p>Those who disposed look and are ethically</p>
+<p>Puranas.</p>
+<p>the</p>
+<p>Righteousness and hold that upon</p>
+<p>Eternal the absolute</p>
+<p>The one it through service and we can attain self-sacrifice.</p>
+<p>is at once Light, Love and Life reveals itself absolute which in different ways to the seekers of different temperaments.</p>
+<p>is a predominantly ethical one,</p>
+<p>Buddha’s whole attitude and naturally the ethical aspiect of the absolute, its character place assi^ed appeals to him most.</p>
+<p>(The as righteousness,<sup id="fnref:p686-1"><a class="footnote-ref" href="#fn:p686-1">24</a></sup><sup id="fnref:p686-2"><a class="footnote-ref" href="#fn:p686-2">25</a></sup> by the Upanigads to Brahman is given to dharma by Buddha.]^ Dnarnia the Aganna the controls</p>
+<p>Suttanta, tEings.</p>
+<p>all evolution of the world and the gradation of beings in it are said to be conditioned by the principle of dharma.*</p>
+<p>Brahmacakra or the wheel of Brahman becomes dhammacakka or the</p>
+<p>The path of the Brahman is called the way wheel of the law.</p>
+<p>The eightfold path is called indiscriminately of the dharma.3 the Brahmayana or the dharmayana.</p>
+<p>The Tathagata is said to have Brahman or dharma body.</p>
+<p>said his become one with Brahman or one with dharma.4</p>
+<p>There are many passages in the P^i Canon where we are called upon to pay homage and dharma. 5</p>
+<p>Milinda, reverence the dharma is personified as the god</p>
+<p>Dharma of righteousness.® is the highest reality and the things of the world are dharmas, as they are the manifestations of the one ultimate principle.</p>
+<p>On the ground that bodily form, perceptions, feelings, dispositions and intellect are non-permanent, Buddha denies to<sup id="fnref:p687-1"><a class="footnote-ref" href="#fn:p687-1">26</a></sup><sup id="fnref:p687-2"><a class="footnote-ref" href="#fn:p687-2">27</a></sup><sup id="fnref:p687-3"><a class="footnote-ref" href="#fn:p687-3">28</a></sup><sup id="fnref:p687-4"><a class="footnote-ref" href="#fn:p687-4">29</a></sup><sup id="fnref:p687-5"><a class="footnote-ref" href="#fn:p687-5">30</a></sup><sup id="fnref:p687-6"><a class="footnote-ref" href="#fn:p687-6">31</a></sup></p>
+<p>The changing character of the 4:hem the character of self.* is illustrated by the metaphors of empirical fire and the self movement of water.</p>
+<p>The Sermon at Benares does not deny of a distinct from the changing empirical the existence self</p>
+<p>Buddha declines to deny the aggregates.</p>
+<p>of a perreality manent with</p>
+<p>The conversation</p>
+<p>Vacchagotta.</p>
+<p>self his Lathkdvatara, a work written centuries after Buddha, suggests that Buddha accepted the " self ” theory only to beguile his is unnecessary to assume that Buddha lowered hearers. his standards for the sake of expediency, when other explana-</p>
+<p>When Buddha argues that nirvana can tions are available. be normally attained before the bodily death of the sage, and it with happiness of the highest order accompanied equates the consciousness the destruction rebirth, all</p>
+<p>When he declares that tacitly admits the reality of the self.</p>
+<p>is beyond nature, and the character of the enlightened one protests against the accusation that he teaches the destruction real,* he admits that the destruction of the five conof the</p>
+<p>The Dhammapada touch does not the stituents real self. makes the self the lord of self and the witness of its good and</p>
+<p>In the Samkliya and the Advaita VedSLnta, we have an evil. 3 exclusion from the self of all that belongs to the not-self, in the spirit of the Upanisads and Buddhism.</p>
+<p>But Buddha could not confirm the reality of the self on</p>
+<p>So he declines to answer questions about empirical evidence. the non-phenomenal self, whether it was one with or different</p>
+<p>He did not so much deny the perfrom the aggregates.4 manent self as speculations about it.</p>
+<p>Referring to six different speculations about the nature of the self, Buddha says: “ This, 0 monks, is a walking in mere opinion, a resorting to mere views, a barren waste of views, an empty display of views.” 5 self was held by one Pudgalavada or belief in a permanent</p>
+<p>Kathavattu attributes</p>
+<p>Buddha’s branch early disciples.</p>
+<p>We have the</p>
+<p>Sammitiyas and</p>
+<p>Vajjiputtakas.</p>
+<p>the</p>
+<p>The burden-bearer.*</p>
+<p>Nikaya sutra the Saihyutta the<sup id="fnref:p688-1"><a class="footnote-ref" href="#fn:p688-1">32</a></sup><sup id="fnref:p688-2"><a class="footnote-ref" href="#fn:p688-2">33</a></sup><sup id="fnref:p688-3"><a class="footnote-ref" href="#fn:p688-3">34</a></sup> Buddhist commentators, Buddhagho?a, Vasubandhu, Candrakirti and Ya^omitra, who are inclined to a negative interpreof Buddha's it away, though tation explain teaching, difficult to believe that the changing aggregates are both the burden and the bearer thereof.</p>
+<p>It is generally admitted at the present day that it is wrong</p>
+<p>The to identify nirvana with an eternity of nothingness." word " nirvana " means literally extinction, and what is exis " craving, sorrow, rebirth."</p>
+<p>The earliest continguished is an inexplicable of nirvana state which ception is that can be attained even here and now * by the complete destruc-</p>
+<p>(tanha) and the defilements of mind. 3 tion of thirst is a real condition where sarhsara terminates and an ineffable peace</p>
+<p>Apannka Suita describes nirvana in words sugis attained. 4</p>
+<p>" Not tormenting gestive of the moksa of the Upanisads. himself, not tormenting others, already in this lifetime, longer hungry, extinguished, come to coolness, feeling himself well, he dwells with self that has become Brahman. "5</p>
+<p>The beautiful poetry of the Thera- and the Theri-gathas is inspired by ideas of the freedom and joy of nirvana.</p>
+<p>We cannot adequately describe the nature of nirvana since</p>
+<p>Though it is felt by it is not an object of logical knowledge. those who share as strongly positive, conceptually is a</p>
+<p>Nirvana negative the negation the empirical state.</p>
+<p>" There being bound by of karma the law or samsara. 0 monks, that which is neither earth nor water, neither fire nor air, neither infinity of space nor infinity of consciousness, nor nothingness nor perception, this world nor neither that nor moon."</p>
+<p>Where sun world, neither there neither death nor birth, there neither is this world nor that, nor in between—it is the end of sorrow," 6<sup id="fnref:p689-1"><a class="footnote-ref" href="#fn:p689-1">35</a></sup><sup id="fnref:p689-2"><a class="footnote-ref" href="#fn:p689-2">36</a></sup><sup id="fnref:p689-3"><a class="footnote-ref" href="#fn:p689-3">37</a></sup><sup id="fnref:p689-4"><a class="footnote-ref" href="#fn:p689-4">38</a></sup><sup id="fnref:p689-5"><a class="footnote-ref" href="#fn:p689-5">39</a></sup> '* There is something unborn, unoriginated, unmade, uncompounded; were there not such a thing, there would be no escape from that which is bom, originated, made and compounded."</p>
+<p>There is thus authority for the interpretation of nirvana as something uncreate and endless* as an uncompounded element from different the passing world.3 Uddna alludes to the fate of the enlightened who have attained</p>
+<p>Even nirvana.</p>
+<p>the path fire when the extinguished v-annot be traced, even so the path of those who are completely</p>
+<p>The cannot freed</p>
+<p>Upanisads 4 compare traced.</p>
+<p>the supreme self with the fire the fuel of which has been consumed. Only the extinction of the fuel does not destroy the fire which</p>
+<p>As the Upanisads distinguish ultimate ceases to be visible.5 release (moksa) from the attainment of heaven</p>
+<p>(svarga), Buddha distinguishes nirvana from existence in paradise and warns his followers that for blissful existence in the desire formless world (arfipaloka) is one of the fetters which prevent the attainment of nirvana.</p>
+<p>Buddha evidently admitted the positive nature of nirvana. Sariputra dismisses Yamaka’s view of nirvana as the night of as a</p>
+<p>In the nothingness, heresy.^ conversation interesting between King Pasenadi of Kosala and the nun Khema, it is is an admitted that nirvana state which does not ineffable</p>
+<p>The deep nature of the lend itself to empirical description. Tathagata cannot fathomed, even the sands the Ganges or the waterdrops in the ocean cannot be reckoned. 7 Buddha refuses to answer all questions about the nature of<sup id="fnref:p690-1"><a class="footnote-ref" href="#fn:p690-1">40</a></sup><sup id="fnref:p690-2"><a class="footnote-ref" href="#fn:p690-2">41</a></sup><sup id="fnref:p690-3"><a class="footnote-ref" href="#fn:p690-3">42</a></sup><sup id="fnref:p690-4"><a class="footnote-ref" href="#fn:p690-4">43</a></sup><sup id="fnref:p690-5"><a class="footnote-ref" href="#fn:p690-5">44</a></sup><sup id="fnref:p690-6"><a class="footnote-ref" href="#fn:p690-6">45</a></sup><sup id="fnref:p690-7"><a class="footnote-ref" href="#fn:p690-7">46</a></sup></p>
+<p>" Whereof one cannot nirvana is inconceivable (ananuvejjo). speak, thereof one must be silent.”</p>
+<p>The scientifically minded students of Buddhism tend to of Buddha as a negative rationalism. interpret the teaching Those who are impressed by the futility of modem attempts metaphysical system-building construe are inclined if they come Buddha's doctrine as one of agnosticism; and across inconvenient passages, they declare that they are the work of Buddha’s followers.</p>
+<p>Professor Keith recognises that positive philosophy affirming the the reality absolute, self and nirvana, can be traced to the Canon, but he the it to the Buddha himself and so gives reluctant to attribute it to "a section at any rate the credit for of his early fol-</p>
+<p>The</p>
+<p>Buddha’s readings lowers.” * different silence motived metaphysical questions are acts different must not only impartial historian faith. 3 strive for accuracy his statements but justice in his appreciaalso</p>
+<p>While is his duty to recognise the tions.</p>
+<p>inconsistencies in a system, he must endeavour, if his interpretation is to be to account for them by discriminating the essential fruitful,<sup id="fnref:p691-1"><a class="footnote-ref" href="#fn:p691-1">47</a></sup><sup id="fnref:p691-2"><a class="footnote-ref" href="#fn:p691-2">48</a></sup><sup id="fnref:p691-3"><a class="footnote-ref" href="#fn:p691-3">49</a></sup><sup id="fnref:p691-4"><a class="footnote-ref" href="#fn:p691-4">50</a></sup><sup id="fnref:p691-5"><a class="footnote-ref" href="#fn:p691-5">51</a></sup><sup id="fnref:p691-6"><a class="footnote-ref" href="#fn:p691-6">52</a></sup> from th6 Rccidontal.</p>
+<p>It is not fair to insist on negativism or agnosticism where another explanation is not merely possible but is probably more accordance with the ideas the teaching</p>
+<p>The the</p>
+<p>Canon.</p>
+<p>early agnostic interpreter makes Buddha's silence a cloak for ignorance and the “ negative " interpreter looks upon it as an act of cowardice. the former view, Buddha did not know the truth, but tried to save his face by evading all questions and asserting that</p>
+<p>On the latter he had definite views, they were unnecessary. but since he had not the courage to oppose established opinions,</p>
+<p>Those who regard Buddha kept views his himself. as one of the world's greatest men, of whom what Plato said that he was " the of Socrates in the Phaedo is not untrue, best, and also the wisest and most righteous of his time," may be excused if they do not agree with the assumptions of the " negative " and the " agnostic " interpreters.</p>
+<p>If we do not want to compromise philosophical power the moral the greatness of Buddha, we must accept the positive interpreta-</p>
+<p>Buddha's comalone accounts metaphysical for tion. missions and omissions and ethical teaching which is a his relates Buddha logical deduction from his metaphysics.</p>
+<p>surroundings and makes thought conhis his spiritual</p>
+<p>The history of a nation's tinuous with that of the Upanisads.</p>
+<p>organic growth and not a mere succession thought is an change on change.</p>
+<p>If Buddha the metaphysical standpoint accepts the Upanisads, how it that Buddhism is regarded as a heresy</p>
+<p>What the Hindu the the explanation for thinkers?</p>
+<p>the Hindu and</p>
+<p>Buddhist systems cleavage between the religion and culture?</p>
+<p>I'he Hindu quarrels not so much with the metaphysical programme.</p>
+<p>of Buddha with practical conceptions his Freedom of thought and rigidity in practice have marked the</p>
+<p>The Hindu will Hindu from the beginning history.</p>
+<p>his the Purva Mimaihsa the Samkhya and as orthodox accept systems of thought, regardless of their indifference to theism, ethical and reject Buddhism its strong but spite will for the simple reason that the former do not spiritual note, with and interfere the while the</p>
+<p>€00131 organisation, life latter insists on bringing its doctrine near to the life of the people.</p>
+<p>In deducing the consequences of the Upanisad philosophy logic, Buddha showed the inwith incomparable beauty and consistencies in the beliefs and practices of those who paid lip</p>
+<p>While the bold speculators allegiance to the Upanisads. the Upanisads adventured on the naked peaks of the absolute, the masses of men were allowed to worship their little gods and perform which were the ceremonies they sacrificial supposed to demand.</p>
+<p>The elaborate sacrificial religion failed to command the in Buddha’s of the thoughtful confidence</p>
+<p>As a matter of fact, the Vanaprasthas and the Yatis time. were exempted from them, and the doubt naturally arose whether even the householders could not dispense with the and</p>
+<p>Buddha complicated costly protested against ritual. those who were letter and proclaimed standing the still that salvation was not external and and legal but inward spiritual.</p>
+<p>The Upanisads advocated the principle of aliiriisa or non-outlook was</p>
+<p>The violence but not</p>
+<p>Vedic unreservedly. strongly entrenched that the Upanisads suffered Vedic institutions even if they were against the main spirit of their teach-</p>
+<p>For</p>
+<p>Chdndogya example,</p>
+<p>Upanisad the declares that ing. the aspirant after release should, among other things, " never give pain to other creatures except at certain holy places,”</p>
+<p>But during animal of animals the slaughter sacrifices.* was in the highest degree offensive to Buddha* and he disallowed absolutely animal sacrifices.</p>
+<p>While the Upanisads tolerated, even if they did not enrules, Buddha’s scheme courage the definitely undercaste</p>
+<p>He declared that individuals mined the institution of caste.<sup id="fnref:p693-1"><a class="footnote-ref" href="#fn:p693-1">53</a></sup><sup id="fnref:p693-2"><a class="footnote-ref" href="#fn:p693-2">54</a></sup></p>
+<p>698 were higher or lower not according to their birth but accord-</p>
+<p>While the Brahmins ing their character.'</p>
+<p>reserved the of the sacred scriptures to the members of the three study ‘‘ twiceborn ”</p>
+<p>castes, Buddha abolished all such restrictions. Admitting the pre-eminence the</p>
+<p>Brahmins, intellectual Buddha ranked along with them the Sramanas and opened</p>
+<p>Sudras and</p>
+<p>Candalas.</p>
+<p>order the the</p>
+<p>Simita, the latter the sweeper, was as readily taken into the fold as the high caste Brahmin.* reforms which he wished introduce, the spite Buddha lived and died in the belief that he was restoring the</p>
+<p>He did not think of the venerable Aryan faith. principles of himself as the foimder of a new religion, though he was</p>
+<p>Brahmanical Hinduism and revivify the anxious purify</p>
+<p>But the pioneers of progress are regarded society round him. in every age, with not unnatural suspicion, as the champions</p>
+<p>By putting spiritual brotherhood in of revolt and rebellion.</p>
+<p>merit place j^rsonal priesthood, hereditary place distinctions of birth, logical reason in place of Vedic revelation, moral life in place of ceremonial piety, and the perfected sage gods, Buddha provoked the wrath of the above the Vedic</p>
+<p>What Hindu priest who regarded him as an anti-social force. made Buddha and his followers unpardonable heretics in the revolution which the Brahmin is the social priests eyes is nothing in the doctrine of Buddha</p>
+<p>There they preached.</p>
+<p>but the with Hindu thought; which cannot reconciled</p>
+<p>Brahmanical based system between social conflict</p>
+<p>In theologic supremacy and one which denied it is radical.</p>
+<p>is m discussions, which are generally heated, every dissenter</p>
+<p>If one does not share our illusions, he is a heretic; atheist.</p>
+<p>is immoral. if he adopts a different standard of morality, he regarded religion</p>
+<p>Vedic sacrificial the The protagonist</p>
+<p>When Buddha approached Buddha as an enemy of the faith.</p>
+<p>performing a sacrifice as he was Bharadvaja the Brahmin, to the fire, the latter cried out, “ Stop there, 0 shaven-headed</p>
+<p>. AgannaSuttanta: DlghaN.,iu.; SamyuttaN.,ii.</p>
+<p>14; ASokai.<sup id="fnref:p694-1"><a class="footnote-ref" href="#fn:p694-1">55</a></sup><sup id="fnref:p694-2"><a class="footnote-ref" href="#fn:p694-2">56</a></sup><sup id="fnref:p694-3"><a class="footnote-ref" href="#fn:p694-3">57</a></sup> one, there 0 Samanaka, there thou of low</p>
+<p>Hindu caste." orthodoxy adopted attitude whenever there were similar</p>
+<p>Mandana Miira rebuked 4 protests against the Vedic religion. Saihkara for subordinating Vedic piety to knowledge of the</p>
+<p>Buddha’s absolute.* is not against the metaphysics revolt</p>
+<p>The of the Upani§ads but against Brahmanical Hinduism. schism became wider as the followers of Buddha acquired the zeal characteristic of the professors of a new learning, and in a way opposed to the growing developed their doctrine</p>
+<p>The negative view of</p>
+<p>Buddha’s of the Vedanta. tradition is embodied in the KathavcUtu and the Questions oj teaching King Milinda as well as in the classics of the Hinayana and</p>
+<p>No wonder the scholiasts of the Vedanta the Mahayana forms. subject the different types of Buddhism to a severe criticism.</p>
+<p>The</p>
+<p>Buddhist four the schools profess loyal teaching of Buddha who discovered the elements of existence (dhammS), their causal connection, and the method to suppress</p>
+<p>As against the Ajivakas who denied their efficiency for ever. the influence of the past on the present, since the past was dead and irrecoverably gone, Buddha affirmed that " every-</p>
+<p>’’ though things were looked upon as combinations thing exists</p>
+<p>Buddha maintained the existence of forces (samskarasamuha).</p>
+<p>The Sarvastivadins of all things in the interests of moral life. (the Vaibhasikas and the</p>
+<p>Sautrantikas) uphold a pluralistic</p>
+<p>The namarupa of the Upani§ads was elaborated by realism.</p>
+<p>of matter and the</p>
+<p>Buddhists into the elements the</p>
+<p>(rupa) four mental factors (nama)</p>
+<p>of perceptions, disposifeelings, and are matter and</p>
+<p>Sense-data other tions the intellect.</p>
+<p>the</p>
+<p>Often elements four constitute the existence soul. are classified into the six receptive faculties (§adayatana), the &gt; Tatr’eva muijf^aka, tatr'eva samanaka, tatr'eva vasalaka, titthahi.<sup id="fnref:p695-1"><a class="footnote-ref" href="#fn:p695-1">58</a></sup><sup id="fnref:p695-2"><a class="footnote-ref" href="#fn:p695-2">59</a></sup></p>
+<p>695 and manas and senses their sixfold</p>
+<p>The five objects.* of manas non-sensuous and are objects are sixty-four</p>
+<p>Sometimes in addition to the five senses, manas and kinds. the sixfold objects, six modes of consciousness are mentioned and we the eighteen dhStus.</p>
+<p>get</p>
+<p>Strictly speaking, there cannot be any distinction between internal and external or any real interaction between the separate elements, though popular indulges these vuiauthorised</p>
+<p>Both usage conceptions. matter and mind are transformed into continuously flowing, discrete moments, of impenetrable stuff in the case of matter and of consciousness in the case of mind.</p>
+<p>These sense-data of mind are regarded as obeying causal laws. and elements to momentary entities which But causation, with reference not move simply appear and disappear but or change, new meaning.</p>
+<p>only pratityasamutpada acquires</p>
+<p>One dependent state springs into being origination.</p>
+<p>is no question of one state producing</p>
+<p>There after another. another.</p>
+<p>According to the theory of pluralistic realism, knowledge is nothing more than the compresence of consciousness with it: "A moment</p>
+<p>As Professor Stcherbatsky puts the object.</p>
+<p>a moment vision matter the sense colour</p>
+<p>(rupa), (caksuh) and a moment of pure consciousness arising</p>
+<p>(citta)</p>
+<p>in close contiguity constitute what called simultaneously,</p>
+<p>It means that the element a sensation</p>
+<p>(sparsa) of colour.” * of consciousness app&gt;ears qualified by an object and supported apprehend does not the</p>
+<p>Consciousness organ.</p>
+<p>sense sense organ but only the object, since there is a special relation between the two.</p>
+<p>Consciousness</p>
+<p>(sarupya) of co-ordination</p>
+<p>The is said to move. is said to apprehend even as a light<sup id="fnref:p696-1"><a class="footnote-ref" href="#fn:p696-1">60</a></sup><sup id="fnref:p696-2"><a class="footnote-ref" href="#fn:p696-2">61</a></sup></p>
+<p>element) we say that it apprehends another objective that</p>
+<p>We have only a series of evanescent object/'</p>
+<p>flashings of itself, but consciousness there is nothing that cognises.</p>
+<p>previoiis moment of conscious moments, the continuity the is the cause of the succeeding one.</p>
+<p>From this view is but a step to the Vijftanavada of the which reduces the elements YogacSLras, into aspects all one</p>
+<p>Elements consciousness receptacle</p>
+<p>(alayavijnana).</p>
+<p>(dharmas)</p>
+<p>products thought.</p>
+<p>Objects existence are rise</p>
+<p>The into consciousness as the result of our past experiences.</p>
+<p>to which we external world is the of our thought creation give names and ideas. ^</p>
+<p>The theory of the everflowing stream of thought in which the preceding moment is the cause of the the two are bound together by one, where succeeding the relation of mere samanantaratva, gives place to the doctrine of which the of a substantial universal consciousness</p>
+<p>(alaya)</p>
+<p>The concepmental states are the modifications (parinama).</p>
+<p>of an tion of the degrees of unreality is a tacit recognition</p>
+<p>Individual ideas are imreal (nihsvabhava) absolute reality. firstly, because they are logical constructions (parikalpita) with no corresponding reality in the extra-mental world</p>
+<p>; secondly, because they only and are contingently</p>
+<p>(paratantra)</p>
+<p>real all merged in the one reality (parithirdly, because they are</p>
+<p>The individual elements nispanna) of the absolute</p>
+<p>(tathata). are not real in themselves, but have their reality in the absolute, which is of the nature of pure consciousness undifferentiated into subject and object (grahya grahaka rahita).3</p>
+<p>Since the is immanent absolute in the world, all that is necessary for</p>
+<p>The mystic the attainment of nirvana is a change of outlook. power of the Yoga helps us to sec the things of the world sub</p>
+<p>Sarhsara the unregenerate nirvana specie aeternitatis,</p>
+<p>But</p>
+<p>Yogacara the does not the regenerate.</p>
+<p>carefully discriminate between the individual and the universal con-</p>
+<p>When makes out the that distinctions sciousness. knower, known and knowledge are not real, but are due to a of consciousness, when he compares beginningless defilement<sup id="fnref:p697-1"><a class="footnote-ref" href="#fn:p697-1">62</a></sup><sup id="fnref:p697-2"><a class="footnote-ref" href="#fn:p697-2">63</a></sup><sup id="fnref:p697-3"><a class="footnote-ref" href="#fn:p697-3">64</a></sup> the particular conscious relation states the universal consciousness to one of waves to the sea, when he admits and tathata the eternal reality regards as the only uncompounded and</p>
+<p>(asarhskrtadharma)</p>
+<p>reality relegates all relativity, when he reduces all dharmas else to the region of to modes of one fundamental essence; he tacitly admits the reality of an absolute consciousness, though the subjectivistic</p>
+<p>The makes tendency heard quite frequently.</p>
+<p>itself hyamikas</p>
+<p>Yogacara the theory searching subject</p>
+<p>They have any cannot contend that scrutiny.</p>
+<p>self-for a thing cannot act on consciousness</p>
+<p>(svasamvitti), itself. The finger cannot touch itself, nor can the knife cut itself. The Madhyamikas view all the elements of existence as contingent on one another and so declare the world to be empty</p>
+<p>^unya to be the fundasaid</p>
+<p>4unya.</p>
+<p>also reality all students of Nagar-</p>
+<p>Almost mental truth of all existence. juna’s Madhyamika metaphysics regard his system as nihilistic.* In my account of</p>
+<p>I made out that it was more positive</p>
+<p>I urged that Nagarthan it was generally represented to be. juna believed m an reality, which was ^unya only ultimate in the sense that it was devoid of all empirical determinations. Let us try to determine whether Nagarjuna's ultimate reality is or is not a stupendous void, an unmitigated negation.</p>
+<p>is no doubt about Nagarjuna's conception the</p>
+<p>There</p>
+<p>We mean by real any entity which world as vmrcal or ^unya.</p>
+<p>is not produced its own</p>
+<p>(svabhava), which has a nature of by causes (akrtaka), which is not dependent on anything else or dependent</p>
+<p>Wliatever relative (paratra nirapoksa).?</p>
+<p>The real is the independent unreal, §unya (svabhava-^unya).</p>
+<p>bound by</p>
+<p>The experience world uncaused being. 4 the relations of subject and object, substance and attribute, oiigination, and non-existence, actor and existence action, and whole and plurality, and unity destruction, duration</p>
+<p>Buddhist</p>
+<p>Keith:</p>
+<p>X Kern:</p>
+<p>Jacobi: A.O.J., xxxi.,</p>
+<p>Manual, p. 126; miosophy pp. 237. 239, 247. 261.</p>
+<p>&gt; Pp. 043 n.</p>
+<p>M. Vftti, 403*</p>
+<p>. apratltyasamutpannam.</p>
+<p>4 Aiflnyain 698 part, bondage and release, relations of time, relations of space; and NSgarjuna examines every relations and one these exposes non-contradiction their contradictions.* the</p>
+<p>The test of reality, then the world of experience is not real. world is neither pure being nor pure non-being.</p>
+<p>Pure being is not an existence or an item of the world process; pure non-being is not a valid concept, for, were it so, absolute nothingness will be an entity, and what is by definition the negation of all will become an</p>
+<p>Nothing is not a existence existent.</p>
+<p>thing.</p>
+<p>Things of the world are not but Existence is a becoming.</p>
+<p>They ever supersede themselves.</p>
+<p>They are always become. neither self-existent nor non-existent, since they are perceived and action and produce induce</p>
+<p>Lalitavistara says:</p>
+<p>effects. “ There is no object which is existent nor is there any which is</p>
+<p>One who knows the chain of conditional existnon-existent. ence passes beyond both." *</p>
+<p>Nagarjuna opens his work with the statement that things are neither transient nor eternal, neither same nor neither produced nor destroyed, different, forth nor passing away. 3</p>
+<p>There is no neither coming real but production</p>
+<p>(samutpada), only conditioned</p>
+<p>(pratitya)</p>
+<p>is no real</p>
+<p>There relative, apparent production.</p>
+<p>destruction but only apparent destruction</p>
+<p>(pratitya-samuccheda);</p>
+<p>All things of the universe are conditioned and with the rest.</p>
+<p>" 5unya "</p>
+<p>is the term used by Nagarjuna to relative only. designate the conditioned character of the world. 4</p>
+<p>If a thing it must be free from origin were real and unconditioned, then are no objects in the world which and</p>
+<p>There destruction.5 are not subject to changi’ and so the world is Sunya.</p>
+<p>Nagarjuna, as the upholder of the middle path, does not as mere world</p>
+<p>His attack the directed dismiss illusion.</p>
+<p>things, but theory of the does the self-existence against<sup id="fnref:p699-1"><a class="footnote-ref" href="#fn:p699-1">65</a></sup><sup id="fnref:p699-2"><a class="footnote-ref" href="#fn:p699-2">66</a></sup><sup id="fnref:p699-3"><a class="footnote-ref" href="#fn:p699-3">67</a></sup></p>
+<p>in any way impair the conditioned existence of not things. Candrakirti, commenting on</p>
+<p>" Our</p>
+<p>Nagarjuna, says;</p>
+<p>argu- I ment that objects are not self-existent afiects the reality of the universe for you who accept the doctrine of the self-existence</p>
+<p>The view objects.</p>
+<p>that objects are not self-existent does not touch our theory of the conditioned existence objects.”</p>
+<p>But cannot be that Nagarjuna treated the world unreal and yet believed in no other reality.</p>
+<p>If all thought is there must be a real that falsification,</p>
+<p>For, falsified. there be no truth, then falsehood loses its meaning.</p>
+<p>There is no relative knowledge without absolute knowledge being immanent in</p>
+<p>There is nothing empirical which does not</p>
+<p>” O Subhuti, reveal the transcendental.</p>
+<p>all things have for they do</p>
+<p>Sunyata, not their refuge alter that refuge.” * things appear to be independent, such appearance is due to</p>
+<p>” O Sariputra, things which do not exist, when they maya.3</p>
+<p>If we mistake are affirmed as existing, are called avidyS.” 4 for the noumend the phenomenal world is a case reality,</p>
+<p>But we cannot understand avidya.</p>
+<p>the transcendental reality except through the world of experience ; and we cannot attain nirvana except through the understanding of the ultimate reality.5</p>
+<p>The aim of the Madhyamika Sastra is to teach the nature the annulment nirvana, which the whole consists<sup id="fnref:p700-1"><a class="footnote-ref" href="#fn:p700-1">68</a></sup><sup id="fnref:p700-2"><a class="footnote-ref" href="#fn:p700-2">69</a></sup><sup id="fnref:p700-3"><a class="footnote-ref" href="#fn:p700-3">70</a></sup><sup id="fnref:p700-4"><a class="footnote-ref" href="#fn:p700-4">71</a></sup> world, and is of the nature of</p>
+<p>NirvS^r^a which is the bliss.* non-perception of things is the absolute truth.*</p>
+<p>It is identified with Sunyata in the celebrated work Sataka^</p>
+<p>Both nirvaija and</p>
+<p>Sunyata the same negative way.</p>
+<p>are characterised Nirvana is neither existent nor non-existent, but is beyond</p>
+<p>Sunyata is truth or " tathata which neither increases both.4 nor the</p>
+<p>A^tasahasnkdprajnapdramiid, decreases.*'</p>
+<p>“ The</p>
+<p>* profound,' O yati word said profound.</p>
+<p>is the synon)™ of that which has no Subhuti, cause, that which is beyond contemplation, that which is beyond conception, that which is not produced, that which is not born of non-existence, of resignation, of restraint, of extinction or</p>
+<p>For Nagarjuna, nirvana, Buddha, ^unyata of final journey.** ® are different names for the same reality.</p>
+<p>If nirvana is interpreted as the cessation of the world, then it becomes a relative notion, something brought about by causes.</p>
+<p>To assume that world the nirvana and becomes exists before non-existent is an illogical conception.</p>
+<p>So Nagarjuna insists that after there is no real difference between the absolute and the pheno-</p>
+<p>He says: menal, nirvana and</p>
+<p>Having regard to sariisara.</p>
+<p>conditions, we causes or this world a phenomenal call one. This same world, when causes and conditions are disregarded,</p>
+<p>When Nagarjuna describes the ultiis called the absolute,'* mate as not reality not created, destruction, not liable eternal, not passing away, he means that the real is opposed to</p>
+<p>He describes his ^unyata almost in all empirical characters. the very words nirguna Brahman in which the characterised the</p>
+<p>Upanisads.® neither one nor multiple.<sup id="fnref:p701-1"><a class="footnote-ref" href="#fn:p701-1">72</a></sup><sup id="fnref:p701-2"><a class="footnote-ref" href="#fn:p701-2">73</a></sup><sup id="fnref:p701-3"><a class="footnote-ref" href="#fn:p701-3">74</a></sup><sup id="fnref:p701-4"><a class="footnote-ref" href="#fn:p701-4">75</a></sup><sup id="fnref:p701-5"><a class="footnote-ref" href="#fn:p701-5">76</a></sup><sup id="fnref:p701-6"><a class="footnote-ref" href="#fn:p701-6">77</a></sup><sup id="fnref:p701-7"><a class="footnote-ref" href="#fn:p701-7">78</a></sup></p>
+<p>701 nor</p>
+<p>5unya, existent non-existent.* ultimate neither the reality, cannot be comprehended by thought or described by words*.</p>
+<p>Santideva says tnat absolute reality does not fall within the domain confined realm</p>
+<p>(buddhi)</p>
+<p>the intellect</p>
+<p>The Madhyamika denies that discursive thought relativity.</p>
+<p>The learned call 6unyata the can establidi ultimate truth even those who look upon it as annulment of all conceptions;</p>
+<p>“ What 6unyata are said to be incapable of improvement.” i description or knowledge can be given of an object that cannot this much—that</p>
+<p>Even does described letters? not admit of representation by letters—is made by means of attribution ” we</p>
+<p>“ illusory use attribution." &lt; illusory notion which is the closest approximation to the object studied but at once withdraw it since it is inadequate to its content. To know ^Qnya is to know all; if we do not know it, we know being</p>
+<p>The unique</p>
+<p>(anirvacanlya)</p>
+<p>undefinable nothing.* reals (dharmanam dharmata), the said to be the real of all</p>
+<p>(idariita), suchness (tathata), the suchness of essential thisness matrix the lord very the</p>
+<p>(bhutatathata), existence all</p>
+<p>It will be very difficult to account Buddha (tathagatagarbha).</p>
+<p>insistence on devotion for Nagajuna’s metaphysics and<sup id="fnref:p702-1"><a class="footnote-ref" href="#fn:p702-1">79</a></sup><sup id="fnref:p702-2"><a class="footnote-ref" href="#fn:p702-2">80</a></sup><sup id="fnref:p702-3"><a class="footnote-ref" href="#fn:p702-3">81</a></sup></p>
+<p>XII</p>
+<p>Much due the ambigaous word the confusion " Sunya."</p>
+<p>is applied to the world as wej of experience</p>
+<p>The world of experience, built by as to the ultimate reality.</p>
+<p>framed the</p>
+<p>Conrelations intellect, unintelligible. sistently Nagarjuna denies that he has any thesis of his own to defend, since every intellectual proof would be subject to the same weakness.</p>
+<p>incapable explaining intellect it finds hopeless antinomies there, it cannot experience, since be expected to be more successful with regard to the ultimate</p>
+<p>One other, and Nagarjuna is as mysterious as the reality.</p>
+<p>‘‘ ^unya the same employs term with reference both. Truth silence which affirmation nor neither negation. In different senses, both the world of experience and ultimate</p>
+<p>If we defy description existent non-existent. reality if we as true being, the world take ultimate is not;</p>
+<p>reality take the being of the world as tnie being, ultimate reality</p>
+<p>Both are Sunya though in different senses. is not.</p>
+<p>Towards the end of my discussion of Nagarjuna's system, I suggested certain points of similarity between the Sunyavada</p>
+<p>Both of them regard the world and the Advaita Vedanta.* as subject to change and therefore unreal.*</p>
+<p>The real, which experience and knowledge, transcends distinctions all admitted by both; 3 only Nagarjuna suggests it, but does not its fullness, as the Advaita Vedanta does. work it out in all The doctrines of maya and avidya are taken up and developed in the Advaita Ved^ta.</p>
+<p>Virtue and considerably vice are as means higher and regarded in both lower stages saihsSLra, while ultimate release remains entire and unaffected distinct from</p>
+<p>In giving a rational, as scriptural, these.4<sup id="fnref:p703-1"><a class="footnote-ref" href="#fn:p703-1">82</a></sup><sup id="fnref:p703-2"><a class="footnote-ref" href="#fn:p703-2">83</a></sup><sup id="fnref:p703-3"><a class="footnote-ref" href="#fn:p703-3">84</a></sup> foundation for the Advaita Vedanta, GaudapSda finds nothing useful as the Madhyamika theory.</p>
+<p>Many of his Kixikas</p>
+<p>Not without reason does remind us of Nagarjuna’s work.' Vacaspati look upon the upholders of Sunyavada as those of advanced thought (prakrftamati), while the pluralistic realists (Sarvastivadins) are said to be of inferior thought (hlnamatil and the Yogacaras of middling (madhyeima) ability.*<sup id="fnref:p704-1"><a class="footnote-ref" href="#fn:p704-1">85</a></sup><sup id="fnref:p704-2"><a class="footnote-ref" href="#fn:p704-2">86</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0705.jpg" alt="Page 705 of the scan: a picture, a plate or a page with little text." loading="lazy" width="560" height="888">
+<figcaption><strong>Scan page 705.</strong> Page 705 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 672–705 of the <a href="https://archive.org/details/in.ernet.dli.2015.147653">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p672-1">
+<p>This essay appeared in Mind, vol. xxxv., N.S. No. 138, the method There to which are dangers open, studies. since it is very difficult to be discriminating for the European The works scholar or the Indian in the interpreter.&#160;<a class="footnote-backref" href="#fnref:p672-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p673-1">
+<p>Six Systems of Indian Philosophy, p. 293,&#160;<a class="footnote-backref" href="#fnref:p673-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p673-2">
+<p>For, in thought and particularly in speculative thought,&#160;<a class="footnote-backref" href="#fnref:p673-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p673-3">
+<p>Cp. Hegel:</p>
+<p>means</p>
+<p>from comprehension</p>
+<p>something</p>
+<p>quite</p>
+<p>understanding</p>
+<p>different</p>
+<p>the</p>
+<p>of the words</p>
+<p>alone, and</p>
+<p>also from</p>
+<p>understanding them grammatical sense</p>
+<p>Hence we may possess a knowin the region of ordinary conception only. ledge of the assertions, propositions, or of the opinions of philosophers; we may have occupied</p>
+<p>largely with</p>
+<p>the grounds</p>
+<p>of and</p>
+<p>ourselves</p>
+<p>deductions</p>
+<p>all that we have done may be from these opinions and the main point in wanting—the comprehension</p>
+<p>Hegel compares such</p>
+<p>the</p>
+<p>propositions.'’ non-philosophical historians of philosophy, “to animals which have listened to all the tones in some music, but to whose senses the unison, the harmony</p>
+<p>. "—History of Philosophy, E.T., vol. of their tones has not penetrated</p>
+<p>i., p, xxv.&#160;<a class="footnote-backref" href="#fnref:p673-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p676-1">
+<p>Pp- 258-250.</p>
+<p>^ See pp. i68, 172-173, 184-186, 202.&#160;<a class="footnote-backref" href="#fnref:p676-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p676-2">
+<p>See pp. 168, 172, 180-181, 184-185, 258</p>
+<p>259.&#160;<a class="footnote-backref" href="#fnref:p676-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p677-1">
+<p>P. 361</p>
+<p>\: see also pj). 375&#160;<a class="footnote-backref" href="#fnref:p677-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p677-2">
+<p>As orthodox</p>
+<p>a Hindu</p>
+<p>Kumarila</p>
+<p>that even</p>
+<p>thinker</p>
+<p>declares</p>
+<p>the Buddhist views of subjectivism, momentariness and non-self theory derive&#160;<a class="footnote-backref" href="#fnref:p677-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p677-3">
+<p>Vijuanamatraksanabhanganaira-</p>
+<p>inspiration from</p>
+<p>the</p>
+<p>Upanisads. their tmyadiviidanam api upanisatprabhavatvam."</p>
+<p>Tantravdriiika,</p>
+<p>i. 3. 2.&#160;<a class="footnote-backref" href="#fnref:p677-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p677-4">
+<p>Mundaka Up.,</p>
+<p>Ibid., 2, 7-10; Brh</p>
+<p>i. 4. 15.&#160;<a class="footnote-backref" href="#fnref:p677-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p677-5">
+<p>Chan. Up,, v. 10. 7; Kntha, v. 7: Svet, v. 11-12.</p>
+<p>^ Chau. Up., iv. 15. 5-6; Brh., vi. 2. 15, 6vet,</p>
+<p>i. 7, 8. ii.&#160;<a class="footnote-backref" href="#fnref:p677-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p677-6">
+<p>The changing character of the world is denoted by the word " jagat.’*</p>
+<p>cf. " sarvam mptyor annani,” Brh., hi. 2. 10;</p>
+<p>i; Brh. Up.,</p>
+<p>12, svarga or heaven is described as a place where</p>
+<p>In Katha, also</p>
+<p>i. 3. 28.</p>
+<p>The futility of the hunger and thirst, sorrow, old age and death are absent. greatest earthly pleasures is brought out in Katha,</p>
+<p>i. 26-28.&#160;<a class="footnote-backref" href="#fnref:p677-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p679-1">
+<p>According to Rliys Davids, the four greater Nikayas and the greater part of such books of the lesser Nikaya as Itivuttaha and Sutta Nipdta are as old as 400 B.c. and that of the Vinaya, Mahdvagga, Cullavagga i.-x. is as</p>
+<p>From the representations of the Buddhist stories and legends old as 300 B.c. on the reliefs and monuments of Sanchi</p>
+<p>etc., it is clear that about the middle of the third century B.c. we had a body of Buddhist texts designated Pitakas and divided into five Nikayas.&#160;<a class="footnote-backref" href="#fnref:p679-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p679-2">
+<p>Cp. Professor Macdonell: Buddha "left no doubt about the</p>
+<p>goal which his teaching led, the cessation of all the saihskaras, annihilation of all the skandhas. eternal death ."—Hindustan Review, 19231 P» 93&#160;<a class="footnote-backref" href="#fnref:p679-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p680-1">
+<p>Agnosticism</p>
+<p>is not</p>
+<p>matters</p>
+<p>these explanation."</p>
+<p>of knowledge; on any</p>
+<p>reasoned</p>
+<p>conviction</p>
+<p>the</p>
+<p>limits rests on the twofold ground that the Buddha has not himself a</p>
+<p>Buddhist Philosophy, pp. 47&#160;<a class="footnote-backref" href="#fnref:p680-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p680-2">
+<p>Mahdvagga,</p>
+<p>i. 15 Ibid., pp. 63 and 45.&#160;<a class="footnote-backref" href="#fnref:p680-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p681-1">
+<p>Udumbankd Slhandda SuUanta.</p>
+<p>DIgha N..</p>
+<p>iii. 56.</p>
+<p>iii. 134.</p>
+<p>Ibid.,&#160;<a class="footnote-backref" href="#fnref:p681-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p683-1">
+<p>" The wise seek not the stable (dhruvam) among things which are unstable (adhruve^u) here/' Katha Up., iv. 2.</p>
+<p>8. 8; Ka Up., 4 and 5; Katha&#160;<a class="footnote-backref" href="#fnref:p683-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p683-2">
+<p>R.V., X. 129. 1-2; Brh. Up.,</p>
+<p>ii. 5. 19;</p>
+<p>iii.</p>
+<p>iii, 15; Muji(Jaka,</p>
+<p>1. 6;</p>
+<p>; 6vet, vi. ii; Maitrl, iv.</p>
+<p>ii. 2. iii. 2. 17.&#160;<a class="footnote-backref" href="#fnref:p683-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p684-1">
+<p>Kena Up., i. 3; see also Katha Up., vi. 12-13; Mun&lt;?aka,</p>
+<p>iii.&#160;<a class="footnote-backref" href="#fnref:p684-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p684-2">
+<p>Kena,</p>
+<p>iii. 9.26; iv. 2-4; Katha, iii. 15; Mundaka, i.6.&#160;<a class="footnote-backref" href="#fnref:p684-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p684-3">
+<p>Brh. Up.,</p>
+<p>iii. 8, 8; il. 3. 6; s Cp. Augustine: “ We can know what God</p>
+<p>is not, but not what He 7'rimty, vii. 2.&#160;<a class="footnote-backref" href="#fnref:p684-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p685-1">
+<p>Udana,</p>
+<p>Sariiyutta N.,</p>
+<p>p. ii;</p>
+<ol>
+<li>incomprehensible character of the absolute by the adoption of the attitude</li>
+</ol>
+<p>When Vimalaklrti was asked to dCsScribe</p>
+<p>is a well-known device. of silence</p>
+<p>absolute, he remained</p>
+<p>silent, and Bodhisattva Mru'jusri the nature</p>
+<p>of the exclaimed, “Well donel</p>
+<p>Non-duality</p>
+<p>truly above words."</p>
+<p>Well donel</p>
+<p>Cp. Suzuki: Mahdydna Buddhism, pp. 106-107. Vimalaklrti Siitra.&#160;<a class="footnote-backref" href="#fnref:p685-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p686-1">
+<p>The face</p>
+<p>of the</p>
+<p>i; Isa Up.,</p>
+<p>Sec also Brh. Up., iv.</p>
+<p>; O Pusan, do thou unajvi r that, lor real is covered over with a golden vessel</p>
+<p>See also R.V.,</p>
+<p>iv. 5. 5; one whose law is the real (satyadharinaya) to see.”</p>
+<p>ix. 113. 4; x. 190. vii. 104. 8; I^ta has for its negative an-rta which is a-satya as well as a-dharma.&#160;<a class="footnote-backref" href="#fnref:p686-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p686-2">
+<p>Aham asmi prathamaja rta’sya, purvam devebhyo nabha yi.</p>
+<p>Sam.. 111. 2. iv. 40. s: see also Vajasaneyi Sariihita, x. 24; xii. 14: Tait.</p>
+<p>7. 3 - lU</p>
+<p>Tait. Aran.,</p>
+<p>6at. Brah.,</p>
+<p>with aparicchmnasatyarupa-</p>
+<p>identifies rtam commenting on</p>
+<p>Katha, brahmatmakam</p>
+<p>iii. lo and Katha, v V., 2; see ^aiiikara on Tait.,</p>
+<p>Tait. Aran., vi. 13. 27. 12, ^ ^tam satyam param brahma.&#160;<a class="footnote-backref" href="#fnref:p686-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p687-1">
+<p>This dharma and V&gt; Cp. Rabindranath Tagore:</p>
+<p>Brahman</p>
+<p>the</p>
+<p>the</p>
+<p>. Dharma in Buddhism is an eternal Upani?ads are essentially the same reality of Peace, Goodness and Love for which man can ofier up the homage</p>
+<p>inspire man vith</p>
+<p>This dharma can</p>
+<p>his highest loyalty,</p>
+<p>his</p>
+<p>life</p>
+<p>itself. almost superhuman power of renunciation, and through the abnegation of self lead him to the supreme object of his existence, a state that cannot be compared to anything we know in</p>
+<p>this world, and yet of which we can at least have a dim idea, when we know that it is only to be reached, not through the path of annihilation, but through immeasurable love.</p>
+<p>Thus to dwell in</p>
+<p>is named by Lord Buddha, the constant consciousness of unbounded love Brahmavihara</p>
+<p>moving</p>
+<p>Brahman,"</p>
+<p>VUvahhdrati</p>
+<p>Quarterly,</p>
+<p>1924, PP. 385-386.&#160;<a class="footnote-backref" href="#fnref:p687-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p687-2">
+<p>Digha N.,</p>
+<p>iii. 80 ff.&#160;<a class="footnote-backref" href="#fnref:p687-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p687-3">
+<p>Samyutta N.,</p>
+<p>i. 141; v. 5;</p>
+<p>Theragdtha, 689.&#160;<a class="footnote-backref" href="#fnref:p687-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p687-4">
+<p>dharma-&#160;<a class="footnote-backref" href="#fnref:p687-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p687-5">
+<p>Buddha when he attained nirvapa</p>
+<p>is said to have become dhatusvabhavatmaka.&#160;<a class="footnote-backref" href="#fnref:p687-5" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p687-6">
+<p>Samyutta N.,</p>
+<p>ii. 138; Anguttara N., ii. 20.</p>
+<p>Sat. Brah.,</p>
+<p>"If the Buddhists admit</p>
+<p>Cp. Poussin:</p>
+<p>xiii. neither judge nor creator, at least they recognise a sovereign and infallible justice—a justice of wonderful insight and adaptability, however mechanically acts. ... In my opinion</p>
+<p>a calumny</p>
+<p>the Buddhists</p>
+<p>accuse</p>
+<p>they have at any rate taken full cognisance of one of the aspects atheism;</p>
+<p>in Buddha*s Way of of the divine"</p>
+<p>(quoted</p>
+<p>Mr. Saunders</p>
+<p>Virtue,</p>
+<p>"His</p>
+<p>(Buddha’s) serene faith in righteousness and in says:</p>
+<p>reality of the unseen, intangible values may be called religious;</p>
+<p>and we may well believe</p>
+<p>his people and that knowing</p>
+<p>their genius for religion, he believed that he might safely leave them to work out a religious interpretation of this law</p>
+<p>Mr. Saunders thinks that Buddha’s insistence on the law of of causality." karma and dharma</p>
+<p>is a " notable contribution to an ethical theism " (Epochs of Buddhist History, p. 3).&#160;<a class="footnote-backref" href="#fnref:p687-6" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p688-1">
+<p>See Mahivagga,i.6.3S; Ma]jhima N., 35; Mahanidana Sutta: Digha N.. ii. 66.&#160;<a class="footnote-backref" href="#fnref:p688-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p688-2">
+<p>Alagaddupama Suita: Majjhima N.,</p>
+<p>i. 140. 160.&#160;<a class="footnote-backref" href="#fnref:p688-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p688-3">
+<p>Majjhima N..</p>
+<p>i. 256.</p>
+<p>\: Dialogues 0/ Buddha, vol. SU&amp;cSLra But it is not non-being.&#160;<a class="footnote-backref" href="#fnref:p688-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p689-1">
+<p>Mahdvagga, vi. 31. 7; S.B.E., vol. xiii.&#160;<a class="footnote-backref" href="#fnref:p689-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p689-2">
+<p>See Brahmajala Suita&#160;<a class="footnote-backref" href="#fnref:p689-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p689-3">
+<p>Nandi samyojano loko vitakkasa vicSrana Tarihaya vippahanena nibbanam ity ucyati,</p>
+<p>Suita Nipdta, nog; sec also 1087.&#160;<a class="footnote-backref" href="#fnref:p689-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p689-4">
+<p>Majjhima</p>
+<p>Cp. Professor Keith: "‘That nirvaija</p>
+<p>real</p>
+<p>139.</p>
+<p>the Canon doubtless accords with</p>
+<p>the</p>
+<p>general</p>
+<p>tone</p>
+<p>(Buddhist</p>
+<p>itself"' Philosophy, p. 83).&#160;<a class="footnote-backref" href="#fnref:p689-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p689-5">
+<p>Anattantapo aparantapo ditthe ve dhamme nicchato nibbuto sitibhuto sukhapati^an’ivedl brahmabhiitena attanS viharati.—</p>
+<p>i. 412, ^ Uddna, viii. i; see also</p>
+<p>ii. 10^ and IHvuttaka. impede moral and the questions progress since nirvaiia, 13, i, where the Brahma-world&#160;<a class="footnote-backref" href="#fnref:p689-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p690-1">
+<p>Uddna,</p>
+<p>Cp. Chan. Up., viii.</p>
+<p>viii. 3.</p>
+<p>The state of into which the perfected pass is said to be uncreated, akrtam. rcleabo is described as uncreated, akftah—Mun^aka Up.,</p>
+<p>2, 12.&#160;<a class="footnote-backref" href="#fnref:p690-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p690-2">
+<p>Milinda, p. 271.&#160;<a class="footnote-backref" href="#fnref:p690-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p690-3">
+<p>Sec Psychological Ethics, pp. 367 ff.&#160;<a class="footnote-backref" href="#fnref:p690-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p690-4">
+<p>Svet Up.</p>
+<p>is no doubt that the Indian idea of the extinction&#160;<a class="footnote-backref" href="#fnref:p690-4" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p690-5">
+<p>Cp. Keith: "There of fire was not that which occurs to us of utter annihilation, but rather that</p>
+<p>fire in which the flame returns to the primitive, pure,</p>
+<p>invisible state of</p>
+<p>the form</p>
+<p>fire "</p>
+<p>{Buddhist</p>
+<p>visible</p>
+<p>manifestation existed prior to</p>
+<p>its Philosophy, pp. 65-66).&#160;<a class="footnote-backref" href="#fnref:p690-5" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p690-6">
+<p>Sariiyutta N.,</p>
+<p>iii. 109.</p>
+<p>Ibid., iv. 374; Majjhima N.,</p>
+<p>i. 487.&#160;<a class="footnote-backref" href="#fnref:p690-6" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p690-7">
+<p>Samyutta N.,</p>
+<p>ii. 223: Majjhima, 63.&#160;<a class="footnote-backref" href="#fnref:p690-7" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p691-1">
+<p>The ideal of nirvana was only a negative and&#160;<a class="footnote-backref" href="#fnref:p691-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p691-2">
+<p>Cp. Aurobindo Ghosh:&#160;<a class="footnote-backref" href="#fnref:p691-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p691-3">
+<p>(Arya, exclusive statement of the highest Vedantic spiritual experience</p>
+<p>According" to Friedrich Heiler, " nirva^ia is, although it might sound p. loi).&#160;<a class="footnote-backref" href="#fnref:p691-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p691-4">
+<p>eternal salvaa paradox, in spite of all conceptional negativity nothing but</p>
+<p>after which</p>
+<p>religious yearns on the</p>
+<p>whole earth"</p>
+<p>the heart of the tion (quoted in the New Pali-Enghsh Dictionary),</p>
+<p>The later schools of Buddhism,</p>
+<p>the universal Buddha or which</p>
+<p>interpret nirvana as conscious union with the awakening of the Buddha-self in the human</p>
+<p>heart, are nearer Buddha's teaching</p>
+<p>than</p>
+<p>which</p>
+<p>view</p>
+<p>the</p>
+<p>those</p>
+<p>cessation</p>
+<p>existence</p>
+<p>all whatsoever.</p>
+<p>&gt; Buddist Philosophy, pp. 63-64.&#160;<a class="footnote-backref" href="#fnref:p691-4" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p691-5">
+<p>Referring to the place of faith in the interpretation of philosophies of an earlier age, where wc are wholly confined to written records,&#160;<a class="footnote-backref" href="#fnref:p691-5" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p691-6">
+<p>usually fragmentary, often second-hand or of doubtful authority/’ Professor Burnet</p>
+<p>; " A man who tries to .spend his life in sympathy with the ancient philosays sophers will sometimes find a direct conviction forcing itself upon him, the grounds of which can only be represented very imperfectly by a number of references in a footnote.</p>
+<p>Unless the enumeration of passages is complete</p>
+<p>it can never be complete—and unless each passage tells exactly in the and same way, which depends on its being read in the light of innumerable other passages not consciously present to memory, the so-called proofs</p>
+<p>will not produce the same effect on any two minds " (Greek Philosophy, pp, 1-2),&#160;<a class="footnote-backref" href="#fnref:p691-6" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p693-1">
+<p>Ahimsan sarvabhutany anyatra tlrtlicbhyah, viii. 15.&#160;<a class="footnote-backref" href="#fnref:p693-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p693-2">
+<p>See Kutadanta Sutta</p>
+<p>\: DIgha N.,</p>
+<p>Though Buddha insisted on a</p>
+<p>i. 127.</p>
+<p>monks,</p>
+<p>not</p>
+<p>with rigorous</p>
+<p>discipline</p>
+<p>for</p>
+<p>the</p>
+<p>did</p>
+<p>interfere</p>
+<p>the</p>
+<p>socio-</p>
+<p>not</p>
+<p>conflict with religious practices</p>
+<p>long as they did</p>
+<p>his</p>
+<p>disciples</p>
+<p>He allowed the Brahmin Kutadanta to perform the his central principles. sacrifices which did not involve the killing of animals.</p>
+<p>Kumiira</p>
+<p>Kas.'sapa, an immediate</p>
+<p>disciple of Buddha, instructs</p>
+<p>Prince</p>
+<p>that</p>
+<p>PS-ySsi</p>
+<p>sacrifices which do not involve any cruelty</p>
+<p>better than those which do.</p>
+<p>See</p>
+<p>are P&amp;ydsi Suttanta: DIgha N.,</p>
+<p>The highest sacrifice according to Buddha is love of humanity and moral life.</p>
+<p>See Chan, Tip., iii. t6 and 17.&#160;<a class="footnote-backref" href="#fnref:p693-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p694-1">
+<p>Kassapaslhan&amp;da Suita; Samantiaphala Sutta,</p>
+<p>vot u.^an^^</p>
+<p>^maya PUaka</p>
+<p>See at Girair and Sahabajgar.&#160;<a class="footnote-backref" href="#fnref:p694-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p694-2">
+<p>The ksatriva is the best of tins folk who put their trust m line g Sutia But he who is perfect in wisdom and righteousness, he is the best among go&#160;<a class="footnote-backref" href="#fnref:p694-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p694-3">
+<p>(Ambattha SuUa)* and men&#160;<a class="footnote-backref" href="#fnref:p694-3" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p695-1">
+<p>At that time, while Ma^^ana Misra, having invited all the gods by the invocation of Salagrama, was washing his hand of the darbha grass, he saw</p>
+<p>On inspection of his the feet of Sarhkaracarya inside the sanctified</p>
+<p>circle. person he knew him to be a safifiyasin and was in a moment ruffled with&#160;<a class="footnote-backref" href="#fnref:p695-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p695-2">
+<p>Whence comes this shaven*headed man ? clamorous wrath and cried out, (Kuto mun(^).</p>
+<p>Anandagiri: ^afhhatavijaya.&#160;<a class="footnote-backref" href="#fnref:p695-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p696-1">
+<p>The</p>
+<p>is a common</p>
+<p>of a lamp Abhidharmakoia</p>
+<p>light metaphorical designation for an uninterrupted production of</p>
+<p>When</p>
+<p>production changes</p>
+<p>flames.</p>
+<p>this</p>
+<p>flashing series</p>
+<p>light has moved.</p>
+<p>Similarly, consciousits place, we say the ness is a conventional name for a chain of conscious moments.</p>
+<p>(i.e. appears in co-ordination with When</p>
+<p>it changes its place&#160;<a class="footnote-backref" href="#fnref:p696-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p696-2">
+<p>The elements are classified into skandbas, fiyatanas and dhStus.</p>
+<p>See</p>
+<p>of Buddhism</p>
+<p>Conception ^^^TrlSsUm^sannipatafi spariah [The</p>
+<p>Central P. 55).&#160;<a class="footnote-backref" href="#fnref:p696-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p697-1">
+<p>IX: See Stcherbatsky, The Central Conception of Buddhism, p. 57.&#160;<a class="footnote-backref" href="#fnref:p697-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p697-2">
+<p>Namasaihj ftclvyavahara.</p>
+<p>Lamkdvatdra Sutra, p. 85.&#160;<a class="footnote-backref" href="#fnref:p697-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p697-3">
+<p>Advayalak^anam vijfiaptinjatram.</p>
+<p>The Conception</p>
+<p>See Stcherbatsky: of Buddhist Nirvana, pp. 32-33,&#160;<a class="footnote-backref" href="#fnref:p697-3" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p699-1">
+<p>Pp. 645</p>
+<p>Na ca punar iha kaScid asti dharma^</p>
+<p>So’j)i na vidyati yasya nasti bhavaj^i</p>
+<p>Hctukriyaparaihpara &gt;a jane</p>
+<p>Tasya na bhotiha astinastibhaval?.— (Chap, xxv.'</p>
+<p>Anirodham anutpadam anucchedam a^aiSvatam</p>
+<p>Anckartham ananartham anagamam anirgamam.&#160;<a class="footnote-backref" href="#fnref:p699-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p699-2">
+<p>Yab pratltyasamutpadali ^unyatara tarn pravaksyate,—M.K., xxiv J^unyah sarvadhannati nitisvabhavayogc na.</p>
+<p>Pvajfidparaniiiu.&#160;<a class="footnote-backref" href="#fnref:p699-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p699-3">
+<p>Yady 3.5Qnyain idam sarvam udayo naai na vyayati.—M.K., xxiv.&#160;<a class="footnote-backref" href="#fnref:p699-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p700-1">
+<p>Bhavatas</p>
+<p>bhavanam</p>
+<p>svabhavavadma^i,</p>
+<p>svabhavasya</p>
+<p>vaidhutyat</p>
+<p>vayam</p>
+<p>pratityotpannatvat sarvabhavapavada^i</p>
+<p>saiiibbavyate;</p>
+<p>sarvabhavariam svabhavam evam nopalabhamahe, tat kasyapavadam karisyamab,</p>
+<p>There arc passages which suggest the theory of absolute</p>
+<p>Vftti,</p>
+<p>viii.</p>
+<p>xviii., Nagarjuna compares the things of the world to dreamillusion. castles in the air and the like</p>
+<p>Klesah karmS^i dehaSca phalani ca</p>
+<p>Gandharvan agarakara maricisvapn asann ibhSb</p>
+<p>like these and not illusory: Candrakirti argues that they are characterless&#160;<a class="footnote-backref" href="#fnref:p700-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p700-2">
+<p>gandharvanagarSkaradivan nibsvabhava veditavyah."</p>
+<p>Candrakirti insists that " we are relativists, we are not negativists,” M. Vrtti, 368.</p>
+<p>lam&#160;<a class="footnote-backref" href="#fnref:p700-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p700-3">
+<p>Sunyatagatika</p>
+<p>sarvadharmab,</p>
+<p>gatim</p>
+<p>subhute,</p>
+<p>vyativartante.&#160;<a class="footnote-backref" href="#fnref:p700-3" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p700-4">
+<p>Dharmatai?a sarvadharma^iam mayadharmatam upadaya.</p>
+<p>i Yatha, sariputra, na samvidyante tatha samvidyante evam avidyarnSnai tenocyante avid yeti.</p>
+<p>Vyavaharam ana^ritya paramartho na dessyate</p>
+<p>Paramartham an3.gamya nirva^am nSdhigamyata iti.</p>
+<p>M.K., xxiv. VOL.&#160;<a class="footnote-backref" href="#fnref:p700-4" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p701-1">
+<p>[Skt.]</p>
+<p>nirvai?am</p>
+<p>prayojanam,</p>
+<p>6Sstras}’a M. Vrtti; see also Man&lt;?ukya Up., 7 and 12.</p>
+<p>\: BhavabhavS-</p>
+<p>Cp. Candraklrti ntardvayarahitatvSt [Skt.] Vftti, xxiv.&#160;<a class="footnote-backref" href="#fnref:p701-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p701-2">
+<p>Yo'nupalambhat sai'vadhanna^ain s2i prajfiap&amp;ramitety ucyate.&#160;<a class="footnote-backref" href="#fnref:p701-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p701-3">
+<p>^unyatam ova nirvanam kevalam tad ihobhayam.—M. Vftti, xviii.</p>
+<p>Na cabhavopi nizvSi^ain kuta evSsya bhSvatSl</p>
+<p>BhavabhavaparSmar^ak^ayo nirvSi^am ucyate,</p>
+<p>Ratfi&amp;vali.</p>
+<p>\: " There is in the midst of all these nega-&#160;<a class="footnote-backref" href="#fnref:p701-3" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p701-4">
+<p>M. M. Haraprasad Sastri sa5rs five descriptions an inconceivable positive which</p>
+<p>is ^Qnya*' (Jouftial of th&#36; Buddhist Text Society, vol. ii., pt.</p>
+<p>iii, p. vi).&#160;<a class="footnote-backref" href="#fnref:p701-4" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p701-5">
+<p>xviii,&#160;<a class="footnote-backref" href="#fnref:p701-5" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p701-6">
+<p>M.K., XXV. 9.&#160;<a class="footnote-backref" href="#fnref:p701-6" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p701-7">
+<p>Kena,</p>
+<p>Brh.,</p>
+<p>iii. S-8;</p>
+<p>Katha.</p>
+<p>9-10;</p>
+<p>Itt,</p>
+<p>iii. MuAdaka.</p>
+<p>i. 6; Mind., 7. his if we do not admit the absolutist implications of his (bhakti) doctrine of Sunya.7 Nastiko durgatim ySti, sagatim ySti anSstikab AryaratnSvah. Yathabhfltaparijnanam moksam advaya niSrita. One who holds it to be non-existent attains to misery while one who does not is for those who have the rue \: but release think so attains to happiness knowledge of reality which is neither existent nor non-existent.&#160;<a class="footnote-backref" href="#fnref:p701-7" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p702-1">
+<p>BodhicarySvatdra, ix. 2.</p>
+<p>Sflnyata sarvadr?tin5m prokta nihsarapam jinaili</p>
+<p>M.K., xiii.</p>
+<p>Ye45m tu [Skt.] tfln asadhySn vabhajire.</p>
+<p>Anak?arasya dharmasya ifutih ka deSanS</p>
+<p>M. Vrtti, xv.</p>
+<p>Sruyate yasya taccapi samaropad anak5ara.&#160;<a class="footnote-backref" href="#fnref:p702-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p702-2">
+<p>See YedsKiasdra, P. 8 (Jacob'.s ed.).</p>
+<p>cf. Brh. Up.,</p>
+<p>K., xxiv,;</p>
+<p>of the strange nothingness of our</p>
+<p>\: " What is true '^“fSoif Otto says mystics holds good equally of the iiunyani and the Sunyata, of the Western mystic is a numinous ideogram of tie *&#160;<a class="footnote-backref" href="#fnref:p702-2" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p702-3">
+<p>absolutely and can be said of</p>
+<p>it since</p>
+<p>it is opposite of everything that is and can be tboug E.T.. p. 30).&#160;<a class="footnote-backref" href="#fnref:p702-3" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p703-1">
+<p>pp, 668-669.&#160;<a class="footnote-backref" href="#fnref:p703-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p703-2">
+<p>Samkara would endorse this passage:</p>
+<p>Jaramaranadharme^u sarvabhSveSu sarvadS</p>
+<p>Ti^thanti katame bhavS^? jaramara^am vina.—M.K., vii.</p>
+<p>statement,</p>
+<p>sarvakalpanajalarahitajfianajneyanivnttisvas Candrakirti's bhavam, sivam, paramarthasvabhavam,</p>
+<p>to Saihkara's conception of</p>
+<p>true* release and reality.</p>
+<p>See also S.B,,</p>
+<p>iii. 2. 17; B.G., xiii. 12.&#160;<a class="footnote-backref" href="#fnref:p703-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p703-3">
+<p>Dharme ca satyadharme ca phalam tasya na vidyate, M.K.</p>
+<p>viii. Bfh. Up., iv. 3. 21-22: Katha,</p>
+<p>ii. 14.&#160;<a class="footnote-backref" href="#fnref:p703-3" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p704-1">
+<p>Cp. Gauf^apada's K&amp;rika, ii. 32; iv. 22; iv. 88«&#160;<a class="footnote-backref" href="#fnref:p704-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p704-2">
+<p>Bhamatl,</p>
+<p>ii. 2. 18.&#160;<a class="footnote-backref" href="#fnref:p704-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xi-the-schools-of-buddhism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. CHAPTER XI: THE SCHOOLS OF BUDDHISM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. CHAPTER XI: THE SCHOOLS OF BUDDHISM
+</div>
+</div>
+</a>
+<a href="notes.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

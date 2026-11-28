@@ -1,0 +1,1636 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-147653-text/notes.html">
+<link rel="prev" href="appendix-further-consideration-of-some-problems.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Philosophy Vol.1 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-vedic-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I: THE VEDIC PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-hymns-of-the-rg-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II: THE HYMNS OF THE RG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-transition-to-the-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III: TRANSITION TO THE UPANISADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-philosophy-of-the-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV: THE PHILOSOPHY OF THE UPANISADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-materialism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V: MATERIALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-the-pluralistic-realism-of-the-jainas.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI: THE PLURALISTIC REALISM OF THE JAINAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-the-ethical-idealism-of-early-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII: THE ETHICAL IDEALISM OF EARLY BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-epic-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII: EPIC PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-the-theism-of-the-bhagavadgita.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX: THE THEISM OF THE BHAGAVADGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-buddhism-as-a-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X: BUDDHISM AS A RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-the-schools-of-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI: THE SCHOOLS OF BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-further-consideration-of-some-problems.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes">NOTES<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h1>
+<h2 id="notes_1">NOTES<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h2>
+<p>Page 27.—God, according to</p>
+<p>PraSastapada, the creator of the</p>
+<p>See Paddrthadhafmasamgraha, p. 48. universe.<sup id="fnref:p706-1"><a class="footnote-ref" href="#fn:p706-1">1</a></sup><sup id="fnref:p706-2"><a class="footnote-ref" href="#fn:p706-2">2</a></sup><sup id="fnref:p706-3"><a class="footnote-ref" href="#fn:p706-3">3</a></sup><sup id="fnref:p706-4"><a class="footnote-ref" href="#fn:p706-4">4</a></sup></p>
+<p>6. Both the Brahmanas and the Upani^ads need a long time foi their development.</p>
+<p>7. The between the language the</p>
+<p>Vedic close relationship</p>
+<p>Samhitas on the one hand and Avesta and Old Persian on not allow us to date the beginning of the the other, does into a hoary age of many thousands to</p>
+<p>Vedic period back say nothing of millions of years b.c.</p>
+<p>8. On the other hand, the facts of political, religious and literary least a thousand years and require period history probably more between the earliest hymns of the Rgveda and the latest parts of the old Upani^ads and the rise of Buddhism, is not possible to give any definite date for the beginning of</p>
+<p>We do not know more for certain than that</p>
+<p>Vedic poetry.</p>
+<p>Vedic literature began at some unknown time in the past and extended up to the eighth century.</p>
+<p>is more probable that this unknown time of the begin-</p>
+<p>But literature was or 2000 ning of the Vedic nearer 2500 than to 1500 or 1200 b.c.</p>
+<p>(Calcutta Review, November 1923.)</p>
+<p>The recent finds at Harappa in the Punjab and Mohenjo Daro in Sind throw additional light on the antiquity of the Indian civilisation, We have now definite archaaological evidence to show that 5000 years ago, the peoples of Sind and the Punjab were living in well-built cities and had a relatively developed civilisation with a high standard of art and craftsmanship and a developed system of writing.</p>
+<p>The Punjab<sup id="fnref:p707-1"><a class="footnote-ref" href="#fn:p707-1">5</a></sup><sup id="fnref:p707-2"><a class="footnote-ref" href="#fn:p707-2">6</a></sup> effulgence of God on the</p>
+<p>When the natural spiritual plane.</p>
+<p>forces were addressed, the devotee had in mind the underlpng power and not the physical fact.</p>
+<p>Page 75, n. i.—The language spoken in the early Vedic period was a prior stage of what in a later age and probably in a difEerent locality became Sanskrit (classical).</p>
+<p>Page 78.—5ta is a conception that goes back to the Indo-lranian period.</p>
+<p>85.—Indra was already known</p>
+<p>Page in the Indo-lranian period. See Keith: The Religion and Philosophy of the Veda, vol.</p>
+<p>Page 89.—In the hymn to Vak i, p. 133.</p>
+<p>125), we find the conception of an immanent word, a force which dwells and operates in thinrjs all and in which unconsciously all men have their being.</p>
+<p>Page 99.—In the R.V., where the interest is mainly cosmological, "sat” means the world of objects or experience and ” asat ”</p>
+<p>refers to the non-bcing or the primitive undifferentiated condition of things, which is the antecedent of the present world-order; cp. also Tail. Up., 7, where ” sat ” or the world of name and form is said to be born<sup id="fnref:p708-1"><a class="footnote-ref" href="#fn:p708-1">7</a></sup><sup id="fnref:p708-2"><a class="footnote-ref" href="#fn:p708-2">8</a></sup><sup id="fnref:p708-3"><a class="footnote-ref" href="#fn:p708-3">9</a></sup><sup id="fnref:p708-4"><a class="footnote-ref" href="#fn:p708-4">10</a></sup><sup id="fnref:p708-5"><a class="footnote-ref" href="#fn:p708-5">11</a></sup> Br;&amp;hmana8 into the concept of dharma which refers specially to the moral order of the world.</p>
+<p>all those spheres which were</p>
+<p>It includes later discriminated into ritual, code, law, custom and etiquette.</p>
+<p>Somedharma times appears as a god.</p>
+<p>See Sat. Brdh., xiii. 4. 3. 14.</p>
+<p>136.—See Keith: Aitareya BrSkmana*</p>
+<p>Page 145.—Though we have spasmodic suggestions of the interest in the subject</p>
+<p>(see Atharva literature</p>
+<p>Veda, earlier xviii. becomes dominant in the Upanisads.</p>
+<p>165.—Manas</p>
+<p>Cp. Prana-bandhanam</p>
+<p>Page is bound to prana. saumya mana!!^.</p>
+<p>Page 168.—Samkara takes “ finandamaya<sup id="fnref:p709-1"><a class="footnote-ref" href="#fn:p709-1">12</a></sup><sup id="fnref:p709-2"><a class="footnote-ref" href="#fn:p709-2">13</a></sup><sup id="fnref:p709-3"><a class="footnote-ref" href="#fn:p709-3">14</a></sup><sup id="fnref:p709-4"><a class="footnote-ref" href="#fn:p709-4">15</a></sup><sup id="fnref:p709-5"><a class="footnote-ref" href="#fn:p709-5">16</a></sup><sup id="fnref:p709-6"><a class="footnote-ref" href="#fn:p709-6">17</a></sup></p>
+<p>70d Page 274.—Sanjaya^s scepticisiji inHuencod considerably Buddha's metaphysics and attitude the</p>
+<p>Jaina view</p>
+<p>Saptabhahgi. If you ask me whether there is another world</p>
+<p>(atthi pandoko)-^<sup id="fnref:p710-1"><a class="footnote-ref" href="#fn:p710-1">18</a></sup><sup id="fnref:p710-2"><a class="footnote-ref" href="#fn:p710-2">19</a></sup> the third Council of Pataliputra, presided over by Tissa» which met during Anoka's time, and by then different sects developed on the basis of the master's</p>
+<p>Anoka’s against the teaching.</p>
+<p>edicts protest</p>
+<p>The Ceylonese tradition relates that schismatic tendencies of his age. the Canon composed at the third Council was carried to Ceylon by Mahinda, the pupil of Tissa and the younger brother or the son of Aioka (according to another tradition), and committed to record under Vattagamani.</p>
+<p>See Keith:</p>
+<p>Buddhist Philosophy^ pp. 3, 13-32.</p>
+<p>Pokge 344.—Professor Keith thinks that the Abhidhamma Pifaka the work of Vibhajyavadins.</p>
+<p>See Buddhist Philosophy, pp. 152-3.</p>
+<p>Page 346.—Buddhaghosa wrote a commentary on the Dlgha Nikdya called Sumangalavildsinl.</p>
+<p>Page 353.—See Silacara:</p>
+<p>Discourses of Gotama, the Buddha, vol. XXXV and xxxvi.</p>
+<p>i.—See Culasaccaka Sutta, M.N.</p>
+<p>Page 353, n.</p>
+<p>i. 237.</p>
+<p>Page 354.—We read from the Jdiakas of cow sacrifices</p>
+<p>(i. 144) and even human sacrifices</p>
+<p>(hi. 314).</p>
+<p>Page 356.—The Jdtakas refer frequently to the degeneration of the Brahmin and his eagerness for money.</p>
+<p>77, the king's chaplain persuades a young Brahmin, who is opposed to the sacrifice, in these<sup id="fnref:p711-1"><a class="footnote-ref" href="#fn:p711-1">20</a></sup><sup id="fnref:p711-2"><a class="footnote-ref" href="#fn:p711-2">21</a></sup><sup id="fnref:p711-3"><a class="footnote-ref" href="#fn:p711-3">22</a></sup></p>
+<p>Page 574.—On the view of momentariness, causation is neither the evolution of the cause into the effect, nor the creation by the cause of an effect different from itself, but the necessary succession</p>
+<p>No real causality can be attributed to the strictly determined effects. momentary.</p>
+<p>xxi. 7 and</p>
+<p>8) seems to admit the possibility</p>
+<p>Kathavatiu {xvii, acts without</p>
+<p>See</p>
+<p>Milinda, the also xvii.</p>
+<p>fruits.</p>
+<p>xii. arhat is said to suffer pain over which he has no mastery (pp. 134 ff.). It expressly asserts chance (animitta);</p>
+<p>pp. i 3o ff.</p>
+<p>Page 376, ». I.—Proceedings of the Aristotelian Society, 1919, p. 236.</p>
+<p>Page 380.—The doctrine of pratityasamutpada or the formula of first member avidySl causation, which has</p>
+<p>(ignorance), lends for its support to the subjective view of the world.</p>
+<p>381.—^The suggested the early</p>
+<p>Page doctrine perception literature (Majjhima N., iii. 242) supports a realistic view of the world.</p>
+<p>The Abhidhamma regards the four elements as underived matter and makes ether (§.ka§a) a derived one (Dkammasangani, M.N., i. 423;</p>
+<p>We find sometimes mention of six real elements where space elements added the ordinary four</p>
+<p>(see and consciousness are Itivuttaka, 44, 51 and 73).</p>
+<p>i.—M.N., i. 426.</p>
+<p>Page 382, n.</p>
+<p>i.—See also Mahanid&amp;na Suita, D.N.,</p>
+<p>Page 384, iii. 66, iv. 34. 138, 300;</p>
+<p>385.—In the Alagaddupama</p>
+<p>Buddha</p>
+<p>Suita</p>
+<p>Page</p>
+<p>140), repudiates the pantheistic view which identifies the self with the world.</p>
+<p>see Aggivaochagotta of Vacchagotta,</p>
+<p>Page 386.—For the dialogue</p>
+<p>See Dahlke: Buddhism and its Place in Suita, M.N., 72;</p>
+<p>i. 484-489. the Mental Life of Mankind, pp. 37 ff.</p>
+<p>Page 387.—The Vajjiputtakas adopt the view of pudgala or person individuality.</p>
+<p>the impermanent empiric factors over and above They maintain that the person, though implicated in the elements of empiric individuality, is quite distinct from them, even as fire is neither the same as nor different from the burning stick, but is something more<sup id="fnref:p712-1"><a class="footnote-ref" href="#fn:p712-1">23</a></sup><sup id="fnref:p712-2"><a class="footnote-ref" href="#fn:p712-2">24</a></sup><sup id="fnref:p712-3"><a class="footnote-ref" href="#fn:p712-3">25</a></sup><sup id="fnref:p712-4"><a class="footnote-ref" href="#fn:p712-4">26</a></sup><sup id="fnref:p712-5"><a class="footnote-ref" href="#fn:p712-5">27</a></sup></p>
+<p>And</p>
+<p>It is historically of deep significance.</p>
+<p>it is supported pp. 28 flE. by many passages in the four chief books (Nikayas) and the Dhamma* man’s communing and knowing where with pada, the subject himself—ways, which maintained wording are not later too, teaching.</p>
+<p>*'What was denied from the very first was that man, the spirit, the<sup id="fnref:p713-1"><a class="footnote-ref" href="#fn:p713-1">28</a></sup><sup id="fnref:p713-2"><a class="footnote-ref" href="#fn:p713-2">29</a></sup><sup id="fnref:p713-3"><a class="footnote-ref" href="#fn:p713-3">30</a></sup><sup id="fnref:p713-4"><a class="footnote-ref" href="#fn:p713-4">31</a></sup><sup id="fnref:p713-5"><a class="footnote-ref" href="#fn:p713-5">32</a></sup><sup id="fnref:p713-6"><a class="footnote-ref" href="#fn:p713-6">33</a></sup></p>
+<p>We have no 83n9ten2atic account of the emotions in the Buddhist</p>
+<p>Lobha or attraction or appetite, do^a or aversion, and moha Canon, or delusion are mentioned along with their opposites of alobha, ado§a, and amoha, disinterestedness, amity and right knowledge.</p>
+<p>Feelings</p>
+<p>(metta), sympathy with suffering (karuua) and of friendship or love sympathy with happiness or joy (mudita)</p>
+<p>are also mentioned.</p>
+<p>The continuity (samtati) is found in the Abhidhamma {Dhammaidea xi. 6 and xxi. 4; Ahhidham^ sai^gapi, 585, 643, 734;</p>
+<p>Kaihdvattu, x. i;</p>
+<p>12, 15 and 16). mattazaiigaha, v.</p>
+<p>Experiences of objects leave behind their seeds or impressions in the consciousness-continuum, and in the fulness of time the seed ripens and rises into consciousness and we have its end only at libera-</p>
+<p>This consciousness-series reaches recognition.</p>
+<p>This view of continuity is developed by the Sautrantikas, who tion. regard the person as equivalent to dttasamtana.</p>
+<p>Page 409.—Though rebirth is new birth, there is, however, continuity between consciousness which appears birth and the the</p>
+<p>This is why it is consciousness at the time of death {Milinda, p. 47). often urged that the last thought at the time of death has an essential influence on the form of rebirth.</p>
+<p>Page 410.—The individual carries with him at every moment his</p>
+<p>Each moment of our is charged with future</p>
+<p>{Milinda, loi).</p>
+<p>life the satti or the force of the past, and the present impresses itself on all that follows, perfuming it, as it were, as the term vasana indicates.</p>
+<p>Page 41 1.—The first moment of the new life is called vijflana, but it is the third member on the</p>
+<p>Its antecedents are the good and list.</p>
+<p>They are called the bad dispositions sticking to it from the beginning.</p>
+<p>first member, represents</p>
+<p>AvidyS., the saihskaras or prenatal forces. the defiling character of ignorance.</p>
+<p>Page 411, n.</p>
+<p>Page 41 1, w. 3.—V. 388;</p>
+<p>i. 177.</p>
+<p>Page 414.—While consciousness is said to pass from life to death, is accompanied by a we are not sure whether it is visible in itself or subtle body.</p>
+<p>Page 414, n.</p>
+<p>Page 415.—For the different views about the chain causation, see Keith:</p>
+<p>Btcdd. Phil., pp. 105-111.</p>
+<p>Dhammapada, 60.</p>
+<p>Page 417, n.</p>
+<p>Page 421.—See 3tldcdra:</p>
+<p>Discourses of Gotama, the Buddha, vol. p. 41.</p>
+<p>Page 422.—Milinda (pp. 95, 117) refers to the doctrine that a man may transfer his merit to another instead of keeping it to himself.</p>
+<p>423.—Intuition vce</p>
+<p>Page intelligence, intimately related Majjhima JV., i, 292 ff.</p>
+<p>Page 432, n. 4.—D.N., i. 124.</p>
+<p>438.— that Buddha to show tried</p>
+<p>Page nothing</p>
+<p>There</p>
+<p>There was no reason why abolish as a institution.</p>
+<p>caste social should do so in so far as his teaching could be enforced that the true</p>
+<p>And within the order, caste did Brahmin was the virtuous brahmin. disappear, and there are many instances low-caste persons being admitted as monks”</p>
+<p>J. Thomas:</p>
+<p>The Life of Buddha,</p>
+<p>128;</p>
+<p>see is a barber who also Uddna,</p>
+<p>One of Buddha's early disciples</p>
+<p>In the Agganna SMafUa (D.N., later became a leader in the Order. iii. 80 ff.), the claims of the Brahmins to pre-eminence on the ground of birth are contemptuously set aside.</p>
+<p>Page 440.—^We, however, come across statements, though they are very few, that accidental happenings which do not apparently conform to the law of karma are possible.</p>
+<p>Kathdvattu, xvn. 3;</p>
+<p>Milinda, xvi. 8</p>
+<p>These are really exceptions which prove the rule. pp. 135 ff., 180.</p>
+<p>See Majjhima N.,</p>
+<p>Page 443.—Early Buddhism admits the reality of invisible world systems each containing three regions or worlds, those of desire (kama), of material form (rupa) and the formless ones (arupa).</p>
+<p>The first are the abodes of ghosts (pretas), of demons (asuras), of men and of gods. The second includes the brahmalokas, sixteen in number, distinguished according to the gods freed from desires, who abide there.</p>
+<p>Those who practice the four meditations and are freed from rebirth remain there</p>
+<p>The world without form is the dwelling of until they attain nirvana. those who carry out the formless meditations.</p>
+<p>Page 446.—The Vaibhasikas accept this intermediate state with a quasi-material transporting (ativahika) body. Page 447.—The beautiful poetry of the Thera and the Theri gathas is inspired by ideas of the happiness of nirvana, which is capable of attainment even in this life (see Dtgha N., i, 84).</p>
+<p>448.—For Nagasena Page temporal experience the there for individuals who are reborn;</p>
+<p>for those freed from sarhsara there is no</p>
+<p>Time belongs to the temporal experience.</p>
+<p>stuff of worldly</p>
+<p>(see life Mtlinda, pp. 50 £f.).</p>
+<p>449.— See M.N.,</p>
+<p>Page also</p>
+<p>487;</p>
+<p>109.</p>
+<p>347;</p>
+<p>iii. Patisambhiddmagga, i. 143-5.</p>
+<p>Page 450.—According to Milinda</p>
+<p>271), space and nirvana last independently of all forms of causation. Page 452.—See M.N. (63), i. 427-432. Page 453 n.—Alagaddupama Suita, M.N., i. 140-1. Page 455.—In the cosmic evolution, men of great merit secure the</p>
+<p>Even of Brahma with rank the appearance the of gods.</p>
+<p>delusion that he is self-created (svayambhu) is in accordance with this principle. Page 456 w.—See Lakshminarasu</p>
+<p>Essence of Buddhism, pp. 261-2, 275-6. Page 465.—See Pratt:</p>
+<p>The Pilgrimage of Buddhism, chap. v.</p>
+<p>472.—The Saihkhya conception Page of the constant process to the Buddhist conception nature is analogous of the world</p>
+<p>In both, the law of causality governs the process. perpetual becoming. The stress on avidya as the cause of all misery is common to the two systems. Page 473.—The ideas of the Yoga system had a powerful hold on early Buddhism.</p>
+<p>Alarakalama and Uddaka, two teachers of Buddha,</p>
+<p>715 were adepts in the practice of Yoga.</p>
+<p>is quite possible and very probable that Buddha borrowed discipline of mmd his ideas of the from the Yoga system, as the use of the words citta (thought), nirodha</p>
+<p>The</p>
+<p>Yoga (suppression)</p>
+<p>suggests.</p>
+<p>makes ignorance the cause misery and regards it as a kle§a or defilement which is at the root of</p>
+<p>The four stages of samadhi or concentration may have others. all been the original of the Buddhist view of the four ordinary meditations</p>
+<p>The four brahmavihixas of friendship, sympathy with sorrow, sympathy with happiness and have indifference also their parallel in the Yoga system (Y.S.L, is not difficult to trace the Yoga the chain of causation philosophy</p>
+<p>See also</p>
+<p>The Conception of Buddhist Nirvana, pp. 2 ff. Stcherbatsky:</p>
+<p>Page 476.—See also Keith; Buddhist Philosophy,</p>
+<p>Page 480.—The conception of “ trimurti ”</p>
+<p>is often regarded as of a much later date.</p>
+<p>See Hopkins:</p>
+<p>The Great Epic, pp.</p>
+<ol>
+<li>can trace it, however, to the Maitri Up,, iv and v, though the part of the Upanisad in which it occurs is regarded as a late addition.</li>
+</ol>
+<p>483.—The in which Buddha</p>
+<p>Page passage mentioned the Rdmdyana is said to be an interpolation.</p>
+<p>Page 490.—In the first two stages of the development of the Epic, Visnu with his Vedic ancestry, Narayana, the cosmic god controlling the whole evolution of the universe, Vasudeva, the saviour god, and Krsna, the friend and comforter, meet and</p>
+<p>See ^drUi coalesce.</p>
+<p>2.—“ Apo 341. 20--6. 342. 129.</p>
+<p>narasunavah</p>
+<p>Page nara prokta apo vai iti</p>
+<p>492, ayanam tasyatah purvam tena narayana smrtah.”</p>
+<p>496.—Dr.<sup id="fnref:p716-1"><a class="footnote-ref" href="#fn:p716-1">34</a></sup></p>
+<p>ff.—Anandagiri, who Page 531 refers to a VfttikSra twice his Tlkd, S.B.G, (pp. 6 and 27 of the Ananda^rama ed.), does not identify him with Bodhayana. Pcf'g^ 538 n.—See also R.V., x. 129. Page 542.—Lalane tadane matur nak^runyam yatha'rbhake</p>
+<p>Tadvad eva mahe^asya niyantur gunadosayoh. Page 544.</p>
+<p>Bhdgavaia, i, 3. 2. 8. Page 555 n.—Bradley: Appearance and Reality, pp, 5’-6.</p>
+<p>565.—*' The worship of the</p>
+<p>Blessed One does not express Page in mere it the whole one's being is engaged. itself ecstasy.</p>
+<p>597.-^In the Hinayana, the physical body of the Buddha is distinguished from the body of the law which each man has to realise for himself.</p>
+<p>Later in the Divyavaddna see Dtgha N.,</p>
+<p>19 ff. 84), we find the idea that the material body of the Buddha is the Ixxiy,</p>
+<p>The true nature or soul of Buddha is the while his soul is the law.</p>
+<p>or enlightenment (bodhi) attained by him.</p>
+<p>When intuition</p>
+<p>{prajnfi) expressed metaphysical terms, the ultimate which reality the phenomenal underlies</p>
+<p>While universe.</p>
+<p>this belongs reality every Buddha, each Buddha is said to have at the same time a dharma kaya of his own.</p>
+<p>The dharmakaya is identified with the tathata, or primitive undifferentiated reality, or the womb of the Tathagata, or the source of every</p>
+<p>Each individual being</p>
+<p>[Lamkdvaldra, Buddha is conceived as possessing a body of ineffable brilliance which is called saihbhogakaya.</p>
+<p>The relation of sambhogakaya to dharmakaya explained</p>
+<p>(Mddhyamakdvaidra,</p>
+<p>Candrakirti</p>
+<p>I'hosc equipped with wisdom</p>
+<p>(jnana), as the Buddhas, reach dharmakaya, while those equipped with merit (punya), as the Bodhisattvas, reach</p>
+<p>One sarhbhogakaya.</p>
+<p>cannot, however, sure since the this, Mahayana literature gives visible forms to Amitabha and Sakyamuni.</p>
+<p>Pcige 597 n.—See SutrdJamkdra, ix. 77, and Karandavyuha.</p>
+<p>There</p>
+<p>59^*—“ Those who worship the Bodhisattvas and read the is no absolute being possible even for a Buddha. Mahayana called the Mahayanists</p>
+<p>Takakusu’s</p>
+<p>Sutras are</p>
+<p>{I-Tsing:</p>
+<p>p. 14)</p>
+<p>The concejition of law as the body of the Buddha is suggested in the Canon.</p>
+<p>Ihe Sautrantikas seem to accept a body of bliss, one of the three kayas.</p>
+<p>Page 599.—The conception of the absolute realising itself in Buddhas</p>
+<p>It shows how the absolute and Bodhisattvas is of great religious value.</p>
+<p>for him co-operating with the individual secure the bliss deliverance.</p>
+<p>600.—The</p>
+<p>Page active radiant vijnana transforms into itself intellect and develops into the world of matter and consciousness.</p>
+<p>Page 60 1.—See also Mahduastu,</p>
+<p>Page 602.—The Bodhisattva, out of compassion, is prepared to face</p>
+<p>Siksdsamuccaya, p. 167). the tortures of hell (Bodhtcarydvatdra, vi. 120; The sufferings of the Bodhisattvas are not the penalties of past crimes, but opportunities for the exercise of their perfections (Bodhicarydvatdra,</p>
+<p>To the Bodhisattvas we owe homage and adoration.</p>
+<p>106). confessing our sins to them we merit their forgiveness</p>
+<p>119.</p>
+<p>(ibid.,</p>
+<p>By the transfer of also Siksdsamuccaya, pp. 160 if.). 122.</p>
+<p>124; one’s merit, one can please the Bodhisattvas (Bodhicar) dratdra, v. 85;</p>
+<p>folly of the man is alive to the Siksdsamuccaya,</p>
+<p>^antideva</p>
+<p>127).</p>
+<p>bca.sls for food, when he could who hands over his body to the wild gift of the knowledge of the true faith confer on others the precious<sup id="fnref:p718-1"><a class="footnote-ref" href="#fn:p718-1">35</a></sup><sup id="fnref:p718-2"><a class="footnote-ref" href="#fn:p718-2">36</a></sup> in a favourable attainment of Buddhahood.</p>
+<p>See for the position Suzuki: MahdyUna Buddhism, chap. xii.</p>
+<p>603.—We</p>
+<p>" The say how</p>
+<p>Page cannot enlightenment arises. ancient alone knoweth the incomprehensible faith of action in that he doth lead to release men, even when they have abandoned thought of enlightenment” (BodhicarySvatdra, iv. 27).</p>
+<p>Page 604, n. 3.—Ragadve^amohaksayfit parinirva^am.</p>
+<p>Page 605.</p>
+<p>Vimalaktrti Sutra gives a positive account of nirvana. It admits the possibility of the growth of insight in the midst of life is samsara, and we must try to</p>
+<p>Nirvana with distractions.</p>
+<p>all its nirvai;ia in and through life and not through abstention from attain</p>
+<p>Asanga's</p>
+<p>Mahdydnasamparigrahaidstra,</p>
+<p>According its activities. the Buddha, though free from attachment and defilement, is yet full of compassion for the departed souls who are to be rescued by him.</p>
+<p>Page 610.—See also K.</p>
+<p>Epochs in Buddhist History',</p>
+<p>J. Saunders:</p>
+<p>Hinduism and</p>
+<p>The</p>
+<p>Charles</p>
+<p>Buddhism',</p>
+<p>Pratt: Sir</p>
+<p>Eliot: Pilgrimage of Buddhism.</p>
+<p>CHAPTER XI</p>
+<p>Page 61 1 n.—See ASoka's Bhdbru edict and Divydvaddna,</p>
+<p>272.</p>
+<p>163), Buddha is compared to a granary whence In Anguitara N, men bring every good word.</p>
+<p>See Vincent Smith:</p>
+<p>A^oka, p. 154.</p>
+<p>613.—On Sarvastivada or the view that everything</p>
+<p>Page exists, see Stcherbatsky's The Central Conception of Buddhism,</p>
+<p>Sarvastivada was an ancient school of Buddhism of which the Vaibhasika system is a continuation.</p>
+<p>Page 613 n.—Dhamatrata is the author of Uddnavarga and Sarny</p>
+<p>M, M. Haraprasad Sastri says that ” Aryaktdbhidharmahrdayaidstra. deva hails from Kafici ” (Indian Historical Quarterly, 1925, p. in).</p>
+<p>Page 615.—The self or living being is not an ultimate fact, while</p>
+<p>Nairatmya or soullessness the real elements</p>
+<p>(dharmas)</p>
+<p>is the are. negative way of expressing the existence of ultimate reality (dharmata) only what we call the soul is not that.</p>
+<p>Cp. Ya^omitra on Abhidharma-</p>
+<p>Pravacanadharmata punar atra nairatmyam buddhanu^asanl koia, ix.</p>
+<p>Buddhism never denied the existence of a</p>
+<p>Stcherbatsky says:</p>
+<p>it only maintained that personality or a soul, in the empirical sense; it was no ultimate reality (not a dharma) ”</p>
+<p>Central Con-</p>
+<p>The</p>
+<p>(see ception of Buddhism, pp. 25-26).<sup id="fnref:p719-1"><a class="footnote-ref" href="#fn:p719-1">37</a></sup></p>
+<p>719 dharmas are duhkba, and (4] their nirv&amp;^a alone is S&amp;nta.</p>
+<p>An element is in a beginningless state of is non-substantial, is evanescent, commotion, and its final suppression is the only balm/* Regarding the relation of the permanent elements to their manifestations, the Vihh&amp;sa seems to suggest four different views.</p>
+<p>Dharmaunity of substance along with change trata maintains</p>
+<p>(dravya)</p>
+<p>The essence remains unchanged while the existence existence (bhava).</p>
+<p>as when milk changes</p>
+<p>This view seems to be into curds. alters influenced by the Samkhya theory.</p>
+<p>Gho§a assumes that elements, though existent in the past, present and future, change their aspect</p>
+<p>This view is not generally accepted, as (laksana) at different times.</p>
+<p>at the same of the aspects time. implies the co-existence different the present and the future are Buddhadeva thinks that the past, contingent on one another, and the same entity may be described as past, present or future in accordance with its relation to the preceding or succeeding moment, even as a woman may be regarded as mother,</p>
+<p>This view does not find acceptance, as it is said to wife or daughter.</p>
+<p>Vasumitra advocates involve a confusion of the three periods of time.</p>
+<p>i.e. of efficiency in the present and a change of condition (avastha),</p>
+<p>When an entity h^ pernon-efficiency in the past and the future.</p>
+<p>when it is proformed its function and has ceased to act, is past;</p>
+<p>when it has not yet produced it is future.</p>
+<p>it is present; ducing</p>
+<p>The past for all the three states.</p>
+<p>real, real existence in There it could not be the object of knowledge, nor could were it not so, generally accept the view</p>
+<p>The Vaibhasikas present. determine the</p>
+<p>The Vibhajyavadins adopt the view that the present of Vasumitra. elements and those among the past which have not yet produced their function are existent, while the future elements and those of the past</p>
+<p>See</p>
+<p>Stchernon-existent.</p>
+<p>function are which have produced their</p>
+<p>The Central Conception of Buddhism, p. 46, and Appendix i; batsky: Keith: Budd. Phil, pp. 104-5.</p>
+<p>Page 616.—The Sarvastivada holds that there are fourteen kinds of atoms answering to the five sense-organs, the five sense-objects and</p>
+<p>These atoms are not eternal like those of the the four mahabhutas.</p>
+<p>In consistency with the doctrine of momen- Vai^esikas or the Jainas.</p>
+<p>(ksanikavada), they are said to spring into being from time tariness which the paramanus.</p>
+<p>Even non-being.</p>
+<p>and into time lapse are they not permanent, since atoms, are the sustain are said decay and continuance, process birth, the fourfold subject</p>
+<p>The Sarvastivfida admits the existence of what is called the avij flapthat</p>
+<p>The Buddhist theory requires tirupa or unmanifested matter. every physical act, word or thought should have</p>
+<p>Every act modifies the nature and position of the mo result. Even where h does not do so visibly, is impossible that an action can have no decided vadi.^ admitted the reality of avijnaptirupa, they</p>
+<p>Harivarman. in his SMxddkx, makes out that about its nature. is neither physical nor mental and belongs to cittaviprayukta dhannas. As the Sarvastivadins claim that all character is ultimately material, avijfiaptirupa is also a rupa dharma.</p>
+<p>Page 6i6,</p>
+<p>'I he Caitta dharmas are distinct from citta and not mere phases of</p>
+<p>The later Sthaviravadins it as in the Yogacfira. gave a relative unity to citta and caitasika dharmas, where citta compared to a sphere and caitasikas to sections of it.</p>
+<p>The caitasikas are elements out of which mental complexes are made.<sup id="fnref:p721-1"><a class="footnote-ref" href="#fn:p721-1">38</a></sup> erf the last consciousness before death.</p>
+<p>The last consciousness ot the dying man creates for itself the necessary body out of unorganised matter. Page 619, n. i.—The three are one and the same thing, functioning</p>
+<p>“ The Buddhists, at least the Sarvastivadins and in different ways. the Sthavirav5.dins, agree that there is only a difference in terminology, and that the thing spoken of is the same</p>
+<p>(McGovern: Buddhist Phil, p. 132).</p>
+<p>Page 621.—The Sautrintikas dispute the Vaibhasika belief in the existence of permanent substances persisting through all time.</p>
+<p>They contend that, if the past is to be regarded as real on the ground that it cannot be exercises distinguished from efficiency, the present. It is idle to argue that we cannot know non-existent entities.</p>
+<p>Entities which are actually known.</p>
+<p>non-efficient are also distinguish between an entity and its efficiency is untenable, for is difficult to know why an entity suddenly assumes active efficiency.</p>
+<p>The Sautrantikas maintain that are momentary, suddenly come all entities into for a moment and pass out being, exist into non-existence.</p>
+<p>Their existence and efficiency are one.</p>
+<p>It follows that “ things " are mere names for certain momentary colours, fictitiously unified tastes, etc.,</p>
+<p>The self is also a designation for a series of moment ary under a label.</p>
+<p>Memory requires no psychic happenings which are in causal relation.</p>
+<p>It arises when the suitable condiself but only an earlier experience. tions of attention, freedom from pain and the like are present.</p>
+<p>The last moment of the consciousness series determines the new life.</p>
+<p>It is clear whether the seed of consciousness has any subtle matter not accompanying into a new body or not.</p>
+<p>See Keith: Budd. Phil, p. i66.</p>
+<p>the Sautrantikas are credited with three different views of the nature of the perception of an object,</p>
+<p>All its characteristics are represented in thought form and so apprehended;</p>
+<p>(2) thought form of variegated colour as is of the total actual presentation only, all aspects of the object are presented in thought, but such; synthesises them in one view, e.g. the different colours are made one (ibid., 162</p>
+<p>Page 622.—According to the Abhidharmakoia, the phenomenon of of a number knowledge into a simultaneous appearance is resolved</p>
+<p>There is no question of contact, influence or interrelation. of elements. A movement of colour (rupa), a movement of the visual sense (caksuh), a movement of pure consciousness (citta) arise simultaneously in close</p>
+<p>The and colour. contiguity constitute the sensation</p>
+<p>(spar&lt;^a)</p>
+<p>by an supported object element always appears, consciousness</p>
+<p>The consciousness is said to (visaya) and a receptive organ (iiidnya). grasp the object, since there is between consciousness and the object</p>
+<p>I he consciousness a special relation called sarupya or co-ordination.</p>
+<p>As a matter of fact, apprehends the colour and not the visual sense.<sup id="fnref:p722-1"><a class="footnote-ref" href="#fn:p722-1">39</a></sup> is a common metaphorical designation for an uninterrupted production</p>
+<p>When this production changes its place, of a series of flashing flames. we say that the light has moved.</p>
+<p>Similarly, consciousness is a conventional name for a chain of conscious moments.</p>
+<p>When it changes its</p>
+<p>[i.e. appears in consideration with another objective element), place we say that it apprehends that object</p>
+<p>(Abhidharmsko^a, ix;</p>
+<p>Stcherbatsky, p. 57).</p>
+<p>Page 622 n.—Ahhidhammatthasangaha gives the four causes as hetu which produces the thing, the alambana or the support which produces the thought and its sequel, samanantara or the immediately contiguous cause which allows in the stream of thought the new presentation, and the adhipati, that on whose existence the other depends.</p>
+<p>See Keith Budd. Ph., b. 177.</p>
+<p>Svalaksana means the bare particular.</p>
+<p>Page 623.—The Sautrantikas gave up the idea of self-consciousness, as the consciousness of the preceding moment by the succeeding consciousness not only itself, even as the lights the objects but lights lamp lights not only the room but</p>
+<p>All consciousness itself.</p>
+<p>self-</p>
+<p>For the Sautrantikas, the perception of external things consciousness.</p>
+<p>known only</p>
+<p>Things because consciousness indirect.</p>
+<p>are takes, through the medium of the sense organism, the form of the object</p>
+<p>We recognise the externality of objects and is also conscious of itself. on account of their temporary and accidental character, which shows that they are not parts of consciousness itself.</p>
+<p>i.—See also Ui:</p>
+<p>Page 623, n.</p>
+<p>The Vaiiesika Philosophy, pp. 26-28.</p>
+<p>Page 623, n. 4.</p>
+<p>Abhidharmakosavydkhyd, vii.</p>
+<p>Page 624 n.—Keith assigns Dignaga to about</p>
+<p>See</p>
+<p>400, his Btidd. Phil., p, 305.</p>
+<p>nearly ten com-</p>
+<p>Vasubandhu’s</p>
+<p>VijhapiimdtraUitrimsat kdrikd had</p>
+<p>Dharmapala, the teacher of Silabhadra who was the •^entaries on</p>
+<p>He upteacher of Yuan Chwang, wrote</p>
+<p>Vijhaptimdtratdsiddhisdstra. holds subjective idealism in epistemology and refutes all realism.</p>
+<p>Page 625.—To accept the view of Sarvastivada that the world the result of the changing combination of the seventy-five unchanging elements is to go against the central truth of impermanence.</p>
+<p>Page 631.—Objects arise in our consciousness as the result of our</p>
+<p>I'hey seem to be given, while they are the creation past experience.</p>
+<p>The external world is the product of our thought to of our thought.</p>
+<p>names which and</p>
+<p>(namasamjnavyavahara).</p>
+<p>See give ideas Lamkdvatdra sutra, p. 85.</p>
+<p>Even the internal distinctions of subject, object and knowledge are</p>
+<p>They are the results of the defilement of thought, though not real.</p>
+<p>The Alaya has no we cannot trace the beginning of this defilement.</p>
+<p>intellectual movements duration destruction.</p>
+<p>Particular origin, stand to it as the waves to the sea. Page 639 n.—The Yogacaras admit eight kinds of vijnana, the five answering to the five material sense-organs, the sixth manovijnana of of memory and a more the functions general character, exercising</p>
+<p>728 seventh klistamanovijnana judgment, the mindliterally soiled</p>
+<p>" Whereas manovijfiana</p>
+<p>McGovern says regarding it: consciousness.</p>
+<p>it deals with ideas more carries on the ordinary process of reasoning, or less as they come, without consciously or continuously distinguishing between that which appertains to the self and that which appears to<sup id="fnref:p724-1"><a class="footnote-ref" href="#fn:p724-1">40</a></sup><sup id="fnref:p724-2"><a class="footnote-ref" href="#fn:p724-2">41</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0725.jpg" alt="Page 725 of the scan: a picture, a plate or a page with little text." loading="lazy" width="560" height="888">
+<figcaption><strong>Scan page 725.</strong> Page 725 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 706–725 of the <a href="https://archive.org/details/in.ernet.dli.2015.147653">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p706-1">
+<p>P^g^ 33,</p>
+<p>Bhdmati,</p>
+<p>44.—For the</p>
+<p>of the word " dar^ana</p>
+<p>Page</p>
+<p>use</p>
+<p>in the</p>
+<p>sense&#160;<a class="footnote-backref" href="#fnref:p706-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p706-2">
+<p>point of view " or</p>
+<p>philosophic opinion/' see Candrakirti on NSgarjuna's Kdrikd (p. 75 of the St. Petersburg edition), and the quotations from [Skt.] in the Tikd on Sure^vara's Bfhadvdrttika, p. 890, See also Jacobi, Introduction to vol. 22 of S.B.E., p. xlv.</p>
+<p>I owe the reference to Professor Hiriyanna.</p>
+<p>Page 48.—This view is called Sakhacandranyaya.</p>
+<p>Page 52.—** It</p>
+<p>is not too much to say that in no literature</p>
+<p>is the moralising note so prominent.</p>
+<p>It is perhaps just owing to the universality of this mode of expression that there are so few works in Sanskrit&#160;<a class="footnote-backref" href="#fnref:p706-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p706-3">
+<p>(Macdonell: dealing with morality exclusively</p>
+<p>Comparative Religion, p. 70).</p>
+<p>Page 58.—&#160;<a class="footnote-backref" href="#fnref:p706-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p706-4">
+<p>is used here with special reference to the</p>
+<p>Sutra period</p>
+<p>The period philosophical Sutras and not the Vedic or Kalpa Sutras. of the latter is said to be 500 b.c. to 200 b.c.</p>
+<p>CHAPTER</p>
+<p>64.—The hymns</p>
+<p>the Rg Veda,</p>
+<p>generally</p>
+<p>Page</p>
+<p>included</p>
+<p>Macdonell:</p>
+<p>were composed</p>
+<p>north-west</p>
+<p>See</p>
+<p>the</p>
+<p>India. held, Sanskrit Literature, p. 40.</p>
+<p>Page 66.—Arnold takes as the main criteria of the fivefold division, metre, language and vocabulary.</p>
+<p>Professor Winternitz</p>
+<p>Page 67.—Regarding the age</p>
+<p>the Veda, sums up the results of his investigations thus</p>
+<p>1. Buddhism and Jainism presuppose the whole of the Veda.</p>
+<p>is probable, the origin of the Jaina religion goes back</p>
+<p>must</p>
+<p>the Veda</p>
+<p>Mahavira,</p>
+<p>the</p>
+<p>predecessor</p>
+<p>Par^va,</p>
+<p>as the sacred</p>
+<p>texts</p>
+<p>have been completed and considered</p>
+<p>Brahmanism as early as the eighth century b.c.</p>
+<p>all the rest of Indian</p>
+<p>2. The hymns of the ?gveda are older than</p>
+<p>literature.</p>
+<p>3. The origin and growth of the Rgveda-Samhita requires a long</p>
+<p>time, several centuries.</p>
+<p>4. The ?gveda-Saihhita is considerably older than the Atharvaveda-</p>
+<p>Saiiihita and the Yajurveda-Saihhita.</p>
+<p>All the Sariihita^ are older than the Brahmans.</p>
+<p>705&#160;<a class="footnote-backref" href="#fnref:p706-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p707-1">
+<p>houses and temples massively built of and Sind antiquities include burnt brick and provided with well-constructed water conduits covered</p>
+<p>Besides a variety of potteries, both painted and by marble slabs. plain, some fashioned by the hand and some turned on the wheel, toys and bangles of blue glass, paste and shell, we have a number of engraved and inscribed seals bearing inscriptions in a hitherto unknown</p>
+<p>John pictographic</p>
+<p>Marshall,</p>
+<p>the</p>
+<p>Director-General</p>
+<p>script.</p>
+<p>Sir</p>
+<p>have established once for Archaeology, writes that these discoveries all the existence on Indian soil in the third millennium b.c. of a civilisation as highly developed and seemingly as widespread as the Sumerian culture of Mesopotamia, with conclusive evidence of a close contact</p>
+<p>Though</p>
+<p>is too soon to say anything between the</p>
+<p>two.*'</p>
+<p>definite about the connection of India and Mesopotamia in the third millennium</p>
+<p>finds may perhaps</p>
+<p>to the Dravidian</p>
+<p>furnish some</p>
+<p>these</p>
+<p>clue problem.</p>
+<p>72.—^The word&#160;<a class="footnote-backref" href="#fnref:p707-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p707-2">
+<p>deva "</p>
+<p>is connected with</p>
+<p>Page</p>
+<p>the Latin</p>
+<p>deus and is referred to a root meaning “ to shine."</p>
+<p>The Nirukta definition is late.</p>
+<p>Pages 73-4.—YSska states in his Nirukta that many of the Vedic</p>
+<p>(religious) and mantras admit of adhibhautika (physical), adhidaivika adhyatmika</p>
+<p>for example,</p>
+<p>interpretations.</p>
+<p>Agni,</p>
+<p>(spiritual)</p>
+<p>signifies fire on the physical plane, the priest god on the religious, and the great&#160;<a class="footnote-backref" href="#fnref:p707-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p708-1">
+<p>asat ” or non-being.</p>
+<p>Page 102.—In the Orphic cosmogony, the idea is found that in the beginning was the primeval water, from</p>
+<p>it arose an egg, and out of this proceeded the</p>
+<p>creature, the god Phanes.</p>
+<p>See</p>
+<p>Nilsson:</p>
+<p>first History of Greek Religion, p. 73.</p>
+<p>Page 107.—The ideas of ista (or what is given in sacrifice) and purta (or what</p>
+<p>is given as presents to the</p>
+<p>8) contain</p>
+<p>priests) the germs of later ceremonialism.</p>
+<p>Istapurta is said to have a distinct substantial being with which</p>
+<p>It stands</p>
+<p>w'c get united</p>
+<p>after death. for the merit or demerit which wc earn by our pious activities.</p>
+<p>The doctrine of karma is much influenced by this idea.</p>
+<p>Page 109.—Cp. Bloomfield:&#160;<a class="footnote-backref" href="#fnref:p708-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p708-2">
+<p>We have in connection with the fta&#160;<a class="footnote-backref" href="#fnref:p708-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p708-3">
+<p>counsel of perfection a pretty complete system of ethics, a kind of (The Religion of the Veda, p, 126).</p>
+<p>cp. ” Loosen</p>
+<p>The sense</p>
+<p>is not absent from the R.V.</p>
+<p>the</p>
+<p>of sin bonds, O Varuna,</p>
+<p>between</p>
+<p>that hold me, loosen the</p>
+<p>bonds,</p>
+<p>above, and under.”</p>
+<p>Aditi, O</p>
+<p>in thy holy law may we, made</p>
+<p>belong</p>
+<p>sinless, thou Aditya ” (R.V.,</p>
+<p>see also</p>
+<p>i. 31. i6;</p>
+<p>iv. 54.</p>
+<p>i. 24. 15;</p>
+<p>Page no.—Cp.</p>
+<p>for him who&#160;<a class="footnote-backref" href="#fnref:p708-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p708-4">
+<p>Thorniess</p>
+<p>seeks</p>
+<p>the</p>
+<p>is the path</p>
+<p>"To him who keeps law”</p>
+<p>the law, whether old</p>
+<p>well ”</p>
+<p>he may</p>
+<p>happiness and</p>
+<p>energy</p>
+<p>that</p>
+<p>live young,</p>
+<p>thou</p>
+<p>givest</p>
+<p>See also R.V.,</p>
+<p>iii. 59. 2.</p>
+<p>i. 91).</p>
+<p>CHAPTER HI</p>
+<p>i.—Strictly the root " vid ” means&#160;<a class="footnote-backref" href="#fnref:p708-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p708-5">
+<p>to know.</p>
+<p>Page 128. n.</p>
+<p>Page 131.—The older Vedic idea of rta relating to the order of the</p>
+<p>in the physical and the moral spheres becomes definitely transformed VOL.&#160;<a class="footnote-backref" href="#fnref:p708-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p709-1">
+<p>to be the jiva.</p>
+<p>169.—The immanent conception of God also</p>
+<p>Page</p>
+<p>is found in the</p>
+<p>(see the hymn addressed to</p>
+<p>it becomes</p>
+<p>but</p>
+<p>Aditi, emphasised in the Upanisads.</p>
+<p>188 n .—Nama&#160;<a class="footnote-backref" href="#fnref:p709-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p709-2">
+<p>name</p>
+<p>rupa mean&#160;<a class="footnote-backref" href="#fnref:p709-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p709-3">
+<p>corporeal</p>
+<p>Page</p>
+<p>and</p>
+<p>and</p>
+<p>Mimdaka form”</p>
+<p>See Brh.</p>
+<p>in the Upanisads.</p>
+<p>also Oldenberg's Buddha, pp. 445 vi. 8;</p>
+<p>Page 222.—Deussen thinks that in the earlier Upani?ads only the</p>
+<p>the householder and the anchorite</p>
+<p>of the student, three</p>
+<p>stages</p>
+<p>are</p>
+<p>the.'&gt;e who know the truth are exalted above the</p>
+<p>while recognised,</p>
+<p>Philosophy</p>
+<p>Upanisads, SL^ramas.</p>
+<p>See</p>
+<p>Jdbdla</p>
+<p>the</p>
+<p>368.</p>
+<p>See Brh. Up., iv. 4. 10 and 22; Chan. Up., mentions the four airamas.</p>
+<p>Page 223.— ii. 23. i; V. 10.&#160;<a class="footnote-backref" href="#fnref:p709-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p709-4">
+<p>There is current a rather ill-considered modern theory to the effect that the philosophers were not of the priestly caste but</p>
+<p>that even of the</p>
+<p>warrior</p>
+<p>perhaps</p>
+<p>of non-indigenous</p>
+<p>caste,</p>
+<p>origin; Buddha may have been of a foreign race.</p>
+<p>But there is little to support this theory and much that goes to disprove</p>
+<p>The germs</p>
+<p>of the philosophy of the Upanisads lie buried in the</p>
+<p>(priestly) Atharva- Veda</p>
+<p>is from them that we have to derive the unand Brihmanas, and systematic philosophic utterances of the later sages in whose debates, however, the Rajas of the day probably took the condescending interest customary to cultured royalty and in which, when they took part, they were credited with victory ” (Hopkins:</p>
+<p>Ethics of India).&#160;<a class="footnote-backref" href="#fnref:p709-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p709-5">
+<p>.—Svayam eva</p>
+<p>Then</p>
+<p>it means he</p>
+<p>Page</p>
+<p>229,</p>
+<p>rajate.</p>
+<p>self-luminous or self-dependent.</p>
+<p>234.—Dhatuprasada</p>
+<p>Page</p>
+<p>Kajha</p>
+<p>the</p>
+<p>expression</p>
+<p>used. ii. 20.</p>
+<p>Page 241.—The term jivanmukta is a later one, though the idea is</p>
+<p>Cp,, e.g., Ka^ha Up., vi. 14. contained in the Upanisads.</p>
+<p>267.—See</p>
+<p>Belvalkar and Ranade:</p>
+<p>of Indian</p>
+<p>Page</p>
+<p>History</p>
+<p>also</p>
+<p>The Religion and Philosophy of the Veda,</p>
+<p>Keith: Philosophy, vol.&#160;<a class="footnote-backref" href="#fnref:p709-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p709-6">
+<p>vols.; and Ranade: A Constructive Survey of Upani^adic Philosophy, if I thought there were, I would say so. And well, I do not think it And is thus or thus. I do not think And is otherwise.&#160;<a class="footnote-backref" href="#fnref:p709-6" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p710-1">
+<p>do not deny it ” (Sacred Boohs of the Buddlnsts, vol.</p>
+<p>Page 2y8,—Bhaskara, in his commentary on Brahma Sutra (iii. 3. 53),</p>
+<p>ii, p. 75). refers to the Sutra of Byhaspati.</p>
+<p>Page 279.—If Carvaka</p>
+<p>it may be the name of a</p>
+<p>is a proper name,</p>
+<p>as a common name. pupil</p>
+<p>of Bfhaspati.</p>
+<p>often regarded</p>
+<p>See Macdonoll: Sanskrit Literature, p. 430.</p>
+<p>Page 283.—Materialism</p>
+<p>is ranked with the Samkhya and the Yoga in the Arthakdstra,</p>
+<p>See</p>
+<p>CHAPTER VI</p>
+<p>Page 288.—It is sometimes said that the Jains have ten Niryuktas as well as a number of Bhasyas.</p>
+<p>294.—Inductive</p>
+<p>Page</p>
+<p>from</p>
+<p>truths</p>
+<p>are</p>
+<p>derived</p>
+<p>anupapatti the</p>
+<p>conceiving</p>
+<p>the</p>
+<p>PrameyahamaXa-</p>
+<p>impossibility</p>
+<p>opposite.</p>
+<p>See mdftdnda, pp. 40, 50, loo-i.</p>
+<p>295.—The</p>
+<p>Page</p>
+<p>knowledge</p>
+<p>the</p>
+<p>validity</p>
+<p>consists</p>
+<p>faithful</p>
+<p>is tested by practical efficiency. representation of objects, while it</p>
+<p>297.—</p>
+<p>a way</p>
+<p>Page</p>
+<p>Although</p>
+<p>these</p>
+<p>the</p>
+<p>stages)</p>
+<p>are</p>
+<p>all</p>
+<p>(five same, they have different designations in virtue of being special phases.</p>
+<p>some</p>
+<p>unobserved</p>
+<p>the</p>
+<p>succession</p>
+<p>reason</p>
+<p>rapid</p>
+<p>cases origination " (Pramu^anayatattvdlohdlamkdra, ii).</p>
+<p>CHAPTER VII</p>
+<p>Page 342.—Cp. K. J. Saunders:&#160;<a class="footnote-backref" href="#fnref:p710-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p710-2">
+<p>The great keynotes of our modern</p>
+<p>causality and the unity</p>
+<p>universe, even</p>
+<p>of the scientific thinking,</p>
+<p>were popularised by him " Gautama</p>
+<p>first formulate them,</p>
+<p>not</p>
+<p>did (Epochs in Buddhist History, p. ix).</p>
+<p>343.—The</p>
+<p>ages.</p>
+<p>Page</p>
+<p>Tipi^aka</p>
+<p>contains</p>
+<p>products</p>
+<p>different Whether or not the Canon of the Dharma and the Vinaya as found</p>
+<p>is clear that the elders to-day were composed at the</p>
+<p>first Council,</p>
+<p>after the demise of Buddha and of the faith gathered together soon</p>
+<p>We are on more certain discussed questions of doctrine and discipline. ground with regard to the second Council at Vesali, dated a hundred years after the death of Buddha, which was aimed specifically at the</p>
+<p>in the</p>
+<p>into the</p>
+<p>doctrine</p>
+<p>errors which crept repudiation</p>
+<p>of the ten</p>
+<p>It may well be that the Canon was actually drawn up at meantime.&#160;<a class="footnote-backref" href="#fnref:p710-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p711-1">
+<p>My son, this means money to</p>
+<p>us, a great deal of money." words: Similarly, when the disciple of the royal priest protests against animal&#160;<a class="footnote-backref" href="#fnref:p711-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p711-2">
+<p>We shall have abundance of dainties to eat; sacrifices, he</p>
+<p>is told:</p>
+<p>The jackal in the Srigala Jdtaha only hold your peace "</p>
+<p>314).&#160;<a class="footnote-backref" href="#fnref:p711-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p711-3">
+<p>The Brahmins are full of greed for wealth "</p>
+<p>(i. 142;</p>
+<p>see also says, iv. 496).</p>
+<p>Page 360, n.</p>
+<p>i. 265.</p>
+<p>362.—Cp. the four truths of Buddhism with the division of</p>
+<p>Page</p>
+<p>health and medical</p>
+<p>topics</p>
+<p>into</p>
+<p>origin</p>
+<p>disease,</p>
+<p>healing.</p>
+<p>disease,</p>
+<p>ii. 13.</p>
+<p>Page 370.—Though the idea of orderly development</p>
+<p>is contained</p>
+<p>Upanisads</p>
+<p>Buddhist</p>
+<p>formula</p>
+<p>the</p>
+<p>Kafha),</p>
+<p>the</p>
+<p>causality</p>
+<p>(see emphasises it.</p>
+<p>texts make</p>
+<p>Buddhist</p>
+<p>important</p>
+<p>between</p>
+<p>Later</p>
+<p>the</p>
+<p>distinction causes generally (paccaya) and the cause proper</p>
+<p>(hetu), which</p>
+<p>is the real producer of the result, the other causes being conditions,</p>
+<p>coeffi-</p>
+<p>The Patthdna classifies conditions under twenty-cients or auxiliaries.</p>
+<p>The power of one idea to affect another is called, in later four heads. Buddhism, satti or ability.</p>
+<p>Page 371, w.—See A.N.,</p>
+<p>i. 286;</p>
+<p>ii. 25;</p>
+<p>ii. 198.</p>
+<p>157 and 399.</p>
+<p>Page 373.</p>
+<p>Mahdvagga,</p>
+<p>i. 21;</p>
+<p>133; is difficult to say definitely when the theory of momentariness (ksanikavada) was formulated.</p>
+<p>8) seems</p>
+<p>to be</p>
+<p>Kathdvattu</p>
+<p>familiar</p>
+<p>(viii.</p>
+<p>Ekacitta ksatiikd sabbe dhammd.</p>
+<p>All things are momentary with like mental</p>
+<p>Disappearance</p>
+<p>is the very essence of existence.</p>
+<p>states. Whatever</p>
+<p>the next moment.</p>
+<p>Everything comes</p>
+<p>perishes</p>
+<p>exists</p>
+<p>of nothing and</p>
+<p>Nydyabinduiikd, out</p>
+<p>vanishes</p>
+<p>into nothing. see also Ratnakirti's K^ai^abhangasiddhi.&#160;<a class="footnote-backref" href="#fnref:p711-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p712-1">
+<p>I cannot help thinking that</p>
+<p>Poussin</p>
+<p>writes: than the</p>
+<p>stick.</p>
+<p>is more in harmony with the duhkhasatya and the the pudgalavada law of karman than the nairatmyavada</p>
+<p>1901,</p>
+<p>.S08).</p>
+<p>of an uncaused.</p>
+<p>objects to the view Vasubandhu, the Sautrantika, eternal, changeless self, inactive and inefficient.</p>
+<p>question</p>
+<p>thus.</p>
+<p>Mrs. Rhys Davids summarises her views on</p>
+<p>this</p>
+<p>it, the earliest teaching we call Buddhist&#160;<a class="footnote-backref" href="#fnref:p712-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p712-2">
+<p>(i) So far as we can trace</p>
+<p>To see this, we must shed our own did not deny the very man, or self.</p>
+<p>still with us; we mus standpoint of the eighteenth century in force</p>
+<p>for an educated Indian imagine the power of the word atman,</p>
+<p>attan of the seventh century b.c., when invited by a religious teacher t</p>
+<p>it was tantamount to</p>
+<p>Almost&#160;<a class="footnote-backref" href="#fnref:p712-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p712-3">
+<p>seek the attan.* he would do well to&#160;<a class="footnote-backref" href="#fnref:p712-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p712-4">
+<p>seek the Holy Spirit within your«dves&#160;<a class="footnote-backref" href="#fnref:p712-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p712-5">
+<p>seek God,' bidding him This IS said to have been one of the earliest</p>
+<p>14)** Buddhist Psychology</p>
+<p>i. 23 (Mahavagga, of Buddhism.</p>
+<p>Vinaya, Were he attan, could rightly be considered as either body or mind. either or both, then as being things so weak and transient as either of will he did); he could not be these, he could not will-to-become&#160;<a class="footnote-backref" href="#fnref:p712-5" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p713-1">
+<p>man-in-man</p>
+<p>is not to deny that the</p>
+<p>This chooser of his destiny.&#160;<a class="footnote-backref" href="#fnref:p713-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p713-2">
+<p>Form not so wrong a notion of what you really are.*</p>
+<p>It is to say:&#160;<a class="footnote-backref" href="#fnref:p713-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p713-3">
+<p>You are neither the one nor But to have said, at that day in India, the other, therefore you are not at</p>
+<p>is, are just only a</p>
+<p>all, you, that bundle of both,' would have made the new gospel an absurdity, an insult on the intelligence of the hearer.&#160;<a class="footnote-backref" href="#fnref:p713-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p713-4">
+<p>(2) Yet even now the Southern Buddhist in Asia and the very latest writers on Buddhism</p>
+<p>the West</p>
+<p>the change</p>
+<p>discern</p>
+<p>fail which spread like a very canker over Buddhism in this matter.</p>
+<p>there none who</p>
+<p>vindicate this helper of men, noble</p>
+<p>will</p>
+<p>Is there none who</p>
+<p>that he who brings and wise?</p>
+<p>will understand the new message, which we call a religion, to men is one who, whatever he did</p>
+<p>teach, did not teach certain things because he simply could not, being who he was, so teach.</p>
+<p>If we have what I have put forward above as a right perspective in contemplating the relation: Mandater of gospel; the mandate or gospel; the mandated</p>
+<p>(viewed as the</p>
+<p>tvv'O terms of the relation and the bond between them), then shall we be&#160;<a class="footnote-backref" href="#fnref:p713-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p713-5">
+<p>man-in-man,* could sure that the mandater, in appealing to the very&#160;<a class="footnote-backref" href="#fnref:p713-5" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p713-6">
+<p>was not not tell the mandated that this</p>
+<p>real, was non-existent. We shall be sure that he would, on the contrary, strengthen man's belief in his reality by enlarging man's knowledge about himself. less sure shall we</p>
+<p>be, that the mandater could</p>
+<p>not,</p>
+<p>so enlarging</p>
+<p>about a new man's</p>
+<p>and</p>
+<p>knowledge,</p>
+<p>thereby</p>
+<p>bringing</p>
+<p>becoming, fresh change in man,</p>
+<p>tell the mandated that there was, in man, that</p>
+<p>Calcutta Review, November 1927. which was unchangeable."</p>
+<p>Page 387, n.</p>
+<p>i. 256.</p>
+<p>Page 399, n. 3.—See D.N.,</p>
+<p>ii. 62.</p>
+<p>Page 403.—According to M.N.,</p>
+<p>190, three factors are involved in perception, objects, senses and the acts of attention.</p>
+<p>Page 404.—In the Dhammasangani, citta includes the five forms of</p>
+<p>activity of mind and representative cognition, while sense cognition, retasika covers the other three aggregates of feelings, perceptions and dispositions.</p>
+<p>Page 406.—Buddhaghosa regards perception</p>
+<p>(samjfifi), intelligence</p>
+<p>and</p>
+<p>successive (vijnana)</p>
+<p>intuition</p>
+<p>(prajna)</p>
+<p>steps</p>
+<p>staircase comparable to the different reactions provoked by the sight of precious metals in a child who sees in them coloured objects, in a citizen who recognises their exchange value, and in an expert who knows all about their origin and development.</p>
+<p>See Buddhaghosa on M.N.,</p>
+<p>i. 292.&#160;<a class="footnote-backref" href="#fnref:p713-6" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p716-1">
+<p>the</p>
+<p>Page</p>
+<p>suggestion</p>
+<p>that</p>
+<p>Jha</p>
+<p>quotes</p>
+<p>ingenious</p>
+<p>called by reason</p>
+<p>it was</p>
+<p>fact that system</p>
+<p>of the</p>
+<p>(pancaratra)</p>
+<p>is so promulgated for the purpose of meeting the religious cravings of men during the five days the Vedas remained with the demon from</p>
+<p>whom they were rescued by Visnu before the recreation of the world</p>
+<p>after</p>
+<p>[Hindustan Review, January 1924, p. 219). praiaya</p>
+<p>Page 504, n. 5.—Caksuh pa^yati rupani manasa na caksusa.</p>
+<p>Page 505, n. 3.—Dul^khad udvijate sarvas sarvasya sukham ipsitam.</p>
+<p>Page 508, n. 10.</p>
+<p>Papam karma kftam</p>
+<p>kificid yadi tasmin na dp^yate,</p>
+<p>Nrpate tasya [Skt.] pautrcsvapi ca naptrsu.</p>
+<p>Page 51 1.—Time and nature are not peculiarly Buddhistic.</p>
+<p>They</p>
+<p>Atnarva</p>
+<p>See</p>
+<p>speculations</p>
+<p>well. belong</p>
+<p>to the</p>
+<p>early</p>
+<p>naturalistic Veda, xix. 53, where time is deified. of purpose there In this rightness is the is of right purpose.' guarantee of righteousness in deed " (McKenzie: Hindu Ethics, p. 131). Page 569.—Cp. Niv^ttir api mu(Jhasya pravyttir upajayate Pravrttir api dhirasya nivrtti-phalabhagini. Page 572.— -See M.B., [Skt.] P., 320. 36 and 38. Page 576.—See B.G., v. 23-5. CHAPTER X Page 590.—In the Mahayana, Buddha loses his human character and is endowed with superhuman powers. The Jdtakas of the Hinayana give place to the Avadanas or the glorious achievements of Buddha and his followers. P&lt;^g^ 592.—In the Mahaydnasarhparigrahaidstra, Asahga enumerates seven points in which the Mahayana may be regarded as superior to The Mahayana whatever has the Sravakayana. is comprehensive; by Sakyamuni been taught by Buddha, in one not alone, life nay, more, as we have seen, whatever is well said, is to be accepted; the Mahayana aims deemed the word of a Buddha. Secondly, general salvation, not at individual release, thus excelling in love for Thirdly, the Mahayana is intellectually wider in all created things. range than the Hinayana; the latter denies the reality of the self, the former goes so far as to deny all phenomenal reality whatever. the Mahayana Fourthly, energy; to seek inculcates spiritual swift release for oneself is not its aim as it is that of the Sravaka. Fifthly, the Mahayana is skilled in the manifold means (upaya) to lead men to is unwearied in their varied application. Moreover, salvation; the adept aims to become not a mere saint leads to a far higher ideal a Buddha Lastly, when an adept but his complete perfection. becomes a Buddha, he has the infinite power of manifesting himself Mahayana throughout the universe in a body of bliss." See Suzuki: Buddhism, ch. Page 594.—Vasubandhu says that the transitoriness of existence and the eternity of nirvana are both implied by the reality of the absolute.&#160;<a class="footnote-backref" href="#fnref:p716-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p718-1">
+<p>ff.;</p>
+<p>Bodhicayydvatdra, (SiksdsamuGcaya,</p>
+<p>119</p>
+<p>anri&#160;<a class="footnote-backref" href="#fnref:p718-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p718-2">
+<p>fi.;</p>
+<p>The rigours</p>
+<p>is no disgust with Bodhisattvabhumi,</p>
+<p>There</p>
+<p>life.</p>
+<p>is regarded as being of monasticism are relaxed, and the householder&#160;<a class="footnote-backref" href="#fnref:p718-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p719-1">
+<p>The elements had four salient feaures:</p>
+<p>(i) they were not substance—this refers to</p>
+<p>seventy-five elements, whether eternal</p>
+<p>all the</p>
+<p>(2) they had no duration—this refers only to the or impermanent; seventy-two impermanent elements of phenomenal existence</p>
+<p>(3) they were unrest—^this refers only to one part of the latter class, that which roughly corresponds to the ordinary man as opposed to the purified</p>
+<p>(4) and their unrest had condition of the elements of a saint (arya);</p>
+<p>all dharmas its end</p>
+<p>Speaking technically:</p>
+<p>deliverance.</p>
+<p>final are an&amp;tman,</p>
+<p>saihskfta dharmas</p>
+<p>are</p>
+<p>anitya,</p>
+<p>s&amp;iirava</p>
+<p>all</p>
+<p>all&#160;<a class="footnote-backref" href="#fnref:p719-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p721-1">
+<p>Just the four mahabhutas and the five sense-object atoms may combine in an infinite number of ways to form the complex external world around us, so may the various caitasikas be compounded in an infinite number of ways, ranging from the simple thoughts and desires of a child to the</p>
+<p>inference ” (McGovern: most</p>
+<p>abstruse metaphysical</p>
+<p>Bitddhist Phil.,</p>
+<p>The</p>
+<p>broadly</p>
+<p>caitasikas</p>
+<p>are</p>
+<p>distinguished</p>
+<p>general</p>
+<p>138).</p>
+<p>into mental</p>
+<p>properties which</p>
+<p>are</p>
+<p>meritorious</p>
+<p>nor</p>
+<p>neither</p>
+<p>demeritorious, (2) meritorious and</p>
+<p>While the Sthaviravadins have</p>
+<p>(3) demeritorious. only these three, the Sarvastivadins and the Yogacaras add a fourth indeterminate.</p>
+<p>617.—See Abhidharmakoia,</p>
+<p>Page</p>
+<p>The</p>
+<p>also Stcherbatsky</p>
+<p>Page 618.—“ Pratisarhkhya means conscious deliberation and Conception of Buddhist Nirvana, pp. 27-29.</p>
+<p>is a type of intelligence, since</p>
+<p>it deliberates upon each</p>
+<p>of the four noble</p>
+<p>The</p>
+<p>attainment</p>
+<p>means truths.</p>
+<p>or nirodha by</p>
+<p>cessation</p>
+<p>the power of deliberation is therefore called pratisaiiikhyanirodha, just as a cart pulled by bullocks</p>
+<p>is called a bullock-cart by the elimination of the middle term”</p>
+<p>{Abhidharmakoia,</p>
+<p>McGovern:</p>
+<p>Buddhist Phil., p. III).</p>
+<p>The Sarvastivadins " make a difference between the essence and the</p>
+<p>manifestations</p>
+<p>the</p>
+<p>dharmas.</p>
+<p>the</p>
+<p>lime</p>
+<p>the</p>
+<p>nirvana, manifestations have ceas(*d for ever, and there will be no rebirth, but this essence remains.</p>
+<p>is nevertheless a kind of entity where there</p>
+<p>consciousness"</p>
+<p>The</p>
+<p>(Stcherbatsky:</p>
+<p>Central</p>
+<p>Conception Buddhism, p. 53).</p>
+<p>See Ahhidharmakoha,</p>
+<p>is made between</p>
+<p>30, where a distinction</p>
+<p>iii. the perception of “ blue</p>
+<p>and the judgment " this is blue."</p>
+<p>619.— The</p>
+<p>Page</p>
+<p>Ahhidharmakoha</p>
+<p>the</p>
+<p>importance</p>
+<p>insists</p>
+<p>Ihc accidental destruction of a human being when volition</p>
+<p>(see iv). aiming at a pumpkin</p>
+<p>is no murder.</p>
+<p>This view</p>
+<p>is perhaps intended against the Jaimi argument that a man who slays, however unwittingly, is guilty of murder, even as one who touches fire, however unknowingly, is burned.</p>
+<p>The Ahhidharmakosa distinguishes the psychological from</p>
+<p>A volition leaves only an impression the physical</p>
+<p>elTect</p>
+<p>action. (vasana) on the mental</p>
+<p>series, while the bodily acts produce something quasi-material, called by the scholastics, avijnapti, which persists and develops without any consciousness on the part of the individuaL The mechanism of rebirth</p>
+<p>is more clearly conceived.</p>
+<p>The last consciousness of life determines the new birth to be achieved.</p>
+<p>Kebirlh or consciousness of conception</p>
+<p>(pratisaiiidhivijfiana)</p>
+<p>is a continuation&#160;<a class="footnote-backref" href="#fnref:p721-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p722-1">
+<p>Consciousness what happens is evanescent flashings of consciousness.</p>
+<p>The light of a lamp apprehends in the way in which a light moves.&#160;<a class="footnote-backref" href="#fnref:p722-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p724-1">
+<p>is the work of the seventh</p>
+<p>This continual distinction the</p>
+<p>non-self.</p>
+<p>according to the Yogacaras, functions even when a vijnana, which, man</p>
+<p>is otherwise unconscious.</p>
+<p>the</p>
+<p>basis</p>
+<p>of the</p>
+<p>asleep, constant tendency towards the atman theory,</p>
+<p>it falsely considers</p>
+<p>for the alayavijhana to be a real and permanent ego entity, although in&#160;<a class="footnote-backref" href="#fnref:p724-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p724-2">
+<p>[Buddhist Phil, p. 134).</p>
+<p>The</p>
+<p>is in a constant state of flux reality it</p>
+<p>the same writer speaks of the triple function of the alayavijnana. first we can call the positive, because it stores up the seeds of all other</p>
+<p>The second we can call the negative, because it receives the vijnanas.</p>
+<p>The</p>
+<p>other phenomenal</p>
+<p>third</p>
+<p>this</p>
+<p>vijnanas.</p>
+<p>all the influence vijfiana considered as the object of false belief, for the seventh vijfiana constantly considers that this ever-changing alayavijnana is an eternal</p>
+<p>call the sixth</p>
+<p>The Yogacaras are inclined to ego entity”</p>
+<p>135). [Skt.] the seventh manas and the eighth citta.</p>
+<p>i.—See McGovern: Buddhist Phil, p. 113.</p>
+<p>Page 640, n,</p>
+<p>Page 643.—Kern is of opinion that Buddhism is from the outset a</p>
+<p>i. 4, I34» 297 and 329;</p>
+<p>ii. 261;</p>
+<p>See M.N., system of idealistic nihilism.</p>
+<p>655.—When Nagarjuna denies Buddha,</p>
+<p>is the HinaySna</p>
+<p>Page view of Buddha conceived as the ultimate goal of the world’s progress that he rejects and not the Buddha who</p>
+<p>is above all empirical deter-</p>
+<p>See Candrakirti’s M,</p>
+<p>Vrtli, 432 ff. minations.</p>
+<p>developed</p>
+<p>found</p>
+<p>tendencies</p>
+<p>are</p>
+<p>662.—The</p>
+<p>illusionist</p>
+<p>Page</p>
+<p>while</p>
+<p>in a manner in Santidcva Buddhapalita and Candrakirti and</p>
+<p>in Bhavavivekas</p>
+<p>exposition</p>
+<p>is found the more reasonable view Nagarjuna’s views.</p>
+<p>2.—Cp, also,</p>
+<p>Page 664, n.</p>
+<p>Prabha^unyam mana^Sunyam buddhiSunyam mramayam,</p>
+<p>Sarvaiunyam nirabhasara samadliis tasya laksanam.</p>
+<p>Page 668.-See Kern: Manual of Indian Buddhism,</p>
+<p>McGovern.</p>
+<p>Buddhist Philosophy.</p>
+<p>PflL 6qo—See also Keith;</p>
+<p>Stcherbatsky; MamiofB'uddhisiPhilosophy.</p>
+<p>Ihe</p>
+<p>Fratt.</p>
+<p>Nirvar^a.</p>
+<p>Buddhist</p>
+<p>The</p>
+<p>Conception</p>
+<p>Buddhism-. Pilgrimage of Buddhism, chap. xii.&#160;<a class="footnote-backref" href="#fnref:p724-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-further-consideration-of-some-problems.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX: FURTHER CONSIDERATION OF SOME PROBLEMS
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
