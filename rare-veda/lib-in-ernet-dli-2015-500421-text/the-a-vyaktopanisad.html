@@ -1,0 +1,834 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-500421-text/the-a-vyaktopanisad.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-kali-samtaranopanisad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE A-VYAKTOPANISAD - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-a-vyaktopanisad" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE A-VYAKTOPANISAD
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vaisnavopanisad-s (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vai-navopani3ad-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE VAI$NAVOPANI3AD-S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE A-VYAKTOPANISAD
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-a-vyaktopanisad.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE A-VYAKTOPANISAD
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-a-vyaktopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE A-VYAKTOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-kali-samtaranopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE KALI-SAMTARANOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-k-sijio-panisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE K^SIJIO PANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-garupopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GARUPOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-go-pala-tapiny-u-aniad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE GO-PALA-TAPINY-U?ANI§AD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tara-saropanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE TARA-SAROPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tri-psd-vibhuti-mahs-n5raya.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE TRI-PSD-VIBHUTI-MAHS-N5RAYA-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ttib-dattatreyopanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TtiB DATTATREYOPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-narsyanopani3ad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE NARSYANOPANI3AD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nfi-sjimha-tapiny-upaniad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE NFi-SjIMHA-TAPINY-UPANI§AD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-t-ama-tapiny-upanlsad.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE t^AMA-TAPINY-UPANlSAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rama-rahasyopani-ad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE RAMA-RAHASYOPANI$AD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vssu-devopani-ad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE VSSU-DEVOPANI$AD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-haya-grlvopaniad.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE HAYA-GRlVOPANI§AD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fubmpatlons-of-fhf-var-tiprary.html" class="md-nav__link">
+<span class="md-ellipsis">
+f»UBMpAtlONS OF fHF ^VAR tipRARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-a-vyaktopanisad" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE A-VYAKTOPANISAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-a-vyaktopanisad">Chapter 1: THE A-VYAKTOPANISAD<a class="headerlink" href="#chapter-1-the-a-vyaktopanisad" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-a-vyaktopanisad">1.1 THE A-VYAKTOPANISAD<a class="headerlink" href="#11-the-a-vyaktopanisad" title="Permanent link">&para;</a></h2>
+<p>of the various orders of creation, all through existence the potency of the Nr-simhanustubh-mantra, which expatiates upon of Dhyanaexpounds, greatness the the story of Indra and his achievement yajna, narrates celestial and the terrestrial of the overlordship the worlds and winds up with demonstration the the means to be adopted the attainment of the state for of the Paramatman.]</p>
+<p>KHANPA The State of the Non-differentiated Brahman</p>
+<p>PRIOR TO THE CREATION OF THE WORLD of hoary antiquity, (long before the phe-</p>
+<p>In times nomenal world came to be and man’s mental vision became clouded, through the influence of Maya), this (world) did not exist at all, even to the slightest extent, (from the point of view of the knower of the Brahman). Neither the celestial region, nor the mid-etheareal region, region was</p>
+<p>There was then nor the there.</p>
+<p>terrestrial peerless Brahman)</p>
+<p>alone, of the form of absolute (the nor end radiance, that has neither beginning, that is neither subtle, (like the tiniest atom), nor gross in form of form, and is devoid is yet possessed of form, that is hence known as the A-vyakta)</p>
+<p>, that, is imper- (and ceptible and full of (sentience and) bliss yet</p>
+<p>; (that remains as the peerless, non-differentiated Brahman alone, whether the deluded perception relating to the existence the Atman, experienced by one of things apart from ignorant of the Atman, persists or not). The Coming into Existence of the Parame-sthin</p>
+<p>That (peerless radiant Brahman) became split into</p>
+<p>One was of a green colour and the other two parts.</p>
+<p>Of these, what was red, was of the form of the red.</p>
+<p>What was green, assumed the form Parama-purusa.</p>
+<p>(Through the combined of Maya.</p>
+<p>influence of Kala, they came and</p>
+<p>Karma), time inexorable together. (Through conjunction,)</p>
+<p>the the their two, virility (the Purusa and the Prakrti, the primordial vital prinand primordial the originant the material ciple world), attained satisfaction in this manner.</p>
+<p>That grew gradually and developed into a golden egg.</p>
+<p>In course</p>
+<p>Thence,</p>
+<p>(from the time ripened.</p>
+<p>lotus-flower, springing out of the navel of Maha-visiiu, which formed</p>
+<p>A-vidy5’nda, ripe egg the the receptacle the</p>
+<p>Parame-sthin, (Brahman, the creator), ignorance)*, the came into existence.</p>
+<p>The Desire of Parame-sthin to know the</p>
+<p>Nature of His Work to know</p>
+<p>Parame-sthin), desired thus</p>
+<p>(the “ What is my of) my origin ? What nature</p>
+<p>(the work ? ”</p>
+<p>from unseen</p>
+<p>.Then’, a voice source him thus thou dressed</p>
+<p>Sire</p>
+<p>Praja-pati, art from sprung</p>
+<p>(Narayana, has that attained the state of) the A-vyakta, (the non-distinct primary germ, whence all the phenomena of the material world are developed) and thy work</p>
+<p>(Raising his eyes in the distinct,”</p>
+<p>the voice), he, (the Parame-sthin), replied direction</p>
+<p>“ What, Ho is that A-vyakta, wherefrom</p>
+<p>I have thus originated ? What is that distinct work of mine ? ” The</p>
+<p>“ That radiance, (whence thou voice made reply thus originated), O Good sire is verily imperceptible. hast What imperceptible the verily</p>
+<p>(non-distinct)</p>
+<p>to know that, then do</p>
+<p>Shouldst thou desire A-vyakta.</p>
+<p>(that am of the form of Brahmathou approach</p>
+<p>“ Who art thou,</p>
+<p>To which he replied thus vidya).”</p>
+<p>the Brahman ?</p>
+<p>with voice speakest the that</p>
+<p>Whereupon the voice said thyself unto me.” nounce</p>
+<p>“ Do thou seeki to know who</p>
+<p>I am, by perthus first</p>
+<p>(with thy senses thoroughly abated forming penance, mind</p>
+<p>Then, and remaining one-pointed).”</p>
+<p>the thy Parame-sthin applied himself for a thousand years with to the acquisition of the knowledge of the pertenacity Brahman, applied himself with pertenacity.</p>
+<p>KHANDA The</p>
+<p>(through the Eye of Knowledge),</p>
+<p>Vision, BY THE PARAME-STHIN, OF THE ANUSTiJBHI-VIDYS</p>
+<p>Then,</p>
+<p>(after undergoing severe genance), he, (the Parame-sthin), saw the exquisite lore of the Anustubhlin the metre of that name), whose parts form (mantra, the Brahman other Vedic mantra-s, wherein is estabalso the</p>
+<p>Vis've-deva-s,</p>
+<p>(or all the worlds, as lished, well as the gods and^the Veda-s), take their firm stand. He who does not know that Mantra, (it being the mainother Mantra-s), what shall he do with the stay all other Veda-s ?</p>
+<p>The Vision of Nr-simha, through the</p>
+<p>Anustubhi-vidya</p>
+<p>Having known the said Vidya, (as the king of the Mantra-s and the quintessence all the conclusions at by the various systems of Vedanta), he, (the arrived know Parame-sthin), desired the red one,</p>
+<p>(the Parama-purusa, from whom he originated).</p>
+<p>(For that purpose), he resorted to the chanting of the Anustubhihe had</p>
+<p>(which attained through his penance) vidya, and for a thousand years he continued the chanting of</p>
+<p>(metrical) feet (of the Mantra, with his face turned the</p>
+<p>For a thousand years more, he similarly heavenwards). chanted the same Mantra, syllable by syllable.</p>
+<p>There-</p>
+<p>(the Lord Nr-simha) full of radiance, in h*e saw after, the Goddess the embrdce</p>
+<p>Laksmi, perched on his vehicle of Su-parna, (Garuda), with his crest covered by the hood the face of a lion and the</p>
+<p>Adi-s^esa, with body of a human being, and three eyes of the character of the Sun, the Moon and fire, the carrier of sacrificial</p>
+<p>(standing before him, with his real A-vyaktaofferings, the distinct, radiant and auspicious form concealed form of Nr-siijiha, condescending, out of the plenitude of his grace, to reward Parame-sthin for his penance). (2)</p>
+<p>Prayer in Praise of N?-simha</p>
+<p>Thereupon, Praja-pati,(the Parame-sthin), prostratthus, (muttering the himself</p>
+<p>Nr-sirpha’s feet) prayer in praise of Nr-simha, beginning with the words),</p>
+<p>! ” He then “ Salutation (unto thee, O Lord !) Salutatiori</p>
+<p>“ The praised him with the self-same Anustubhl Rc</p>
+<p>He, (the Lord said</p>
+<p>Parame-sthin). fierce,”</p>
+<p>(the Nr-siipha), was verily fierce, he having assumed the form</p>
+<p>“ The valiant,” said he, (the Paraof the king of beasts.</p>
+<p>He, (the Lord Nr-sirpha), was verily valiant, me-sthin).</p>
+<p>“ The being</p>
+<p>Great possessed valour.</p>
+<p>Visnu,”</p>
+<p>He, (the Lord Nr-sirpha), said he, (the Parame-sthin).</p>
+<p>greatest among was he having the the verily great, established himself entirely pervading heaven and earth. “ The blazing,” said he, (the Parame-sthin).</p>
+<p>He, (the Lord stands blazing were.</p>
+<p>Nr-sirpha), verily “ Facing</p>
+<p>(the Parame-sthin).</p>
+<p>said directions,”</p>
+<p>all</p>
+<p>(the Lord Nr-sirpha), has his face verily turned in assuming a prodigious form corftprising directions, all</p>
+<p>“ Nr-siniha, (the most valiant and the entire Universe. foremost among all beings, the man-lion),” ^id he, (the Parame-sthin), for the reason that this (Lord Nr-sitpha),</p>
+<p>“ The formidthe very</p>
+<p>Yajus,</p>
+<p>(sacrificial prayer).</p>
+<p>(the Lord</p>
+<p>Parame-sthin). able,”</p>
+<p>said</p>
+<p>(the Nr-simha), verily formidable, for the reason that for of him the Sun</p>
+<p>; for fear of him rises fear forth rises the Moon of him .wafts the forth likewise;</p>
+<p>for fear of him wind and burns fear for fear for fire</p>
+<p>“ The auspicious,” him showers forth the rain-cloud.</p>
+<p>Auspicious indeed is this he, (the Parame-sthin). said</p>
+<p>Nr-simha), who is worshipped by the Goddess (Lord Laksmi, fountain-source auspiciousness).</p>
+<p>(the all “ The death-dealer unto</p>
+<p>(the Paradeath,”</p>
+<p>said</p>
+<p>This (Lord</p>
+<p>Nr-sirpha)</p>
+<p>is verily the dealer me-sthin).</p>
+<p>Paramatman, death, that deals destruction),</p>
+<p>(the</p>
+<p>(the An-atman, that comprises everything unto death,</p>
+<p>Atman)</p>
+<p>and from apart the verily the state immortality beings that are born of attainable all</p>
+<p>“ Offer Salutahim and subsist on (him as their) food.</p>
+<p>Parame-sthin), for the reason that tion,”</p>
+<p>said he,</p>
+<p>(the this alone is the Yajus, (wherewith all the gods and the</p>
+<p>Brahman, who knowers the seek are liberation, offer salutation unto the Paramatman, represented Lord a view with identity with</p>
+<p>Nr-sirpha, attain him).</p>
+<p>said he, (the Parame-sthin), for the reason this alone the</p>
+<p>Yajus,</p>
+<p>(which says that that innermost Atman term the of the indicative alone, should be realized as the Brahman alone, in accordance with the Sacred Text, “ I am the Brahman ”).</p>
+<p>KHAljipA</p>
+<p>III</p>
+<p>The Real Form of the Vyakta</p>
+<p>Then,</p>
+<p>(after being praised by the Parame-sthin),</p>
+<p>“ I am pleased (with the Lord unto him said thus thee), O</p>
+<p>What it that thou desirest to</p>
+<p>Praja-pati</p>
+<p>Tell me that. obtain</p>
+<p>(from</p>
+<p>I shall bestow that</p>
+<p>Whereupon the Parame-sthin replied thus (on thee).”</p>
+<p>I am sprung out of (Visnu), the A-vyakta,</p>
+<p>Lord non-distinct primary not yet (the that has originant, entered into the state of phenomenal existence).</p>
+<p>(Bringexistence) the Vyakta, (that is developed from ing into the A-vyakta), is my work. So have I heard in olden days, that emanated from an unseen source). (from voice I know</p>
+<p>Pray that thou art the A-vyakta referred to. tell me what</p>
+<p>The Lord replied unjto the Vyakta is.”</p>
+<p>“ The Vyakta is verily the world, made up him thus the animate and the inanimate orders of creation. What is developed of the distinct distinctly, that characteristic of the Vyakta.” Dhyana-yajna, the Means to be Adopted for</p>
+<p>THE Creation of the World the words</p>
+<p>Lord), the</p>
+<p>(After listening</p>
+<p>Parame-sthin), made<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">1</a></sup></p>
+<p>The</p>
+<p>(the Lord</p>
+<p>Visnu), “said unto</p>
+<p>Purusa, therefor.”</p>
+<p>listen, O him thou</p>
+<p>Praja-pati great to, the for the creation (of the world), by to be adopted plan all, command the re-wilt know knowing which, thou quisite power respects and do all things</p>
+<p>\: Mediall thine own Atman tating on to be the oblation</p>
+<p>(which unto</p>
+<p>Paramatman),**the offered</p>
+<p>(the fire burns up the huge cotton-wool-mountain of the deluto the existence of things apart from the sion relating</p>
+<p>(“ The Atman),</p>
+<p>Anustubha-rc, with the self-same and</p>
+<p>Maha-visriu, blazing facing valiant, fierce, all formidable and</p>
+<p>Nr-simha, the auspicious directions,</p>
+<p>I make death, him death unto dealer salutation unto ”), alone</p>
+<p>Dhyana-yajfia,</p>
+<p>(worship the this through profound conviction meditation, with the</p>
+<p>” I am the peerless Paramatman, Nr-simha, the form, nqn-differentiated from the Brahman)</p>
+<p>The Great Influence of Dhyana-yajna</p>
+<p>This nature the</p>
+<p>(close investigation into the</p>
+<p>Atman) innermost mighty</p>
+<p>Upanisad, the verily (Brahma-vidya of a high order), which is verily a profound secret worthy of being kept even from the gods. The import</p>
+<p>(Dhyana-yajna)</p>
+<p>not verily re-this vealed by the Saman, or the Rc, or the Yajus.</p>
+<p>reaches me who knows having</p>
+<p>(import), alone, this attained (the gratification of) all his desires and having</p>
+<p>He, who knows thus, does conquered all the worlds. not incarnate once again.”—Thus.</p>
+<p>KHANDA IV The Attainment by the Parame-sthin of Omniscience AND the Like through Dhyana-yajna his doubt</p>
+<p>(Casting relating to the destruction off of his own Atman, that bloomed forth of yore seated the navel-lotus of Visnu, should the same be offered as an fire of the Para-brahoblation the sacrificial</p>
+<p>(the creator), conceiving his Atman man),</p>
+<p>Praja-pati, the more desirable for the Dhyana-yajfia, offering performed it (with great fortitude, mentally), by making use of the same ?c, (the Anustubh of eleven words, in his own Stman as</p>
+<p>; meditating on praise of Nr-sirpha)</p>
+<p>the same oblation, he deliberately along the offered of the Paramatman, the Pranava, unto the with fire it up with a close investigation into tjie (and followed innermost Atman that is identical nature the real</p>
+<p>(Thereupon), he came to know the Brahman). with all things, had command of the requisite power relating of the world and matters touching the creation all created all things. The Attainment of Omniscience and the Like</p>
+<p>Qualities by any other Person, through</p>
+<p>Dhyana-yajna</p>
+<p>He, who knows thus, who practises this Dhyana-yajna, he becomes (likewise) omniscient, acquires endpower, and becomes all actions and doer the less as BraHman (the</p>
+<p>Even austerities enjoined on hinj.</p>
+<p>even the creator)</p>
+<p>attains</p>
+<p>(the did, stajte transcendent Brahman, after conquering all the worlds.</p>
+<p>KHANPA V Creation of the Three Worlds and the Like</p>
+<p>Then, worship attaining the of the</p>
+<p>(after fruit meditation, performed by him in accordance through with</p>
+<p>Lord), the instructions the</p>
+<p>Praja-pati,</p>
+<p>(the being desirous creating the worlds, out of creator), the self-same thirty the</p>
+<p>(thirty-two)</p>
+<p>syllables</p>
+<p>(the Anustubh Vidya, in praise of Nr-simha), created</p>
+<p>Then, he propped them up with the the three worlds.</p>
+<p>syllables, by placing one on either side. remaining two With of the self-same Rc, he the thirty-two syllables</p>
+<p>Through all (the gods) alone created the radiant gods.</p>
+<p>aspect), the celebrated Indra came their collective</p>
+<p>Hence Indra became greater than all the other</p>
+<p>He, who knows thus, becomes greater than the gods. commonalty, (by becoming their leader).</p>
+<p>Creation of the Vasu-s, the Rudra-s, and</p>
+<p>THE Aditya-s eleven words of that Anustubh, of the</p>
+<p>Olit</p>
+<p>Out of the eleven words created the eleven</p>
+<p>Rudra-s.</p>
+<p>that ‘(Mantra), created eleven of the Aditya-s.</p>
+<p>of them Through* all alone</p>
+<p>(in their collective aspect)</p>
+<p>Visnu came</p>
+<p>Hence the that Visrm reputed came to be greater than all the gods.</p>
+<p>He, who knows</p>
+<p>He then thus, becomes greater than the commonalty.</p>
+<p>Vasu-s, (one) out of each set of four created the eight syllables (of the Mantra).</p>
+<p>, Creation of the Four Varna-s</p>
+<p>He created the Brahmana, out of the first twelve and</p>
+<p>Vais'ya and</p>
+<p>Mantra)</p>
+<p>the the the syllables</p>
+<p>(classes), out of ten artd ten (of the remaining Ksattriya</p>
+<p>Hence</p>
+<p>Brahmana becomes the the chief syllables). (among</p>
+<p>He, who knows classes by thus, bebirth).</p>
+<p>reason, more important (than others). comes, that for</p>
+<p>Hence the S'udra created the</p>
+<p>S'udra silence. became deprived of the Vidya,</p>
+<p>(the knowledge oflhe sacred lore).</p>
+<p>Creation of Day and Night</p>
+<p>(Before the creation), there was neither this (notion night, differentiated from each other, nor day, (for the reason that what could have been the basis of creation, remained at the time propless and non-all the Brahman</p>
+<p>[Onl}' at the differentiated alone). time the propless manifested itself as the creation, basis and what is based thereon] the</p>
+<p>(Then), Prajacreated day and</p>
+<p>(each) out of one half of pati night, the number of syllables in the Anustubha-marftra. Creation of the Metrical Feet of th^ Veda-s</p>
+<p>Thereafter, he desired with special effort, (reflecting on what to create out of this).</p>
+<p>(Only through such effort on that impeded the part), was his the inertia work of creation broken through.</p>
+<p>Thereafter alone did of what the matter the perish, inertia, create, (and not the knowledge of how to engage “himself in the</p>
+<p>(With the vanishing of the impediact creation).</p>
+<p>Parame-sthin brought ments), into existence the from veda, self-same the metrical foot the first the Yajur-veda from the second (Anustubh)-rc, foot,, the Sama-veda from third foot, and the Atharvathe veda from the fourth, (for the well-being in this life and supreme in the life hereafter, of the multitudes felicity</p>
+<p>What was created by him of beings created by him). with quarters of eight syllables each became the Gayat-</p>
+<p>What was created by him, with quarters of eleven trl. syllables each, became the Tristubh. What was created by him, with four syllables in each quarter, became the</p>
+<p>What was him, with created thirty-two Jagatl.</p>
+<p>(in all the four quarters together), became the syllables</p>
+<p>(What became the reputed Anustubh), that Anustubh. (metre) comprises all the Vedic metres. He who knows this (metre), (as composed of all the Vedic metres) thus,,</p>
+<p>The entire phenomenal alone knower).</p>
+<p>the real world has been brought into existence only out of the in the Anuand Anustubh-(rc)</p>
+<p>established firmly</p>
+<p>He, who knows also stands firmly esstubh-rc.</p>
+<p>thus, tablished (therein).</p>
+<p>KHANPA VI</p>
+<p>Creation of the Female and the Male</p>
+<p>(Constituting the Couple)</p>
+<p>Thereupon^ as no creatures were borne into existence, (capable of functioning in the phenomenal world), seriously, absorbed in thought of the form, “ Flow, then, these creatures ? ”—Praja-pati began to create shall chant beginning the self-same</p>
+<p>(Anustubh)-rc, with “ The fierce,” and whereupon, the after first quarter (had been chanted), thefie’rce (Lord), (Nr-siipha), manifested himself the the practice fruit form of a</p>
+<p>Pinakin, the</p>
+<p>Vidya), the</p>
+<p>(archer), dark colour the back,</p>
+<p>(with the characteristic mark of a female) and of a red colour in front, (indicative of the male), assuming the form of a hermophrodite, (half male and female), and dividing that form half form among female twain), distributed his his male form among females and males.</p>
+<p>Fie then influenced them all from both the direc- (entered and)</p>
+<p>and from from</p>
+<p>(both within without, the tions, Antar-yamin and the Sutratman).</p>
+<p>Thencefoward were</p>
+<p>Fie, who knows thus, he creatures brought into being.</p>
+<p>also become possessed of three eyes, (like the Lord will in his case being the eye of Nr-simha), third eye</p>
+<p>(the knowledge of the Brahman) and chanting the self-same</p>
+<p>(for the purpose of investigating into the Anustubh-rc, his Atman), with bands of matted hair nature real tied into a knot and pointing upwards, will takfe delight in enjoying within himself the innermost radiance of his Stman, (after renouncing all things mundane).</p>
+<p>The Story of Indra</p>
+<p>Once upon a time, there was Indra^ the lord of the</p>
+<p>(Indra), who had one unto him, occasion, gods.</p>
+<p>shelter under him, sought</p>
+<p>Praja-pati said thus and become the lord of the Deva-s.”</p>
+<p>(In obedience to Praja-pati’s command)</p>
+<p>The he went (to the Deva-s).</p>
+<p>“ Art</p>
+<p>(rejected him accosting him Deva-s thus thou our Sovereign -lord ? Whence is thy suzerainty ? ”</p>
+<p>approached and Thereupon,</p>
+<p>Praja-pati reported</p>
+<p>“ O Lord the Deva-s question me as unto him thus is my suzerainty.” to whence</p>
+<p>Thereupon, Praja-pati, sprinkling out of three after anointing that</p>
+<p>Indra, filled with nectar, consecrated by the chanting of pots the Anustubh-rc, provided him with the protection of the Su-dars'ana, (the discus of Visnu), to the right and</p>
+<p>Thus the Pafica-janya, (the conch of Visnu), to the left. was he protected on both</p>
+<p>Again, sides as well.</p>
+<p>well the Anustubh-mantra on after inscribing (Praja-pati)</p>
+<p>of gold having the lustre of the Sun, fastened plate</p>
+<p>Thereupon round</p>
+<p>(Indra) beneck.</p>
+<p>this</p>
+<p>(Indra’s) came to be looked at, (because of his dazzling difficult imparted unto him, then splendour).</p>
+<p>(Praja-pati)</p>
+<p>the Deva-s</p>
+<p>Anustubh-vidya.</p>
+<p>Thereafter the (Indra), suzerainty of Indra, (who sparkled acknowledged the became king then the with celestial lustre).</p>
+<p>He, who knows thus, becomes king of the Heaven.' Heaven. {On being crowned the king of Heaven) Indra</p>
+<p>\: “How shall I conquer the earth as well ? ” thought thus sought then the aid</p>
+<p>Praja-pati.</p>
+<p>Praja-pati then bestowed on in response to</p>
+<p>(Indra), his request, the Bhadrasana, of the form</p>
+<p>(auspicious of a throne) tortoise, adorned at the eight corners with Indra and principal and the intermediate other guardians the elephants and the eight serpents, quarters, ^ the eight keeping guard</p>
+<p>Thereupon, over the cardinal points.</p>
+<p>(Indra), conquered the earth (as well).</p>
+<p>Thenceforward he became the overlord of the two worlds. who knows thus, becomes the overlord of the two worlds. He conquers the earth.</p>
+<p>Means of firmly Establishing one’s in the Pakamatman</p>
+<p>Self</p>
+<p>He who the Paramatman considers</p>
+<p>(not differinnermost Atman)</p>
+<p>from the not entiated firmly supreme but established his scattered seat), (among and as having attained the differentiated state due the</p>
+<p>(the hostile influence the</p>
+<p>Jiva-s),</p>
+<p>(of the Atman, the outer and the inner enemies viz., that create the erroneous impression that the senses, body and the phenomenal world are really the Atman and what pertain that seeker should take his thereto), stand by the Paramatman</p>
+<p>(manifesting himself firm his own</p>
+<p>(by assuming the his glory)</p>
+<p>seat, all</p>
+<p>“ I am the Brahman non-differennon-dual attitude,</p>
+<p>He, who verily tiated from the innermost</p>
+<p>Atman).’’ knows thus, being firmly established in his own Atman and by no means overcomes distracted,</p>
+<p>(the hostile inner and enemies, the outer influence</p>
+<p>(the his senses), he who knows thus.</p>
+<p>KHAl^DA VII</p>
+<p>Fruit of the Study of this*Vidya</p>
+<p>He who studies all the Veda-s.</p>
+<p>studies this lore, He performs all the yarious kinds of sacrifices, by going through the requisite observances prescribed thereall</p>
+<p>(three and a ablutions the takes his for.</p>
+<p>all sacred waters.</p>
+<p>rid of all kinds half crores</p>
+<p>He shall attain the exquisite sins, great and small.</p>
+<p>He sanctifies his ancestors, radiance of the Brahman. from Brahman, (the creator), downwards, as well as the springing from progeny race, through the course his</p>
+<p>Epilepsy and</p>
+<p>Kalpa-s,</p>
+<p>(eons), as long as they last. other incurable diseases would not afflict him.</p>
+<p>Sinners, the manes of departed anceswell as the Yaksa-s, tors and spirits, should they only touch him, see evil him will attain the worlds attainable by or hear him, mere the thought the righteous.</p>
+<p>the his, all and aims ends successfully achieved will life</p>
+<p>Every one think of him, as he would, (by him).</p>
+<p>will his own</p>
+<p>Even kings carry out father.</p>
+<p>will his</p>
+<p>One should not make obeisance unto an mandates. elder, who is not his Acarya, on seeing him, nor should to any person, other than the Acarya.</p>
+<p>resort according acting these precepts), he would verily become a'*jTvan-mukta.</p>
+<p>After the demise of his body, he would the abode on attain the other side of the</p>
+<p>Where the</p>
+<p>Viraj, the Lord darkness</p>
+<p>(of ignorance). Nr-simha, manifests himself, there worship.</p>
+<p>will meditation on intent on form of Sages the the real that (Nr-simha, the Paramatman), will seek repose in the Paramatman, self-same</p>
+<p>(Nr-simha), the the final dissolution of the world), at the end of the Kalpa. Nor will they be born again,</p>
+<p>Rule Relating to the Imparting</p>
+<p>OF the Vidya</p>
+<p>One this Vidya unto one who not impart should to one possessed of prejudice, nor to nor insincere, one who</p>
+<p>Veda-s, nor to one who has not studied the is not a devotee of Visnu, nor to one who is untruthful, to one who is to one devoid nor nor austerities, to one who has not nor possessed of self-control, not to one who has not mind, nor tranquillity of attained one who initiated by his Guru, nor not been the wake</p>
+<p>Dharma, the prone follow</p>
+<p>(right class and stage of conduct prescribed for his course to one who nor to is given violence, nor life), is not inclined to tread on the path leading to one who of the Brahman—T'h'us the UpanJ^d. the realization</p>
+<p>THE KALI-SAMTAKANOPANISAD the One hundred and</p>
+<p>[This Upanisad, which third among the 108 Upanisad-s and forms part of the the potency of the mutdeals with</p>
+<p><em>Scan pages 36–52 of the <a href="https://archive.org/details/in.ernet.dli.2015.500421">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p42-1">
+<p>I lack the re-</p>
+<p>reply thus (the quisite power for the creation</p>
+<p>Pray do</p>
+<p>of the world.</p>
+<p>enlighten me as to the plan to be adopted by me thou&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-kali-samtaranopanisad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. THE KALI-SAMTARANOPANISAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. THE KALI-SAMTARANOPANISAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
