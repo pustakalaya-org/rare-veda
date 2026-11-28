@@ -1,0 +1,783 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-grihyasutrasrule02olde-text/index-2.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="transliteration-of-oriental-alphabets.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Grihya-sutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grihya-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE GRIHYA-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-grihya-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-grihya-sutra-of-gobhila.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRA OF GOBHILA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-note-to-the-grihya-sutra-of-hiranyake5in.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. INTRODUCTORY NOTE TO THE GRIHYA-SUTRA OF HIRANYAKE5IN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-note-to-the-grihya-sutra-of-apastamba.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. INTRODUCTORY NOTE TO THE GRIHYA-SUTRA OF APASTAMBA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="synoptical-survey-of-the-contents-of-the-grihya-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYNOPTICAL SURVEY OF THE CONTENTS OF THE GRIHYA-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>INDEX<sup id="fnref:p409-1"><a class="footnote-ref" href="#fn:p409-1">1</a></sup></p>
+<p>ish/i = ya^«a, asannipatin, not producing an immeri2, 113 sacrifice,</p>
+<p>(kamya ish^aya^),</p>
+<p>122°, diate effect, 42.</p>
+<p>114, asamavetartha, words (of a Mantra)</p>
+<p>1 2 3".</p>
+<p>not connected with the sacrifice,</p>
+<p>133C.</p>
+<p>uanabali, p. 344. asomay%in, one who does not sacriishatsadma, a little like, 135. ekadajakapala, cake baked in eleven ghr/ta, butter when hardened, 23".</p>
+<p>cups (at the full-moon and new-moon sacrifices), 74, 76,</p>
+<p>/faturgr/'hita, the taking four times,</p>
+<p>124'=. ekaha, sacrifice accomplished in one full moon day, 140.</p>
+<p>/taturdajiyukta, the ginning on the fourteenth day,</p>
+<p>65C. aikadajina, the Aikadajinas, 117,118.<sup id="fnref:p411-1"><a class="footnote-ref" href="#fn:p411-1">2</a></sup> darvihoma, libation from a ladle, 85,</p>
+<p>Nishadasthapati,</p>
+<p>Nishada chief-</p>
+<p>(86 to 91), 92, 95, tain, darjapur«amasau, the new and nivara, wild growing rice, 1290, i36&lt;'.</p>
+<p>full-moon</p>
+<p>14°, iii, nair/vta, offering to Nirriti, 53.</p>
+<p>sacrifices,</p>
+<p>114, 122C, 123C, 127C, 148C, 155C to 158C;</p>
+<p>pakti, cooking, p. 344.</p>
+<ol>
+<li>dakshaya^a, 148".</li>
+</ol>
+<p>parakr/ti, story, 33. pratitantram, at every sacrifice, 29.</p>
+<p>bhedana, breaking, 53. pratinidha, to substitute, 135.</p>
+<p>madhyama, middle tone, pratinidhi, substitute, 134, 138.</p>
+<p>Manota hymn pratipad, the first day of the lunar manota, the</p>
+<p>(tvaw by agne prathamo manota, &amp;c.), phase, 65°. pratimantrawa, conjuring, 40. pratimantram, each</p>
+<p>(act) with one verse, jo, mantra,<sup id="fnref:p413-1"><a class="footnote-ref" href="#fn:p413-1">3</a></sup> rathajabda, the sound of a carriage, vaijvadevika, belonging to the Vaijva deva, 120. Raka, the full moon on the first day vaishamya, diversity, 154.</p>
+<p>of the lunar phase, 65c.</p>
+<p>vausha/, sacrificial interjection, 96^. rakshasa, offering to the</p>
+<p>Rakshasas, vyatishikta, separated, 105.</p>
+<p>vyavastha, to be restricted, 73. ra^anya, the Ra^anya (caste), vyapr/ta, employed elsewhere, 26. samavetartha, words somasawstha. Soma sacrifices, 148°;</p>
+<p>(of a Mantra)</p>
+<p>connected with the sacrifice, p. 344-</p>
+<p>133°.</p>
+<p>somendra/^aru, the ^aru intended for</p>
+<p>Soma and Indra, 127. samas, to join (ropes), 61, 62. samanavidhana, having the same rule, sautrama«i, p. 344.</p>
+<p>Saudhanvanas, samaruh, to return (to the firesticks, saumya, intended for Soma,</p>
+<p>127"'.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0416.jpg" alt="Page 416 of the scan: a picture, a plate or a page with little text." loading="lazy" width="544" height="885">
+<figcaption><strong>Scan page 416.</strong> Page 416 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 409–416 of the <a href="https://archive.org/details/grihyasutrasrule02olde">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p409-1">
+<p>agni, the (sacrificial) fire, Sutra 55, 92</p>
+<p>anuya^a,acertainauxiliaryHoma,75&lt;'.</p>
+<p>(Ahavaniya fire),</p>
+<p>anuvakya, IMantra used</p>
+<p>for invoca-</p>
+<p>138, 145, 159;</p>
+<p>the (three)</p>
+<p>fires, 22.</p>
+<p>tion, 50, 95,(ri3)»</p>
+<p>149^^. agniprawayana,</p>
+<p>antara, turned inside, 57.</p>
+<p>the</p>
+<p>fetching</p>
+<p>of the</p>
+<p>antara, between</p>
+<p>Ahavaniya from the Garhapatya</p>
+<p>(the high and the</p>
+<p>low tone), II.</p>
+<p>fire, 159. agnish/oma, the Agnish/oma, a Soma</p>
+<p>anna, roasted grains, 108".</p>
+<p>anvarambha«iya,initiatory ceremony,</p>
+<p>143^^, 144;</p>
+<p>sacrifice,</p>
+<p>140,</p>
+<p>156, 157°,</p>
+<p>344.</p>
+<p>i58&lt;=. agnihotra, the Agnihotra, the morn-</p>
+<p>apa.A'k/Ad, to slice off (the cake), 99.</p>
+<p>ing and evening Homa,</p>
+<p>apaparyavr/t, to turn away from, 55.</p>
+<p>aparewa, west, 92, 94.</p>
+<p>p. 344. agnishomiya, intended for Agni and</p>
+<p>apurva, standing by</p>
+<p>itself, 85</p>
+<p>; what</p>
+<p>Soma,</p>
+<p>126C,</p>
+<p>has not been told before, 152.</p>
+<p>115,</p>
+<p>124,</p>
+<p>aptoryama, p. 344.</p>
+<p>127°. agnyadhana, the (first) laying of the</p>
+<p>apratishiddha, not prohibited, 135.</p>
+<p>abhighara«a, sprinkling with fat, 95.</p>
+<p>fires, agnyadheya, p, 344.</p>
+<p>abhimantrawa,</p>
+<p>the</p>
+<p>Abhimantrawaaiiga, member</p>
+<p>mantras,</p>
+<p>the</p>
+<p>sacrifice),</p>
+<p>amantra, not to be classed as Mantras,</p>
+<p>auxiliary act,</p>
+<p>75) 80 (anaiiga), 83 (sanga), 157'',</p>
+<p>new</p>
+<p>158C.</p>
+<p>amavasya,</p>
+<p>moon,</p>
+<p>new-moon</p>
+<p>65C,</p>
+<p>new-moon</p>
+<p>day, aiigahina, cripple, atikram, to pass (the altar), 94.</p>
+<p>sacrifice, 63, 76. atiratra, a Soma</p>
+<p>amedhyapratimantra«a, conjuring of</p>
+<p>sacrifice,</p>
+<p>144°;</p>
+<p>unlucky omens, 40.</p>
+<p>344atyagnish/oma, p. 344.</p>
+<p>aya^wiya, not</p>
+<p>fit for sacrifice, 135°.</p>
+<p>ayuta, butter when atharvaveda,</p>
+<p>the Atharva-veda,</p>
+<p>slightly melted, adhivapana, the strewing, 102, 105''.</p>
+<p>artha, object, 130, 159.</p>
+<p>arthanirvr/tti, accomplishment of the adhijrapawa, cooking, 109. adhijrapa«amantra,the cooking verse</p>
+<p>object, 41.</p>
+<p>(gharmo:isi), 109.</p>
+<p>arthalopa, loss of purpose, 139. adhrigu, the Adhrigu hymn (daivya/^</p>
+<p>arthavada, explanation, 33</p>
+<p>; that part</p>
+<p>of the Mantra which does not</p>
+<p>jamitara/j, &amp;c.), 43. adhvaryu, the Adhvaryu</p>
+<p>refer to anything special in the</p>
+<p>priest,</p>
+<p>sacrifice, 132, 133. anaiiga, not an Anga, 80.</p>
+<p>avadana,the slice or slicing of butter, anadhyaya,</p>
+<p>prohibition</p>
+<p>reciting,</p>
+<p>90'', 95,</p>
+<p>100''.</p>
+<p>avavarshawa, down-pour of rain, 40. anamnata, not handed down, 35,</p>
+<p>person</p>
+<p>ajrotriya,</p>
+<p>ignorant</p>
+<p>the anirdeja, without special instruction,</p>
+<p>Veda,</p>
+<p>ash/aka, p. 344. anumati, a kind of full moon, 65^.</p>
+<p>ash/akapala, the cake baked in eight anumantrawa,</p>
+<p>Anumantra«a-</p>
+<p>the</p>
+<p>cups (at the full-moon and new-</p>
+<p>moon sacrifices), 74, 76.</p>
+<p>mantras, fice with Soma, 76, 78. astamitodita = ralia, 65°. a Soma ukthya, sacrifice, 144°; astu=ayuta, 23°. 344ahargawa, a series of daily and nightly U/^/l'ai^, with a loud voice, utkara, heap of rubbish, 54°. sacrifices, 141. uttama, highest tone, series of sacrifices lasting ahina, from two nights to eleven nights uttara, successive, 145. northern uttarata-upa^ara, the (opp. sattra), 141*'. side of which the performances agnavaishwava, for Agni and Vishwu, take place, 54. 124C, 125°. uttaravedi, the Soma altar, 144, 145''. Uttara-amavasya= Kuhu, 65°. agneya, intended for Agni, Uttara-paur«amasi= Raka, 65^. 123. agrayawa, the Agrayawesh^i, sacrifice utpavana, cleansing, 108. the new with grain, 148''; utpCi, to cleanse (the grains), 108. udagapavarga, performed towards the 344agrahayawT, p. 344. north, 59. aghara, sprinkling of clarified butter, turning the north udagavritta, a.i, to bend (one's knee), 92. udgatr/, the Udgatri priest, 17. a^ya, melted butter, 23, 122°. upaMra, priestly performance, 54. upadha, to put on the fire, 106. a^yabhagau, the A^ya-portions, upadhana, putting on the fire, 106. atmabhimarjana, rubbing oneself, upabandha, belonging to, 155. upayama, the Upayama, the words indicated by the adipradish/a, first words (Mantras), 47. iipayamagr/hito^si, 97. adhana, the laying of the fires, 28. upavas, to abstain, 65. upavasa, abstaining from meat, &amp;c., amiksha, a preparation of milk, 121, 66C. 122"^. arambha, undertaking upastara;/a, spreading of fat, 95. the upaspr/j (apa)6), to touch water, 53. sacrifice), 158, upawju, by murmuring, 9, artvi^ya, the priestly office, 21. ii'^, 113. upawjuyaga, the muttered avap, to throw (the grains) in, 109. offering full-moon butter the avritti, repetition, 43. avesh/, to tie (ropes), 61. sacrifice), 74. a^ruta, address, 10, 95. of one word uha, substitution for ajyayu^i, p. 544. another a Mantra, 35, 107"^, asina, sitting, 92. 131, 132. ahavaniya, the Ahavaniya (the fire grandson), 22*', 27, 94, 144°. rigveda, the Rig-veda, at a Darvihoma, ahuti, the offering 94, 96, 89. the word idam ekakapala, a puro^aja cake baked in idawjabda, one cup, 120. used for assigning the havis to ekadevata, offering for one deity, 123. each deity), 104. indrasomiya, intended for Indra and ekaprakara«a, one (typical) perform- Soma, i2 7&lt;=. ance, 70. accompanied ish/aka, brick (for building the altar, ekamantra, one Mantra, 38. i5i&lt;^. aindra, intended for Indra, 127. ^andramas, moon, 65. aindragna, intended Indra and for /^aru, a pulse consisting of grains of Agni, 76, 79, 125, 126, 127C. and rice barley, clarified butter, 99C, 102, (103, 105),&#160;<a class="footnote-backref" href="#fnref:p409-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-1">
+<p>10,</p>
+<p>122C, 1230, 127, autsargika (vidhi), general (rule), 93°.</p>
+<p>128C.</p>
+<p>&gt;^aru = ;^arusthali, 106, 108°. aupasanahoma, p, 344.</p>
+<p>^arupuro^ajiya,</p>
+<p>belonging</p>
+<p>the ka«i/uyana, rubbing, 40.</p>
+<p>^arus and Puro^ajas, 102.</p>
+<p>which kapala,</p>
+<p>jar</p>
+<p>the</p>
+<p>rice</p>
+<p>&gt;^arusthali,</p>
+<p>vessel</p>
+<p>for</p>
+<p>boiling</p>
+<p>the</p>
+<p>cooked, 106.</p>
+<p>y^aru, 106C, (iro). kapalamantra,</p>
+<p>verse</p>
+<p>used</p>
+<p>the</p>
+<p>^aturmasya, one of the seven Havir-</p>
+<p>for</p>
+<p>ja^«as, 7c, 1480;</p>
+<p>Kapala, 106.</p>
+<p>p. 344, kartr/, the performer, 24, 57, 84.</p>
+<p>Mtvala, a hole in the ground for the karmaX'odana, precept for the sacri-</p>
+<p>sacrifices, 54c.</p>
+<p>fice, 32.</p>
+<p>^eshiaprithaktvanirvartin, to be carkarman, sacrifice, sacrificial</p>
+<p>ried out by separate (repeated)</p>
+<p>act, 37,</p>
+<p>38, 44, 45 (karmadi), 59 (daiva-</p>
+<p>acts, 39.</p>
+<p>ni karmawi), 138, 149, 150, 159.</p>
+<p>^aitn, p. 344. kama, object, 147,</p>
+<p>^odana, precept, 32, 86.</p>
+<ol>
+<li>
+<p>kamay, to wish,</p>
+</li>
+<li>
+<p>kamya,</p>
+</li>
+</ol>
+<p>(kamya</p>
+<p>wishful,</p>
+<p>113</p>
+<p>^&gt;6edana, cutting, 53,</p>
+<p>ish/akala, time, 80, 84,</p>
+<p>^apa, the Gapa-mantras,</p>
+<ol>
+<li>kumbhi, a large pot, 153.</li>
+</ol>
+<p>^atibheda, difference of the kind (of</p>
+<p>the new moon Kuhu,</p>
+<p>on the</p>
+<p>animal), 154.</p>
+<p>first</p>
+<p>day of the lunar phase, ds"", 68c.</p>
+<p>^anu, knee, 92. kr/sh«a^ina, black skin used for the</p>
+<p>^Lihu, spoon, 25, 26°.</p>
+<p>strewing (adhivapana), 102".</p>
+<p>_g-uhoti, see hu. kratu, sacrifice, 22, 145, 147 (kratva-</p>
+<p>^uhotiy^odana, ordered by the word</p>
+<p>^uhoti, he pours out, 86.</p>
+<p>dau), kratukama, object of the</p>
+<p>sacrifice,</p>
+<p>taWula, grain, 108, 109.</p>
+<ol>
+<li>kraya, buying (of Soma), 52.</li>
+</ol>
+<p>taddharma, having the same qualikrush/a, sharp voice, high tone, ii",</p>
+<p>ties, 136.</p>
+<p>tantra,</p>
+<p>rule,</p>
+<p>See</p>
+<p>104,</p>
+<p>prati-</p>
+<ol>
+<li>krau«y^a, high tone,</li>
+</ol>
+<p>tantram. kshi«a = kharvika, 67c,</p>
+<p>taya-deva-tena, the words for placing</p>
+<p>the bricks together, 98,</p>
+<p>full moon, kharvika, the</p>
+<p>Kharvika</p>
+<p>tara, high tone,</p>
+<p>tulyavat, like, 81.</p>
+<p>tr/tiyasavana, the</p>
+<p>third oblation gavamayana, 142.</p>
+<p>Soma, 14. garhapatya, the Garhapatya fire (the</p>
+<p>father), 22°.</p>
+<p>dakshiwa, the Dakshi«a fire (the son), garhya (naman), the domestic name,</p>
+<p>dakshi«a, right, 92 (^anu). grab, to take (the butter), 88, 89.</p>
+<p>dakshiwa, southward, 94. graha, offering of Soma, also Soma</p>
+<p>dakshiwapavarga, towards the south,</p>
+<p>vessel, 97. dundubhijabda, the sound of a drum, paravakya, words referring to something else, 133. devata, deity, 128, 138. parikraya, redemption, 52. devatanigama, address of the parva-sandhi, the juncture deity, the two phases of the moon, 65^. 155devatopadejana, the paju, animal sacrifice, indication 7*', 115. deity, loi. pajugawa, 118. Pajubandha deja, place, 84. pajubandha, sacrifice, daiva, intended for the gods (kar- 112 p. 344. man), 59. pakaya^;7a, domestic sacrifices, 148*^ dravya, substance (of an offering), p. 344. 129, 130. patra, sacrificial vessel, 25, 28, dravyasamu/^X-aya, accumulation, 52. parva«a, p. 344. dvadajakapala, the cake baked piWapitr/ya^;7a, the sacrifice to the (at the new-moon twelve cups Fathers, 80^; p. 344. sacrifice), 76, pitr/-ya^;7a, sacrifice to the Fathers, 123"=. a Soma dvada^aha, sacrifice lasting p. 344. twelve days, 141. pitrya, intended for the Fathers, 60. dvikapala, a cake baked in two cups, pish^a, pi., meal, 108. two the sacrifice for Ajvins, purastat, before, 65, full moon purastatpaurwamasT, the for two dvidevata, beginning offering the fourteenth deities, ^day, 124. purakalpa, tradition, 33. puro/^aja, cake made of meal, 78, 99, dhanya, corn with the husk, io8&lt;^. dhara, pouring out of Soma, 46. 102, (103, 105), 122°, 123C, 124'', i28&lt;^, 129C, 127, i37«=. puronuvakya, the Puronuvakya hymn naditarawa, crossing a river, 40. navanita, fresh butter, (preceding the Ya^ya, following navaya^wa, p. 344. after the Sampraisha), 43. namadheyagrahawa, the mentioning purita, full (the moon), 66. of the name (of particular sacripur;;a, full (the moon), 65, piirva-amavasya, the new moon on ^ficers), 35. nikayin, series the fourteenth day, 65°. sacrifices, all purva-paur«amasl = purastatpaurwahaving the same name, but different rewards, 143, masi, 65°. nigama, address, 155. pait;-/ka, offering to the Pitr/s, 53. moon, ninda, reproof, 33. paurwamas?, full-moon full nimitta, special cause, d&lt;iy,^64^65, 74. 148*'. niyama, precept, paur«amasya, full-moon sacrifice, 64. 148''. nirasana, throwing away, 53. prakarawa, typical performance, 70°, the animal niru^/6apaju, sacrifice, 148C; prakr/ti, norm (for a p. 344. sacrifice), 114, 122C, 123C, 127C, 131, 132'^, 139, with prescribe special nirdij, reference to, 84. 140, 152^155, 156, I57S 158". See nirdeja, special instruction, 73. prakr/tidevata, the deity the anirdeja. praknti, 127. nivr/'t, to stop, to cease to apply, 138, bring forward prawi, (the fire), 139. 159. Mantra, 150. (mantranta), 107 pratishidh, to bar, 82. (mantrawz sawnamati), 1 3 3"^,&#160;<a class="footnote-backref" href="#fnref:p411-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p413-1">
+<p>49, pratishedha, prohibition, 138, 139.</p>
+<p>See ekamantra, ba-</p>
+<p>150,</p>
+<p>151''.</p>
+<p>first words of a verse,</p>
+<p>humantra. pratika, pratyamnana, corollary, 139.</p>
+<p>hallowed by</p>
+<p>mantravat,</p>
+<p>a Mantra, pratyajruta,</p>
+<p>reply,</p>
+<p>10, 95. pratyahuti, for each Ahuti, 89.</p>
+<p>mandra, soft tone, pradakshiwam, turning towards the</p>
+<p>mea-</p>
+<p>matrapa-^ara, wanting</p>
+<p>of the</p>
+<p>right, from left to right, 59, 61,</p>
+<p>sure, 137.</p>
+<p>madhyandina,</p>
+<p>the</p>
+<p>midday-oblation pradana, oflfering, 87.</p>
+<p>of Soma, 13. pradhana, principal</p>
+<p>masha, phaseolus radiatus,</p>
+<p>act, 70, 74, So",</p>
+<p>135''.</p>
+<p>83, 113 (the name of the chief</p>
+<p>masijraddha, p. 344.</p>
+<p>mudga,</p>
+<p>deities),</p>
+<p>kidney</p>
+<p>bean,</p>
+<p>phaseolus prabhutva, fitness, 153.</p>
+<p>mungo, 135C. prama«a, rule, 30.</p>
+<p>moksha, eternal happiness, 148°. praya^a, a certain auxiliaryHoma,7 5^. prayawa, journey, 41.</p>
+<p>ya^, to sacrifice, 63, 64, 87°.</p>
+<p>ya^ana = ya^;7a, pravara, the words used in choosing</p>
+<p>ya^urveda, the Ya^ur-veda,</p>
+<p>priests,</p>
+<p>10, 35.</p>
+<p>5, 6, prajawsa, praise,</p>
+<p>enumeprasawkhyiina,</p>
+<p>the</p>
+<p>being</p>
+<p>ya^;7a, sacrifice,</p>
+<p>r, 30,</p>
+<p>rated, 81.</p>
+<p>ya_g-;7anga, sacrificial utensil, 57, 58. prasavyam, turning towards the left,</p>
+<p>ya^;7anga, special part of a sacrifice,</p>
+<p>from right to left, 60, 61.</p>
+<ol>
+<li>pragapavarga, performed towards the</li>
+</ol>
+<p>ya^;7ahgakama, object of part of a</p>
+<p>east, 59.</p>
+<p>sacrifice, 148.</p>
+<p>Brahmanic</p>
+<p>with</p>
+<p>the</p>
+<p>Brahmanic</p>
+<p>with pra-^inavitin,</p>
+<p>ya^;7opavitin,</p>
+<p>the</p>
+<p>cord over the right and under</p>
+<p>cord over the</p>
+<p>left and</p>
+<p>under</p>
+<p>the left arm, 60.</p>
+<p>the right arm, 59. prata/'savana, the morning-oblation</p>
+<p>yathadevatam,</p>
+<p>according</p>
+<p>the</p>
+<p>of Soma,</p>
+<p>deities, 103. pratarhoma, p. 344.</p>
+<p>yathabhagam, for each portion, 99, prayaj-^itta, penance, 136".</p>
+<p>100.</p>
+<p>yathartham, according to the sense, bahudevata, offering for many deities,</p>
+<p>132.</p>
+<p>125.</p>
+<p>yava, barley, 136^.</p>
+<p>yaga= ya^y7a, bahumantra, accompanied by many</p>
+<p>hymns, 44.</p>
+<p>Mantra</p>
+<p>ya^amana.</p>
+<p>recited</p>
+<p>the B/-/dhu = Br/'bu,</p>
+<p>sacrificer himself, 49. Br/bu,</p>
+<p>ya^ya, Mantra used with the oblabrahman, the Brahma-priest,</p>
+<p>tion, 43c, 50, 95, (113), 149^ 155. brahmawa, m., the Brahmawa (caste),</p>
+<p>yupa, the</p>
+<p>sacrificial post for fasten-</p>
+<p>2, 21, 78.</p>
+<p>ing the animal,</p>
+<p>130°. brahmawa, n., the Brahma«as (sacred</p>
+<p>yQpadravya, material for the</p>
+<p>sacri-</p>
+<p>books), 30, 31, 32, 33.</p>
+<p>ficial post, 150.</p>
+<p>or name bhid, bhidyate, there</p>
+<p>difference,</p>
+<p>rathakara,</p>
+<p>chariot-maker,</p>
+<p>of a clan, 2".</p>
+<ol>
+<li>raudra, offering to Rudra, 53. vyavWt, to separate, 99, loo. vrihi, rice, 129", 136'=. lopa, omission, 151. laukika (agni), ordinary (fire), 159. jabda, word, 138. jasya, the corn of the field, 108^. va^ana, the saying expressly, 20, 44, jakha, recension, jastriya, consecrated (fire), 159°. Vanaspati jish/a, what vanaspati, the sacrifice, is prescribed, 134. julba, rope, 61. ^155. vapajrapawi, the two spits for roastjudra, the iTidra (caste), ing the omentum (vapa), jiila, spit for boiling the heart (of the 153. varuwapraghasa, certain sacrifice, sacrificial animal), 153. 119. jesha, essential part, 157. var«a, colour or caste, jraddha, p. 344. without varwavijeshewa, distinction jravawi, p. 344. of caste, 79. jrausha/, sacrificial interjection, 96". jvaApurita= Raka, 65°. vasha/kara, the word Vasha/ (to be uttered by the Hotri-priest), 95, jvoyukta=:Kuhu, shaWa, eunuch, vasha/kr/, to utter the sacrificial certain Soma terjection vasha/, 96. sho^ajin, a sacrifice, 144C, 146; vakya, words, 133, p. 344. vaksandrava, the movement of the sawvada, dialogue, 10. voice, va^apeya, a certain Soma sawskara, purification, 29; preparasacrifice, tion (of an offering), 129. 146; p. 344. va^asaneyin, the Va^asaneyins, sawskara, initiation, 52. sahkhya, number, 51. vahya, turned outside, 57. safikhyayukta, having a number, 39, sawi^ara, path between the vikalpa, optional, 50, 150. /Tatvala and Utkara, modification, vikara, 122, 123, 124, 127C, 146C, 155. series of 126, sattra, sacrifices lasting (125), viknti, modification (of the praknti), from to one hundred thirteen ii4&lt;', 123°, 127°, 128°, 129C, 132, more nights (opp. ahina), ^152^, 156, 157C, 158C. i4i&lt;', 142°, 146, name prescription, 70 Kharvika vidhana, rule, sadyaskala, of the full moon and the corresponding manavidhana), (svakalavidhana). day of abstinence, 67^. sandhya-paurwamasi = purastatpaurvidhi, rule, 71, 93^=, 133°, 147^. vipratishedha, impossibility, 20. wamasi, 65". sawnam, and virodha, contradiction, 129, 130. adapt change vivriddhi, addition, 151. verse), 107. sawnama = uha, the ground, vihara, sacrificial modification verse, 107°. ; Veda = (three) Vedas, 3 veda, the sawmipat. Cans., to let coincide, 45, Mantras and Brahmawas, 31. vaijya, the Vaijya (caste), sawni, to offer the Sawmayya, 79. the Vijve vai^vadeva, sacrifice for samavadyo, divide (the butter), Devas, 119, 120°, 121; p. 344. strT, woman (admitted to the divine fire), 159. sacrifice), samasa, joining, ga/^/^^anti, they have to be joined), sthali, see ^arusthali. samidh, fuel, 91. sthalipaka, p. 344. samu/('(^aya, aggregation, 49, 52. sru/^, spoon, 26°. sampraisha, command, 10, 43c, sruva, ladle, 26. sarpabali, p. 344. svadha, sacrificial interjection, sarpis, Adj., running, in sarpir agya, svapna, sleeping, 40. svajabda, having its own name, 84. melted butter, 23. savaniya,the Soma sacrifice, 116, 117. svadhyaya, self-reading (of the Veda), sawvatsarika, a sacrifice lasting one, two, or more years, 142. svamin, master, i. e. sacrificer, 138. sakamedha, a certain sacrifice, 119. svaha, sacrificial interjection, 96^. safiga, accompanied by auxiliary acts, svahakarapradana, (a sacrifice) which is offered with the word Svaha, sadyaskra, 143'', 146. sadhara«a, general, 72. Agni svish^akr/t, the sacrifice for sawnayya, the mixture (of sour and Svish/akr/t, 13, 155. sweet milk, intended for Indra and lVIahendra,at the new-moon havirya?^«a, class sacrifices, sacrifice), 77, 79", 100°, 122c. 148°; p. 344. samaveda, the Sama-veda, 4, 8,9°, 17. hymn, havishkr/t, the Havishkr/t used when samanya, similarity, 122, 128, 134. the is made, havis samidheni, the hymns or verses used 11, in. for lighting the fire, havis, oflTering, io4&lt;', 128. sayawhoma, p. 344. hu, to pour out, to sacrifice, 23, sarasvata (sattra), 146. 86, 87°, 92, 94. Sinivali= purva-amavasya, hotri, the Hotr/-priest, 16, 49°. sira, a certain sacrifice, 119. hotra, INIantra recited by the Hotr/- susadr/ja, very like, 135. priest, 49, [Skt.] one who homa, Homa, sacrifices with the burnt-oblation, Soma, 77, 25°, 75.</li>
+</ol>
+<p><a class="footnote-backref" href="#fnref:p413-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="transliteration-of-oriental-alphabets.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. TRANSLITERATION OF ORIENTAL ALPHABETS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. TRANSLITERATION OF ORIENTAL ALPHABETS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
