@@ -1,0 +1,962 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-cu31924023165602-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="social-life-in-vedic-times.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedic Hinduism and the Arya Samaj (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-hinduism-the-arya-samaj-an-appeal-to-educated.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDIC HINDUISM THE ARYA SAMAJ. AN APPEAL TO EDUCATED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="social-life-in-vedic-times.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SOCIAL LIFE IN VEDIC TIMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gods-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE GODS OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-offerings-and-sacrifices-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE OFFERINGS AND SACRIFICES OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="select-hymns-from-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SELECT HYMNS FROM THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sama-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE SAMA VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atharva-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ATHARVA VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prayers-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE PRAYERS OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="admitted-excellencies-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ADMITTED EXCELLENCIES OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reasons-why-the-vedas-cannot-be-accepted-as-a-divine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. REASONS WHY THE VEDAS CANNOT BE ACCEPTED AS A DIVINE REVELATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-return-to-vedic-hinduism-impossible.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. A RETURN TO VEDIC HINDUISM IMPOSSIBLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religion-which-india-needs.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE RELIGION WHICH INDIA NEEDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-claims-of-christianity-to-attention.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE CLAIMS OF CHRISTIANITY TO ATTENTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-arya-samaj.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE ARYA SAMAJ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-dayanand-saraswati-s-opinions.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. EXAMINATION OF DAYANAND SARASWATI'S OPINIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>India the "Land of the Veda."—The Vedas occupy such prominent place in India, that the country has been designated</p>
+<p>" Land the Veda." the</p>
+<p>Frazer thus shows the estimation in which the Vedas were held, and the care taken preserve their being known to any except the twice-born castes all orthodox Hindus they are held as having beea breathed forth as a divine revelation from before all time.</p>
+<p>The reducing of them to writing, and even the hearing of their recitation by foreigners, or by any but the twice-born castes, upon sacrilege and looked still profanation by those who claim the sole right to hear their sacred sound.</p>
+<p>" Gautama, the first of a long line of priestly legislators who strove to reduce all the laws and customs of the people of India to ideals founded priestly ordinances, declared* that</p>
+<p>Sudra, or one of non-Aryan blood, who dared to listen to the recitation of the Vedic Hymns, should ears filled with molten have his should the Sudra repeat lead or lac the words he had his tongue should be heard, cut out should remember the sound, his body should be split in twain."!</p>
+<p>The Hymns of the Vedas are deeply interesting as containing some of the earliest recorded of our religious aspirations race. Hindus should seek to gain a clear knowledge of the foundation of their religion.</p>
+<p>Meaning of Term.—Veda is from the</p>
+<p>Sianskrit</p>
+<p>'know,'</p>
+<p>vid, kindred with the Latin vid, and the English to wit.</p>
+<p>In its general sense it is sometimes applied by the Brahmans to the whole body of their most ancient sacred literature.</p>
+<p>More it denotes strictly, of hymns^ which are respectively known by the four collections names of Eig-Veda, Yajur-Veda, Sama-Veda, and Atharva-Veda. They supposed contain teaching are the science, that knowledge which, of all others, is best worth acquiring.<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">1</a></sup><sup id="fnref:p11-2"><a class="footnote-ref" href="#fn:p11-2">2</a></sup></p>
+<p>The Vedas the highest Hindu Authorities—The Hindu sacred books are divided into two great classes, called Sriiti and t^mrifi.</p>
+<p>Sinriti, Srnti, which means revelation hearing, denotes direct recollection, includes the gq,ared books which, are admitted to have been composed by human authors.</p>
+<p>Max shows estimation the thus</p>
+<p>Professor</p>
+<p>Miiller which the Vedas are held</p>
+<p>" According to the orthodox views of Indian theologians, not a single</p>
+<p>The whole Veda is in line of the Veda was the work of human authors. some way or other the work of the Deity, and even those who received the revelation, or, as they express it, those who saw it, were not supposed level of common to be ordinary mortals, but beings raised above the of revealed humanity, and less liable therefore to error in the reception</p>
+<p>. The human element, called Paurusheyatva</p>
+<p>Sanskrit, truth. drawn out of every corner or hiding-place, and as the Veda is held to have existed in the mind of the Deity before the beginning of time, every alliision to historical events, of which there are not a few, is explained away with a zeal and ingenuity worthy of a better cause."</p>
+<p>" The laws of Manu, according to the Brahmanic theology, are not</p>
+<p>If these laws or any</p>
+<p>; they are not Sr-uti, but only Smriti. revelation other work of authority can be proved on any point to be at variance is at once overruled."* with a single passage of the Veda, their authority</p>
+<p>The</p>
+<p>Monier</p>
+<p>Williams,</p>
+<p>Veda, says inspiration the regarded as so self-convincing, " as to require no proof, and to be entirely beyond the province of reason or argument."</p>
+<p>Hindu Ignorance of the Vedas.—Although the Vedas are held in the highest estimation by the Hindus, character their real entirely unknown</p>
+<p>Very fe-*^^ copies of them them. almost existed until they were printed in Europe.</p>
+<p>The later books were studied by the learned in India instead</p>
+<p>' When RammohunEoy was in London, of the Vedas themselves. says Max Miiller, " he saw at the British Museum a young G-erman scholar, Friedrich Rosen, busily engaged in copying MSS.</p>
+<p>of the</p>
+<p>The Rajah was surprised, but he told Rosen that he Rig-Veda.</p>
+<p>his time on the Hymns, but that he should ought not to waste study the text of the Upanishads."!</p>
+<p>Publication of the Vedas.—For a long time it was very difficult for European scholars to gain a knowledge of the Vedas.</p>
+<p>" All</p>
+<p>Sanskrit MSS.</p>
+<p>freely communicated to Englishmen were other the MSS, of the Veda.</p>
+<p>And even in but not resident</p>
+<p>India, cases where such MSS.</p>
+<p>had fallen into their hands, the Pandits declined to translate them for them.</p>
+<p>Colebrooke alone seems to</p>
+<p>' On the Vedas have overcome all these difi&amp;culties, and his Essays or the Sacred Writings of the Hindus,' though published in ISOs', still extremely valuable." are t Max<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">3</a></sup></p>
+<p>He died soon after, and only the first book of in 1830.</p>
+<p>^ the Eig- Veda, translated into Latin, was finished by him, and published after his death in 1888.</p>
+<p>1845 Max</p>
+<p>Miiller was in</p>
+<p>Paris, copying the text of the Eig-Veda, with the commentary of Sayana Acharya.</p>
+<p>Sayana was brother of Madhavacharya, the prime the Eaja minister</p>
+<p>His commentary Vijayanagara, in the was,</p>
+<p>14th century. doubt, prepared with the assistance of the most learned Brahmans of the time. Max Miiller was authorised by the East India Company</p>
+<p>The first out an bring edition of both at its expense. volume appeared in 1849.</p>
+<p>The editing occupied about</p>
+<p>'2(J years. The price of the 6 quarto volumes is ^15.</p>
+<p>'A new edition, in 4 volumes, at the expense of the Maharaja</p>
+<p>The price is of Vizianagram, was published a few years ago. guineas per volume.</p>
+<p>The text of the Eig-Veda, in Roman character, was printed in Berlin in 1861.</p>
+<p>An English based on the comtranslation of the Eig-Veda, mentary of</p>
+<p>Sayana, was prepared by the late Professor Wilson.</p>
+<p>it was Part of published is expensive, his death.</p>
+<p>the after price of the 6 volumes being ii6-19s.</p>
+<p>There is a new English translation by Mr. E. T. H. Griffith,</p>
+<p>A popular</p>
+<p>College, Benares. formerly Principal of the Sanskrit - commentary is also given, explaining, as far as possible, difficult</p>
+<p>The opinions of Sayana, Max Miiller, Muir, and other passages. oriental scholars are quoted, where they throw light on the subject, in addition to valuable original notes. The translator has had his predecessors' and of a long the advantage of the labours of in close connection with some of the best at Benares residence</p>
+<p>He is and has sought, as far as Pandits</p>
+<p>India.</p>
+<p>also a poet, possible, to imitate the rhythm of, the original.</p>
+<p>Second</p>
+<p>Edition in two volumes, Es. 14</p>
+<p>; postage 12 As.</p>
+<p>students who can afford it should possess copies of this</p>
+<p>All</p>
+<p>Vedas.</p>
+<p>should and the accurate translation recent accessible in all Public and Mission Libraries in India.</p>
+<p>translation by Max</p>
+<p>Vedic Hymns, is in entitled</p>
+<p>Miiller, course of publication in The Sacred Books of the East.</p>
+<p>the Hymns</p>
+<p>Some have translated by</p>
+<p>Professor been of Bombay.</p>
+<p>Eig-Veda</p>
+<p>Bengali the translations Peterson</p>
+<p>Before his death Dayanand Saraswati had have been published. completed a translation into Hindi of one-half of the Vedas.</p>
+<p>This in given below before entering into details.</p>
+<p>The Kig-Veda.</p>
+<p>Rig-Veda.—The name means the Veda of hymns of praise.</p>
+<p>letter of Veda, is changed into Rich, which before the initial soft Big, is derived from a root which in Sanskrit means to celebrate. When standing by itself, rich becomes rik.</p>
+<p>The hymns</p>
+<p>The called Mantras or Suktas are</p>
+<p>(praises). entire number form</p>
+<p>They the Sanhita</p>
+<p>(or Hainhita)</p>
+<p>collection.</p>
+<p>One divides them amongst are arranged in two methods.</p>
+<p>eight Khandas (portions), or Astakas</p>
+<p>(eighths), each of which is again</p>
+<p>The other plan classes subdivided into eight Adhyayas, lectures. the Suktas under ten Mandalas, subdivided into rather circles,</p>
+<p>A further sub-more than a hundred Anuvakas, or sub-sections. division of the Suktas into</p>
+<p>Vargas, or paragraphs of about five stanzas each, is common to both classifications.*</p>
+<p>At an early period systematic indexes to various portions of</p>
+<p>They are known as Anukramanis, Vedic literature were prepared.</p>
+<p>The most perfect is that of from ann, along, and kram, to step. Katya'yana on the Itig-Veda.</p>
+<p>first words</p>
+<p>It gives the of each hymn, the number of verses, the names and family of the poets, the names and metres of the the of every deities, verse.</p>
+<p>as about 600 h.c.</p>
+<p>every verse, early every word, every syllable</p>
+<p>The number had been carefully counted.</p>
+<p>of verses varies frouj 10,402 to 10,(j'22 that of the 2Jadas or words,</p>
+<p>153,826</p>
+<p>; that of the syllables, 482,000.</p>
+<p>The ten books form separate collections, each belonging to one</p>
+<p>The the ancient families</p>
+<p>India.</p>
+<p>first seven books resemble each other in character and arrangement.</p>
+<p>They begin with hymns addressed to Agni, and these hymns, with the exceptenth Mandala, tion the followed by hymns are invariably</p>
+<p>After the hymns addressed to Indra.</p>
+<p>addressed two these deities, we generally meet with hymns addressed to the Visva</p>
+<p>This shows that the Mandalas do not Uevas, or</p>
+<p>' all the gods.' represent collections made independently by different families but collections carried out simultaneously different localities' under the supervision of one central authority.</p>
+<p>The eighth Mandala contains 92 hymns, assigned to a great number</p>
+<p>; hymns of the same different authors author do not always stand together, and of any internal arrangement according</p>
+<p>Pi-o£cbBor Wilsou's Inlioductiori, hymns to the Soma, the intoxicating drink prepared addressed from the Soma plant.</p>
+<p>The tenth Mandala wears the appearance</p>
+<p>The being a later appendage to the collection.</p>
+<p>half is first</p>
+<p>; the second commences with arranged upon no apparent system longer hymns and diminishes their length regularly the to the</p>
+<p>Many of the hymns do not diifer from the mass of those close. found in the earlier books, but others are evidently of a later date and conceived in another spirit.</p>
+<p>The Kig-Veda is an historical collection intended to preserve from further corruption those ancient songs which the Aryans had their most brought with them, precious possession from the earliest seats of the race.</p>
+<p>In the eyes of historical students the Rig-Veda is the Veda</p>
+<p>The par other Vedas contain from chiefly extracts excellence.</p>
+<p>Rig-Veda, with sacrificial formulas, charms, and together the</p>
+<p>The</p>
+<p>Rig-Veda contains that had been incantations.</p>
+<p>saved all the ancient, sacred, and collection made for popular poetry, a its own sake, and not for the sake of any sacrificial performances.</p>
+<p>The priests who specially recited the verses of the</p>
+<p>Rig-Veda were called Hotris.</p>
+<p>Yajuk-Veda.</p>
+<p>The name comes from</p>
+<p>It contains</p>
+<p>Yaj, the forsacrifice. mulas and verses to be muttered by the priests and their assistants who had chiefly to prepare the sacrificial ground, to dress</p>
+<p>The first slay the victims, and pour out the the altar, libations.</p>
+<p>in one of the two divisions were to be uttered by the sentences with which to as he cut from switch tree a a particular priest drive away the calves from the cows whose milk was to furnish the material of the offering.</p>
+<p>the Aryans</p>
+<p>Composed at a later period than the Rig-Veda, had gone more the Indus is no longer menthe eastward</p>
+<p>The the middle of Northern country</p>
+<p>Kurus, of the tioned. India, called Kurukshetra, is specifically the holy land of the Yajur Veda.</p>
+<p>are two</p>
+<p>Yajur-Veda,</p>
+<p>There the principal texts called respectively the White and</p>
+<p>Vajasaneyi and the</p>
+<p>Black, or the</p>
+<p>The</p>
+<p>Vishnu Purana gives the following</p>
+<p>Sanhitas. Taittiriya explanation of their names</p>
+<p>\: Vaisampayaha, a pupil of the great was</p>
+<p>Black</p>
+<p>Yajur-Veda.</p>
+<p>the original teacher the Vyasa, one of having him, was his displeased Yajnavalkya, disciples, the knowledge which he called upon by his master to part with had acquired from him.</p>
+<p>forthwith vomited the Yajur-Veda.</p>
+<p>Vaisampayana.</p>
+<p>assuming form The other disciples tJie picked up from the ground several dirtied partridges its</p>
+<p>(tittiri),</p>
+<p>From this circumstance it received the name of Taittiriya texts.</p>
+<p>Tittm,</p>
+<p>Yaska, who Vaisampayana taught taught the who also became afterwards,</p>
+<p>Yajnavalkya teacher. performance of severe penances, induced the Sun to impart to him</p>
+<p>The Sun those Yajur texts which his master had not possessed.</p>
+<p>(Vajin), and communicated to then assumed the form of a horse him the desired texts.</p>
+<p>Hence the Sanhita was called Vajas^aneyi, and also White (or bright&gt; because it was revealed by the Sun.</p>
+<p>Another explanation of the names is that the Vajasaneyins arrangecalled their collection the White on account of its clear merit, while they applied the term Black, for the opposite reason, to the texts of the older school.</p>
+<p>The Black and White Yajus differ in their arrangement.</p>
+<p>part immedithe former the sacrificial formulas are for the most</p>
+<p>; in the latter they are entirely ately followed by their explanation separated from one another.</p>
+<p>A large portion of the materials of the</p>
+<p>Yajur-Veda is derived from- the Eig-Veda, to about the half of which it is equal in both</p>
+<p>But it contains prose passages which are new. forms united.</p>
+<p>As the manual of the priesthood, it became the great subject of study, and it has a great number of different Sukhas or Schools. The priests who used it were called Adhwaryus, offerers.</p>
+<p>The text of both divisions has been printed either in India or in the West.</p>
+<p>The Texts of the White Yajur Veda have been translated, with a popular commentary, by Mr. E. T. H. Griffith, published by Messrs. Lazarus and Co., Benares.</p>
+<p>Price Es. 3f.</p>
+<p>Sama-Veda.</p>
+<p>This is wholly metrical.</p>
+<p>It contains 1-547 verses, only 78 of which have not been traced to the Eig-Veda.</p>
+<p>It consists of verses meant of the soma to be chanted at the ceremonies sacrifices. Eemoved from the Eig-Veda, they are strung together without internal connection, their significance depending solely on their</p>
+<p>The verses differ from those in the relation to particular rites. Eig-Veda only in the way of marking the accent.</p>
+<p>The Sama- Veda is the book of words employed by the Udgatri priests at the</p>
+<p>The soma assume verses their proper sacrifice.</p>
+<p>character musical sdmans or chants, only in the various song books, called ganas, which indicate the prolongation, the repetition, and other</p>
+<p>The priests who recited the Sama-Veda modifications prescribed. were called IJdgatris, Chanters.</p>
+<p>The Sama-Veda is divided into two books.</p>
+<p>The verses of the first twelve decades are addressed to Agni, those of the last eleven to Soma, while those of the intermediate thirty-six are chiefly invocations of Indra, the great son:(a-drinker.</p>
+<p>The text has been printed, and there is an Enghsh tran by Mr. R. T. H.</p>
+<p>Griffith, published by Lazarus &amp; Co., b] Price lis. 4 cloth</p>
+<p>; Rs. 3^ paper cover.</p>
+<p>Athaeva-Veda.</p>
+<p>This Veda is of later origin than the others.</p>
+<p>It attained its as the fourth Veda only after position</p>
+<p>Manu a long struggle. speaks of only the Three Vedas.</p>
+<p>So far as subject matter is concerned, there may be said to be only two Vedas—the</p>
+<p>Eig and the Atharva-Veda.</p>
+<p>The other two consist almost from entirely selections the</p>
+<p>Eig- Veda, differently arranged for sacrificial purposes.</p>
+<p>This Veda derives its name from priest named Atharva,</p>
+<p>' who rubbed who is spoken of in the Eig-Veda as the first priest Agni forth', or produced fire by form attrition.</p>
+<p>Its is similar to the Eig-Veda, consisting for the most part of metrical hymns, many of which are taken from the last book of the older collection. In spirit, however, it is not only entirely different from the Eigrepresents a much more primitive stage of thought. Veda, but While the Eig-Veda deals almost exclusively with the higher gods conceived comparatively advanced and refined the Atharva-Veda sacerdotal class;</p>
+<p>the main, book spells and incantations, appealing to the demon world, and teems current among with notions about witchcraft the lower grade of the population, and derived from an immemorial antiquity.</p>
+<p>Taken as a whole, a heterogenous collection it is spells. Its most salient teaching mainly sorcery, for directed such against agencies, noxious hostile diseases, animals,</p>
+<p>But demons, of Brahmans.</p>
+<p>wizards, oppressors foes, also contains many spells of an auspicious character, such as charms secure harmony and family village reconciliation life, life, health and prosperity, of enemies, long besides prayers for</p>
+<p>Thus and for luck in gambling.</p>
+<p>it has protection in journeys, being meant to appease and a double well aspect, bless to curse.*</p>
+<p>The text has been printed, and there is an English translation by Mr.</p>
+<p>published by Lazarus and Co.,</p>
+<p>Griffith Benares.</p>
+<p>In 2 Vols, each Es. 6 cloth</p>
+<p>Es. 5| paper covers.</p>
+<p>Metees and Language of the</p>
+<p>Vedas.</p>
+<p>Metres.—Great importance is attached to the Metres used. They were supposed to have a magical influence, depending upon</p>
+<p>Dr. Haug says their length.<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">4</a></sup> chaplain of the gods.</p>
+<p>It expresses sacrifieer must use it when he wishes anything closely connected with Brahma, such as acquirement of sacred knowledge, and thorough the which</p>
+<p>The understanding all problems</p>
+<p>Trishtubh, of theology.</p>
+<p>strength consists of four times eleven expi-esses the idea of syllables, is the proper metre by which Indra, the and royal power</p>
+<p>; thence</p>
+<p>Any one wishing to obtain strength king of the gods, is to be invoked.</p>
+<p>A variety of it, and royal power, principally a Kshattriya, must use it. the Ushnih metre of 28 syllables, is to be employed by a sacrifieer who</p>
+<p>The Jagati, a metre for 28 is the symbol of aspires for longevity, life.</p>
+<p>Any one who wishes for of 48 syllables, expresses the idea of cattle. wealth in cattle, must use it.</p>
+<p>The same idea (or that of the sacrifice) is</p>
+<p>The expressed the</p>
+<p>Pankti metre times eight syllables).</p>
+<p>(five Brihati, which consists of 36 syllables, is to be vised when a sacrifieer aspiring to fame and renown this metre is the exponent of those for</p>
+<p>The Anushtubh is the symbol metre, the ideas.</p>
+<p>syllables, celestial world in heaven has</p>
+<p>; thence a candidate for a place to use The</p>
+<p>; thence one who is food and</p>
+<p>Viraj of 30 syllables, satisfaction wishes for plenty of food, must employ it."</p>
+<p>" The metres," says Max Miiller, " were originally connected with dancing and music.</p>
+<p>The names for metre in general confirm</p>
+<p>Chh^ndas, vritta, metre from metre, denotes stepping this, turn, meant originally the last three or four steps of a vrit, dancing movement, turn, the verms which determined the whole character of a dance and of a metre.</p>
+<p>THshtubh, the name of a common metre in the Veda, meant three steps, because its turn, its vritta, or versus, of three steps, one short and consisted two long.</p>
+<p>" The laws regulating and the succession long short syllables within the of the hemistich limits general anyare in thing but is aimed at seems to be to give the that strict all whole a kind of rhythmical flow, or general metrical movement, on which the four last syllables shall stamp the peculiar character is much more their quantity definitely even established, yet among them exceptional irregularities are by no means rare."</p>
+<p>Metres.</p>
+<p>The Gdyatri.—This is a common metre.</p>
+<p>Nearly one-fourth of all the stanzas in the Rig-Veda are composed in</p>
+<p>It is so called because the Gayatii, the most sacred text in the Vedas, is composed</p>
+<p>It contains three times eight</p>
+<p>The syllables. first hymn is in this metre.</p>
+<p>The following is the first verse</p>
+<p>Agnim ile pur6hitam</p>
+<p>Yajnisya devim ritvljam</p>
+<p>H6taram ratnadhd. tamam.</p>
+<p>The text has been printed, and there is an EngHsh translation by Mr. E. T. H.</p>
+<p>published by Lazarus &amp; Co., Benares.</p>
+<p>Griffith, Price Rs. 4 cloth</p>
+<p>; Rs. 8| paper cover.</p>
+<p>Athabva-Veda.</p>
+<p>This Veda is of later origin than the others.</p>
+<p>It attained its</p>
+<p>Manu position as the fourth Veda, only after a long struggle. speaks of only the Thj:;ee Vedas.</p>
+<p>So far as subject matter is concerned, there may be said to be only two Vedas—the Eig and the Atharva-Veda.</p>
+<p>The other two consist almost from entirely selections the</p>
+<p>Eig- Veda, differently arranged for sacrificial purposes.</p>
+<p>This Veda derives its name from a priest named Atharva,</p>
+<p>' who rubbed who is spoken of in the Rig-Veda as the first priest Agni forth', or produced fire by form</p>
+<p>Its is similar attrition. to the Eig-Veda, consisting for the most part of metrical hymns, many of which are taken from the last book of the older collection. In spirit, however, it is not only entirely different from the Eigrepresents a much more primitive stage of thought. Veda, but While the Eig-Veda almost</p>
+<p>Qxclusively with the higher deals gods conceived comparatively advanced and refined</p>
+<p>; the Atharva-Veda sacerdotal the main,, a book class spells and incantations, appealing to the demon world, and teems current among with notions about witchcraft the lower grade of the population, and derived from an immemorial antiquity.</p>
+<p>Taken as a whole, a heterogenous collection spells.</p>
+<p>it is Its most mainly salient teaching sorcery, for directed such noxious against hostile agencies, animals, diseases, demons, of Brahmans.</p>
+<p>But wizards, oppressors foes, also contains many spells of an 'auspicious character, such as charms secure harmony and family village reconciliation life, life, health and prosperity, of enemies, long besides prayers for</p>
+<p>Thus in journeys, and for luck in gambling.</p>
+<p>it. has protection being meant to appease and a double aspect, bless well to curse.*</p>
+<p>The text has been printed, and there is an English translation by Mr.</p>
+<p>published by Lazarus and Co.,</p>
+<p>Griffith</p>
+<p>In 2 Vols, each Es. 6 cloth</p>
+<p>Es. 5| paper covers. Benares.</p>
+<p>Metres and Language of the Vedas.</p>
+<p>Metres.—Great importance is attached to the Metres used. They were supposed to have a magical influence, depending upon</p>
+<p>Dr. Haug: says their length.<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">5</a></sup> sacrificer must use it when he wishes anything closely connected with thorough Brahma, such as acquirement of sacred knowledge, and the which</p>
+<p>The</p>
+<p>Trishtubh, understanding all problems of theology.</p>
+<p>strength consists of four times eleven syllables, expresses the idea of and royal power is the proper metre by which Indra, the</p>
+<p>; thence</p>
+<p>Any one wishitig to obtain strength king of the gods, is to be invoked.</p>
+<p>A variety of it, and royal power, principally a Kshattriya, ipiist use it. the Ushnih metre of 28 syllables, is to be employed by a sacrificer who</p>
+<p>The Jagati, a metre for 28 is the symbol of aspires for longevity, life.</p>
+<p>Any one who wishes for of 48 syllables, expresses the idea of cattle.</p>
+<p>The same idea (or that of the sacrifice) is wealth in cattle, must use it.</p>
+<p>The metre times eight expressed the</p>
+<p>Pankti syllables).</p>
+<p>(five Brihati,; which consists of 36 syllables, is to be used when a sacrificer is is the exponent of aspiring to fame and renown this metre those for is the symbolof</p>
+<p>The of 32 the</p>
+<p>Anushtiibh metre, ideas.</p>
+<p>syllables, for a place, in heaven has to use it. celestial world</p>
+<p>; thence a candidate</p>
+<p>; thence one who The syllables,, is food and of 30</p>
+<p>Viraj satisfaction wishes for plenty of food, must employ it."</p>
+<p>" The metres," says Max Miiller, " were originally connected</p>
+<p>The names for metre in general confirm with dancing and music.</p>
+<p>vritta, metre from denotes stepping</p>
+<p>Chliandas, metre, this.</p>
+<p>turn, meant originally the four steps of a last three or vrit, versus which movement, determined dancing turn, the the</p>
+<p>Tnshtubh, the name whole character of a dance and of a metre. of a common metre in the Veda, meant three steps, because its of three steps, one short and turn, its vritta, or versus, consisted two long.</p>
+<p>" The and laws long regulating the succession short syllables within the of the hemistich are in general anylimits is aimed at seems to be to give the thing but that strict all or general metrical movement, whole a kind of rhythmical flow, nn which the four last Syllables shall stamp the peculiar character is much more even quantity their definitely established, yet among them exceptional irregularities are by no means rare."</p>
+<p>Metres.</p>
+<p>The Gdyatri.—This is a common metre.</p>
+<p>Nearly one-fourth of all the stanzas in the Rig-Veda are composed in</p>
+<p>It is so called because the Gayatii, the most' sacred text in the Vedas, is composed</p>
+<p>The</p>
+<p>It contains three times eight syllables. first hymn is in this metre.</p>
+<p>The following' is the first verse</p>
+<p>Agnlm lie pur6hitam</p>
+<p>Yajnfi,sya devim ritvijam</p>
+<p>H6taram ratnadhd. tamam.</p>
+<p>God, minister of sacrifice,</p>
+<p>Herald, most prodigal of wealth.*</p>
+<p>Trisktubh.—This is the commonest metre.</p>
+<p>consists</p>
+<p>The name means four times eleven stfeps, one three syllables. short and two long.</p>
+<p>Anushtubh.—This</p>
+<p>A candidate for a contains 32 syllables. place in heaven has to use</p>
+<p>Jagati.—This metre of 48</p>
+<p>" express the is said to syllables</p>
+<p>Any one who in cattle must idea wishes for wealth cattle. use it."</p>
+<p>Max Miiller gives a list, according to Saunaka, of the metres employed</p>
+<p>The number of verses in which the the Eig-Veda. principal occur are as follows</p>
+<p>\: Trishtubh, 4,2.58</p>
+<p>Gayatri, 2,4.51</p>
+<p>Anushtubh,</p>
+<p>855</p>
+<p>Ushnih, Jagati,</p>
+<p>1,348</p>
+<p>341</p>
+<p>Pankti,</p>
+<p>312 various, 849;</p>
+<p>total, 10,409.1</p>
+<p>No intelligent man of the present day believes that metres have, of themselves, any influence.</p>
+<p>ILaagaage.—The language of the Vedas is an older dialect, varying very both in its grammatical and considerably, lexical character, from</p>
+<p>Its grammatical the classical</p>
+<p>Sanskrit.</p>
+<p>peculiarities run through is untrammeled by the all departments. rules by which Sanskrit after it passed into oblivion as a vernacular dialect was a mould of regularity by it were, into forced, long grammatical and received a development which treatment,</p>
+<p>The in some and foreign unnatural, respects dissimilarity between the two the stock of words of which each in respect of is made up is not less marked. Not single words alone, but whole the Veda which and exhibits classes derivatives roots, or have are wholly wanting, left but faint traces familiar use, in the classical dialect, t</p>
+<p>The followlanguages change in course of time.</p>
+<p>All living</p>
+<p>English from</p>
+<p>Chaucer, a specimen considered the ing " Father of Enghsh poetry,"</p>
+<p>written about 500 years ago</p>
+<p>" A Clerk ther was of Oxenforde also,</p>
+<p>That unto logike hadde long ygo.</p>
+<p>As lene was his hors as is a rake,</p>
+<p>And he was not right fat I undertake</p>
+<p>But looked holwe, and thereto soberly."</p>
+<p>The hymns of the Eig-Veda were undoubtedly composed in</p>
+<p>Italy, Who once the people the time. the language spoke Latin, now speak</p>
+<p>Italian, derived from Latin, so in India, t Ancient Sanskrit Literature, p. 222.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">6</a></sup></p>
+<p>a spoken to be of Buddha, about 500 b.c,</p>
+<p>Sanskrit had ceased polished</p>
+<p>But it became language, language.</p>
+<p>written it has remained grammarians, and during the</p>
+<p>2,000 years last substantially the same.</p>
+<p>The Time when the Vedas were composed.</p>
+<p>" The very word;</p>
+<p>The Cambridge Professor of Sanskrit says,</p>
+<p>From the very history has no corresponding Indian expression.</p>
+<p>time, the Hindu mind seems ageis down to the present earliest never to have conceived such an idea as an authentic record past facts based on evidence."</p>
+<p>Hindu writers framed their chronology, like their geography and astronomy, out of their own heads.</p>
+<p>It was as easy to write and the former was the more years century, crore marvellous.</p>
+<p>There is no date in India known with certftinty till the time of Chandragupta, about 300 B.C., which was ascertained through precise time when the Vedas wer6</p>
+<p>The written the Greeks.</p>
+<p>therefore, be known with certainty.</p>
+<p>Indeed, their comcannot,</p>
+<p>Max position probably extended over several centuries.</p>
+<p>Miiller as we now have them, estimates that they were composed, such about 1500 B.C.*</p>
+<p>(p. 340), he expresses hifi Hihherl Lecturea</p>
+<p>Samhita was the opinion the about that closed</p>
+<p>(collection) 1000 B.C.</p>
+<p>The Vedas at first handed down by Tradition.</p>
+<p>The oldest inscriptions in India are those</p>
+<p>Asoka, the king, who reigned Buddhist from</p>
+<p>222</p>
+<p>Nearchus,</p>
+<p>2.59 the admiral of Alexander the Great, who sailed down the Indus (325 B.C.), mentions that the Indians wrote letters on cotton that had been well beaten together, "but their laws were that not</p>
+<p>Writing was used by merchants and others, but not written." for literary purposes.</p>
+<p>In a volume of the Berlin Encyclopaedia, Dr. Biihler gives an interesting account of the origin of Indian writing.</p>
+<p>It seems to date farther back than is supposed by some.</p>
+<p>Max Miiller says</p>
+<p>" There is not one single allusion in these hymns (of the Eig-Veda) to any thing connected with writing."</p>
+<p>"Pure Brahmans never speak of their granthas or books.</p>
+<p>They</p>
+<p>Veda, which means</p>
+<p>' knowledge.' speak</p>
+<p>They speak of their of their SrU'ti, -which means what they have heard with their ears.</p>
+<p>They speaik of Smriti, which means what their fathers have declared unto them.</p>
+<p>India, What ean il teach us 1 p. 53. We meet with Brdhmanas, i.e., the sayings of Biahmans i c, the strings of rales</p>
+<p>; with Vedangas, i.e., the members of the Veda with Pravaohanaa, i.e., preachings; with</p>
+<p>Sastraa, i.e., teachings;</p>
+<p>with Darsaiias, i.e., demonstrations</p>
+<p>\: but we never meet with a book, or a volume, or a page.""</p>
+<p>The Vedas, for many centuries, were handed down entirely by memory.</p>
+<p>The Guru recited a portion, and his pupils repeated this in the hymn about the</p>
+<p>There is a reference to it after him.</p>
+<p>" the one repeats the sounds frogs of the other, as a pupil the words of his teacher."</p>
+<p>The method account following the iiisrtuction abridged from Max Miiller</p>
+<p>"How then was the Veda learnt? It was learnt by every Brahman during 12 years of his studentship or Brahmacharya.</p>
+<p>This, according for men who to Gautama, was the sanctioned only shortest period,</p>
+<p>Brahmans who did not wanted to marry and to become</p>
+<p>Grihasthas. wish to marry were to spend 48</p>
+<p>The allowed years students. Prdtisikhya gives us a glimpse into the lecture-rooms of the Brahmanic said, 'who has himself formerly been a</p>
+<p>'The Guru,' Colleges.</p>
+<p>He himself takes his seat either student, should make his pupils read.</p>
+<p>If he has lio more than one to the east, or the north, or the north-east. or two pupils, they sit at his right hand.</p>
+<p>If he has more, they place</p>
+<p>They then embrace themselves room.</p>
+<p>according there their</p>
+<p>' The master gravely says, 'Om,'</p>
+<p>' Yes.' master and say, 'Sir, read! He then begins to say a prasna (a question), which consists of 3 verses.</p>
+<p>no word may escape the order attention his pupils, thstt accent, and repeats certain words twice, pronounces all with the high or he says 'so'</p>
+<p>{iti) after these words.'</p>
+<p>not seem pupils were does allowed several recite together, for it is stated distinctly that the Guru first tells the verses to his pupil on the right, and that every pupil, after his task is finished, turns to the right, and walks round the tutor.</p>
+<p>This mvist occupy a long or more of 60 considering lecture consists time every day, that</p>
+<p>The pupils are not dismissed till the prasnas, or of about 180 verses.</p>
+<p>At the end the tutor, after the last of the lecture, lecture is finished.</p>
+<p>He then</p>
+<p>' Sir,' the pupil replies " Yes, sir." half-verse is finished says, formulas, which have to be repeated at repeats the proper verses and and embraces allowed end every his reading, tutor, the withdraw."!</p>
+<p>Some the books by</p>
+<p>Years were spent learning rote.</p>
+<p>; so that, in this way,</p>
+<p>; others different ones selected certain books hymns were preserved from generation to generation.</p>
+<p>" A Brahman,"</p>
+<p>says Max Miiller, " is not only commanded the house of his Guru, and to learn to pass his apprenticeship from his mouth all that a Brahman is bounded to know, but the</p>
+<p>Aiicienl Sanskrit Literature, pp. 497, 512.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">7</a></sup></p>
+<p>In the Mahato acquire their knowledge from written sources.</p>
+<p>' Those who sell the Vedas, and even those who bharata we read, shall go to hell.</p>
+<p>also who defile them, they write them, those truth is worthless which</p>
+<p>' That knowledge of Kumarila says, the has, not been the Veda has been acquired from the Veda, writing, or been if it has been learnt from rightly comprehended, received from a Sudra.' "* to regard the Vedas</p>
+<p>The Brahmans persuaded the people pronunciation that a mere error with such superstitious awe, was supposed to mar their miraculous power.</p>
+<p>Professor Whitney thus explains why it was forbidden write the Vedas difficult to conjecture a reason why the Brahmans is not very letters, have rigorously ignored them, and may, while acquainted with interdicted their confessed use in connection with the sacred literature. The Brahman priesthood was originally a class only, which grew into a close hereditary caste on the strength, mainly, of their special possession of ancient hymns, and their knowledge of how these were to be employed</p>
+<p>The hymns due had with the various religion.</p>
+<p>effect offices unquestionably long been handed down by oral tradition from generation to generation, in the custody of certain families or branches of the lyrics which. its own caste; each family having chiefly in charge the ancestors had first sung.</p>
+<p>These were their most treasured possession, the source of their influence and authority.</p>
+<p>It might, then, naturally if committed to the charge of written documents, when be feared that, writing came to be known and practised among the more cultivated of the people—a class which could not be entirely restricted to the Brahmanic caste—and if sufl'ered to be openly copied and circulated, passed from hand to liand, examined by profaned eyes, the sacred texts would become the property of the nation at large, and the Brahmanic monoof them would be broken down.</p>
+<p>If, on poly the the contrary, old method of oral instruction alone in sacred things were rigidly kept up, if all open and general use of written texts were strictly forbidden, it is clear that the schools of Brahmanic theology would flourish, and remain the sole medium of transmission of the sacred knowledge, and that the doctrines and rites of religion would be kept under the control of the caste. "f</p>
+<p>The Druids, the ancient British priests, acted exactly in the</p>
+<p>Csesar says that some same way.</p>
+<p>of them spent twenty years large number of verses by heart, and learning that they considered it wrong to commit them to writing.</p>
+<p>The Vedas were first printed by European Scholars.</p>
+<p>Some of the editions have already been noticed.</p>
+<p>Ancient Sati'ikrit LUeralure, p. 50-2.</p>
+<p>Oriental and Linguistic Studies, pp. 86, 87.</p>
+<p>The</p>
+<p>Aryans</p>
+<p><em>Scan pages 11–24 of the <a href="https://archive.org/details/cu31924023165602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p11-1">
+<p>The general form of the Vedas is that of lyric poetry. They contain the songs in which the first ancestors</p>
+<p>of the Hindu people, at the very dawn of their existence as a separate nation, while they were still only on the threshold of the great country which they were afterwards to fill with their civilization, praised the gods, extolled heroic deeds, and sung of other matters which kindled their poetical</p>
+<p>fervour."&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-2">
+<p>Gautama, Chap. xii. 4—6.</p>
+<p>Literary History</p>
+<p>of India, p.</p>
+<p>Whitney's Oriental and Linguistic Studies, Vol.&#160;<a class="footnote-backref" href="#fnref:p11-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>Chips from a German Wwlcslio'p, Vol, I.</p>
+<p>Miiller, Biogra2iMcal Essays, p. 39.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>The Gdyatri</p>
+<p>metre, which consists of three times eight</p>
+<p>syllables, is the most sacred, and is the proper metre for Agni, the god of fire, and</p>
+<p>Maodonell's Sanskrit Liierat'ure, pp. 30) 185,&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>The GAyatri metre, which consists of three times eight syllables, is the most sacred, and is the proper metre for Agni, the god of fire, and</p>
+<p>Maodonell's Sanskrit Literaki/re, pp. 30) -185.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Macdonell's Sanskrit Literature, p. 56,</p>
+<p>} Abridged from Whitney.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Ancient Sanskrit Literature, pp. SOS, 506.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="social-life-in-vedic-times.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. SOCIAL LIFE IN VEDIC TIMES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. SOCIAL LIFE IN VEDIC TIMES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

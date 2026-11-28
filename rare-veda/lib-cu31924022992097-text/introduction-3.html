@@ -1,0 +1,657 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-cu31924022992097-text/introduction-3.html">
+<link rel="prev" href="the-pras-na-upanishad.html">
+<link rel="next" href="the-muoaka-upanishad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION (3) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-3_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Taittaríya, Aitaréya, Śvétáśvatara, Kéna, Íśá, Kaṭha, Praśna, Muṇḍaka and Máṇḍakya Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KATHA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pras-na-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE PRAS'NA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-3_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-muoaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE MUOAKA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maoukya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MAOUKYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="taittamya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TAITTAMYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aitareta-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE AITARETA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-swetaswataha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE SWETASWATAHA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishad-vaia-ant-m-santita.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE UPANISHAD Vaia^ant'm Santita
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-talavaka-ra-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE TALAVAKA'RA UPANISHAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-3_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-3">INTRODUCTION (3)<a class="headerlink" href="#introduction-3" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-3_1">INTRODUCTION (3)<a class="headerlink" href="#introduction-3_1" title="Permanent link">&para;</a></h2>
+<p>The Mundaka Upanishad* contains three parts (Mundakas), each</p>
+<p>The first deinto two sections (Khandas). of which is subdivided of Brahma and of the Vedas that the second the science fines of Brahma, it describes Brahma gives a sketch of the science in his own nature and in his relation to the world, and explains the of him means by which a knowledge obtained the third and shows these means more the results fully, this scribes adverted in the former knowledge, which, however, are also parts. There are two sciences, according to the first Muudaka, the lesser</p>
+<p>The former is founded on the four Vedas and the and the highest.</p>
+<p>ritual, grammar, prosody and six V^dangas</p>
+<p>(accent, glossary, that being who to Brahma, tronomy)</p>
+<p>the is incomlatter refers prehensible to the organs of action and without intellect, qualities,</p>
+<p>The creaall-pervading, and the author of the elements.</p>
+<p>likewise tion, proceeding from him, subject to him, part of him, and as much arising from him the web which the a necessary eifect casts out and draws in,—the plants on the earth, or hairs on spider</p>
+<p>Then</p>
+<p>From Brahma the body.</p>
+<p>follows the order of creation.</p>
+<p>\: " Mandek<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">1</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">2</a></sup> produced food,</p>
+<p>(which, according to S'aukara, is the unmanifested souls, but may well mean the same of the individual state</p>
+<p>" unmanifested one"</p>
+<p>in the Katha,) and from food, the life (Hirauyagarbha), mind, existence (the five elements), the works worlds, and immortality. 1. The inferior science refers to works, enjoined by the Mantras. Those works are ofPerings to the gods, which must be performed with</p>
+<p>If man faith, and according to the appointed time and manner. performs them, he obtains the Brtdima-world or heavenly bliss he does not perform them, he is deprived of the worlds of happiness. The TJpanishad evinces here a high opinion of ceremonies, and even superstitious the description of the fires, the zeal sacrificial pouring out of the melted butter, and the seven tongues or flames of</p>
+<p>However, this is merely affectation the fire.</p>
+<p>for it is subsequently their performers, and the acknowledged, that these worlds, rites, rites and other human which are the results of these are actions, transient, and that those who think that the performance of rites of man, last aim deceived;</p>
+<p>they the are greatly are called fools, ignorant and and the consequence that blind, their belief unhappy, decay and and they miserable, subject death, are either on the being born lose heaven in worlds again, earth, works which they effects of the yet after the gained lower,</p>
+<p>If one has subdued heaven have if he has ceased.</p>
+<p>his senses, created and comprehended the worlds and that are all finite, through this knowledge he renounces the world, he is a competent student of the science of Brahma.</p>
+<p>considered that the of the highest object science Brahma.</p>
+<p>The exposition which follows little from that differs the commencement</p>
+<p>Muiidaka.</p>
+<p>Brahma, from the first whom the issue like sparks from individual souls is a fire, spirit, cause, unchangeable, not to be comprehended all-pervading, without</p>
+<p>From him in any and without forms, are proattributes.</p>
+<p>finite duced light, water and life, mind, all the organs, ether, earth.</p>
+<p>air, He is</p>
+<p>The description of of all beings the inner</p>
+<p>(the VirSt).</p>
+<p>soul that which of Brahma, is then given without apparent out arises order, and spirit, and that conclusion enjoined that all by knowing Brahma man becomes liberated. 3. How becomes Brahma manifest, he not being manifest by anyelse—for</p>
+<p>The answer is all things are manifested by him ? thing is within ourselves and, in fact, within Brahma for he is manifest principal means of obtaining a knowledge of all that exists.</p>
+<p>which him the word the soul to meditate</p>
+<p>Here it is again repeated (2, 2, 5,) to be identified with Brahma.</p>
+<p>the atmosthe foundation of the heavens, the earth, that organs, that he alone, and the mind and is soul his the phere, existence in the body only a form of manifestation of him.</p>
+<p>it is within the heart, where it manifests soul is all-wise, omniscient itself as mind and as the ruler of the senses it manifests all and for him</p>
+<p>If a man has a knowledge of the all work soul, all.</p>
+<p>Knowing the</p>
+<p>Brahma, and all doubts disappear.</p>
+<p>infinite ceases existence and mind is he becomes identical with him, and his whole</p>
+<p>Brahma is not comprehended by the senses, nor devoted to him. by devotion or rites, and on account of his subtle, and at the same nature he passes the understanding of ordinary minds time infinite, affected by the</p>
+<p>; but he is comprehended which are always senses by intellect purified through knowledge and meditation.</p>
+<p>This knowledge is not the effect of reading or understanding the Vedas, but when meaning</p>
+<p>V^danta and gained the the understood, when, together with the renunciation of the world, there concentration (Yoga) of the intellect. 4. The effect of such a knowledge</p>
+<p>Then is complete liberation.</p>
+<p>retires from the world it concentrates all its parts within the soul itself and becomes identical with Brahma like rivers, when flowing</p>
+<p>He who knows the same with it.</p>
+<p>sea, become one and the into Brahma, becomes Brahma.</p>
+<p>similarity between</p>
+<p>Pras'na and Muudaka, the Katha, not only in mode of exposition, but also in the images and in whole pas-</p>
+<p>; more especially is sages, is very striking this the case between the Mundaka and Katha and between the Mundaka and Pras'na Upa-</p>
+<p>"Which of them was the or what relation they nishads.</p>
+<p>original, bear to any other sources, it is impossible to decide.</p>
+<p>This much, however, may be said, that the Pras'na bears evident marks of compilathe passages, which it has in common with the Mundaka, tion iTre in the Pras'na not in their proper connexion, and there can be hardly</p>
+<p>145 doubt, its composition is of a later date than that of that the Mundaka, and is confirmed by the this fact, that the doctrine of in a more advanced the Pras'na is already it makes menstate, as not only of the but tion elements, also of their rudiments</p>
+<p>(Mat-</p>
+<p>The second Katha, as has been shown trS).</p>
+<p>introduction, its rather a compilation than an original also work.</p>
+<p>Such is not the with</p>
+<p>Katha, where ideas and case the first expressions are in perfect harmony, and appear to be determined by one and the same leading yet even here which introduces idea the legend, is borrowed from the philosophical contents, another source,</p>
+<p>I am inclined that of the three in time to assign to the priority Mundaka. The doctrine of the absolute Brahma, of his relation to the world and the individual soul, and of the last aim of man, has nearly reached its consummation in those three TJpanishads, at least as regards its ex-</p>
+<p>The form, on the contrary, in which it is given, tent, not its form. appears generally represented without arbitrary.</p>
+<p>doctrine</p>
+<p>How we come to this or the other doubt, and by simple assertion.</p>
+<p>or how any particular idea is the inevitable result of reflection, idea, links between our common knowseldom explained, so that the ledge and the knowledge of Brahma seem wanting.</p>
+<p>However, there are such links, and they give us glimpses into the origin and deve-</p>
+<p>To the authors of the TJpanishads themlopement of the system.</p>
+<p>it must have appeared unnecessary to describe the process selves which led them to the notion of Brahma, either, because they were only the late expositors of a system which originated long before them, dawn of philosophical thought it is found more because in the easy to give the result of researches than the researches themselves. The principal link which connects our common knowledge with the notion of Brahma, and which is found in those three Upanishads, and, indeed, more or less clearly exhibited, in all the Upanishads, is the reflection that the world is transient, that it is an effect and must a cause which</p>
+<p>If, under the have is of a heterogeneous nature. guidance of this thought, we survey our ideas of external things and as they are conceived previous to philosophical reflecof ourselves, in mind the the same time we tion, and bear views of the if at we may Upanishads, without reconstruct the chain of difficulty 146 thought leading to the notion of Brahma, who is absolute ejdstence, of such an attempt, knowledge and bliss.</p>
+<p>gives here an outline with a view df showing that the idea of Brahma, which, as represeated in the Upanishadsy often appears without any support, is not a mere production of fancy, but connected with our common ideas, it may be of becoming the foundation of ou* however incapable knowledge.</p>
+<p>is taken from external things.</p>
+<p>. The idea of infinite existence previous believed that reflection, These are first,</p>
+<p>; but existence soon recedes from them</p>
+<p>; they show themselves exist as produced and producing, as changed and effects and causes,</p>
+<p>We observe that all external things are composed of disappearing.</p>
+<p>; they change in form and in quality 6 limited numbei' of elements water, water into heat, and fire into dissolved into earth air, air into ether, which latter, although itself not perceptible to the quality—sound.</p>
+<p>recognised by</p>
+<p>There is a its corressenses, ponding change from ether to air, and so on to earth, so that none is unchangeable, and therefore cannot elementary beings of these</p>
+<p>The same is the case with to have any really be existence.</p>
+<p>said are termed " subtle,"</p>
+<p>elements which explained in page 3. the supported by is thought that the body certain airs, for is destroyed when they instance, by respiration for life cease to</p>
+<p>" gross" body depends upon them, showing thereby, that the act, they themselves are changeable. and</p>
+<p>Subtler than those airs that for they cannot be perceived are the senses like the vital airs all of them obtains the same Uability to change, and all but, derive their existence from something</p>
+<p>They are else.</p>
+<p>effects indi-</p>
+<p>Proceeding then from causes which cating a cause.</p>
+<p>effects effects, we are again at somearrive materially speaking, last, thing which is not viz. indistinguishable matter, but yet, if effect, shall perceive that</p>
+<p>Indepenreflect, this also not it changes; dent Cause, and for the effect of that change not sdmething but else, itself;</p>
+<p>therefore after the effect another, and yet the same.</p>
+<p>Consequently, it cannot be said that those existences connected among each other as causes and effects, really for none of them are exempt from change.</p>
+<p>To break through exist; this ciMej we must look for an existence which does not change, 01 depend upon another, and is always the same and likewise the must be something of those changeable existences.</p>
+<p>This cause cannot be perceived by any sense and which is without the attriobjects which</p>
+<p>Here every change butes found in are perceptible.</p>
+<p>faith may mind can here that here the rest root ceases find which we seek in vain among the fleeting things of the world. 2. We of Brahma as Absolute Knowledge.</p>
+<p>proceed to the idea</p>
+<p>.claim a knowledge of external as of internal well objects.</p>
+<p>it is the knowledge This knowledge appears first well defined;</p>
+<p>and by which we maintain our by which our actions are regulated, then, know-</p>
+<p>But, very existence in conflict with other existences.</p>
+<p>transient ; as it is produced in one moment, it disappears in ledge is another, and the things of which is a knowledge, are also tran-</p>
+<p>And</p>
+<p>; it is therefore a transient knowledge of transient things. sient as we find the same change in our</p>
+<p>, defect cannot be avoided, this</p>
+<p>If we proceed from whole experience.</p>
+<p>external to internal things,</p>
+<p>There are first our senses the difference, if any, is not great.</p>
+<p>; but they know nothing by themthey have to something else;</p>
+<p>relation their knowledge upon selves, and above all, they depend even for is an indispensable medium of perception. the mind, for the latter for mind is also the mind then</p>
+<p>Cause ?</p>
+<p>Far from it a Final its dependence upon something else by the finite, and shows fact,</p>
+<p>Our sleep the mind without manifestation. that in deep itself human knowledge, has but reference limited therefore,</p>
+<p>Having which knowledge arrived this coninfinite.</p>
+<p>our own nature, we clusion, if we again reflect on find within us a permanent element to which all the modifications of knowledge refer.</p>
+<p>sees, minds, and knows, which does not is the self which hears, acts of knowledge, which is unaltered disappear with the different acts, and without which they were themselves imposall those is mere is in one word our soul, which, as such, self, the sible. Knowledge free from any limits, and independent the abstract, of the objects of knowledge. 3. A practical want leads to the same notion.</p>
+<p>It is in the nature of man all the happiness which he</p>
+<p>; but after happiness strive is only of limited gain by duration.</p>
+<p>enjoycan his actions transient, and senses themselves ments of the are the senses are 148 too much generally accomworn out by enjoyment further, sin those enjoyments, and makes man unhappy beyond companies</p>
+<p>Even them.</p>
+<p>the from parison with the happiness derived enjoyed as much their nature pleasures of this world are various, and as uninterrupted as mits, if they are intense,</p>
+<p>And the enjoypossible, yet old age approaches, and with it death.</p>
+<p>more ments enviable than these of heaven not are reality nature, although more are of the same pleasures of they sense they come to an end;</p>
+<p>for they unmixed and durable</p>
+<p>; moreover,</p>
+<p>; and are gained by these are their effect actions latter finite, is necessarily an end to must one word, there also finite.</p>
+<p>and what enjoyments, avails strive for pleasures those all satisfy us beyond the moment of enjoywhich, we know, cannot of man ment.</p>
+<p>the nature look out therefore for an must come from and which being in unchangeable happiness,</p>
+<p>If such being can which is no change.</p>
+<p>found, there only from him that man can obtain an unalterable happiness, and, this being must become the if this be sole object his all aspirations and actions.</p>
+<p>is not to be obtained from the gods, This happiness as described in the Vedas for they are themselves subject to passion, misery, give what they have not themdefeat and destruction, and cannot it must be sought in the soul, which is unchangeable, and selves if we compare the various degrees happiness, find the for happiness among external in our following that search facts things, we are invariably deceived for no external thing remains our power</p>
+<p>\: the have more less of external pleasure, the exempt are we from misery the happiness which derive from mental action infinitely higher for first, the senses, the instruments of transient happiness and misery, are subdued</p>
+<p>; and second-in knowledge is found a more intense and durable hapitself</p>
+<p>Happiness, appears intimate union piness.</p>
+<p>then, with knowledge the purer the knowledge, the greater the happiness, and and we necessarily at the notion of a happivice versa, arrive ness without bounds, which is foind in inrtnite knowledge. Here we have notion of the intinile Brahma;</p>
+<p>arrived at the for, reflections,— a —to combine</p>
+<p>Ihc results of these knowledge tiuite must have for basis knowledge, which latter we its infinite have seen to be identical with infinite bliss.</p>
+<p>Does this differ from infinite which we found existence speak a more modern first, phrase, there two</p>
+<p>To knowledge are absolute natures?</p>
+<p>must, events, assigned and existence, and all happiness, the existence extends this knowledge and happiness, far that is infinite, and to say, it therefore the same with them.</p>
+<p>Further, we arrived existence by the thought, at the notion of infinite that existences must all the material based upon ultimately be something not material, and we called this, in want of a more appropriate now, we have found name, soul, and can existence the this</p>
+<p>And lastly, we notion of infinite substitute for the existence. do not find the soul in different from matter, but in the a sphere same for within every material being we find soul, and where soul, also matter</p>
+<p>; and as the soul shows every itself in respect absolute and independent, while matter is every where finite and dependent, soul as the cause upon which the are compelled to consider the</p>
+<p>Brahma is existence matter, various forms, depends.</p>
+<p>its therefore the being of infinite existence, knowledge and bliss.</p>
+<p>it was my In giving this exposition, to show, that the intention ideas by which the notion of the absolute Brahm§ is arrived at, are much more connected among themselves and with our common experience than they first appear.</p>
+<p>is not discover difficult the errors which are inherent in arguments of this kind, and we shall take occasion to expose them when we the whole system of review the Upanishads.</p>
+<p>THE MUOAKA UPANISHAD or THE ATHARVA VE'DA.</p>
+<p>FIRST SECTION. 1. BrahmS, the creator of the universe, the preserver of the world,</p>
+<p>He taught the was first* producedf among the gods.</p>
+<p>science of to Atharva, the foundation§ his eldest Brahma,^:</p>
+<p>sciences, all son.</p>
+<p><em>Scan pages 62–69 of the <a href="https://archive.org/details/cu31924022992097">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p62-1">
+<p>Vide Weber's Ind. Stud.</p>
+<p>1. pp. 279-80, where he</p>
+<p>vol.</p>
+<p>says (with Anquetil) Mundaka pp. 375-94.</p>
+<p>. This Upanishad is translated from the original. ...</p>
+<p>by Windischmann, (1698— 1706,) who thus briefly and</p>
+<p>sciences, the higher and the lesser—the</p>
+<p>contents :—' Two exactly gives</p>
+<p>its ilhiminating and glorifying sacrificial fire— the observance of rites and knowledge—the greatness of the universal soul—the grief at the chains of man and the joy at his liberation—the perfection in Brahma'</p>
+<p>. The name of Mundaka is evidently to be explained by the root muiid&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>to shave,'</p>
+<p>viz., he that comprehends the doctrine of this Upanishad,</p>
+<p>is shaved, that is to say, libe-</p>
+<p>A similar name of another Upanishad rated, from all error and ignoi-anco is Khhurikd, ' the razor.' " An English translation of this Upanishad is given</p>
+<p>356—60 in the</p>
+<p>Tattvabodhini</p>
+<p>and Dr. Weber has</p>
+<p>Pattriki,</p>
+<p>1. pp.</p>
+<p>vol.</p>
+<p>1. pp. 270—2!l!&gt;. commented on it in his hid.</p>
+<p>Stuit</p>
+<p>vol.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-pras-na-upanishad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE PRAS&#39;NA UPANISHAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE PRAS'NA UPANISHAD
+</div>
+</div>
+</a>
+<a href="the-muoaka-upanishad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. THE MUOAKA UPANISHAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. THE MUOAKA UPANISHAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
