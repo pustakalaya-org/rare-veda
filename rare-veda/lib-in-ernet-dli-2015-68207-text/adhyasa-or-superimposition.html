@@ -1,0 +1,839 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-68207-text/adhyasa-or-superimposition.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ADHYASA OR SUPERIMPOSITION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#adhyasa-or-superimposition_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ADHYASA OR SUPERIMPOSITION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Brahma-sutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ADHYASA OR SUPERIMPOSITION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="adhyasa-or-superimposition.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ADHYASA OR SUPERIMPOSITION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#adhyasa-or-superimposition_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADHYASA OR SUPERIMPOSITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER I (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER I (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER II (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER II (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER III (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER III (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER IV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER IV (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER IV (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#adhyasa-or-superimposition_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADHYASA OR SUPERIMPOSITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="adhyasa-or-superimposition">ADHYASA OR SUPERIMPOSITION<a class="headerlink" href="#adhyasa-or-superimposition" title="Permanent link">&para;</a></h1>
+<h2 id="adhyasa-or-superimposition_1">ADHYASA OR SUPERIMPOSITION<a class="headerlink" href="#adhyasa-or-superimposition_1" title="Permanent link">&para;</a></h2>
+<p>summed up as follows The Brahman of the Uparishads is the only Reality, else—^this world manifoldness—is and everything a mere appearance; unreal, the individual soul is identical with Brahman, the One without a (Jiva)</p>
+<p>which second, the</p>
+<p>Existencescriptures define</p>
+<p>‘‘Brahman Knowledge-Bliss</p>
+<p>Absolute.</p>
+<p>Existence,</p>
+<p>“Brahman Knowledge,</p>
+<p>(Taitt.</p>
+<p>Infinity'’ Knowledge,</p>
+<p>Bliss”</p>
+<p>This</p>
+<p>(Brih.</p>
+<p>identity</p>
+<p>8.9,28). the Jiva and Brahman is clearly stated by the scrip-</p>
+<p>“Thou art That, O Svetaketu” tures in texts like</p>
+<p>“I am Brahman”</p>
+<p>and (Chh.</p>
+<p>(Brih.</p>
+<p>1-4-10), “The meditated upon”</p>
+<p>to be alone</p>
+<p>(Brih.</p>
+<p>Self</p>
+<p>The</p>
+<p>Truth question then naturally arises arises this many which we experience is one, whence</p>
+<p>Truth through cannot the senses ?</p>
+<p>contradict</p>
+<p>So Sankara had to explain this apparent experience.</p>
+<p>and between</p>
+<p>Truth our everyday contradiction</p>
+<p>He says that this plurality is an illusion experience.</p>
+<p>disappears when has no (Maya).</p>
+<p>for reality, of Brahman knowledge the natmre the true like seeing a snake in a rope m realized.</p>
+<p>just</p>
+<p>This wrong perception is brought about the dark.</p>
+<p>which ignorance</p>
+<p>(Avidya), beginningless. is this ignorance which is the cause of all this duality, Brahman being mistaken for the world.</p>
+<p>On account ignorance this the individual soul identifies with body, adjuncts</p>
+<p>(XJpadhis)</p>
+<p>the viz. itself its senses, etc., which are only superimposed on it.</p>
+<p>This identification makes the soul think that it is the doer, etc.—though the truth is none of enjoyer, is that these—and thereby it comes under the sway of birth, becomes death, happiness, misery, short, etc., bound down to this world (Samsara).</p>
+<p>When Sankara says that the world false, does not mean that it is absolutely nothing, but that stultified by means our experience liable to be</p>
+<p>The world has knowledge as they of things are.</p>
+<p>is true for the time being, bnt relative existence; disappears when true knowledge dawns.</p>
+<p>not all times, in other words, is not real from real for</p>
+<p>Maya absolute or ignorance is not the standpoint.</p>
+<p>We can neither say that it exists nor a real entity.</p>
+<p>not mystery which that does exist. beyond our understanding;</p>
+<p>is unspeakable</p>
+<p>(Anir-</p>
+<p>As Maya is not real, it cannot be related vachaniya).</p>
+<p>in any way whatsoever; to Brahman, the</p>
+<p>Reality, and any between truth falsehood for relation</p>
+<p>The relation is only apparent, and thereimpossible. fore Brahman in no way affected by this illusion is superimposed upon which</p>
+<p>It, even as the rope affected by the snake that is assumed not exist only way liberation from</p>
+<p>Therefore the this</p>
+<p>(Samsara) worldly existence get rid this wrong notion through the real knowledge of Brahman.</p>
+<p>of the rope and the snake, Just in the case the knowledge that removes the rope alone the of the snake and nothing also illusion else, of Brahman the knowledge alone that brings about the</p>
+<p>(Samsara).</p>
+<p>cessation this relative existence ‘^A man who knows passes beyond alone truly, is no o' her path to go by’’ death; there</p>
+<p>(Svet. 3.8);</p>
+<p>who comes not death</p>
+<p>One.”</p>
+<p>that sees charity—these and Pilgrimages, worship austerities, without Knowledge, cannot themselves, help</p>
+<p>Liberation.</p>
+<p>Their only attain utility lies our mind purifying</p>
+<p>(Chittasuddhi), cleansing all worldliness, and thus making it fit to comprehend</p>
+<p>When Brahman is realized this phenomthe Truth.</p>
+<p>any world without enal disappears automatically, further the part the individual.</p>
+<p>effort of Brahman only way Knowledge being thus the to Liberation, an inquiry into Brahman through the of the Brahma-Sutras study absolutely necessary.</p>
+<p>Sankara’s explanation of the world as an illusion of MayavMa his philosophy the name has given known</p>
+<p>KhyativMa, Anirvachaniya also Vivartavada, of the apparent modificathe doctrine of Brahman phenomenal world, tion into this</p>
+<p>Parinamavada opposed the doctrine the actual modification of Brahman into this phenomenal world, as held by some other schools of Vedanta like the Visishtadvaitavada of Ramanuja.</p>
+<p>Sankara anticipated that this method of explaining the phenomenal world would raise a protest from the the various other schools time.</p>
+<p>his beginning of his commentary on the Brahma-Sutras, which masterly writes introduction, well known as the Adhyasa Bhashya or the section dealing with superimposition, wherein establishes super-fact and a mere statement not imposition starts with the objections that can hypothesis.</p>
+<p>theory possibly raised against super-his imposition and then refutes them.</p>
+<p>says well known that the subject and object, which the have spheres contents the notions for their *1^ and ^Thou^ respectively, and which are opposed each and cannot other darkness light,</p>
+<p>Hence cannot their attributes also identified.</p>
+<p>Consequently the superimposition of the identified.</p>
+<p>and whose the object attributes subject, its is pure intelligence, and vice versa^ ought to essence he a logical impossibility.</p>
+<p>world phenomena the are case super-then which the snake in the imposition, rope, like which ?</p>
+<p>superimposed world the superimposed on Brahman,</p>
+<p>In the it the reverse?</p>
+<p>case, the world, which is the substratum, latter like in the example, would be the rope reality. is the other way—^the world on Brahman—it is not possible, for Brahman is not an object which can be perceived the the thing senses rope.</p>
+<p>like becomes an object when is limited by time, space,</p>
+<p>Since Brahman and unlimited, causation. beyond acd so cannot be perthese, object</p>
+<p>It cannot be the substratum of a ception;</p>
+<p>as such</p>
+<p>Brahman superimposition.</p>
+<p>also the inner</p>
+<p>Self separate and everyone and can never be therefore in front of a person like a rope, when alone the world can be surimposed on</p>
+<p>Neither can Brahman be both subject and object of the thinking process, for one and the same being cannot both be the agent and the object of its activity the same which time.</p>
+<p>object that activity of the agent, and hence concentrated the must from the agent.</p>
+<p>again.</p>
+<p>different Brahman is manifested by some other knowledge and thus becomes an object, It ceases to be self-luminous limited, and scriptures do not and becomes this the</p>
+<p>Further, in all cases of superimposition there accept. is an antecedent real knowledge of the object which is superimposed, as of the snake in the example. to superimpose the world on Brahman a real knowlis necessary, and this would make edge of the world the world a reality, with the result that the cessation the world phenomena would be impossibility</p>
+<p>Thus in whatand Liberation would be impossible. ever way we may theory try establish the superimposition, we are not able to do so.</p>
+<p>Yet, says Sankara, is natural self-evident of man, because of ignorance, not fact) on the part distinguish between the two subject</p>
+<p>(the entities and the object), which are quite contradictory, and and superimpose one the the other, their well, and thus mixing up the real and attributes as “That the unreal use such phrases</p>
+<p>The “This is mine”.</p>
+<p>is not altogether a</p>
+<p>Self again non-object, is the object of the notion of the for</p>
+<p>The Ego.</p>
+<p>does not our entirely elude grasp.</p>
+<p>Self Though the inner not an object and</p>
+<p>Self also owing which without yet ignorance, parts, unspeakable and without a beginning, attributes like mind, which body, products senses, are etc., and ignorance, superimposed are the</p>
+<p>Self, behaves were agent, enjoyer, possessed of parts, and many—although is none in truth these—and</p>
+<p>The thus becomes object.</p>
+<p>real</p>
+<p>Self can never knowledge.</p>
+<p>object</p>
+<p>Self-consciousness possible only with respect to</p>
+<p>Self already qualified by these adjuncts</p>
+<p>(Upadhis).</p>
+<p>This like an argument in a sounds circle; for to establish superimposition we have to accept the</p>
+<p>Self to be an object, and the</p>
+<p>Self can be an object only through the superimposition adjuncts</p>
+<p>(Upadhis)</p>
+<p>like the seed and the actually not a case</p>
+<p>The which seed gives the again tree.</p>
+<p>tree, rise tree, and produces the seed, the cause of the future without this series illusions</p>
+<p>Self, which beginning, is the substratum of the the is an object on account present superimposition, and one had past superimposition, that for its which had become substratum the object</p>
+<p>Self, and superimposition, earlier still</p>
+<p>The pure without the limiting infinitum.</p>
+<p>Self adjuncts substratum never the superimposition.</p>
+<p>the the difference limiting shown makes adjuncts, above, that possible at the same time an agent and the to be for</p>
+<p>Self the object action.</p>
+<p>due ignorance</p>
+<p>Superimposition, again, and hence is not necessary that the knowledge of object superimposed must be the real knowledge.</p>
+<p>if we have is enough a knowledge;</p>
+<p>it need not itself be another necessarily be it can real;</p>
+<p>illusory proved by</p>
+<p>That knowledge.</p>
+<p>the the</p>
+<p>Self exists weH knowledge have</p>
+<p>This intuitive known would have been and but nothing for cognized in this world.</p>
+<p>‘‘He shining, everything else know and</p>
+<p>(Kath.</p>
+<p>things shines’’</p>
+<p>2.2.15). through it; no consciousness or experience is possible independently</p>
+<p>Everyone conscious his own Self, for no one thinks, “I am not”.</p>
+<p>Nor, again, to be substratum necessary that the object for we see of a superimposition should be before us, that Akasa</p>
+<p>(sky), which is not visible to the senses, superimpositions by becomes substratum the for ignorant, who impute blueness, spherical shape, etc., as, “The sky is blue”, and it in such expressions</p>
+<p>Thus superimposition spherical”. established fact.</p>
+<p>But then direct perception, which is the best of proofs—since other means the basis all all etc.—affirms of knowledge this world inference like</p>
+<p>How can the scriptures that deny it of manifoldness.</p>
+<p>They carry conviction as against direct experience?</p>
+<p>scriptural texts that deny the many</p>
+<p>Hence cannot. and uphold unity will have to be interpreted manner so as not to contradict our experience.</p>
+<p>This</p>
+<p>For view cannot stand.</p>
+<p>the are scriptures</p>
+<p>(Srutis)</p>
+<p>self-luminous, and so on. impersonal,</p>
+<p>Their eternal, and and therefore validity direct self-evident</p>
+<p>They constitute by themselves indeinfallible.</p>
+<p>Hence pendent of knowledge.</p>
+<p>they too source are</p>
+<p>The accepted that authoritative.</p>
+<p>fact own knowledge each evidence has sphere its wherein</p>
+<p>Perception absolutely authoritative.</p>
+<p>supreme in knowledge has through the validity its</p>
+<p>There a hundred texts cannot prevail against senses.</p>
+<p>The</p>
+<p>(Srutis) on the other hand have scriptures where province absolute authority pertheir of any ception cannot be</p>
+<p>Their province avail. transcendental knowledge, which cannot be attained</p>
+<p>Here revelation, which does not in any other way. depend on of knowledge, the other sources final</p>
+<p>The authority, and not perception or even reason.</p>
+<p>deny not the empirical validity scriptures perception; they deny only its absolute or transcendental validity.</p>
+<p>Superimposition Defined apparent</p>
+<p>Superimposition, says</p>
+<p>Sankara, the way remempresentation consciousness, some something previously observed brance, is an apparent presentation, that other thing. knowledge whirh subsequently other falsified; words, knowledge.</p>
+<p>According illusory the fundamental character- Vachaspati</p>
+<p>Misra this istic of superimposition, and the rest of the definition only from those given other differentiates</p>
+<p>But the author of the comof philosophy. schools mentary Ratnaprahlid takes apparent presentation in some other thin^ as the characteristic mark of superimposition, and this seems to be more in keeping with Sankara, who commentary says his</p>
+<p>^'^But all these agree they represent definitions far as the apparent presentation superimposition of the of one another attributes thing thing.’’</p>
+<p>to have illusory knowledge impossible things, we mixing up of two without the the find words something previtmsly observed in the definition. These words, together with the words apparent presentation, make it clear that the thing superimposed some not time but the object seen before, real</p>
+<p>A mere experience, and not the something like what word hence necessary;</p>
+<p>the reality,</p>
+<p>The not be observed.</p>
+<p>experience should present one, but a past one, and that is the significance the word</p>
+<p>So the thing superimposed previously.</p>
+<p>But the thing on which false or unreal thing.</p>
+<p>The words by way is superimposed is a real thing.</p>
+<p>remembrance excludes recognition cases all where the object previously observed again presents when our person seen senses, itself is again seen at another place. a particular place remembrance observed not the object previously renewed with mere contact the senses. remembrance that operates the case superimposition.</p>
+<p>This superimposition meets definition objection of the Mimamsakas, who say that an unreal thing cannot be an object of experience.</p>
+<p>According to them all knowledge</p>
+<p>; there can be nothing real</p>
+<p>They knowledge.</p>
+<p>uphold the intrinsic like false knowledge knowledge, every validity for all of certainty in us and we have no produces a sense doubt were about the otherwise, time. then we should always be in doubt and never arrive any knowledge every true certainty.</p>
+<p>for experience may though the time subsequent being, it was wrong, as in the case of an illusion. prove that But from the superimposition given definition by Sankara we find that because particular thing it does not for that very reason become is experienced</p>
+<p>A thing may be unreal and at the same time real. may</p>
+<p>Otherwise water experienced.</p>
+<p>the fact we know mirage would be reality, which not.</p>
+<p>of Mimamsakas</p>
+<p>The Prabhakara school raise</p>
+<p>How can world the unreal fresh objection.</p>
+<p>Non-existence not category non-existent.^ it can be conceived only in relation to a real itself;</p>
+<p>non-existence when one speak object.</p>
+<p>real is predicated in terms of another object object.</p>
+<p>real When we think of a pot in terms of a cloth, we say</p>
+<p>That is all that the negation</p>
+<p>0/ the cloth is the pot. it' meant by non-existence ; apart from this, it has no never the unreal object can object reality.</p>
+<p>it were unreal, of our experience.</p>
+<p>So this world, could never be the object of our experience.</p>
+<p>Applying this argument in the case of a mirage, we find that the n ality, the sun’s rays refracted by according</p>
+<p>Miiramsakas, the layers air, nothing but the negation of water, and is therefore phenomenon that the experience self-evident cannot</p>
+<p>Neither can they the water.</p>
+<p>say that water in the mirage is not real, since it is experienced. So the water in the mirage is neither real nor unreal,</p>
+<p>Therefore we it be both at the same time. nor can have to accept the phenomenon as something beyond our comprehension (Anirvachaniya), which is exactly the view of Sankara.</p>
+<p>Sankara says that the nature is two-of objects</p>
+<p>The and manifests unreal. fold, real its first very depending the the nature, object itself;</p>
+<p>some depends the unreal appearance, second, a mirage the other thing manifestation.</p>
+<p>for its reality, but their appearance rays of the sun are a unreal and depends on something as water else, produced</p>
+<p>(Samskaras)</p>
+<p>seeing the impressions</p>
+<p>That which always water elsewhere before.</p>
+<p>real continues to be so, but the unreal is ever changing.</p>
+<p>; but Maya Brahman, the Reality, remains unchanged and which assumed are products, exist its Brahman, are unreal and therefore everchanging, yet</p>
+<p>[Adhyisa experienced by us.</p>
+<p>The world phenomena are neither nor nor both;</p>
+<p>they unspeakable unreal, real are (Anirvachaniya)</p>
+<p>According Definition</p>
+<p>Superimposition</p>
+<p>Other Schools</p>
+<p>The</p>
+<p>Buddhism philosophy four schools superimposition</p>
+<p>^Hhe define superimposition</p>
+<p>They mainthe attributes of one thing on another’</p>
+<p>superimposition forms tain that cognition, modes organ form the the the internal object, are superimposed on an external object which may</p>
+<p>The</p>
+<p>Prabhakaras real illusory. itself refute this definition, for according to the Buddhists is no separate entity called the Self apart from there</p>
+<p>The is but a form consciousness</p>
+<p>(Vijnana),</p>
+<p>Self where rope consciousness.</p>
+<p>illusion, form snake taken snake, the for also ought to be then our experience the cognition, am a snake’^ or ‘‘My snake”, and not kind,</p>
+<p>Prabhakaras “This snake”.</p>
+<p>Therefore define as “an arising from non-superimposition error the of that which of the super-perception difference imposed from that on which superimposed”.</p>
+<p>is no wrong knowledge, There positive illusory but a mere non-perception of the difference between two which one past experiences, real</p>
+<p>Where taken experience.</p>
+<p>mother-of-pearl for between mother-of-pearl the difference the silver, seen at the moment and the silver remembered is not definition on perceived.</p>
+<p>the</p>
+<p>Nviiy5,yikas refute this ground that mere non-perception the difference</p>
+<p>But as a matter of fact cannot induce us to action. we are tempted to possess the silver seen in a mother-</p>
+<p>Where there is no positive knowledge, of-pearl. for example, in profound sleep (Sushupti), there is no is positive knowledge that is responsible activity.</p>
+<p>as we for our find from our experience activity, dream</p>
+<p>Nor and waking mere the can states.</p>
+<p>So in illusion we remembrance induce us to action. are conscious of silver as a reality present before us, and not a mere remembrance.</p>
+<p>The Naiyayikas therefore define superimposition as “the fictitious assumption of attributes</p>
+<p>(like those to the nature silver) contrary of the thing the mother-of-pearl) on which something else</p>
+<p>(silver)</p>
+<p>superimposed’ ^ established identity tween the present mother-ofobject before</p>
+<p>(the pearl) and the silver remembered, which is not here and now, but imagined, and which exists as a reality</p>
+<p>The somewhere person not that conscious else. is only a memory of silver, and not an actuality.</p>
+<p>identity between the seen elsewhere and This silver is what gives rise to the illusion. the mother-of-pearl There thus positive factor experience, this which is not the case in the Prabhakaras’ definition.</p>
+<p>it may be questioned how the silver which exists Yet elsewhere can be in contact with the senses, which to be experienced as an if the essential silver and a mere memory.</p>
+<p>not actuality front that said there transcendental contact (Alaukika Jnanalakshana Sannikarsha)</p>
+<p>of the senses inferred from smoke we with then where fire can say of transcendental also case contact, and means knowledge becomes inference</p>
+<p>Therefore we unnecessary.</p>
+<p>have accept that</p>
+<p>(Anirvachaniya) illusion indescribable silver produced, which is a reality for the time being. is this silver which is directly perceived by the senses and the knowledge, gives</p>
+<p>‘‘This rise silver’ The silver that is seen in the mother-of-pearl is not somewhere present that case could for else, and now;</p>
+<p>have been not experienced here nor a mere nonentity, in the mind.</p>
+<p>Neither it could not have been an object of percepfor then tion; nor can it be inherent in the mother-of-pearl, not have been that case could sublated for</p>
+<p>So we are forced to say that the afterwards.</p>
+<p>silver has anywhere, but has only existence real apparent time being which the reality for unspeakable.</p>
+<p>This superimposition is called ignorance (Avidya), being put the metaphorically, the for cause.</p>
+<p>effect not mean want knowledge, but Ignorance does of knowledge which later on that kind stultified by the knowledge of things as they are.</p>
+<p>Its counter-</p>
+<p>When knowledge part</p>
+<p>(Vidya).</p>
+<p>the called</p>
+<p>Self discriminated from adjuncts through limiting its and</p>
+<p>(Sadhana), vedantic practice viz.</p>
+<p>discipline hearing of scriptural texts, reflection, and meditation on them, then knowledge dawns, which destroys this mere knowledge superimposition.</p>
+<p>intellectual meant however but not actual here, realization.</p>
+<p>the two Since through superimposition objects this affected by good or bad not are the the least of each other, once true knowledge dawns, qualities effects, leaving no it roots out ignorance witti all its of^. its cropping up again.</p>
+<p>The recrudescence chance would have owing been possible the superimposition the Se^f was in any way contaminated by the non-Self and its properties.</p>
+<p>due</p>
+<p>This superimposition ignorpresumption which based ance the are the distinctions among the meani, of knowledge, objects of knowledge, and knowing persons, in our career of and based daily activity, are also scriptural all texts, whether they refer to rituals (Karma) or knowledge (Jnana).</p>
+<p>All our experience starts in this error which identifies the</p>
+<p>Self with the body, senses, etc.</p>
+<p>presuppose kind All cognitive acts this false for without it the pure</p>
+<p>Self can never identification, be a knower, and without a knowing personality, the means knowledge cannot</p>
+<p>Thereright operate. fore the means of right knowledge and the scriptural texts belong the sphere ignorance</p>
+<p>(Avidya).. They are meant only for one who is still under ignor-</p>
+<p>They ance and has not realized the are</p>
+<p>Self.</p>
+<p>vali^l as the ultimate Truth only so long is not realized;:</p>
+<p>But from the standthey have just a relative value. point of the ultimate Truth, our so-called Imowledge all Avidya or no knowledge at</p>
+<p>In the phenoall. menal world, however, they are quite valid and are capable producing knowledge.</p>
+<p>empirical</p>
+<p>That our knowledge is no knowledge</p>
+<p>(empirical)</p>
+<p>further proved by the fact that we do not all differ from animals in the matter of cognition.</p>
+<p>Just a man with a cow runs away when she sees hand, while approaches one raised she stick his also do men, who with a handful of green grass, walk away from wicked higher possess intelligence, drawn persons shouting with they swords, while</p>
+<p>The behaviour approach those of an opposite nature.</p>
+<p>well known animals cognition etc., based can ignorance.</p>
+<p>Therefore inferred that man’s conduct in the matter of cognition etc., are under delusion, so long as they is also similarly based.</p>
+<p>It may seem say even rather strange that belong the ignorance the scriptures field (Avidya)</p>
+<p>; for though in ordinary matters of cognition may and through resemble animals act etc. ignorance, yet in matters religious, such as the performance of sacrifices, the person who engages himself in them has the knowledge that the is separate self from the body, since otherwise he cannot expect to acts in heaven, the enjoy the fruits his ritualistic</p>
+<p>But we forget that body being destroyed at death.</p>
+<p>person who engages though himself ritualistic acts may have a knowledge of the</p>
+<p>Self distinct from the body, yet is not necessary that he should</p>
+<p>ERAHMA-SUTRAS have a knowledge real nature of the of the</p>
+<p>Self as given by the Vedanta texts; rather such knowledge</p>
+<p>For how can a person who is destructive to him. knows the agent, and so</p>
+<p>Self to be not an enjoyer, any undertake the forth enjoined sacrifice</p>
+<p>Brahmana scriptures?</p>
+<p>Scriptural texts like.</p>
+<p>only on perform should are operative sacrifice/’</p>
+<p>supposition that attributes such the stage caste, age, and circumstances are superimposed on life, which none</p>
+<p>Not only the these.</p>
+<p>Self,</p>
+<p>(Karmakanda)</p>
+<p>meant under persons ritualism for</p>
+<p>(Avidya), but even so is the Vedanta ; for ignorance of the means without the of knovdedge, distinction of knowledge, and knower is not objects possible the meaning to comprehend</p>
+<p>Vedanta the texts.</p>
+<p>person who conscious these distinctions under the sway of ignorance</p>
+<p>(Avidya), being in the</p>
+<p>But a difference between world there of duality. Vedanta and ritualism.</p>
+<p>While the latter has for its which sphere goal that within the ignorance, in heaven like enjoyment etc., the former helps one which true nature, destroys realize his all ignorance.</p>
+<p>How can ignorance lead to knowledge ?</p>
+<p>Empirical knowledge can produce transcendental knowledge through put empirical validity.</p>
+<p>Sri its</p>
+<p>‘‘When we language, run B,amakrishna’s beautiful our hand we out by means take thorn and throw another thorn out both.</p>
+<p>relative remove knowledge can that alone ignorrelative</p>
+<p>But ance which eye the blinds the such</p>
+<p>Self. knowledge and such ignorance are both alike included</p>
+<p>; hence the man who attains to the highest in Avidya Knowledge</p>
+<p>(Jnana), the knowledge of the Absolute, away end with both knowledge and does the ignorance, being free himself from</p>
+<p>But all duality.” before the dawning real knowledge the authority of the Vedas a knowledge stands unquestioned, for that has not been realized cannot prevent a person from entering only ritualistic activities.</p>
+<p>realization that scriptural texts cease after</p>
+<p>But before</p>
+<p>^‘Let the scriptures be operative.</p>
+<p>that, in ascertaining what ought to be done thy authority</p>
+<p>Having known and what ought not done. what ordinance said the the scriptures</p>
+<p>But when thou here”</p>
+<p>(Gita shouldst act</p>
+<p>16.24). realization dawns, then, ^‘To the sage who has known so much</p>
+<p>Vedas the the are use</p>
+<p>Self, all is when there is flood everywhere” (Gita 2. reservoir is only for the knower of Brahman that they have no value, and not for others.</p>
+<p>CHAPTER I</p>
+<p>Section</p>
+<p><em>Scan pages 78–95 of the <a href="https://archive.org/details/in.ernet.dli.2015.68207">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
