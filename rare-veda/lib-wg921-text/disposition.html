@@ -1,0 +1,1081 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg921-text/disposition.html">
+<link rel="prev" href="a-parable.html">
+<link rel="next" href="on-plants.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. DISPOSITION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-disposition" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. DISPOSITION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1884 -The Sacred Books Of East Vol 21 Of 50 Buddhism The Saddharma Pundarika Or The Lotus Of The True Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lotus-of-the-true-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE LOTUS OF THE TRUE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skilfulfulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SKILFULFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-parable.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A PARABLE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. DISPOSITION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="disposition.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. DISPOSITION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-disposition" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 DISPOSITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="announcement-of-future-destiny.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ANNOUNCEMENT OF FUTURE DESTINY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ANCIENT DEVOTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="destiny-of-the-five-hundred-monks.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DESTINY OF THE FIVE HUNDRED MONKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="destiny-of-ananda-rahula.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DESTINY OF ANANDA, RAHULA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-preacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PREACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apparition-of-a-stupa.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. APPARITION OF A STUPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exertion.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. EXERTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peaceful-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PEACEFUL LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="issuing-of-bodhisattvas.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ISSUING OF BODHISATTVAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-life-of-the-tathagata.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. DURATION OF LIFE OF THE TATHAGATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-piety.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OF PIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meritoriousness-of-joyful-acceptance.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MERITORIOUSNESS OF JOYFUL ACCEPTANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advantages-of-a-religious-preacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. ADVANTAGES OF A RELIGIOUS PREACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sadaparibhuta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SADAPARIBHUTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transcendent-power-of-the-tathagatas.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TRANSCENDENT POWER OF THE TATHAGATAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spells.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SPELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion-of-bhaishagyaraga.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ANCIENT DEVOTION OF BHAISHAGYARAGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gadgadasvara.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. GADGADASVARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-all-sided-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE ALL-SIDED ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ANCIENT DEVOTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="encouragement-of-samantabhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. ENCOURAGEMENT OF SAMANTABHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-disposition" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 DISPOSITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-disposition">Chapter 5: DISPOSITION<a class="headerlink" href="#chapter-5-disposition" title="Permanent link">&para;</a></h1>
+<h2 id="51-disposition">5.1 DISPOSITION<a class="headerlink" href="#51-disposition" title="Permanent link">&para;</a></h2>
+<p>realise the fact that is vanity (or void), purposeall less (or causeless, or unconditioned), and unfixed * have conceived no longing after the Buddha-laws, the divisions ofthe Buddha-fields, the sports 2 of the Bodhi-</p>
+<p>For by having fled out of the sattvas or Tathagatas. triple world, O Lord, we imagined having attained Nirvana, and we are decrepit from old age.</p>
+<p>Hence, O Lord, though we have exhorted other Bodhisattvas and instructed them in supreme perfect enlightenment, we have in doing so never conceived a single</p>
+<p>And just now, O Lord, we are thought of longing.</p>
+<p>also may be hearing from the Lord that disciples predestined to supreme perfect enlightenment.</p>
+<p>astonished and amazed, and deem it a great are gain, O sudden, we have to-day, on a</p>
+<p>Lord, that heard from the Lord a voice such as we never heard</p>
+<p>We have acquired a magnificent jewel, O before.</p>
+<p>We had not sought, Lord, an incomparable jewel.</p>
+<p>nor required so magnor searched, nor expected, has become nificent a jewel.</p>
+<p>us 3 clear it has become clear to us, O Sugata. Lord is a case, O if a certain man went</p>
+<p>Lord,<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">1</a></sup><sup id="fnref:p145-2"><a class="footnote-ref" href="#fn:p145-2">2</a></sup><sup id="fnref:p145-3"><a class="footnote-ref" href="#fn:p145-3">3</a></sup> IOO away from his father and betook himself to some other there foreign parts for place.</p>
+<p>lives many years, twenty or thirty or forty or fifty. course of time the one (the father) becomes a great man</p>
+<p>; the other (the son)</p>
+<p>is poor in seeking a livelihood for the sake of food and clothing he roams in directions and goes to some place, whereas his all</p>
+<p>The latter has father removes to another country. much wealth, gold, corn 1</p>
+<p>&gt; treasures, and granaries possesses much silver, many and</p>
+<p>(wrought)</p>
+<p>gold gems, pearls, lapis lazuli, conch shells, and stones (?), many and male and gold slaves corals, silver;</p>
+<p>for menial work and journeymen female, servants cows, and rich elephants, horses, carriages,</p>
+<p>He keeps a large retinue; has his money sheep.</p>
+<p>and invested great does territories 2 great agriculture, and things in business, money-lending, commerce. In course of time, Lord, that poor man, in quest of food and clothing, roaming through villages, towns, provinces, kingdoms, and boroughs, royal capitals, place where father, the owner of reaches the his much wealth and gold, treasures and granaries,</p>
+<p>Now poor mans the</p>
+<p>Lord, the residing.</p>
+<p>father, of much owner and and wealth treasures gold, granaries, who was had residing that town, always and ever been thinking of the son he had ago, but he gave no fifty years utterance lost his thoughts before others, and was only pining in</p>
+<p>I am himself and advanced thinking aged, old,<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">4</a></sup><sup id="fnref:p146-2"><a class="footnote-ref" href="#fn:p146-2">5</a></sup></p>
+<p>IOI years, and possess abundance bullion, gold, money and corn, treasures and granaries, but have no son.</p>
+<p>It is to be feared lest death shall overtake me and</p>
+<p>Repeatedly he was this perish unused.</p>
+<p>all</p>
+<p>\: O how happy should thinking of that son were my son to enjoy this mass of wealth Meanwhile, Lord, the poor man in search of food and clothing was gradually approaching the house of rich man, the owner of abundant bullion, gold, the</p>
+<p>And the money and corn, treasures and granaries. father of the poor man happened to sit at the door of his house, surrounded and waited upon by a great crowd of Brdhmans, Kshatriyas, VaLsyas, and .Stidras; he was sitting on a magnificent throne with a footstool decorated with gold and silver, while dealing with hundred thousands of ko^is of gold-pieces, and fanned with a chowrie, on a spot under an extended pearls and flowers and adorned awning inlaid with with hanging garlands of jewels sitting (in short) in</p>
+<p>The his own great pomp.</p>
+<p>poor man,</p>
+<p>Lord, saw such pomp door of the father the sitting house, surrounded great crowd with of people</p>
+<p>The poor man and doing a householders business.</p>
+<p>terrified, alarmed, seized with a feeling frightened, over the body, and agitated of horripilation all</p>
+<p>Unexpectedly have mind, thus:</p>
+<p>here reflects like me in with a king or grandee.</p>
+<p>People fallen let me go have nothing to do here in the street</p>
+<p>I am find food and clothing of the poor likely to</p>
+<p>Let me no longer tarry at without much difficulty.</p>
+<p>I be taken forced labour or this place, lest incur some other injury. Thereupon, Lord, the poor man quickly departs, does not tarry from of a runs fear series off, 102</p>
+<p>But man, supposed dangers.</p>
+<p>the rich sitting throne at the door of his mansion, has recogthe sight, in consequence whereof nised his son at first spirits, charmed, high delighted, content,</p>
+<p>He thinks</p>
+<p>\: Wonfilled with joy and cheerfulness. derful! he who enjoy plenty of bullion, this gold, money and corn, treasures and granaries, has</p>
+<p>He of whom</p>
+<p>I have been thinking been found!</p>
+<p>I am is here now that again and again, old, aged, advanced in years. At the same time, moment, and instant, Lord, he despatches couriers, to whom he says</p>
+<p>\: Go, sirs, and quickly fetch me that man.</p>
+<p>The fellows thereon full speed and overtake all run poor the forth man, who, frightened, terrified, alarmed, seized with a feeling of horripilation all over his body, agitated in mind, utters a lamentable cry of distress, screams, and exclaims</p>
+<p>I have given you no</p>
+<p>But offence. the fellows drag the poor man, however lamenting, with them. violently frightened, terrified, alarmed, seized with of horripilation feeling all thinks by body, and over mind, agitated his</p>
+<p>I shall be punished with capital himself</p>
+<p>I fear lest</p>
+<p>He faints away, and falls</p>
+<p>I am punishment 1 lost.</p>
+<p>His father dismayed and near dethe earth. spondency 2 says to those fellows: Do not carry 3 the<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">6</a></sup><sup id="fnref:p148-2"><a class="footnote-ref" href="#fn:p148-2">7</a></sup><sup id="fnref:p148-3"><a class="footnote-ref" href="#fn:p148-3">8</a></sup></p>
+<p>103 man in that manner.</p>
+<p>With these words he sprinkles him cold water without addressing him with any-</p>
+<p>For householder knows the poor that further.</p>
+<p>disposition l and his own man's humble elevated feels that the man yet he position his son. The conceals from householder,</p>
+<p>Lord, skilfully every one that calls one of his his son. servants and says to him</p>
+<p>\: Go, sirrah, and tell that poor man</p>
+<p>\: Go, sirrah, whither thou likest</p>
+<p>; thou art</p>
+<p>The servant obeys, approaches the poor man free. and tells him</p>
+<p>\: Go, sirrah, whither thou likest</p>
+<p>; thou</p>
+<p>The poor man is astonished and amazed art free.</p>
+<p>these words;</p>
+<p>that spot and at hearing leaves wanders to the street of the poor in search of food and to attract him the house-</p>
+<p>In order clothing.</p>
+<p>He employs for it holder practises an able device* two men ill-favoured and of little splendour 2 says he, go to the man you saw in this place hire him in your own name for a double daily fee, and order him to do work here in my house.</p>
+<p>And if he</p>
+<p>\: What work</p>
+<p>I have tell him to do ? asks shall</p>
+<p>The two Help heap of clearing the dirt.</p>
+<p>A would-be lect. anayeyur) iti.</p>
+<p>has anayata, correction (var. at any rate a blunder, because dnayantu would be required.</p>
+<p>The original reading may have been anayishur, in common Sanskrit</p>
+<p>Quite different is the reading, atha khalu sa daridradnaishur. purusham anayantv enazrc jitalena, &amp;c,<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">9</a></sup><sup id="fnref:p149-2"><a class="footnote-ref" href="#fn:p149-2">10</a></sup><sup id="fnref:p149-3"><a class="footnote-ref" href="#fn:p149-3">11</a></sup><sup id="fnref:p149-4"><a class="footnote-ref" href="#fn:p149-4">12</a></sup><sup id="fnref:p149-5"><a class="footnote-ref" href="#fn:p149-5">13</a></sup></p>
+<p>saddharma-pujvdarJka. 104 fellows go and seek the poor man and engage him for such work as mentioned.</p>
+<p>Thereupon the two fellows conjointly with the poor man clear the heap in the house for the daily pay they receive of dirt from the rich man, while they take up their abode in a hovel of straw 1 in the neighbourhood of the</p>
+<p>And rich man beholds rich man's dwelling.</p>
+<p>that through a window his own son clearing the heap of is anew struck with wonder dirt, at which sight he and astonishment. Then the householder descends from his mansion, off his wreath and ornaments, parts with lays his clean, and gorgeous attire, puts on dirty soft, raiment, takes a basket in his right hand, smears his son, whom he body and with goes dust, his afar, and thus addresses greets from</p>
+<p>Please, take the baskets and without delay remove the dust. this device he manages to speak to his son, to have a talk with him and say</p>
+<p>Do, sirrah, remain here in my service not go again to another place will give thee extra pay, and whatever thou wantest thou mayst confidently ask me, be it the price of a pot, a boiler or wood 2</p>
+<p>, or be pot, a smaller it the<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">14</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">15</a></sup></p>
+<p>IO5</p>
+<p>I have got an old price of salt, food, or clothing.</p>
+<p>it, ask me for cloak, man if thou shouldst want</p>
+<p>Any utensil of such sort 1</p>
+<p>, when thou I will give wantest to have will give thee.</p>
+<p>ease,</p>
+<p>; look upon me as</p>
+<p>I were thy father, for fellow am older and thou art younger, and thou hast rendered me much service by clearing this heap of dirt, and as long as thou hast been in my service thou shown never nor showing hast wickedness, art have crookedness, arrogance, or hypocrisy;</p>
+<p>disin thee no vice all of such as are comcovered</p>
+<p>From hencemonly seen other man-servants.</p>
+<p>like my own art to me forward thou son. From that time, Lord, the householder, addresses the poor man by the name of son, and the latter in presence of the householder as son feels this manner, Lord, the householder his father.</p>
+<p>his son employs him for affected with longing for the clearing of the heap of dirt during twenty years, at the end of which the poor man feels quite at ease in the mansion to go in and out, though he continues taking his abode in the hovel of straw 2 After a while, Lord, the householder sick, falls and feels that the time of his death is near at hand. He says to the poor man</p>
+<p>\: Come hither, man, I possess abundant bullion, gold, money and corn, treasures</p>
+<p>I am very sick, and wish to have one and granaries. upon whom to bestow (my wealth)</p>
+<p>; by whom it is to be received, and with whom is to be deposited 3</p>
+<p>I am the</p>
+<p>For in the same manner as Accept</p>
+<p>It seems to me that this refers to ku#^a, &amp;c.<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">16</a></sup><sup id="fnref:p151-2"><a class="footnote-ref" href="#fn:p151-2">17</a></sup> 106 owner thou, but thou shalt not suffer it, so art anything of it to be wasted. And so, Lord, the poor man accepts the abundant bullion, gold, money and corn, treasures and granaman, but himself he ries of the is quite rich for it, and requires nothing from it, not indifferent even so much as the price of a prastha of flour ; he the same hovel of straw and continues living considers himself as poor as before. After a while, householder</p>
+<p>Lord, the perceives able to save, mature and mentally his son that developed</p>
+<p>; that in the consciousness of his nobility he feels abashed, ashamed, disgusted, when thinking</p>
+<p>The former death poverty.</p>
+<p>time his his approaching, he sends for the poor man, presents him to a gathering of his relations, and before the king or kings peer and in the presence of citizens and makes speech country-people the following this is my own son, by me begot- Hear, gentlemen</p>
+<p>It is now fifty years that he disappeared from ten. such and such a town.</p>
+<p>is called so and so, and myself am called so and so.</p>
+<p>In searching after him</p>
+<p>He is my son, I have from that town come hither. I am his father.</p>
+<p>To him all my revenues 1</p>
+<p>I leave all my personal and shall he private) wealth acknowledge (his own). The this speech was poor man,</p>
+<p>Lord, hearing astonished and amazed;</p>
+<p>thought by himself: Unexpectedly have obtained gold, this bullion, money and corn, treasures and granaries. Even so, O Lord, do we represent the sons of the 1 The terms enough, ya£ used remarkably the text are, kaskin mamopabhogo'sti, which seems to differ from the following ya^a me kiil^id asti pratyatmakaw dhanaw.</p>
+<p>I07</p>
+<p>\: Ye are Tathagata, and the Tathagata says to us householder were the sons, did. oppressed, O</p>
+<p>Lord, with three viz. the difficulties, difficulty of pain, the difficulty of conceptions 1</p>
+<p>, the and difficulty of transition in the evolution) worldly whirl we were to what is low 2 disposed Then have we been prompted by the Lord to ponder on the numerous inferior laws (or conditions, things)</p>
+<p>Once directed to that are similar to a heap of dirt. them we have been practising, making efforts, and seeking for nothing but Nirvana as our fee 3 were content, O</p>
+<p>Lord, with the Nirvana obtained, to have gained much and thought at the hands of the Tathagata because of our having applied ourpractised, and made selves to these laws, efforts. But the Lord takes no notice of us, does not mix with us, nor tell us that this treasure of the Tathagatas knowledge us, though shall belong the Lord skilfully appoints us as heirs to this treasure of the knowledge of the Tathagata. And we, O Lord, it, because we are not (impatiently) longing to enjoy deem it a great gain already to receive from the</p>
+<p>We preach to the Bodhi- Lord Nirv&amp;/za as our fee.</p>
+<p>Mahasattvas sublime sermon about the sattvas</p>
+<p>Tathagata; we knowledge show, the explain,</p>
+<p>Tathagata, O demonstrate the knowledge the</p>
+<p>For the Tathagata by Lord, without longing.</p>
+<p>his disposition, whereas we ourskilfulness knows our selves do not know, nor apprehend.<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">18</a></sup><sup id="fnref:p153-2"><a class="footnote-ref" href="#fn:p153-2">19</a></sup><sup id="fnref:p153-3"><a class="footnote-ref" href="#fn:p153-3">20</a></sup><sup id="fnref:p153-4"><a class="footnote-ref" href="#fn:p153-4">21</a></sup><sup id="fnref:p153-5"><a class="footnote-ref" href="#fn:p153-5">22</a></sup> I08 reason that the Lord just now tells us that we are to him as sons 1</p>
+<p>, and that he reminds us of being heirs</p>
+<p>For the Tathagata.</p>
+<p>the case stands thus</p>
+<p>2 to the Tathagata, but low (or humble) are as sons</p>
+<p>; the Lord of disposition 3 perceives the strength of our disposition and applies to us the denomination are, however, charged with a of Bodhisattvas double office in so far as in presence of Bodhisattvas we are called persons of low disposition and at the same time have to rouse them to Buddha-enlightenment</p>
+<p>Knowing the strength of our disposition the Lord has thus spoken, and in this way, O Lord, do that we have unexpectedly and say obtained without longing the jewel of omniscience, which we did not desire, nor seek, nor search after, nor expect,</p>
+<p>; and that inasmuch as we are the sons nor require of the Tathigata.</p>
+<p>venerable Mahd-Kaiyapa that occasion the uttered the following stanzas i* We are stricken with wonder, amazement, and rapture at hearing a voice 4 it is the lovely voice, the leaders voice, that so unexpectedly we hear to-day.</p>
+<p>In a short moment we have acquired a great heap of precious jewels such as we were not thinking of, nor requiring.</p>
+<p>All of us are astonished to hear</p>
+<p>It is like (the history of) a young 5 person who, seduced by foolish people, went away from his father and wandered to another country far distant.<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">23</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">24</a></sup><sup id="fnref:p154-3"><a class="footnote-ref" href="#fn:p154-3">25</a></sup><sup id="fnref:p154-4"><a class="footnote-ref" href="#fn:p154-4">26</a></sup><sup id="fnref:p154-5"><a class="footnote-ref" href="#fn:p154-5">27</a></sup><sup id="fnref:p154-6"><a class="footnote-ref" href="#fn:p154-6">28</a></sup></p>
+<p>109 4. The father was sorry to perceive that his son had run away and in his sorrow roamed the country in all directions during no less than fifty years.</p>
+<p>of his son he came to some great search city, where he built a house and dwelt, blessed with all that can gratify the five senses. 6. He had plenty of bullion and gold, money and shells, stones (?), and coral corn, conch elephants, horses, and footboys</p>
+<p>; cows, cattle, and sheep male revenues, landed</p>
+<p>Interests, properties and female slaves and a great number of servants was highly honoured by thousands of ko/is and a constant favourite of the kings. 8. The citizens bow to him with joined hands, as districts; many the the well villagers rural merchants come to him, (and) persons charged with numerous affairs</p>
+<p>In such way the man becomes wealthy, but he years, and he passes aged, advanced gets old, days and nights always sorrowful in mind on account of his son.</p>
+<p>' It is fifty years since that foolish son has run</p>
+<p>I have got plenty of wealth and the hour of away. my death draws near/ 11. Meanwhile that foolish son is wandering from village to village, poor and miserable, seeking food and clothing. 12. When begging, he at one time gets something,</p>
+<p>He grows lean another time he does his not.</p>
+<p>, the unwise boy, while his body travels 2 is vitiated with scabs and itch.<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">29</a></sup><sup id="fnref:p155-2"><a class="footnote-ref" href="#fn:p155-2">30</a></sup> IIO</p>
+<p>In course of time he in his rovings reaches the town where his father is living, and comes to his father s mansion to beg for food and raiment. 14. And the wealthy, rich man happens to sit at canopy expanded door on under a the throne in the sky and surrounded with many hundreds of living beings. 15. His trustees stand round him, some of them counting money some and writing bullion, bills, some lending money on interest. 16. The poor man, seeing the splendid mansion himself: Where of the householder, thinks within</p>
+<p>This man must king or a here ? grandee. 17. Let me not incur some injury and be caught</p>
+<p>With forced these labour.</p>
+<p>reflections hurried away inquiring after the road to the street of the poor. 18. The rich man on is glad to see the throne his own son, and despatches messengers with the that poor man. order to fetch 19. The messengers immediately seize the man, but he is no sooner caught than he faints away (as he</p>
+<p>\: These are certainly executioners who have thinks) approached me</p>
+<p>; what do</p>
+<p>I want clothing or food ? 20. On seeing it, the rich, sagacious man* (thinks): This ignorant and stupid person is of low disposiin my magnificence 1 y nor tion and will have no faith</p>
+<p>I am his father. believe that 21. Under those circumstances he orders persons a word known from classic Sanskrit and not wanting in Buddhistic Sanskrit, as appears from Lalita-vistara, p. 39.<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">31</a></sup> of low character, crooked, one-eyed, maimed, ill-clad, and blackish to go and search that man who shall do menial work.</p>
+<p>' Enter my service and cleanse the putrid heap of dirt, replete with faeces and urine</p>
+<p>I will give thee a double salary' (are the words of the message). 23. On hearing this call the poor man comes and</p>
+<p>; he takes up his abode there cleanses the said spot in a hovel 2 near the mansion.</p>
+<p>man</p>
+<p>The him observes rich continually is my the windows</p>
+<p>There through</p>
+<p>(and thinks):</p>
+<p>engaged in a low son occupation 3 cleansing the heap of dirt. 25. Then he basket, puts on descends, takes</p>
+<p>He chides dirty garments, and goes near the man.</p>
+<p>\: Thou dost not perform thy work. him, saying</p>
+<p>I will give thee double salary and twice more</p>
+<p>I will give thee food with salt, ointment for the feet potherbs, and, besides, a cloak. 27. So he chides him at the time, but afterwards he wisely conciliates 4 him (by saying)</p>
+<p>\: Thou dost thy work very well, indeed; thou art my son, surely; there is no doubt of it.</p>
+<p>Little by little he makes the man enter the him house, and employs service his for fully twenty years, in the course of which time he succeeds in inspiring him with confidence. 29. At the same time he lays up in the house</p>
+<p>It is with this word, kr/sh^aka, that durvar^a above, p. 103, must agree.<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">32</a></sup><sup id="fnref:p157-2"><a class="footnote-ref" href="#fn:p157-2">33</a></sup><sup id="fnref:p157-3"><a class="footnote-ref" href="#fn:p157-3">34</a></sup><sup id="fnref:p157-4"><a class="footnote-ref" href="#fn:p157-4">35</a></sup><sup id="fnref:p157-5"><a class="footnote-ref" href="#fn:p157-5">36</a></sup> 112 the sum pearls, and crystal, draws up gold, total, and his mind with is always occupied that all property. 30. The ignorant man, who is living outside the in a hovel, cherishes no other ideas mansion, alone but of poverty, and thinks to himself</p>
+<p>\: Mine are no such possessions 31. The rich man perceiving this of him (thinks): My son has arrived the consciousness of being</p>
+<p>He calls together a gathering of his friends noble.</p>
+<p>I will give all my property and relatives (and says) to this man.</p>
+<p>In the midst of the assembly where the king, many merchantmen and were burghers, citizens, is my son whom present, he speaks</p>
+<p>This thus lost a long time ago.</p>
+<p>is now fully fifty years—and twenty years</p>
+<p>I have seen him—that he more during which disappeared from such and such a place and that in his</p>
+<p>I came to this place. search 34. He all my property;</p>
+<p>is owner to him let him do with it all and entirely it what he leave</p>
+<p>I give him my whole family property. wants 35. And the (poor) man is struck with surprise remembering low his former poverty, his disposition and as he receives those good things of his</p>
+<p>\: Now fathers and the family property, he thinks a happy man.</p>
+<p>leader, who knows manner has the like our low disposition (or position), not declared to us 'Ye shall become Buddhas/ but, 'Ye are, certainly, my disciples and sons.'<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">37</a></sup> 37. And the Lord of the world enjoins us</p>
+<p>\: Teach, Kasyapa, the superior path to those that strive to summit highest enlightenment, attain the the become path which they following are Buddhas. 38. Being thus ordered by the Sugata, we show to many Bodhisattvas of great might 1 the path means of myriads of ko/is of illustrations and proofs. 39. And by hearing us the sons of £ina realise attain enlightenment, and that eminent path that they are that case receive the prediction become Buddhas this world.</p>
+<p>is the work we are doing strenuously 2 40. Such preserving this law-treasure and revealing it to the sons of £rina, in the manner of that man who had deserved the confidence of that (other man).</p>
+<p>Yet, though we diffuse the Buddha-treasure 3 we feel ourselves to be poor</p>
+<p>; we do not require the yet, at the same time, knowledge of the Crina, and we reveal 42. We fancy an individual 4 Nirvi^a;</p>
+<p>so far, no</p>
+<p>; nor do we ever further does our knowledge reach rejoice at hearing of the divisions of Buddha-fields.</p>
+<p>All these laws are faultless, unshaken, exempt destruction and commencement from</p>
+<p>; but there</p>
+<p>When we hear no law 5 in them.</p>
+<p>this, however, we cannot believe 6<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">38</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">39</a></sup><sup id="fnref:p159-3"><a class="footnote-ref" href="#fn:p159-3">40</a></sup><sup id="fnref:p159-4"><a class="footnote-ref" href="#fn:p159-4">41</a></sup> 114 44. We have put aside all aspiration to superior</p>
+<p>; never have we Buddha-knowledge a long time ago</p>
+<p>This is the last and decisive devoted ourselves to it. word spoken by the Gina.</p>
+<p>In this bodily existence, closing with Nirvi^a, we have continually accustomed our thoughts the void; we have been from released the evils of the triple world we were suffering from, and have accomplished the command of the £ina. 46. To whom(soever) among the sons of £ina who in this world are on the road to superior enlightenment we revealed (the law we law), and whatever taught, we never had any predilection</p>
+<p>1 for 47. And the Master of the world, the</p>
+<p>Self-born one, takes no notice of us, waiting his time; he does</p>
+<p>, as he not explain the real connection of the things 2 is testing our disposition. 48. Able in applying devices at the right time,</p>
+<p>' Be constant rich man (he in sub-like that says)</p>
+<p>to those who are duing your low disposition/ and subdued he gives his wealth.</p>
+<p>is a very difficult task which the Lord of the world in which he is performing,</p>
+<p>(a task)</p>
+<p>disskilfulness, when he tames his sons plays his low disposition and thereupon imparts to them his knowledge. 50. On a sudden have we to-day been seized with surprise, just as the poor man who acquired riches now for the first time have we obtained the fruit under the rule of Buddha, (a fruit) as excellent as faultless. 51. As we have always observed the moral pre- 1 Sprz'ha.</p>
+<p>One may never were also partial translate, to it/ 2 Bhutapadarthasandhi. cepts under the rule of the Knower of the world, we now receive the fruit of that morality which we have formerly practised. 52. Now have we obtained the egregious, haland lowed 1 of our having exalted, perfect fruit observed an excellent and pure life under spiritual the rule -of the Leader. 53. Now, O Lord, are we disciples, and we shall proclaim supreme enlightenment everywhere, reveal the word of enlightenment, by which we are formidable disciples 2</p>
+<p>, O Lord 54. Now have we become Arhats 3</p>
+<p>; and deserving of the worship of the world, including the gods, M&amp;ras and Brahmas, in short, of all beings 4 55. Who is there, even were he to exert himself thee, who thwart during of ^Eons, able ko/is in this world of mortals such accomplishes difficult things as those, and others even more difficult 5 ?<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">42</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">43</a></sup><sup id="fnref:p161-3"><a class="footnote-ref" href="#fn:p161-3">44</a></sup><sup id="fnref:p161-4"><a class="footnote-ref" href="#fn:p161-4">45</a></sup> Il6</p>
+<p>It would be offer resistance with difficult hands, feet, head, shoulder, or breast, (even were one to try) during as many complete ^Eons as there are grains of sand in the Ganges. 57. One may charitably give food, soft and solid, clothing, drink, a place for sleeping and sitting, with may one monasteries coverlets build clean after furnishing them with double sandal-wood, and pieces of fine white muslin 1 present them 58. One may be assiduous in giving medicines of various kinds to the sick, in honour of the Sugata one may spend alms during as many JEons as there are grains of sand in the Ganges—even then one will not be able to offer resistance 2 59. Of sublime nature, unequalled power, miracuthe strength of patience lous might, firm is the Buddha</p>
+<p>; a great ruler is the 6rina, free from imper-</p>
+<p>The ignorant cannot bear (or understand) fections. such things as these 3 60. Always returning, he preaches law the those whose course (of is conditioned 4</p>
+<p>, he, the life) Lord of the law, the Lord of all the world, the great</p>
+<p>, the Chief among the leaders of the world. Lord 5 The Buddha is here clearly Dharmara^a, Yama, the chief of Arhats, or Manes, the personification of death.<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">46</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">47</a></sup><sup id="fnref:p162-3"><a class="footnote-ref" href="#fn:p162-3">48</a></sup><sup id="fnref:p162-4"><a class="footnote-ref" href="#fn:p162-4">49</a></sup><sup id="fnref:p162-5"><a class="footnote-ref" href="#fn:p162-5">50</a></sup><sup id="fnref:p162-6"><a class="footnote-ref" href="#fn:p162-6">51</a></sup></p>
+<p>Fully aware of the circumstances (or places)</p>
+<p>beings he indicates duties, so multitheir</p>
+<p>(all) farious, and considering the variety of their dispolaw the with thousands inculcates sitions arguments. 62. He, the Tathagata, who is fully aware of the and course beings preaches individuals, all while multifarious law, pointing superior this enlightenment.</p>
+<p>CHAPTER Thereupon</p>
+<p>Lord addressed the the venerable Maha-Kasyapa and the other senior great disciples, and said</p>
+<p>\: Very well, very well, Ka^yapa</p>
+<p>; you have done very well to proclaim the real qualities of the</p>
+<p>They are Tath&amp;gata.</p>
+<p>the real the qualities Tathagata, Ka^yapa, but he has many more, innumerable, incalculable, the end of which it would be difficult to reach, even were one to continue enume-</p>
+<p>The Tatharating them for immeasurable ^Eons. gata, Ka^yapa, is the master of the law, the king,</p>
+<p>And whatever law for lord, and master of all laws. any been case has</p>
+<p>Tathagata, instituted the remains unchanged.</p>
+<p>laws, KcUyapa, have been</p>
+<p>All instituted by the Tathagata.</p>
+<p>his Tathaaptly them gata-wisdom has such instituted manner that all those laws finally lead to the stage of those who know all 1</p>
+<p>The Tathagata also dis-</p>
+<p>The Tathatinctly knows the meaning of all laws. gata, the Arhat, &amp;c.</p>
+<p>is possessed of the faculty of laws, possessed of the highest perpenetrating all fection of knowledge, so that he is able to decide to display the knowledge of the able laws, all all-knowing, impart the knowledge of the all-knowing,<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">52</a></sup></p>
+<p><em>Scan pages 145–164 of the <a href="https://archive.org/details/wg921">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p145-1">
+<p>Sunyatanimitt&amp;pra/nhitazrc sarvam.</p>
+<p>The commentary on Dhammapada,</p>
+<p>(p. 281), gives an explanation of the Pali</p>
+<p>ver. 92</p>
+<p>His terms su^wata, animitta, and appawihita.</p>
+<p>interpretation</p>
+<p>In the verse referred to we</p>
+<p>artificial to be of much is too</p>
+<p>use. find sugata</p>
+<p>till we</p>
+<p>find such</p>
+<p>as an</p>
+<p>adjective, but</p>
+<p>apparently</p>
+<p>safer to doubt</p>
+<p>existence an adjective</p>
+<p>in another</p>
+<p>place,</p>
+<p>its</p>
+<p>to my</p>
+<p>not</p>
+<p>Apra/nhita</p>
+<p>apprehension,</p>
+<p>unfixed, altogether.</p>
+<p>it may also mean fixed beforehand, not determined providentially; unpremeditated.&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-2">
+<p>Or, display of magical phenomena.&#160;<a class="footnote-backref" href="#fnref:p145-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-3">
+<p>Pratibhati no</p>
+<p>correction has pratilabhino,</p>
+<p>a would-be</p>
+<p>pronoun</p>
+<p>because</p>
+<p>with</p>
+<p>reading</p>
+<p>the which</p>
+<p>inadmissible,</p>
+<p>this vayam cannot be</p>
+<p>out.</p>
+<p>left&#160;<a class="footnote-backref" href="#fnref:p145-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>Dhanya, wanting in some [Skt.]&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-2">
+<p>Maha^-anapadeshu dhanika^.</p>
+<p>The translation is doubtful the words may as well mean, a creditor of people at large.&#160;<a class="footnote-backref" href="#fnref:p146-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>According</p>
+<p>If we</p>
+<p>vadhyadawd'ya^.</p>
+<p>reading</p>
+<p>read</p>
+<p>the vadhyo da^^/ya^, the rendering would be, executed or punished</p>
+<p>Cf. stanza 19 below. (fined).&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-2">
+<p>Vishatftfa^a s&amp;dasanne Msya sa pita bhavet;</p>
+<p>var. lect. v. sy&amp;d dsanna^^a Hsya</p>
+<p>Both readings are corrupt</p>
+<p>s. p. b.</p>
+<p>The</p>
+<p>final e of asanne have to read sddasanna^^a.</p>
+<p>is likely to be a remnant of the original Mdgadhi (not Pali) text, the e being the nom. case sing, of masculine words in a.&#160;<a class="footnote-backref" href="#fnref:p148-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-3">
+<p>Ma bhavanta enaw (var. lect. evaw) purusham ayishur&#160;<a class="footnote-backref" href="#fnref:p148-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>thereupon</p>
+<p>iti tarn he (the rich man) ordered the poor man to be brought before him and,' &amp;c.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-2">
+<p>Here and repeatedly</p>
+<p>in the sequel the term hinadhimuktata would much better be rendered by&#160;<a class="footnote-backref" href="#fnref:p149-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-3">
+<p>humble or low position/&#160;<a class="footnote-backref" href="#fnref:p149-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-4">
+<p>Durvartf&amp;v alpau^askau.</p>
+<p>The idiomatic meaning of durvar#a</p>
+<p>is 'having a bad complexion or colour</p>
+<p>(e.g. from</p>
+<p>ill</p>
+<p>The health) and</p>
+<p>vigour/</p>
+<p>artificial or</p>
+<p>so-called</p>
+<p>vitality or</p>
+<p>little etymological meaning may be,&#160;<a class="footnote-backref" href="#fnref:p149-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-5">
+<p>of bad caste and of little splendour</p>
+<p>see, however, below at stanza 21. or majesty;'&#160;<a class="footnote-backref" href="#fnref:p149-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>The [Skt.] vary considerably, and are moreover inconsistent</p>
+<p>One has gr/haparisare ka/atheir readings of this word.</p>
+<p>another, g. kapa/aiiku/ik&amp;yaw (r. ka/apali° pallikuw^ikaya;</p>
+<p>third, grz'hapatisakare or ka/opali°); a</p>
+<p>(mere</p>
+<p>nonsense</p>
+<p>for gr/haparisare)</p>
+<p>ka/apalikuii^ik&amp;ya^.</p>
+<p>Paliku/ik&amp;</p>
+<p>evidently a variation of upariku/i, pali being a Magadhi form for</p>
+<p>The pari, or the Prakrit of prati or pari.</p>
+<p>is clearly wrong. Ka/a may mean mat, straw, and boards.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>The rendering of this passage is doubtful.</p>
+<p>Burnouf takes the words pot (kunds),</p>
+<p>small pot (ku^Jika), boiler (sthalika), and k&amp;shMa</p>
+<p>He may be</p>
+<p>right, though</p>
+<p>to denote measures.</p>
+<p>in the absence of sufficient evidence for kash/^a denoting a measure or value, I thought it safer to take the word in the usual sense.&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>Here ka/apalikun^e, var. lect. ka/akapalliku#£e andka/apa/ikuw^ikay&amp;m.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-2">
+<p>[Skt.] ya££a nidh&tavyam; we have to read yatra&#160;<a class="footnote-backref" href="#fnref:p151-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>It is for this very&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-2">
+<p>Sazrcskara, which also means&#160;<a class="footnote-backref" href="#fnref:p153-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-3">
+<p>(transitory) impressions (mental and moral).'&#160;<a class="footnote-backref" href="#fnref:p153-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-4">
+<p>Hinadhimukta.&#160;<a class="footnote-backref" href="#fnref:p153-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-5">
+<p>Divasamudrd, implying the notion of the fee being paid at the end of the day.&#160;<a class="footnote-backref" href="#fnref:p153-5" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>And, the Lord's real sons.&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>And, the Tathagata' s real sons.&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-3">
+<p>Or call.&#160;<a class="footnote-backref" href="#fnref:p154-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-4">
+<p>Rather, position.&#160;<a class="footnote-backref" href="#fnref:p154-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-5">
+<p>Bala, the word used in the</p>
+<p>text, may mean young as well as&#160;<a class="footnote-backref" href="#fnref:p154-5" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-6">
+<p>par une</p>
+<p>Burnouf translates bala^anena by ignorant and</p>
+<p>foolish. troupe d'enfants/&#160;<a class="footnote-backref" href="#fnref:p154-6" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>Bahuhi karyehi krz't&amp;dhikara/&#36;.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-2">
+<p>For parasara^eshu of the [Skt.]</p>
+<p>I read parisara/zeshu,&#160;<a class="footnote-backref" href="#fnref:p155-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>Or, have no liking for my magnificence</p>
+<p>; the term used in the text, sraddadhati, admitting of both interpretations.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>Here nive,ranasyopalikuw£ake, var. ect°kunkike.&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-2">
+<p>Hin&dhimukta; one might render&#160;<a class="footnote-backref" href="#fnref:p157-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-3">
+<p>placed in a low or humble position/ but&#160;<a class="footnote-backref" href="#fnref:p157-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-4">
+<p>disposition ' would seem out of place.&#160;<a class="footnote-backref" href="#fnref:p157-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-5">
+<p>Sazrajleshayate.&#160;<a class="footnote-backref" href="#fnref:p157-5" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>Rather, position.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>Mahabala</p>
+<p>this term is obviously intended to be synonymous with mahasattva.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>Tayin, which here I have ventured</p>
+<p>( strenuous,'</p>
+<p>to render by on the strength of Pacini</p>
+<p>I, 3, 38, where we learn that t ay ate, like kram ate, denotes making progress, going on successfully.&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-3">
+<p>One MS. ghosha, call, instead of kosha.</p>
+<p>I. e. moral law.</p>
+<p>I. e. separate.&#160;<a class="footnote-backref" href="#fnref:p159-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-4">
+<p>And, we cannot approve, agree.&#160;<a class="footnote-backref" href="#fnref:p159-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>*Santa, also, tranquil, ever free from disturbance.&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>Sr&amp;vaka bhishmakalpa.</p>
+<p>This may be rendered 'disciples</p>
+<p>Now</p>
+<p>is well known from the Mahabharata that like Bhishma/ Bhishma, the son of *Santanu, was a great hero and sage, and</p>
+<p>it is by no means impossible that the word used in the text contains an</p>
+<p>According to the dictionaries allusion to that celebrated person. bhishma occurs as an epithet of *Siva.&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-3">
+<p>We may translate it by</p>
+<p>c saints,' but properly arhat means any</p>
+<p>an honoured</p>
+<p>in short, Guru.</p>
+<p>a master,</p>
+<p>personage, worthy, comparing the Greek apxew, apx^Oai, we may infer that one of the</p>
+<p>l a foregoer,' and in a oldest meanings of the word was</p>
+<p>restricted sense, a forefather, a departed one, an ancestor, so that the becoming</p>
+<p>The promian Arhat, an ancestor, and dying comes to be the same.</p>
+<p>is, in my opinion, nent part played by the Arhats</p>
+<p>a remnant of primeval Pit/Y-worship, the chiefest of the ancestors being Dharmara^a, Yama.</p>
+<p>It is difficult not to perceive the true meaning of such passages.&#160;<a class="footnote-backref" href="#fnref:p161-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-4">
+<p>This passage is still more explicit, if possible, than the</p>
+<p>former.&#160;<a class="footnote-backref" href="#fnref:p161-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>Dushyayugehi.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>Even virtuous actions cannot avert death, the tamer of men, the master of gods and men.&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-3">
+<p>Sahanti bdld na im' idris&amp;ni.&#160;<a class="footnote-backref" href="#fnref:p162-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-4">
+<p>Nimitta£ari/za.</p>
+<p>The corresponding</p>
+<p>would</p>
+<p>Sanskrit form</p>
+<p>I am not sure of the meaning of this term. be nimittaMri»&amp;m.&#160;<a class="footnote-backref" href="#fnref:p162-4" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-5">
+<p>ceux qui portent des signes favorables/ which points Burnouf has to a reading nimittadhari^a.&#160;<a class="footnote-backref" href="#fnref:p162-5" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-6">
+<p>I,yvaru sarvaloke, Mahcrvaro;</p>
+<p>he, the Dharmara^a, Yama, &amp;c, is also the same with trvara and Mahewara, well-known epithets of *Siva, the</p>
+<p>destroyer, time, death.&#160;<a class="footnote-backref" href="#fnref:p162-6" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>All-knowing ' is one of the most frequent euphemistic phrases</p>
+<p>Hence all-knowing (sarva^wa) to denote the state of the dead. and knowing nothing (a^-wa) virtually come to the same, and the commentator on Bhagavata-Purawa X, 78, 6 could therefore aptly identify a^-wa and sarva^wa.&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-parable.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. A PARABLE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. A PARABLE
+</div>
+</div>
+</a>
+<a href="on-plants.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. ON PLANTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. ON PLANTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

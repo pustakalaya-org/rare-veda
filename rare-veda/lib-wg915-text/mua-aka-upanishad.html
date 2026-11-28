@@ -1,0 +1,817 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg915-text/mua-aka-upanishad.html">
+<link rel="prev" href="ka77-a-upanishad.html">
+<link rel="next" href="taittiriyaka-upanishad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. MUA^AKA-UPANISHAD - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-muaaka-upanishad" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. MUA^AKA-UPANISHAD
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1884 -The Sacred Books Of East Vol 15 Of 50 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ka77-a-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KA77/A-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. MUA^AKA-UPANISHAD
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="mua-aka-upanishad.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. MUA^AKA-UPANISHAD
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-muaaka-upanishad" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 MUA^AKA-UPANISHAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="taittiriyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. TAITTIRIYAKA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-hadaraivyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. B^/HADARAiVYAKA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svetasvatara-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SVETASVATARA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pra5wa-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRA5WA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maitrayaa-a-brahmaiva-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MAITRAYAA^A-BRAHMAiVA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-muaaka-upanishad" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 MUA^AKA-UPANISHAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-muaaka-upanishad">Chapter 2: MUA^AKA-UPANISHAD<a class="headerlink" href="#chapter-2-muaaka-upanishad" title="Permanent link">&para;</a></h1>
+<h2 id="21-muaaka-upanishad">2.1 MUA^AKA-UPANISHAD<a class="headerlink" href="#21-muaaka-upanishad" title="Permanent link">&para;</a></h2>
+<p>MUA^AKA-UPANISHAD.</p>
+<p>MUA^AKA-UPANISHAD.</p>
+<p>FIRST MUiVZ&gt;AKA.</p>
+<p>First Khanda.</p>
+<p>i. BrahmA was the first of the Devas, the maker of the of the world.</p>
+<p>universe, the preserver told the knowledge of Brahman, the foundation of all knowledge, to his eldest son Atharva 1</p>
+<p>2. Whatever Brahmi told Atharvan, that knowledge of Brahman Atharvan formerly told to Angir; he told it to Satyavaha Bhdradvd^a, and Bhiradvd^a told it in succession to Angiras.</p>
+<p>3. 6aunaka, householder, approached the great</p>
+<p>* Sir, what Angiras respectfully and asked is that through which, if it is known, everything else becomes known ? 4. He said to him</p>
+<p>\: 'Two kinds of knowledge must be known, this is what all who know Brahman tell us, the higher and the lower knowledge.'</p>
+<p>* The lower knowledge is the ifog-veda, Ya^airveda, S&amp;ma-veda, Atharva-veda,</p>
+<p>.Slksha</p>
+<p>(phonetics), Kalpa (ceremonial), Vy&amp;kara/za (grammar), Nirukta (etymology), iOandas (metre), Gyotisha (astronomy) 2<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">1</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">2</a></sup></p>
+<p>MUiVDAKA-UPANISHAD.</p>
+<p>that by which knowledge but higher the the Indestructible (Brahman) is apprehended/</p>
+<p>' That which cannot be seen, nor seized, which has no family and no caste no eyes nor ears, no hands nor omnipresent feet, the the eternal,</p>
+<p>(all-pervading), infinitesimal, that which is imperishable, is which the wise regard as the source of that all beings/</p>
+<p>7. 'As the forth and draws spider sends its thread, as plants grow on the earth, as from every man hairs spring forth on the head and the body, thus does everything arise here from the Indestructible/</p>
+<p>' The Brahman swells by means of brooding</p>
+<p>; hence is produced matter (food) ; from (penance) 2 matter breath 3</p>
+<p>, mind, the true 4</p>
+<p>, the worlds (seven), by men and from works</p>
+<p>(performed the the worlds), the immortal (the effects, rewards, eternal and punishments of works)/</p>
+<p>I translate varaa by caste on account of its conjunction with</p>
+<p>The commentator<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">3</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">4</a></sup></p>
+<p>I KHANDA, 9.</p>
+<p>I MUiVDAKA,</p>
+<p>' From him who perceives all and who knows all, whose brooding (penance) consists of knowledge, from him (the highest Brahman) is born that Brahman</p>
+<p>, name, form 2</p>
+<p>, and matter (food)/<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">5</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">6</a></sup></p>
+<p>MUiVDAKA-UPANISHAD.</p>
+<p>Second Kha^da.</p>
+<p>sacrificial works which i. This is the truth 1</p>
+<p>\: the the hymns poets) saw</p>
+<p>(of the Veda) they</p>
+<p>(the in many ways have been performed in the</p>
+<p>Tretcl</p>
+<p>Practise 3 them diligently, ye lovers of truth, age the world of good is your path that leads this works 4 2. When the fire is lighted and the flame flickers, let a man offer his oblations between the two portions of melted butter, as an offering with faith.</p>
+<p>If a mans Agnihotra sacrifice 6 is not followed<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">7</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">8</a></sup><sup id="fnref:p89-3"><a class="footnote-ref" href="#fn:p89-3">9</a></sup><sup id="fnref:p89-4"><a class="footnote-ref" href="#fn:p89-4">10</a></sup><sup id="fnref:p89-5"><a class="footnote-ref" href="#fn:p89-5">11</a></sup><sup id="fnref:p89-6"><a class="footnote-ref" href="#fn:p89-6">12</a></sup></p>
+<p>I MVNDAKA y 2 KHANDA, the new-moon and sacrifices, by the full-moon four-months' sacrifices, and by the harvest sacrifice, is unattended by guests, not offered all, or without the Vaisvadeva ceremony, or not offered according to rule, then it destroys his seven worlds</p>
+<p>Kail (black), Kar&amp;ll (terrific), Mano^avi (swift</p>
+<p>Sudhtimravama thought),</p>
+<p>Sulohiti</p>
+<p>(very red),</p>
+<p>(sparkling), and</p>
+<p>Sphulinginl the (purple), brilliant VLsvartipl 2 (having all forms), all these playing about are called the seven tongues (of fire).</p>
+<p>If a man performs his sacred works when these shining, and the oblations follow at the flames are right time, then they lead him as sun-rays to where the one Lord of the Devas dwells. 6. Come hither, come hither!</p>
+<p>the brilliant oblations say to him, and carry the sacrificer on the rays speech and of the sun, while they pleasant utter</p>
+<p>' This is thy holy Brahma-world praise him, saying (Svarga), gained by thy good works/</p>
+<p>7. But truth, are those boats, the frail, sacriin which fices, the this lower ceremonial eighteen,</p>
+<p>Fools who praise this as the highest has been told 3 subject again and again good, are to old age and death.<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">13</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">14</a></sup><sup id="fnref:p90-3"><a class="footnote-ref" href="#fn:p90-3">15</a></sup></p>
+<p>MUiVDAKA-UPANISHAD.</p>
+<p>their own</p>
+<p>Fools dwelling in darkness, wise conceit, and puffed up with vain knowledge, go round and round staggering to and fro, like blind men led by the blind</p>
+<p>Children, when they have long lived in ignorance, consider themselves happy.</p>
+<p>Because those who depend on their good works are, owing to their passions, improvident, they fall and become miserable when their life (in the world which they had gained by their good works) is finished.</p>
+<p>sacrifice and good works as the</p>
+<p>Considering fools know no higher good, and having best, these</p>
+<p>(their reward) on enjoyed the height of heaven, gained by good works, they enter again this world or a lower one.</p>
+<p>11. But those 2 who practise penance and faith wise, and the tranquil, living alms, forest, depart free from passion through the sun to where that immortal Person dwells whose nature is imperishable 3</p>
+<p>12. Let a Br&amp;hma^a, after he has examined all worlds which are gained by works, acquire these freedom from</p>
+<p>Nothing that desires.</p>
+<p>eternal all (not made) can be gained by what not eternal</p>
+<p>Let him, in order to understand (made).</p>
+<p>this, take</p>
+<p>Cf. KsJA. Up. II, 5. a According to the commentator, this verse refers to those who know the uselessness of sacrifices and have attained to a knowledge</p>
+<p>They live in the forest as Vanaprasthas of the qualified Brahman. and Sa#myasins, practising tapas, i. e. whatever is proper for their</p>
+<p>The wise state, and jraddha, i. e. a knowledge of Hirawyagarbha. are the learned Gnhasthas, while those who live on alms are those who have forsaken their family.<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">16</a></sup></p>
+<p>I MVNDAKA, 2 KUANDA, fuel in his hand and approach a Guru who is learned and dwells entirely in Brahman.</p>
+<p>13. To that pupil who has approached him spectfully, whose thoughts are not troubled by any desires, and who has obtained peace, the perfect that knowledge</p>
+<p>Brahwise teacher truly told man through which he knows the eternal and true Person.</p>
+<p>MUiVDAKA-UPANISHAD.</p>
+<p>SECOND MtLMOAKA.</p>
+<p>First Khanda.</p>
+<p>As from a blazing fire sparks, i. This is the truth. being like unto fire</p>
+<p>, fly forth a thousandfold, thus are various beings brought forth from the Imperishable, my friend, and return thither also. 2. That heavenly Person is without body, he and both without produced, without not within, breath and without mind, pure, higher than the high Imperishable 2</p>
+<p>3. From him (when entering on creation) is born breath, mind, and all organs of sense, ether, air, light, rater, and the earth, the support of all.</p>
+<p>Fire (the sky) is his head, his eyes the sun and the moon, the quarters his ears, his speech the Vedas disclosed, the wind his breath, his heart the universe; from his feet came the earth</p>
+<p>; he is indeed the inner Self of all things 3</p>
+<p>5. From him comes Agni (fire) 4</p>
+<p>, the sun being the</p>
+<p>; from the moon (Soma) comes rain (Par^*anya) fuel</p>
+<p>; and man gives seed unto the from the earth herbs</p>
+<p>Thus many beings are begotten from the woman. Person (purusha).</p>
+<p>6. From come him</p>
+<p>Sdman,</p>
+<p>Rik, the the the</p>
+<p>Cf. Brth. Ar. II,</p>
+<p>1, 20.<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">17</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">18</a></sup></p>
+<p>I KKANDA y IO.</p>
+<p>II MUiVDAKA,</p>
+<p>DlkshA Ya§nsh, the</p>
+<p>(initiatory sacrifices rites), all and offerings of animals, and the fees bestowed on sacrificer, and the worlds, priests, the year too, the in which the moon shines brightly and the sun.</p>
+<p>7. From him the many Devas too are begotten, the S&amp;dhyas (genii), men, cattle, birds, the up and down breathings, rice and corn (for sacrifices), penance, faith, truth, abstinence, and law. 8. The seven senses (pra^a) also spring from him, the seven lights (acts of sensation), the seven kinds of fuel (objects by which the senses are lighted), the seven seven sensation), these</p>
+<p>(results sacrifices senses, the worlds deterworlds (the places of the mined by in which senses move, the senses)</p>
+<p>the which rest in the cave (of the heart), and are placed there seven and seven. 9. Hence come the seas and all the mountains, from him flow the rivers of every kind</p>
+<p>; hence come all herbs and the juice through which the inner Self subsists with the elements. 10. The Person is all this, sacrifice, penance, Brahman, the highest immortal ; he who knows this hidden in the cave (of the heart), he, O friend, scatters the knot of ignorance here on earth.</p>
+<p>MU2TOAKA-UPANISHAD.</p>
+<p>Second Khanda.</p>
+<p>Manifest, near, moving in the cave (of the heart)</p>
+<p>In it everything is centred which is the great Being. ye know as moving, breathing, and blinking, as being and not-being, as adorable, as the best, that is beyond the understanding of creatures.</p>
+<p>2. That which is brilliant, smaller than small, that on which the worlds are founded and their inhabitants, that is the indestructible Brahman, that is the breath, speech, mind is the true, that is the that it, O friend</p>
+<p>That is to be hit.</p>
+<p>Hit immortal. 3. Having taken the Upanishad as the bow, as let him place on great weapon, it the arrow, the</p>
+<p>! Then having drawn sharpened by devotion it with is, hit the mark, O a thought directed to that which friend, viz. that which is the Indestructible! 4. Om is the bow, the Self is the arrow, Brahman is to be hit by a man who its aim.</p>
+<p>called</p>
+<p>; and then, as the arrow (becomes one not thoughtless with the target), he will become one with Brahman.</p>
+<p>In him the heaven, the earth, and the sky are</p>
+<p>Know woven, the mind with all the senses.</p>
+<p>also him alone as the</p>
+<p>Self, and leave off other words He is the bridge of the Immortal. 6. He moves becoming about manifold within where the meet, spokes the heart arteries like</p>
+<p>Meditate the nave.</p>
+<p>the</p>
+<p>Self as fastened to you, that you may cross beyond (the</p>
+<p>Hail sea of) darkness 7. He who understands all and who knows all, he to whom world belongs, the glory in the this all</p>
+<p>II MUJVJDAKA, 2 KHANDA, II.</p>
+<p>is placed in the ether, in the heavenly city of Self,</p>
+<p>He assumes Brahman (the the nature heart). mind, and becomes of the body of the guide the</p>
+<p>He subsists in food, in close proximity to senses.</p>
+<p>The wise who understand this, behold the heart. the Immortal which shines forth full of bliss. 8. The is broken, all doubts fetter of the heart all his works (and their solved, effects) perish aire when He has been beheld who is high and low (cause and effect)</p>
+<p>golden sheath there the the highest Brahman without passions and without parts.</p>
+<p>That is pure, that is the light of lights, that is it which they know who know the Self. 10. The 2 sun does not shine there, nor the moon lightnings, and much and the stars, nor these less</p>
+<p>When he shines, everything shines after this fire. him</p>
+<p>; by his light all this is lighted 3</p>
+<p>11. That immortal Brahman is before, that Brahman is behind, that Brahman is right and left.</p>
+<p>; Brahman alone is has gone forth below and above all this, it is the best.<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">19</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">20</a></sup></p>
+<p>MUtfDAKA-UPANISHAD.</p>
+<p>THIRD MU^VZ?AKA.</p>
+<p>First Kuanda.</p>
+<p>1. Two birds, inseparable friends, cling to the same</p>
+<p>One of them eats the sweet fruit, the other tree. looks on without eating x</p>
+<p>2. On the same tree man sits grieving, immersed, bewildered by his own impotence (an-foa).</p>
+<p>But when he sees the other lord (fra) contented and knows his glory, then his grief passes away 2 3. When brilliant maker and the seer sees the lord (of the world) as the Person who has his source is wise, and shaking off good in Brahman, then he and evil, he reaches the highest oneness, free from passions 4. For he is the Breath shining forth in all beings, and he who this becomes understands truly wise, not a talker only. He revels in the Self, he delights</p>
+<p>Self, and having performed his works (truthin the</p>
+<p>&amp;c.) he penance, meditation, firmly fulness, rests, established in Brahman, the best of those who know Brahman 3</p>
+<p>1, 164, 20; Nir. XIV, 30; Svet.Up. IV, 6; Ka/4. Up.</p>
+<p>Cf. Rv. Ill, 1.</p>
+<p>Cf. SVet. Up. IV, 7.<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">21</a></sup></p>
+<p>Ill MUiVDAKA,</p>
+<p>T KHA2VDA, IO. 5. By truthfulness, indeed, by penance, right knowledge, and abstinence must that Self be gained</p>
+<p>; the Self whom spotless anchorites gain is pure, and like a light within the body. 6. The true prevails, not the untrue</p>
+<p>; by the true the path is laid out, the way of the gods (devayana^), on which the old sages, satisfied their desires, proceed to where there is that highest place of the True One. 7. That (true Brahman) shines forth grand, divine, far beyond inconceivable, smaller than small is far and yet near here, what is hidden in the heart) among those who it even cave</p>
+<p>(of the see here. 8. He eye, nor by not apprehended by the speech, nor by the other senses, not by penance or</p>
+<p>When nature has become good works 1 a man's purified by the serene light of knowledge, then he sees him, meditating on him as without parts.</p>
+<p>to be known by thought 9. That subtle</p>
+<p>Self is where breath has entered (&gt;£etas) there fivefold; for every thought of men interwoven with the senses, and when thought is purified, then the</p>
+<p>Self arises.</p>
+<p>10. Whatever state a man whose nature is purified imagines, and whatever desires he desires (for</p>
+<p>, that state he conquers and himself or for others) 2 penance, &amp;c, mentioned in the next following verse, are the kriyas</p>
+<p>For grammatical reasons or works intended.</p>
+<p>this reading also</p>
+<p>But esha brahmavidaw varish/^a^ the foot preferable.</p>
+<p>last</p>
+<p>If we examine commentary, we the see that clearly defective. -Sankara read brahmanish/^a^, and that he did not read esha, which brahmavidaw would metre, brahmanish/^o give the correct varish/^a^.</p>
+<p>Cf. Katf. Up. VI,</p>
+<p>Brih. Ar.</p>
+<p>MUiVDAKA-UPANISHAD.</p>
+<p>let every man those desires he obtains.</p>
+<p>Therefore who desires happiness worship the man who knows the Self 1</p>
+<p>Second Kha^da.</p>
+<p>i. He (the knower of the Self) knows that highest home of Brahman 2</p>
+<p>, in which all is contained and</p>
+<p>The wise who, without shines brightly.</p>
+<p>desiring happiness, worship that Person 3</p>
+<p>, transcend this seed, (they are not born again.)</p>
+<p>2. He who forms desires in his mind, is born again here and through</p>
+<p>But to him his desires there.</p>
+<p>fulfilled and who whose desires are is conscious of the true Self (within himself) all desires vanish, even here on earth.</p>
+<p>3. That Self 4 cannot be gained by the Veda, nor</p>
+<p>He whom by understanding, nor by much learning.</p>
+<p>Self chooses, by him</p>
+<p>Self can be gained.</p>
+<p>the the The Self chooses him (his body) as his own. 4. Nor is that Self to be gained by one who or without strength, destitute earnestness,</p>
+<p>But if a wise man strives without right meditation.</p>
+<p>it by those means (by after strength, earnestness, and right meditation), then his Self enters the home of Brahman. 5. When they have reached him (the</p>
+<p>Self), the sages become satisfied through knowledge, they are</p>
+<p>Self, their passions have passed conscious of their<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">22</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">23</a></sup><sup id="fnref:p99-3"><a class="footnote-ref" href="#fn:p99-3">24</a></sup><sup id="fnref:p99-4"><a class="footnote-ref" href="#fn:p99-4">25</a></sup></p>
+<p>MUiVJDAKA, 2 KHA2V2&gt;A, IO.</p>
+<p>Ill</p>
+<p>The away, and having they are wise, tranquil. reached Him who is omnipresent everywhere, voted to the Self, enter into him wholly. 6. Having well ascertained the object of the knowledge of theVed&amp;nta*,and having purified their nature by the Yoga 2 of renunciation, all anchorites, enjoying the highest immortality, become free at the time of the great end (death) in the worlds of Brahma.</p>
+<p>fifteen parts 3 enter into</p>
+<p>7. Their their elements, their Devas (the senses) into their (corresponding)</p>
+<p>Their deeds and their Devas 4</p>
+<p>Self with his all knowledge become all one in the highest Imperishable. 8. As the flowing sea 5 rivers disappear in the losing their name and their form, thus a wise man, freed from name and form, goes to the divine Person, who is greater than the great 9. He who knows that highest Brahman, becomes even Brahman.</p>
+<p>In his race no one is born ignorant</p>
+<p>He overcomes grief, he overcomes of Brahman. evil ; free from the fetters of the heart, he becomes immortal, 10. And declared by the following Rikthis verse: 'Let a man tell this science of Brahman to those only who have performed all (necessary) acts, who are versed in the Vedas, and firmly established<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">26</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">27</a></sup><sup id="fnref:p100-3"><a class="footnote-ref" href="#fn:p100-3">28</a></sup><sup id="fnref:p100-4"><a class="footnote-ref" href="#fn:p100-4">29</a></sup></p>
+<p>MUiTOAKA-UPANISHAD. an oblation the one</p>
+<p>J?zshi (Agni), full of faith, and by whom on) the head the rite of (carrying fire has been performed, according to the rule</p>
+<p>(of the Atharva^as)/ ii. The</p>
+<p>Rishi Angiras formerly told true this a man who has performed not the (science *) (proper) rites, does not read</p>
+<p>Adoration to the</p>
+<p>Adoration to the highest i?zshis highest 7?eshis<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">30</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0084.jpg" alt="Page 84 of the scan: a picture, a plate or a page with little text." loading="lazy" width="583" height="974">
+<figcaption><strong>Scan page 84.</strong> Page 84 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0085.jpg" alt="Page 85 of the scan: a picture, a plate or a page with little text." loading="lazy" width="583" height="974">
+<figcaption><strong>Scan page 85.</strong> Page 85 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 84–101 of the <a href="https://archive.org/details/wg915">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p86-1">
+<p>The change between Atharva and Atharvan, like that between Na&amp;ketas and Nd&amp;keta, shows the freedom of the phraseology of the Upanishad, and cannot be used for fixing the date of the constituent elements of the Upanishad.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>Other [Skt.] add here itiMsa-puraV*a-nyaya-mima^s&amp;-dharmas&amp;stra/zi.&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>without origin and without gotra.</p>
+<p>translates,</p>
+<p>that which</p>
+<p>to no genus</p>
+<p>should</p>
+<p>say</p>
+<p>belongs qualities/ species.</p>
+<p>I have translated tap as by brooding, because</p>
+<p>is the only</p>
+<p>this word in English which combines the two meanings of warmth and</p>
+<p>actually admit two</p>
+<p>roots, one thought.</p>
+<p>Native</p>
+<p>authorities</p>
+<p>tap,</p>
+<p>see commentary on Pardto burn, the other</p>
+<p>tap, to</p>
+<p>meditate;</p>
+<p>p. 39 b (MS.</p>
+<p>Bodl.), TapaA</p>
+<p>kn#£/fra£andraya#adiru- .rara-smrz'ti,</p>
+<p>Nanu Vyasena tapo 'nyatM smaryate, tapa^ petfah&amp;ravarg-anam. svadharma-vartitva/fl jau^aw sahganibarhawam</p>
+<p>n&amp;ya/rc dosha^,</p>
+<p>iti krikkhiMei api svadharmavlresMt. Tapa sawtdpa ity asmad dMtor utpannasya tapa/Wabdasya dehajoshazze</p>
+<p>vrittiv mukhya</p>
+<p>Yat</p>
+<p>tatraivoktaw, ko 'yam moksha^</p>
+<p>tena</p>
+<p>kathazra</p>
+<p>sazrcsaram</p>
+<p>pratipannav&amp;n ity alo^anam arthagwas tapa// razflsanti paw^Tita</p>
+<p>iti so 'nya eva tapa/faabda^, tapa alo^ana ity asm&amp;d dhator utpanna/^.&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>Hirawyagarbha, the living world as a whole.</p>
+<p>Comm.</p>
+<p>if we compare Ka/£. VI, 7 and III, 10, seems to mean</p>
+<p>Satya,</p>
+<p>Here</p>
+<p>it is explained by the five elements. buddhi.&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>Hirawyagarbha. Comm.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>Namarupam, a very frequent concept in Buddhistic literature.&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>In the beginning of the second Kha/zda the lower knowledge</p>
+<p>the performance of sacrifices and</p>
+<p>described, referring</p>
+<p>first</p>
+<p>The reward of them is perishable, and therefore other good deeds. a desire is awakened after the higher knowledge.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>The Tretd age is frequently mentioned as the age of sacrifices.</p>
+<p>of tray should</p>
+<p>prefer, however,</p>
+<p>tret&amp;</p>
+<p>take</p>
+<p>in the</p>
+<p>sense vidya, and santata as developed, because the idea that the Tretd age was distinguished by its sacrifices, seems to me of later origin. Even the theory of the four ages or yugas, though known in the Ait. Brahmawa,</p>
+<p>older Upanishads.</p>
+<p>is not</p>
+<p>frequently alluded</p>
+<p>the See Weber, Ind. Stud. I, p. 283.&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-3">
+<p>The termination tha for ta looks suspiciously Buddhistic;</p>
+<p>see&#160;<a class="footnote-backref" href="#fnref:p89-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-4">
+<p>Sanskrit Texts discovered in Japan/ J. R. A. S. 1880, p. 180.&#160;<a class="footnote-backref" href="#fnref:p89-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-5">
+<p>Svakr/ta and sukrz'ta are constantly interchanged.</p>
+<p>They mean the same, good deeds, or deeds performed by oneself and believed to be good.&#160;<a class="footnote-backref" href="#fnref:p89-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-6">
+<p>At the</p>
+<p>sacrifices, and the type of</p>
+<p>Agnihotra, the</p>
+<p>first of</p>
+<p>all many others, two portions of a^ya are sacrificed on the right and</p>
+<p>The place between the two</p>
+<p>side of the Ahavaniya left</p>
+<p>altar. called the Avapasthana, and here the oblations to the gods are to</p>
+<p>There are two oblations in the morning to Surya and be offered. Prag^pati, two in the evening to Agni and Pra^dpati.</p>
+<p>Other sacrifices, such as the Darca and Puraamasa, and those mentioned in verse 3, are connected with the Agnihotra.&#160;<a class="footnote-backref" href="#fnref:p89-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>The seven worlds form the rewards of a pious</p>
+<p>sacrificer, the</p>
+<p>The seven worlds may also be exfitfst is BhiL&amp;, the</p>
+<p>Satya.</p>
+<p>last plained as the worlds of the father, grandfather, and great-grandfather, of the</p>
+<p>son, the grandson, and great-grandson, and of the sacrificer himself.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Or Vuvaru^i, if there is any authority for this reading in Mahi-</p>
+<p>The Rajah dhara's commentary to .the Va^as. Sa^hit^ XVII, 79. of Besmah's edition has virvaruki,which is also the reading adopted by Rammohun Roy, see Complete Works, vol.</p>
+<p>i, p. 579.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-3">
+<p>The commentator takes the eighteen for the</p>
+<p>sixteen</p>
+<p>priests, the sacrificer, and his wife.</p>
+<p>But such an explanation hardly yields a satisfactory meaning, nor does plava mean perishable.&#160;<a class="footnote-backref" href="#fnref:p90-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>That person</p>
+<p>His</p>
+<p>is Hirawyagarbha.</p>
+<p>immortality</p>
+<p>relative it lasts no longer than the world (sa^sara). only,&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>The high Imperishable is here the creative, the higher the non-creative Brahman. Called Vishnu and Virag- by the commentators.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>There</p>
+<p>earth, man, and</p>
+<p>are</p>
+<p>fires, those of heaven,</p>
+<p>five</p>
+<p>rain,</p>
+<p>Comm. woman.&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Ka//L Up. V, 15. Cf. KaJA. Up. VI, 15.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>Svet.Up. VI, 14; Bhag. GitalX, 15, 6.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>The commentator states that, besides dtmarati^ kriy&amp;van, there</p>
+<p>This probably owed was another reading,</p>
+<p>dtmaratikriyavan.</p>
+<p>viz.</p>
+<p>kriyav&amp;n, performing</p>
+<p>origin</p>
+<p>reconciling</p>
+<p>difficulty</p>
+<p>felt its acts, with the brahmavidazrc varish/^a^, the best of those who know Brahman, works being utterly incompatible with a true knowledge</p>
+<p>out, may of Brahman.</p>
+<p>Kriy&amp;van, however,</p>
+<p>*Sahkara</p>
+<p>points mean</p>
+<p>meditation and other</p>
+<p>here</p>
+<p>simply, having</p>
+<p>performed</p>
+<p>acts</p>
+<p>a knowledge conducive</p>
+<p>of Brahman.</p>
+<p>Probably</p>
+<p>truthfulness,&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>All this is said by the commentator to refer to a knowledge of the conditioned Brahman only.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>See verse 4.&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-3">
+<p>The commentator refers purusha to the knower of the Self.&#160;<a class="footnote-backref" href="#fnref:p99-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-4">
+<p>Ka#. Up. II, 23. lower) Brahman, who themselves offer (the Kaiv. Up. 3; Svet. Up. VI, 22; Cf. Taitt. Ar. X, 12, 3; see Weber, Ind. Stud. I, p. 288.&#160;<a class="footnote-backref" href="#fnref:p99-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>By the Yoga system, which, through</p>
+<p>restraint (yoga), leads a man to true knowledge.&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>The eye into the sun, &amp;c. s Cf. Prajna Up. VI, 4.&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-3">
+<p>Cf. Prsuna Up. VI,&#160;<a class="footnote-backref" href="#fnref:p100-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-4">
+<p>Greater than the conditioned Brahman. Comm.&#160;<a class="footnote-backref" href="#fnref:p100-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>To .Saunaka, cf.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ka77-a-upanishad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. KA77/A-UPANISHAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. KA77/A-UPANISHAD
+</div>
+</div>
+</a>
+<a href="taittiriyaka-upanishad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. TAITTIRIYAKA-UPANISHAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. TAITTIRIYAKA-UPANISHAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

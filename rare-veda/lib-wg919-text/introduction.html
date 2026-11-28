@@ -1,0 +1,1272 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg919-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="fo-sho-hing-tsan-king.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1883 -The Sacred Books Of East Vol 19 Of 50 Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fo-sho-hing-tsan-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FO-SHO-HING-TSAN-KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-birth.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE BIRTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="living-in-the-palace.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LIVING IN THE PALACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="disgust-at-sorrow.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DISGUST AT SORROW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="putting-away-desire.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PUTTING AWAY DESIRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="leaving-the-city.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LEAVING THE CITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-return-of-nandaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE RETURN OF NANDAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="entering-the-place-of-austerities.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ENTERING THE PLACE OF AUSTERITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-general-grief-of-the-palace.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE GENERAL GRIEF OF THE PALACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mission-to-seek-the-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE MISSION TO SEEK THE PRINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bimbasara-raga-invites-the-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BIMBASARA RAGA INVITES THE PRINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-reply-to-bimbasara-raga.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE REPLY TO BIMBASARA RAGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visit-to-arada-and-udrarama.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. VISIT TO ARADA AND UDRARAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="offering-of-nanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. OFFERING OF NANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="defeats-mara.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. DEFEATS MARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="o-wei-san-pou-ti.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. O-WEI-SAN-POU-TI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="turning-the-law-wheel.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. TURNING THE LAW-WHEEL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bimbisara-raga-becomes-a-disciple.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. BIMBISARA RAGA BECOMES A DISCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-disciple-becomes-a-hermit.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GREAT DISCIPLE BECOMES A HERMIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conversion-of-the-supporter.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CONVERSION OF THE SUPPORTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="interview-between-father-and-son.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. INTERVIEW BETWEEN FATHER AND SON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="receiving-the-jetavana-vihara.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. RECEIVING THE JETAVANA VIHARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-of-conversion.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. WORK OF CONVERSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lady-amra-sees-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE LADY AMRA SEES BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="by-spiritual-power-fixing-his-years.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. BY SPIRITUAL POWER FIXING HIS YEARS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-differences-of-the-likhhavis.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE DIFFERENCES OF THE LIKHHAVIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parinirvana.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. PARINIRVANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaparinirvana.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. MAHAPARINIRVANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="praising-nirvana.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. PRAISING NIRVANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="division-of-the-sariras.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. DIVISION OF THE SARIRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="example-of-the-style-of-expanded-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXAMPLE OF THE STYLE OF EXPANDED SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-same-title-given-to-different-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SAME TITLE GIVEN TO DIFFERENT WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Having been asked by the Editor of</p>
+<p>' the Sacred Books of the East' to contribute to the series a volume from the Buddhist literature of China, I undertook, with some disto translate from that language the Phu-yau-king, trust, is the second version of the Lalita Vistara, known which in China, and dated A. D. 308. After some months of rather disappointing work I found corrupt and imperfect, and the text so the style of the</p>
+<p>I gave up my task, having composition so inflated, that completed the translation of six chapters (kiouen) of the text, out of eight. The editor being still desirous to have one book at least from the Chinese Tripi/aka in his collection of translations (and more especially a translation of some Life of Buddha, the date of which could be fixed), kindly renewed his request, and proposed the Fo-sho-hing-tsan-king, which prothat fessed to be a translation of Aivaghosha's Buddha^arita, made by an Indian priest called Dharmaraksha (or Dharmakshara), about the year 420 A. D., should be substituted for the work first selected.</p>
+<p>The difficulties have is the work here translated. This been many, and the result can only be regarded as tenta-</p>
+<p>The text itself, and</p>
+<p>I have had only one Chinese five.</p>
+<p>in many places corrupt, and the style text to work on, is of the composition, especially in the metaphysical portions</p>
+<p>The original Sanskrit, I is abstruse and technical. am told, differs considerably from the Chinese translation, the restoration of proper names, in which and except the editor of these books has most readily helped me, the assistance derived from it has been very little.</p>
+<p>I offer the result of my work, therefore, with some mistrust, and yet with this confidence, that due allowance will be made for imperin the preparation of a first translation of a text fections comprising nearly</p>
+<p>10,000 of poetry, printed the lines original without stops or notes of any sort, and in a difficult style of Chinese composition.</p>
+<p>Northern Buddhism. This term is now well recognised.</p>
+<p>It is used to denote the Buddhism of Nepal, Thibet, China, Japan, and Mongolia, as distinguished from the Buddhism of Ceylon, Burmah, and Siam. The radical difference between the two schools is this, that Northern Buddhism is the system developed after contact with Northern settled on the Indus, while tribes school, on the contrary, represents the the Southern primitive form of the Buddhist faith as it came (presumably) from the hands of its founder and his immediate successors. We might, without being far wrong, denote the developed school as the Buddhism of the valley of the Indus, whilst the earlier school is the Buddhism of the valley of the Ganges. In China there is a curious mixture of the teaching of both</p>
+<p>The books of the contemplative sect in Southern schools. China are translations or accommodations from the teaching of men belonging to the South of India, whilst in the North we find the books principally followed are those brought by priests from the and bordering countries the</p>
+<p>Indus, the developed therefore representing school of the later complex system. Northern Buddhism, again, may be divided into two, three, distinct periods of development, or epochs. The not it the period during which the teaching earliest includes in of the immediate followers of Buddha, who brought their books or traditions northward and there disseminated them, generally prevailed</p>
+<p>; this is called the teaching of the 'little<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">1</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">2</a></sup></p>
+<p>' (Mahayana) was accepted</p>
+<p>; here the radical idea is vehicle c universal salvation that the teaching of Buddha provides</p>
+<p>' indefinitely expanded for the world.</p>
+<p>Thirdly, the</p>
+<p>' form, known as Vaipulya, which is founded on the idea of a uniall living things belong, and which, versal nature, to which by recovering itself in each for the subject secures case, complete restoration to the one nature from which all living things have wandered.</p>
+<p>This is evidently a form of pure Pantheism, and denotes the period when the distinctive belief of Buddhism merged into later Brahmanism, if indeed it did not originate We cannot lay down any sharp line of division (either as to time or minute difference of doctrine) between these forms</p>
+<p>; but they may of thought as they are found in the books be traced back, through the teaching of the sects into which the system became separated, to the great schism of the primitive Buddhist church at VaLrali, ioo years after the Nirvana. With respect to this schism the statement made in the Df-<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">3</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">4</a></sup><sup id="fnref:p14-3"><a class="footnote-ref" href="#fn:p14-3">5</a></sup> Xll *Sanavasa (she-na-po-sa), who also held the Dharmapi/aka</p>
+<p>After him came Upagupta, of whom in 80,000 (divisions). the lord of the world (Buddha) predicted that as " a Buddha without marks " (alaksha^ako Buddha/^</p>
+<p>; see Burnouf, I ntrod. p. 378, note 1) he should overcome Mara, which is related in the Avadanas (yin</p>
+<p>This (master) could not hold tin).</p>
+<p>After him</p>
+<p>Dharmapi^aka. the</p>
+<p>80,000 the divisions there were five schools (the school of the " Great Assembly " being the first of the five) to which the following names were</p>
+<p>(1) Dharmaguptas, (2) MahMsakas, (3) Klsyapiyas, given</p>
+<p>This last is also called the school "that (4) Sarv&amp;stivadas. holds the existence of all," because it maintains the distinct nature of (things existing in) past, present, and future time. Each of these schools had its own president and distinctive in the time of Ajokar&amp;^a, when</p>
+<p>Because of this doctrine. the king was in doubt what was right and what was wrong, to what should be done to consulted the priests</p>
+<p>They replied, " The law (dharma) ought settle the matter.</p>
+<p>The king settled by the majority." to be said, "If it be so, let the matter be put to the vote (by lots or tokens of wood), and so let it be seen who is right (in the majority)." On this they cast lots, and our sect (i.e. the Mahasanghikas) was great preponderance.</p>
+<p>Therefore the called Mahasangiti or Great Assembly.' From this it appears that the Mahisanghikas, on their part, claimed to be the original portion of the Buddhist church, and that they regarded the four sects,whose names are given, to be heretical. The same colophon has a further notice respecting</p>
+<p>' There was in former times in this subject.</p>
+<p>It states that Mid-India a wicked king who ruled the world.</p>
+<p>From him all the vSrama^as fled, and the sacred books were scattered far and wide.</p>
+<p>This wicked king having died, there was a good king who turn requested the 6rama;zas in his come back to their country to receive his protection (nurthis time in Pa^aliputra there were 500 priests ture). who wished to decide (matters of faith), but there was no copy of the Vinaya, or teacher who knew the Vinaya, to be</p>
+<p>They therefore</p>
+<p>Getavana found.</p>
+<p>the sent forthwith Vihara to copy out the Vinaya in its original character, as</p>
+<p>Xlll it had been handed down to that period.</p>
+<p>Fa-hien, when he was in the country of Magadha, in the town of Pafeliputra, in the temple of Ai-okara^a, in the Vihara of the Southern Devara^a (Virudhaka), copied out the Sanskrit (Fan)</p>
+<p>oriit back with him to P'ing £au, and in ginal and brought the twelfth year of the title I-hi (417 A. D.) [416 according the and month, characters]</p>
+<p>the tenth cyclical</p>
+<p>Here we seem to have an obscure allusion translated it/ to a first and second A^oka.</p>
+<p>it possible that the reference is to an actual council held at Pa/aliputra in opposition</p>
+<p>The 500 to the orthodox assembly under Moggaliputta ? priests who were sent to the Getavana might have represented the popular party, and being without a copy of their version of the Vinaya, they procured one from vSravasti. This may or may not be so, and in the absence of further details we cannot give it much weight. On examining the copy of the Vinaya to by alluded</p>
+<p>Mahasanghikas, we Fa-hien, belonging that the viz. find ample for adhering to reason the statement of the</p>
+<p>' that the members of the great congrega- Dipava^sa, viz. tion proclaimed a doctrine against the faith' (p. 139 op. cit.) The sections illustrating the Para^ika and other rules are of a gross and</p>
+<p>The offensive character.</p>
+<p>rules are illustrated by an abundance of tales or ^atakas introduced in the text (this seems to favour the presence of a Northern element in the redaction).</p>
+<p>The account of the two councils differs from that found in the other copies of the Vinaya, and in the history of the second council at VaLrali there is mention made only of one of the</p>
+<p>' Va^iputsins of the takas,' viz. receiving money ; but the council itself is called, according to this account, for the purpose of revising the</p>
+<p>Now this seems to show that the Mahasanghika canon. school took rise at this time, and that a redaction of its the canon was prepared by that school distinct from that in common use.</p>
+<p>According to the statement found in the Dipava/^sa, 'they composed and other</p>
+<p>Suttas another Vinaya' (p. 141, § 36).</p>
+<p>confirmed by an</p>
+<p>This account which we have given us in a work belonging to the Vinaya class in the Chinese Tripi/aka, called 'The Questions of 6ari- XIV putra' (Catalogue, case 48, miscellaneous).</p>
+<p>I thought this of A^oka might the work referred the edict</p>
+<p>' Questions of Upatissa,' but on examination as the it appears to be a production of the Mahasanghika school, and not exclusively bearing on questions of the Vinaya.</p>
+<p>Perhaps it was written and named to the orthodox in opposition</p>
+<p>To exhibit the teaching of text alluded to in the edict. the school to which it belongs I will briefly allude to the</p>
+<p>The scene is laid earlier portion of this Sutra.</p>
+<p>in Ra^*a-</p>
+<p>* Who gnha, the question proposed by vSariputra is the disciple of Buddha, and who not?'</p>
+<p>Buddha true replies, is one who attends to and obeys the 'The true disciple precepts, as the Bhikshu Pao-sse, i. e. precious thing (Yasa), who of Buddha statement hearing the that things all (saMskara) were impermanent, immediately perceived the</p>
+<p>The disciple who whole attends the truth.</p>
+<p>tradition the Bhikshu who church the also true one, statement attended</p>
+<p>6ariputra's respecting</p>
+<p>Kaludayi's the other hand, who</p>
+<p>Those, on drinking wine.</p>
+<p>neglect either the direct instruction of Buddha, or that of his successors—these are not true disciples/ vSariputra then prowhat and what ask the permissions the ceeds are prohibitions made by Buddha rules of the Vinaya, in the especially in respect of food, as, for example, where Buddha forbids an early meal at the invitation of a villager, or where</p>
+<p>Buddha he permits the use of fish and other condiments.</p>
+<p>things must depend on circumstances, replies that these and that the rule of the true disciple is to follow the direc-</p>
+<p>For instance, tions of the president of the church.</p>
+<p>after my Nirvana proceeds) the great Ka^yapa will have after Ka^yapa, Ananda to mine authority equal after Ananda, Madhyantika after Madhyantika, vSanakavasa after wSanakavasa, Upagupta after Upagupta there will be a Maurya (king) Ku-ko (A^oka), who will rule the world</p>
+<p>His grandson and extend the Scriptures (Dharmavinaya).</p>
+<p>(Fu-sha-mih-to-lo), who</p>
+<p>Pushyamitra called will will</p>
+<p>(or who empire king succeed the the righteous succeed to the empire of the or the directly king, will royal estate). This one will ask his ministers what he must do to gain an undying fame</p>
+<p>; and being told he must either it, he will patronise religion as his predecessor or persecute adopt the latter course, overthrow the pagodas (dagobas), destroy the Scriptures, murder the people.</p>
+<p>Five hundred</p>
+<p>Meantime the Arhats, however, will escape the persecution. Scriptures being taken up to Maitreya, he will preserve them. At last the king and his army being destroyed (by a moun-</p>
+<p>Afterwards tain cast on them), this line of kings will perish. a righteous king will succeed, and Maitreya will send down 300 youths, born apparitionally among men, who will recover the law from the 500 Arhats, and go amongst men instructing them, so that once more the</p>
+<p>Scriptures, which had been taken to heaven by Maitreya, will be disseminated in the this time the king of the country world.</p>
+<p>divide will the Dharmavinaya into many parts, and will build a stronghold in which to preserve them, and so make it difficult for</p>
+<p>Then those wishing to consult to do them, old Bhikshu of good remonstrance, and repute write will selecting such passages of the Vinaya as are in accordance council, and known with Klsyapa's as the Vinaya of the ' Great Congregation</p>
+<p>' (will make them known)</p>
+<p>; the other party will, on their part, include with these the false addi-</p>
+<p>Thus that have been since made.</p>
+<p>will begin tions the</p>
+<p>At length the king will order contention and wrangling. the two schools to assemble, and the matter to be put to the vote, in this way,—taking a number of slips of wood, c let the adherents some black, the others white, he will say, slips, and the new school of the old school take the black</p>
+<p>Then those taking the black slips will be the white slips.' myriads in number, those taking the white only hundreds. Thus there</p>
+<p>The old school will be will be a separation.</p>
+<p>Mahasanghikas,' the new called 'the</p>
+<p>'the school of the also named<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">6</a></sup> reigning (Dharma-A^oka ?) is not certain, but it seems to be this and the former record, and implied every</p>
+<p>This would therefore account respect probable.</p>
+<p>the for of the Northern school respecting the Council at silence fully explain why and would the</p>
+<p>Sthavira Pa/aliputra, insists on that council as the school charter, so to speak, of their orthodoxy.</p>
+<p>Lives of Buddha.</p>
+<p>of Buddha There</p>
+<p>Southern the school.</p>
+<p>life Facts connected with are found his the different life canonical books, and these being put together give an outline of his career, though there is no single work devoted to</p>
+<p>But there are many such works in the account of his life.</p>
+<p>Some of them still exist, the Chinese collection of books.</p>
+<p>The earliest of which we have any others have been lost. record was translated by iTu-fa-lan (Gobhara/za) between A. D. 68 and A. D. 70.</p>
+<p>It was called the</p>
+<p>Fo-pen-hing-king to # n m lost, but there are quotations from in five chapters. it found in Chinese Buddhist books which indicate its chacommentary, for example, the of Taou-shih, racter. who edited a life of Buddha by Wong puh, there is frequent reference to a work, Pen-hing-king, which in all probability</p>
+<p>This we the book under our present consideration. gather from a comparison of these quotations with the text</p>
+<p>For instance, there of other works that bear a similar title. is a book called Fo-pen-hing-tsih-king, which is stated to be a Chinese version of the Abhinishkrama^a Sutra, that is sometimes quoted as the Pen-hing-king, but the passages given by Taou-shih to be found work.</p>
+<p>not are this Neither are they taken from the Pen-hing-king, written by Paou-Yun, nor are they to be found in the Pen-hing-king by A.svaghosha. We may justly argue therefore that the quoting from the commentator, Taou-shih,</p>
+<p>Pen-hingking, refers to the work translated by iTu-fa-lan, which is</p>
+<p>XV11 now lost.</p>
+<p>If so, the book can have differed in no material point from the common legendary account of Buddha's</p>
+<p>In § 8 the Pen-hing is quoted in reference to early career.</p>
+<p>1 1 the dream of the selection of Buddha's birth-place Maya conception of the at the child referred to. § 23 there is the history of Asita and his horoscope.</p>
+<p>In § 27</p>
+<p>In § 29 the enjoyment of the the athletic sports.</p>
+<p>trial</p>
+<p>In § 3 1 the account of prince in his palace for ten years. the excursion beyond the walls and the sights of suffering. In § ^ the interview with his father before his flight from</p>
+<p>In § 38 the act of cutting his hair with his the palace.</p>
+<p>In § 39 his exchange sword and the intervention of 5akra. of garments the with the hunter.</p>
+<p>his visit Rishis in the snowy mountains.</p>
+<p>In § 41 the account of his years' fast at Gaya.</p>
+<p>In § 44 there allusion to the six Nagas Kalika and Mu&amp;linda.</p>
+<p>In § 46 the rice milk given by the two daughters</p>
+<p>Here</p>
+<p>Su^ata.</p>
+<p>the quotations</p>
+<p>We can</p>
+<p>Pen-hing come from to an scarcely the end. doubt therefore that this work ended with the account the supreme enlightenment of Buddha.</p>
+<p>It is said that the Fo-pen-hing was in five kiouen it could not therefore have been a short abstract, but must have been a complete history of Buddha from his birth to the period of his victory over</p>
+<p>It would thus correspond with what is termed the Mara.</p>
+<p>We may ' intermediate epoch/ in the Southern records. conclude therefore that such a life of Buddha was in circulation in India in a written form at or before the beginning</p>
+<p>It was brought thence by iTu-fa-lan, and transof our era.</p>
+<p>M. Stanislas Julien, in the lated into Chinese A.D. 67-70. well-known communication found on p. xvii n. of the translation of the Lalita Vistara from Tibetan by M. Foucaux, speaks of this work as the first version of the Lalita Vistara into Chinese. We have next to consider a work translated into Chinese the year A.D. 194, and by two .Srama/zas from</p>
+<p>India named</p>
+<p>Siu-hing-pen-k'i-king.</p>
+<p># ft # m 11 XV111 in my Catalogue of the This work belongs to case lxviii is numbered 664 by Mr. Bunyiu Buddhist Tripifeka, and translated by iTu-ta-lih</p>
+<p>It was</p>
+<p>(Mahabala) and Nanjio. Kong-mang-tsiang.</p>
+<p>the is a indicates, brief title memoir of Buddha's preparatory career (i. e. preparatory to his enlightenment), in two parts 1 and seven vargas.</p>
+<p>It is stated in the work, Kao-sang-fu, K.</p>
+<p>i, fol. f , that this book was brought from Kapilavastu by the vSrama^a Dharma-</p>
+<p>This is also repeated in the work Lai-taiphala (Tan-kwo).</p>
+<p>The opening scene therefore lies in san-pao, K. iv, fol. 18.</p>
+<p>Its language Kapilavastu.</p>
+<p>is sufficiently exaggerated, but not to that wearisome degree found in the later Sutras.</p>
+<p>of Buddha by Dipankara, begins with the nomination and ends with the defeat of Mara under the tree of knowand includes both the ledge.</p>
+<p>therefore distant the intermediate epochs.</p>
+<p>give the headings the shall seven vargas, with some remarks on the character of the narrative. Varga</p>
+<p>The</p>
+<p>'Exhibiting scene change.'</p>
+<p>the Nyagrodha Vihara.</p>
+<p>Kapilavastu,</p>
+<p>Surlaid rounded by a vast assembly of disciples, Buddha enquires of Maudgalyayana,</p>
+<p>' Can you for the sake of all living things 2 declare the origin of my career (pen k'i)?'</p>
+<p>On this Maudgalyayana, addressing Buddha in the usual orthodox way, asks him to recite the history in virtue of his own inherent</p>
+<p>On this Buddha declares how he had been spiritual power. born during innumerable kalpas in every character of life for the sake of stemming the tide of lust and covetousness which engulphed and by a the world, of continual life progress through the of the of wisdom, exercise virtues</p>
+<p>&amp;c. had arrived at the patience, charity, final condition of</p>
+<p>He then gives the history of his nominaenlightenment. tion when Dipankara was Buddha, and of his successive births until finally, after having been born as Vessantara, he occupied the Tushita heaven, and thence descended to be<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">7</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">8</a></sup></p>
+<p>XIX born in Kapilavastu as the Bodhisattva about to accomplish his career as Buddha. Varga %. Bodhisattva descends as a spirit.</p>
+<p>In this section we find an account of Bodhisattva's conception. He descends under the form x of a white elephant, and is seen by Maya<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">9</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">10</a></sup><sup id="fnref:p22-3"><a class="footnote-ref" href="#fn:p22-3">11</a></sup><sup id="fnref:p22-4"><a class="footnote-ref" href="#fn:p22-4">12</a></sup> varga concludes with the account of his superiority over his teachers. Varga 3. The athletic contest.</p>
+<p>This section contains an account of the prince's marriage with Ku-i (Gopi) after the exhibition of his strength in fighting, wrestling, and archery. The prince account restores the elephant to this life which Devadatta had killed, and is charged by Devadatta and his followers as being strengthened by Mara (the devil)</p>
+<p>He marries Gopi, and with in doing the wonders he did. 60,000 attendant women</p>
+<p>But dwells palace.</p>
+<p>his his heart is not at rest. Varga 4. The excursion</p>
+<p>This the observation.</p>
+<p>for usual account of the prince's visit to the garden and the</p>
+<p>The charioteer is accompanied by 1000 sights he beheld.</p>
+<p>A .Suddha Deva called other chariots and 10,000 cavalry. Nandahara assumes the form of an old man, a sick man, a corpse, and a Aama^a successively, and thus determines the prince to leave the world (worldly life) and become an</p>
+<p>In order to distract his mind the king requests ascetic.</p>
+<p>attend a ploughing the prince</p>
+<p>Whilst thus festival. engaged he beholds the suffering of the oxen, and the heat and men, and the the countless being insects toil destroyed and devoured by the birds.</p>
+<p>Retiring under the shadow of a Gambu tree 1 he enters Dhyana (profound meditation). The king hearing where he was proceeds to the spot, and observes the branches of the trees bent down 2 over the prince, and on approaching the horses bend their knees in</p>
+<p>The king and retinue then return to the reverence.</p>
+<p>his</p>
+<p>On entering the gate he is met by countless thousands city. of people with flowers and incense, whilst the soothsayers<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">13</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">14</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">15</a></sup><sup id="fnref:p23-4"><a class="footnote-ref" href="#fn:p23-4">16</a></sup></p>
+<p>XXI meditated on the joy of a contemplative life in the desert. Being now nineteen years old, he vowed on the seventh day of the fourth month to leave his home.</p>
+<p>In the middle of the night he was addressed by Ku-i his wife, who had been troubled by five dreams.</p>
+<p>Having appeased her, the gods determined, ere he composed himself again, to induce</p>
+<p>They sent Ou-suh-man him his home.</p>
+<p>leave</p>
+<p>[is this Wesamuna? (Manual</p>
+<p>Buddhism, the lull people to sleep, whilst the Deva Nandahara causes all the women of the palace to appear in loathsome attitudes, &amp;c. The prince beholding the sight, and regarding all things</p>
+<p>5 called that exist 'as a phantom, a vision, a dream, an echo, his coachman to bring his horse, and accompanied by count-</p>
+<p>Leaving the city they fled less divine beings left the city.</p>
+<p>at morning light they had gone 480 their way, till lis, and arrived at the A-nu-ma country (the river Anavama or Anomi</p>
+<p>Here</p>
+<p>; a Chinese note explains it as the 'ever-full'). he dismisses his attendant and sends him back with the horse</p>
+<p>Having cut off his hair, he and his jewels to Kapilavastu. proceeded to theMagadha country, and there has an interview</p>
+<p>To the enquiry whence he came and with Bimbisara ra^a.</p>
+<p>' I come from Ka-wei (Kapila what his title was, he replies, or Kavila) to the east of the fragrant mountains and north of</p>
+<p>On this Bimbisara asks him in haste, the snowy mountains.'</p>
+<p>On his 'Surely you are not that celebrated Siddhartha?' replying in the affirmative, the king bows down at his feet, and asks why one so richly endowed and so distinguished in his person was not a universal monarch, and why he had</p>
+<p>The prince replies that he had gone forth left his home. to seek deliverance from old age, disease, and death.</p>
+<p>' Supthis follows a long series of lines (geyas), beginning, pose we</p>
+<p>Finally Bodhisattva leaves the king and could.' encounters Arata and Kalama</p>
+<p>(i. e. Arala Kalama), but not satisfied with their teaching he again departs. Varga 6. Six years' austerities.</p>
+<p>Bodhisattva goes forward and the valley of Se-na.</p>
+<p>arrives</p>
+<p>(river-valley valley was and This with level fruit trees, full</p>
+<p>Here dwelt the Rishi (Taonoxious insects or snakes.</p>
+<p>Here Bodhisattva took his sse) Se-na, with 500 followers. XX11</p>
+<p>The gods offer him residence under a vSala nectar tree.</p>
+<p>not, but vows (sweet dew), but he receives to take one grain of millet (hemp) a day. When he had continued thus years, and reduced himself to the verge of death, for six the two daughters of Se-na have a dream, in which they see a lily having seven colours wither away</p>
+<p>; there comes a man who it, and revives, whilst other buds waters</p>
+<p>Awaking they ask spring up the face of the water.</p>
+<p>dream, but explain the neither nor their father</p>
+<p>On this 6akra descends under the his followers can do so. form of a Brahma&amp;irin, who explains the dream.</p>
+<p>The girls having prepared a dish of cream convey it to Bodhisattva it, and his strength</p>
+<p>Having washed receives revives.</p>
+<p>river, whence his hands and flung the dish into the carried by a golden-winged bird to heaven, he proceeds to the Bodhi tree. Varga 7. Defeats Mara.</p>
+<p>Seated under the tree he causes a stream of light to proceed from between his eyes and to enter the dwelling of Mara.</p>
+<p>Mara, greatly disconcerted, knowing that the Bodhisattva if he fulfils his purpose will</p>
+<p>His son overthrow power, oppose him.</p>
+<p>resolves his Sumati warns him but Mara, against such attempt, summoning his three daughters, acquaints them with his</p>
+<p>They robe themselves in their choicest attire, and design. with 500 attendants go to the spot where Bodhisattva was. They proceed to tempt him with lascivious offers.</p>
+<p>Bodhisattva with a word changes their appearance into that of this Mara, enraged, summons old women.</p>
+<p>the king of the demon spirits (kwei-shin) to assemble with eighteen</p>
+<p>They surround the tree myriads of others.</p>
+<p>for a distance yo^anas, and assuming shape of thirty-six every</p>
+<p>(lions, elephants, oxen, horses, dogs, monkeys, &amp;c.) bears, tigers, they belch forth smoke and fire.</p>
+<p>Bodhisattva sits unmoved. Mara then advances and endeavours to induce him to give up his purpose.</p>
+<p>loving words, and</p>
+<p>Bodhisattva replies</p>
+<p>Buddha then finally the entire host is dispersed.</p>
+<p>arrives at perfect wisdom, the condition which neither Brahma nor any other being had yet attained, and so completes his purpose. The following although named of Buddha, the life catalogues, has not come under my notice</p>
+<p>Siau-pen-k'i-king</p>
+<p>'b # fe If</p>
+<p>; translated by the ^rama^a iH-yau, A. D. 196. in two kiouen The next history of Buddha in point of the date of its translation is the</p>
+<p>Ta-tseu-sui-ying-pen-k' i-king.</p>
+<p>* ¥ m m # m If This is the work of an Upasaka belonging to the Wu dynasty (222-264 A. D.), who came to China towards the end of the</p>
+<p>The After-Han dynasty, and was a diligent translator. work two divided before brief one, into parts,</p>
+<p>The any without subdivision into sections.</p>
+<p>part, first which resembles the translation noticed, takes us to last</p>
+<p>The second includes the defeat of Mara.</p>
+<p>it a descrip-</p>
+<p>5 and tion of Buddha's condition as the</p>
+<p>' fully enlightened, fire - worshipping</p>
+<p>Klsyapas.</p>
+<p>the conversion the also With respect of preaching, this book has the his work of excluding mention of the journey peculiarity all</p>
+<p>It makes the conversion Benares after the enlightenment. of the five men take place near the Bodhi tree in Magadha,</p>
+<p>Sariputra, or Maudgalyaand omits all mention of Yasa,</p>
+<p>The account of the conversion of the Klsyapas is yana.</p>
+<p>in a marked way with full and</p>
+<p>It agrees circumstantial.</p>
+<p>in the Manual of Buddhism (Spence the particulars given</p>
+<p>The illustrations of this event, given Hardy, pp. 188-191). in the Sanchi Sculptures (plates xxiv, xxxi, xxxii, 1st ed.), show was the history popular episode that Buddha at the time of the completion of the Sanchi Stupa.</p>
+<p>in A^vaghosha's in the following pages given also work, so that we cannot doubt this event formed part of the recognised work of Buddha as a teacher.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">17</a></sup> XXIV five men confined to the labour of the conversion of the and the three Kajyapa brothers. We now come to the consideration of the life of Buddha known as the</p>
+<p>A^ung-pen-k'i-king. This translation was made by the vSrama/m Dharmaphala with Kong-mang-tsiang, conjunction about the year</p>
+<p>It was brought by Dharmaphala from Kapila- 208 A.D. vastu, and it is said to be extracted from the Dirghagama (the long Agama), which is undoubtedly a primitive and, as we should say, a canonical work.</p>
+<p>This translation two parts, divided into 15 vargas. Varga</p>
+<p>Turning the wheel of the law.</p>
+<p>This section</p>
+<p>Buddha's</p>
+<p>Upaka, begins with interview with after had attained enlightenment, and gives an account of the conversion of the five men. Varga</p>
+<p>Indicating changes.</p>
+<p>Contains the history of Yasa, and the conversion of his four friends (Fu-nai, Pu^ya- £*it; Vimala; Kiu-yen-pih, Gavampati</p>
+<p>Su-to, Subahu). Varga 3. The conversion of Kasyapa. Varga 4. Converts Bimbisara ra^*a. Varga 5. Conversion of .Sariputra and Maudgalyayana. Varga 6. Returns to his own country. Varga 7. The history of Su-ta</p>
+<p>(i. e. Sudatta or Anathapi;^ada). Varga 8. The history of the queen of Udyana, king of Kau^ambi.</p>
+<p>She would not comply with the king's wishes, because it was a fast day. Varga 9. Gautamt becomes a Bhikshu/zi. Varga 10.</p>
+<p>Inconstancy.</p>
+<p>Contains the history of Prasenainterview with Buddha, and of the minister who had ^it's lost his child. Varga 11.</p>
+<p>Contains the history of an</p>
+<p>Self-love.</p>
+<p>interview with Prasena^it, and a sermon preached by Buddha on self-love. Varga 1%. Conversion of Mahaklsyapa (Agnidatta). Varga 13.</p>
+<p>Conversion of Ambapali. Varga 14. Discussion with the Nirgranthas.</p>
+<p>Buddha eats the food Varga 15.</p>
+<p>fit for horses 1 It will be seen from the above summary, that so early as the end of the second century A. D. a at least life of Buddha, with the details above named, was in circulation in Kapilavastu. The next life of Buddha, in point of date, is the second version of the Lalita Vistara, known in China as the</p>
+<p>Phti-yau-king.</p>
+<p>Jfef This was translated by the Indian priest Dharmaraksha, during the Western Tsin dynasty, about A.D. 300.</p>
+<p>chapters, and belongs to the expanded in eight class of</p>
+<p>The Buddhist of Buddha's is here story literature.</p>
+<p>life told from death, but in the exaggerated his birth his and wearisome form peculiar to the works of this (expanded)</p>
+<p>It would seem as if the idea of merit attaching to school. the reproduction of every word of the sacred books had led the later writers, not only to reproduce the original, but to introduce, by an easy but tiresome method, the repetition of a simple idea under a multitude of verbal forms, and so secure additional merit 2 life of Buddha named in the Chinese There is another Catalogues, translated A. D. 420 by Buddhabhadra, who was a descendant of Amrztodana, the uncle of Buddha.</p>
+<p>This life is named</p>
+<p>Kwo-hu-yin-ko-king.</p>
+<p>m * m n is</p>
+<p>It has not come under my notice four kiouen. but another translation of the same text, likewise in four kiouen, and made shortly after Buddhabhadra by a native of Mid-India called Gu^abhadra (a.d. 436), is before me. This work is called<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">18</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">19</a></sup></p>
+<p>Kwo-hu-hien-tsai-yin-ko-king.</p>
+<p>sections, but each kiouen embraces is not divided into a distinct portion of the history.</p>
+<p>of Sumedhas and Kiouen account contains his nomination by Dipankara Buddha.</p>
+<p>It then proceeds narrate the events attending the conception, incarnation, and early years of the Bodhisattva until his tenth year, and his superiority at school (p. Kiouen II begins with the martial contest and victory of Bodhisattva over his compeers, and ends with the flight from his palace at nineteen years of age (p. 37). Kiouen III begins with Bodhisattva's interview with the different i?/shis, and concludes with the conversion of the five men after Buddha's enlightenment (p. 34). Kiouen IV begins with the conversion of Yasa and his father, and afterwards</p>
+<p>It then gives his friends.</p>
+<p>fifty detail the history of the Ka^yapas, and ends with great</p>
+<p>This life of Buddha an account of the gift of the Cetavana.</p>
+<p>circumstantial character, and is of a is full of interesting episodes. The next memoir in point of time of translation is the history of Buddha as it occurs in the Vinaya Pi/aka.</p>
+<p>I shall take as my example the Vinaya according to the Mahi-</p>
+<p>In the 15th and 16th chapters of this work .rasaka school.</p>
+<p>copy of the Vinaya was life of Buddha.</p>
+<p>This is a brief brought from Ceylon by Fa-hien at the beginning of the translated by him, it was century (a.D. 414);</p>
+<p>not fifth but by Buddha^iva, of Cophene, A.D. 423 (see native of Four Lectures, Abstract p. 31), with the assistance of Tao-sing (ATu-tao-sing), a wSrama^a of Khoten.</p>
+<p>life the order of events (and the precise words In this occasionally) agree with the Pali of the Mahavagga, as published by Oldenberg.</p>
+<p>It begins, however, with the history of the origin of the wSakyas, and in this it resembles the account in the Manual of Buddhism 1</p>
+<p>, except that in the Chinese the<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">20</a></sup></p>
+<p>XXV11 description of £anta, the son of Amba, is that he was contemptible and ugly, whilst in the Singhalese account he is described as lovely and well-favoured.</p>
+<p>After the complete enlightenment, Buddha sits in contemplation at the foot of</p>
+<p>Here there occurs a divergence from the different trees.</p>
+<p>in the interval of his remaining thus in con- Pali, as templation that he visits the village of Senapati, and gives to his daughter Su^ata the two refuges in Buddha and the</p>
+<p>This is a curious statement, as it seems to imply that law. at that time the triple refuge was not known</p>
+<p>; in other words, that there was no Sangha, or Church. The interview with Upaka identical with the</p>
+<p>Pali. The sermon at Benares and the conversion of the five men, the visit to and conversion of Bimbisara, the conversion of Yasa and his friends, the visit to Uruvilva and the KeLsyapas, the conversion of Upatishya and Kolita—all this is as</p>
+<p>The narrative then breaks the Southern account.</p>
+<p>off and of the Vinaya with suddenly, the respect rules</p>
+<p>This notice of Budteacher and pupil &amp;c. are introduced. dha's life, although not translated in China before the fifth century, must date back from the time when the Southern copy of the Vinaya, which Fa-hien brought from</p>
+<p>China,</p>
+<p>The Mahfaasika school was was put together.</p>
+<p>first offshoot from the Aryasthavira branch</p>
+<p>Buddhist of the church, and all probability was regarded in Ceylon as</p>
+<p>Mahasanghikas. orthodox, opposition the the Mahasanghika copy the Vinaya curious that which Fa-hien brought from Patna, and which he himself is no section corresponding translated into Chinese, there is, this copy of the Vinaya to the one just adduced, that</p>
+<p>This may be accounted contains no record of Buddha's life. for on the ground that the two redactions were made at different times and at places far apart.</p>
+<p>But yet it is curious that a copy of the Vinaya brought from Patna, and said to have been copied from an authentic original, should differ so widely from a copy found by the same person at the same time in Ceylon 1</p>
+<p>This circumstance at any rate will<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">21</a></sup> XXV111 show the mixed character of Buddhist books in China, and the difficulty of classifying them in any distinct order. We come now to notice a life of Buddha translated by a native Chinese priest.</p>
+<p>It is called the</p>
+<p>Fo-pen-hing-king</p>
+<p>#H*ff &amp; and was translated by Pao-yun, a companion of Fa-hien</p>
+<p>India, about in seven</p>
+<p>A. D. 430.</p>
+<p>his travels chapters, and composed in varying measures or verses of 4,</p>
+<p>We have no means of deter- 5 or 7 symbols to the line. mining the name of the original work from which Pao-yun it evidently was not the Buddhahis book, but translated it in no parti- ^arita-kavya of Aivaghosha.</p>
+<p>It resembles</p>
+<p>The contents of this work cular, except that it is in verse. I have already given elsewhere (Abstract of Four Lectures, it here at any</p>
+<p>; so that there is no need to allude to p. 100) length. Nor need to name except</p>
+<p>Chinese to the refer,</p>
+<p>This translation was made version of the Lalita Vistara. by the wSrama^a Divakara during the Tang dynasty. was a native of Mid-India, and flourished in China A.D. 6j6.</p>
+<p>The headings of these<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">22</a></sup> symbols</p>
+<p>Kien-to correspond with the family title given elsewhere to Kanishka, viz. iTan-tan, i. e. iTandana or sandal-wood the work Tsah-pao-tsang-king the</p>
+<p>Indian</p>
+<p>(see Office Collection of Buddhist Books, kiouen vi, fol. % [Catatitle may probably cor-</p>
+<p>This</p>
+<p>Chinese logue, case lxvi]). respond with the tribal name of Gushan, or perhaps (accord-</p>
+<p>But ing to Oldenberg) with the title Koiranos, of the coins. in any case Sangharaksha is said to have lived during the time of this monarch, and to have written the life of Buddha, into Chinese by Sanghawhich was afterwards translated</p>
+<p>This work bhadanta (?).</p>
+<p>in 5 kiouen it comprises the usual stories from the birth of Buddha to the distribution</p>
+<p>There is at the end a curious of his relics after his death. story about Ai-oka, who reigned 100 years after the Nir-</p>
+<p>He is said to have had a dream which induced him vana.</p>
+<p>He was told to assemble the Bhikshus in a convocation. by them that there was in Ra^agnha a casket on which plate, which had there was a record enshrined, or a gold</p>
+<p>On opening the casket a probeen delivered by Buddha.</p>
+<p>in Magadha, phecy was found stating that in the city of Rag*agrzha, there were two householders whose two sons were called Vi^ayamitra andVasudatta</p>
+<p>; of these the former, in consequence in giving a ball of earth to merit of his Buddha, should be born ioo years after as A^oka ra^a of the Maurya family.</p>
+<p>In consequence of this prophecy A.roka relics of Buddha, obeying built 84,000 shrines for the this the direction of his dream, that he should cause the .yariras of the holy one to be everywhere diffused.</p>
+<p>life of Buddha Another is one I have partly translated in the Romantic History of Buddha.</p>
+<p>It is called</p>
+<p>Fo-pen-hing-tsih-king n * n m m and was translated by GVzanagupta</p>
+<p>G^anakuta of the to be the same Tsui dynasty (circ. A. D. 588).</p>
+<p>is said is no the Abhinishkrama/za but there</p>
+<p>Sutra, this in 60 kiouen, and embraces Budpositive evidence. dha's history from the beginning to the time of the conversion of the Klyyapas and others. The following of a life of Buddha, the transtitle lated by Fa-khin of the Sung dynasty (began 960 A.D.), and named</p>
+<p>Fo-shwo-y£ung-hu-mo-ho-ti-king is, as it appears, a work of the Sammatiya school of which</p>
+<p>The phrase Buddhism, corresponding with the Mahavastu.</p>
+<p>is used in the introductory chapter to denote Sammata, who was</p>
+<p>' chosen by</p>
+<p>; and</p>
+<p>' to be the first king all</p>
+<p>Hpf ^ is the Chinese form of Mahavastu,</p>
+<p>' the great Jljl</p>
+<p>This memoir</p>
+<p>2 vols, and 13 kiouen (thing).' very complete, agreeing in its details with the notices found the Manual of Buddhism, and</p>
+<p>Bigandet's</p>
+<p>Life Godama.</p>
+<p>It was probably in the original a Pali work. The</p>
+<p>Lalita Vistara, known last version of the the</p>
+<p>Shin-t'ung-yaou-hi-king, m m m m u has not come under my notice.</p>
+<p>ASVAGHOSHA. The of Buddha known most of the reliable lives China is that translated in the present volume, the Buddha-</p>
+<p>It was no doubt written by the Bodhisattva &amp;arita-kavya. iWaghosha, who was the twelfth Buddhist patriarch, and a contemporary of Kanishka 1</p>
+<p>Translators in China attribute both this book and the work which I have called the 'Sermons of A^vaghosha ' (ta £wang van king lun) to him,</p>
+<p>Kumara^iva, who and there is no reason to question translated the latter work, was too familiar with</p>
+<p>Indian this particular, and Dharmato be mistaken subjects raksha (we will employ this restoration of his name) was also a native of Mid-India, and deeply versed in Buddhist<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">23</a></sup></p>
+<p>XXXI literature (he became a disciple at six years of age).</p>
+<p>Both these translators lived about A. D. 400. I am told, however, by Mr.</p>
+<p>Rockhill, that Tar&amp;natha, of the name the Tibetan author, mentions three writers of Aivaghosha, one/ and the</p>
+<p>'great the younger, one who latter, who in the eighth century</p>
+<p>This lived was also called (Jura, could not be the A^vaghosha of our the translation of the work dates from the text, fifth</p>
+<p>And</p>
+<p>' the of the other two, one was century.</p>
+<p>called and great the other 'the younger,'</p>
+<p>admits little question that the Bodhisattva would be the former.</p>
+<p>But in the Chinese Catalogues, so far as I have searched, there is no mention made of more than one writer called by this name, and he is ever affirmed to have been a contemporary of Kanishka.</p>
+<p>In the book Tsah-pao-tsang-king, for instance of the Randan (kiouen vi), there are several told tales 'Kanika' or 'Kanishka,'</p>
+<p>in one of which</p>
+<p>13) Asva-</p>
+<p>(fol. ghosha is distinctly named as his religious adviser, and he is there called 'the Bodhisattva;' so that, according to evidence derived from Chinese sources, there seems no reason to doubt that the author of the book I have here translated was living at and before the time of the Scythian invasion of Magadha under the Randan</p>
+<p>With king</p>
+<p>Kanishka. respect to the date of this monarch we have no positive sides with those who evidence</p>
+<p>; the weight of authority place him at the beginning of the 6aka period, i. e. A.D. 78. It is therefore possible that the emissaries who left China</p>
+<p>A. D. 67 may have brought back with A. D. 64 and returned them some knowledge of the work of Ajvaghosha called Fo-pen-hing, or of the original then circulating in India, on which A^vaghosha his poem.</p>
+<p>founded singular at least that the work of A^vaghosha five chapters as translated by case we any well that</p>
+<p>TTu-fa-lan. may conclude that about early not before, there was in India a work known as Buddha^arita (Fo-pen-hing). As to the origin of such a work, it seems likely to have sprung from an enlargement of the Mahaparinirva^a Sutra. We know that the record of the history of Buddha's last XXXU days was times, and extant under from early this title nothing would be simpler than the gradual enlargement of it not only his last days, such a record, so as to include in</p>
+<p>Each but his work throughout his in which district life. Buddha taught had probably its own recollections on this to any zealous writer point, and the task of connecting</p>
+<p>Such a man these several histories would be an easy one.</p>
+<p>Brought up was A^vaghosha.</p>
+<p>in Central India, travelling life as a preacher and musician, and finally throughout his a follower of Kanishka through his Northern campaigns a man would naturally be to put such together the led various tales or traditions he had gathered as to the birth of his great master, and connect them with the and life already recognised account of his end or last days on earth. The detailed account of Buddha's death, recorded in the Mahaparinirva^a Sutra, finds a place at the end of the pre-this account being well known to A-svaghosha, sent work; there can be no difficulty in understanding how he came to entire poem on the subject of the write an master's life and death. I am told by Professor Max</p>
+<p>Mliller that the Sanskrit end</p>
+<p>Buddha^arita break the versions of the off account the the conversion varga that after</p>
+<p>Whether</p>
+<p>Klsyapa.</p>
+<p>accidental, of the great this whether it indicates the original extent of the poem, I have</p>
+<p>One thing no means certain, that the of judging. time when the translation was made by Dharmaraksha (viz. about A. D. 420), the work was of the size of the present</p>
+<p>There is no a supposing the volume.</p>
+<p>reason priori for later portion to have been added by a writer subsequent to A^vaghosha. A poem does not easily admit of 'a connor can we tinuation' by another author;</p>
+<p>think that a like A^vaghosha would omit his distinguished writer biography the account of the death of his hero, especially as the materials were at hand, and the dramatic effect of the poem would be undoubtedly increased by the addition</p>
+<p>It seems therefore more natural of such a popular record. to suppose that the Sanskrit MSS. are incomplete copies of original, and that the Chinese version before us the fact a translation of the entire poem as it came from its author's hands. There to add, with the respect history little A^vaghosha, the few have given elsewhere notices</p>
+<p>One or two to him (Abstract, &amp;c, p. 95 sqq.)</p>
+<p>allusions will be found in the work of Wong puh (Shing tau ki, §§ 186 and 190).</p>
+<p>These only confirm the general tradition that he was originally a distinguished Brahman and became a con-</p>
+<p>The Buddha/£arita contains sufficient vert to Buddhism 1 proof of his acquaintance with and hostility to Brahmanical teaching, and the frequent discussions found therein relative to the non-existence of</p>
+<p>' (an individual self) illustrate the in § 190 of the work (Shing tau) named record contained</p>
+<p>' that Vira, a writer of Sastras (Lun sse), a disciple above, of A^vaghosha Bodhisattva, wrote a treatise in 100 gathas on the subject of "non-individuality" (wou 'ngo lun), which</p>
+<p>With the heretics were unable to gainsay/ reference to this doctrine of the non-existence of the individual subject, such a work say much.</p>
+<p>not possible this I shall be glad to place on record, however, my belief that in Buddhism this question is much more than a speculative</p>
+<p>It touches the skirt of the highest question of philosophy.</p>
+<p>self in Buddhism moral</p>
+<p>For the individual is the truth.</p>
+<p>This, the Buddhist evil or carnal self, the origin of sorrow. says</p>
+<p>I read his confession of faith), does not</p>
+<p>(at least as self is not a separate reality, it exist</p>
+<p>; the evil is the delu-</p>
+<p>' sense</p>
+<p>' nothing.</p>
+<p>Destroy this idea of self sion of it is</p>
+<p>If we regard the question and there will be thus, light.</p>
+<p>form more interesting and assumes vital than that</p>
+<p>As I said above, of any philosophical enquiry.</p>
+<p>it touches</p>
+<p>; and in this approach to truth the skirt of the highest truth lies the power of the Buddhist doctrine.</p>
+<p>The Faithfulness of Chinese Translations.</p>
+<p>is wonderful to look through the collection of large Buddhist books translated into Chinese from the dialects<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">24</a></sup> XXXIV principally by Indian or Indo-Scythian of India, priests. use expression indicate the this last nationality translators who came</p>
+<p>China from Cabul and those</p>
+<p>For 600 years and more a regions north of the</p>
+<p>Indus. succession of Buddhist teachers and preachers followed one another from India and Central Asia towards China with</p>
+<p>The result is, that the Buddhist Tripiinterruption. little feka (canon) as we have it in that country is a collection of translations without connection of parts, denoting the Buddhism of India and neighbouring in every countries,</p>
+<p>Hence side by side with the period of its development. early teaching of the faith found in such books as the Dharmapada we have</p>
+<p>(Tan of Tantra the gross form poh),</p>
+<p>' Dhara^i of Kandk? Kanda, being worship contained in the in fact the same as Kali or Durga or Gagatmatrt.</p>
+<p>Neveris a most important this collection of translations theless</p>
+<p>To the stu-</p>
+<p>Its importance has yet to be realised. one. dent of Buddhism is an inexhaustible mine of wealth. And of history some knowledge the student indispensable. The question presents therefore, can we rely on itself, the truthfulness of the work done by these men in China ? To this question only a qualified answer can be given may rely on the work of men of known</p>
+<p>And ability. other cases we may test the work done by comparison with</p>
+<p>We should have no reluctance, the originals.</p>
+<p>think, of men accepting the</p>
+<p>Kumara^-iva, translations like whom both Chinese and Sanskrit must have been familiar, and whose work may be tested by comparison with Sanskrit</p>
+<p>And if he may be trusted, so may others also who texts. worked with him or in his time.</p>
+<p>Amongst these was Dharmaraksha, the translator of the Buddha^arita of this volume. He was a man of Mid-India, and became a disciple at six years of age, and daily recited 10,000 words of Scripture. At first he belonged to the school of the lesser development, and was well acquainted with the discourses of the he became five Vidyas.</p>
+<p>Afterwards follower the</p>
+<p>He arrived greater development.</p>
+<p>China in the year</p>
+<p>Now</p>
+<p>A. D. and worked 412 at translations till A.D. 454. we can hardly suppose that a man of such natural gifts as Dharmaraksha could have laboured forty -two years for</p>
+<p>Moreover translations, without being worthy of trust.</p>
+<p>that Kumara^iva was working at this period find the work of A^vaghosha China, and that he translated called Ta-£wang-yan-king-lun, which appears to be related to the Ta-£wang-yan-king, another name for the Life of Buddha (Lalita Vistara).</p>
+<p>Is it likely that the two translators were unknown to one another ?</p>
+<p>is true, indeed, that I have not been able to test the translation of Dharmaraksha by comparison with the San-</p>
+<p>As I understand Professor Max Miiller, the Sanskrit skrit.</p>
+<p>in many interpret, and is not always easy to text differs</p>
+<p>Sometimes places from the Chinese version.</p>
+<p>is possible to see how it happened that the Chinese translator mis-</p>
+<p>Sometimes it would seem understood the text before him. that he omitted intentionally whole passages which would be either unintelligible or uninteresting to Chinese readers.</p>
+<p>of the Sanskrit text of Awa- As there is some prospect ghosha's work being published, we may hope to arrive time at something like certainty on the point under consideration. But with respect to the trustworthiness of Chinese transbefore, on it depends, the said lations general,</p>
+<p>There is no reason at character of the individual scholar. all why a Brahman should not have become familiar with Chinese, and when we add to this the extraordinary facilities afforded the Buddhist missionaries in China for exein the way I mean of royal patronage cuting their work, and able coadjutors, there is no reason to suspect the result</p>
+<p>Yet doubtless there are many unreliable of their labours.</p>
+<p>Every zealous Upaversions of sacred texts to be found. saka who came to China was not thereby duly qualified</p>
+<p>; and as a rule we should be for the work of translation cautious in attaching entire credence to the literary labours of such persons. XXXVI</p>
+<p>Asvaghosha's Style. The Chinese priest I-tsing says that the hymns used in the Buddhist church during his visit to India were composed and arranged by A^vaghosha (Nan-hae, § 32).</p>
+<p>There can be little doubt that he was a musician as well as poet. He travelled about, we are told, with a body of musicians, and was the means of converting many persons of distinction by his</p>
+<p>The work before skill (Abstract, &amp;c., p. 97). us gives proof of his poetical translating his talent. verses, even from the Chinese, an impulse to follow in his has been</p>
+<p>But the poetical vein requirements of a felt. literal translation forbad any such diversion.</p>
+<p>Nevertheless observe many passages the reader that would have will a more</p>
+<p>* flowery</p>
+<p>The passage in easily allowed diction.''</p>
+<p>is very touching—the converse 629 and following verses</p>
+<p>' her breath grew less and suming grief of Ya^odhara until</p>
+<p>The account sinking thus, she fell upon the dusty ground.' of Buddha's enlightenment in verse 1166 and following</p>
+<p>' Thus did he complete the end of self, as also striking fire goes out for want of grass</p>
+<p>; thus he had done what he would have men do</p>
+<p>; he first had found the way of perfect</p>
+<p>He finished thus the first great lesson knowledge.</p>
+<p>entering the great i?zshi's house, the darkness disappeared, light burst upon him;</p>
+<p>perfectly silent and at rest, he reached the lustrous with all wisdom last exhaustless source of truth gifts, whilst one convulsive the great i^zshi sat, perfect throe shook the wide earth.' There are many passages throughout the poem of great much beauty;</p>
+<p>and there dry also that abstruse, yet we cannot doubt that that day and among these people the 'great poem'</p>
+<p>of Aivaghosha must have had</p>
+<p>Hence the translations of it are considerable popularity. numerous it must have tested Dharmaraksha's powers to have turned</p>
+<p>There is also a Tibetan into Chinese. copy it; and whether it was originally composed not, we know that there are now various edi- Sanskrit or</p>
+<p>I do language.</p>
+<p>not pretend to have tions that</p>
+<p>XXXV11 found the author's meaning</p>
+<p>; the Chinese cases all of the poem in the main</p>
+<p>I have not easy; but foldrift lowed my text as faithfully and literally as possible.</p>
+<p>The concluding portion of the last section, as it seems to support the idea of only one Aj-oka, first fierce and then gentle,</p>
+<p>But we or religious, is, to say the least, a curious passage. may not attach too much weight to an isolated statement</p>
+<p>; there may have been reasons more than we of this sort know of why the orthodox tradition of the Dharma-A^oka,</p>
+<p>Theravadi should have been the patron of the school, ignored by a friend of Kanishka.</p>
+<p>But in any case the evi-</p>
+<p>; we can only say that in dence is too slight to build upon Aivaghosha's time it had become usual to put the Council</p>
+<p>Pa/aliputra out of sight, and to regard the Theravidi school as one opposed to the generally received traditions of the North. I cannot conclude this Introduction without expressing to Mr. Bunyiu Nanjio, who kindly suggested thanks of my translation of some emendations passages at the to Professor Max Muller, beginning of the work, and also to whom I am indebted for the restoration of many of the proper names that occur throughout the text.</p>
+<p>S. BEAL. The Rectory, Wark,</p>
+<p>Northumberland,</p>
+<p>Feb. 4, 1883.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0041.jpg" alt="Page 41 of the scan: a picture, a plate or a page with little text." loading="lazy" width="599" height="955">
+<figcaption><strong>Scan page 41.</strong> Page 41 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="599" height="955">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0043.jpg" alt="Page 43 of the scan: a picture, a plate or a page with little text." loading="lazy" width="599" height="955">
+<figcaption><strong>Scan page 43.</strong> Page 43 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 12–43 of the <a href="https://archive.org/details/wg919">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p13-1">
+<p>imperfect means of conveyance' vehicle' (Hinayana), or</p>
+<p>The second period is that during (across the sea of sense). which the expanded form of belief denoted as the&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>great&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>The wicked Bhikkus, the Va^giputtakas pava^sa x is this (i. e. the Vai^alt Buddhists),who had been excommunicated by the Theras, gained another party; and many people, holding a wrong doctrine, ten thousand, assembled and (also) held a</p>
+<p>Therefore this Dhamma Council is called the Great council. Council (Mahasangiti),' (Oldenberg's</p>
+<p>translation,</p>
+<p>140.) Turning now to the Mahasanghika version of the Vinaya, which was translated into Chinese by Fa-hien (circ. 420 A. D.), who brought</p>
+<p>it from Pa/aliputra (chap. XXXVI), we read&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>After the Nirvana (Ni-pan, (K. 40, fol. 33 b),</p>
+<p>i. e. Nibbana) of Buddha the Great Kajyapa, collecting the Vinaya Pi/aka, was the (first) Great Master (Mahasthavira), and his collection of the Dharmapi/aka was in 80,000 divisions.</p>
+<p>After the death (mih to, destruction) of the great Ka^yapa the next</p>
+<p>(lord) was Ananda, who</p>
+<p>the Dharmamaster</p>
+<p>held</p>
+<p>also pi/aka in 80,000 (divisions). After him the honourable (lord) Mo-yan-tin (Madhyantika) was</p>
+<p>and</p>
+<p>held</p>
+<p>also</p>
+<p>chief, the Dharmapi/aka in 80,000 (divisions).</p>
+<p>After him came&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-3">
+<p>The Dipavawzsa, an early historical record of Buddhism compiled in Ceylon between the beginning of the fourth and the first third of the fifth century a. d.&#160;<a class="footnote-backref" href="#fnref:p14-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>the elders,' and</p>
+<p>hence</p>
+<p>Ta-pi-lo</p>
+<p>(Sthavira (school) ). This obscure account tends at any rate to show that the original separation of the church, from which resulted the later schisms, began at the time of the Great Assembly at</p>
+<p>Whether we are to gather that a second and final Vafoali. separation took place afterwards when the good king was&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Abstract of Four Lectures, p. 10.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>This is given in Chinese Ta-sa-ho-kie; which can only be restored to Tasa. See Childers, sub voce.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>She beholds in the middle of heaven a white in a dream elephant resplendent with glory, and lighting up the world, accompanied by music and sounds of rejoicing, and whilst accompanyingDevas scatter flowers and incense, the elephant approaches her, and for a moment hovers above the spot</p>
+<p>The dream</p>
+<p>is interpreted by the soothand disappears.'</p>
+<p>c it indicated sayers as an exceedingly fortunate one, because</p>
+<p>spirit (Shing-shin) into the womb. the descent of a holy The child born therefore would be</p>
+<p>either a wheel-turning flying-as-he-goes (fi-hing), universal monarch, or a Buddha&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>born to save the world.'</p>
+<p>The queen from that moment leads a pure, uncontaminate life.</p>
+<p>c Now on account of this conception,</p>
+<p>Bearing as</p>
+<p>I do a Mahasattva,</p>
+<p>I give up</p>
+<p>false, polluting ways,</p>
+<p>all</p>
+<p>And both</p>
+<p>in heart and body</p>
+<p>rest</p>
+<p>purity.' The kings of neighbouring countries bring their presents of gold, silver, jewels, and robes, and on the eighth day of the</p>
+<p>The fourth month the child is born under an A^oka tree. angels sing for joy, and thirty-two supernatural events indicate the nativity. We need not enumerate all these events the first, however, is that the earth was greatly shaken, and</p>
+<p>The fifteenth</p>
+<p>hilly places became smooth. all rough and</p>
+<p>star Pushya came down and appeared waiting on is, the</p>
+<p>The the prince.</p>
+<p>is that the tree spirit</p>
+<p>(i. e. the spirit</p>
+<p>last residing in the tree under which the Bodhisattva was born) appearing from it as a man bowed his head in worship 2</p>
+<p>The then have an account of Asita's visit and prediction.&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-3">
+<p>Or, riding on a white elephant.</p>
+<p>The phrase in the Chinese is ambiguous. There is reason to suppose that the original thought was that the Bodhisattva was riding on an elephant, but was invisible as a spirit.&#160;<a class="footnote-backref" href="#fnref:p22-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-4">
+<p>Tree and Serpent Worship, plate xci, fig. 4.&#160;<a class="footnote-backref" href="#fnref:p22-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>O king&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>The king enquiring shout with joy,</p>
+<p>live for ever the reason, the Brahmans tell him that to-morrow the seven</p>
+<p>c holy treasures would appear, and the king would become a ruler' (a -ATakravartin).</p>
+<p>The prince without ceasing Varga 5. Leaving his home.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>Tree and Serpent Worship, plate xxv, fig. 1, where the three buildings represent the three palaces built for the prince.&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-4">
+<p>The leaves are bent down in the plate (op. cit.)&#160;<a class="footnote-backref" href="#fnref:p23-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>This short life therefore includes in it the three portions known in the</p>
+<p>distant, intermediate, and proximate epochs. South as the The last named, however, differs materially from the more</p>
+<p>books, and expanded</p>
+<p>account found</p>
+<p>other</p>
+<p>fact&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>See Abstract of Four Lectures, p. 52.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>To show the character of this</p>
+<p>style of composition we give</p>
+<p>at the end (Note II) a section from this Sutra relating to the birth of Bodhisattva.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Spence Hardy, p. 130.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Fa-hien, p. 144.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>[Skt.] chapters and 27 sections. It is in chapters have been given elsewhere (Catalogue, pp. 18, 19). The contents</p>
+<p>the main</p>
+<p>of the Chinese</p>
+<p>version</p>
+<p>agree</p>
+<p>It is named with the Tibetan.</p>
+<p>Fang-kwang-tai-y£wang-yan-king. There is a life of Buddha translated by an Indian priest of Cophene, about A. D. 445, which is called</p>
+<p>mm mmmmwnm</p>
+<p>Sang-kia-lo-c'ha-sho-tsih-fo-hing-king. This appears to have been written by a priest called Sangharaksha, who was born</p>
+<p>in the kingdom</p>
+<p>Su-lai, and came</p>
+<p>when</p>
+<p>Gandhara</p>
+<p>Kanishka</p>
+<p>This</p>
+<p>flourished.</p>
+<p>The monarch</p>
+<p>Kien-to-ki-ni-wang.</p>
+<p>the text</p>
+<p>called&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>There is no absolute certainty about the date of Kanishka</p>
+<p>it may probably be referred to the beginning of the latter half of the first century a. d. (see next page).&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Mr. Rockhill has kindly given me an</p>
+<p>extract from a Tibetan work, Ma»- g-usrimulatantra, in which Asvaghosha is identified with Matn'gata or Matr*#ita, concerning whom, see Abstract, &amp;c.,p. 141.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="fo-sho-hing-tsan-king.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. FO-SHO-HING-TSAN-KING">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. FO-SHO-HING-TSAN-KING
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

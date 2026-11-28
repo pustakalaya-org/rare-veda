@@ -1,0 +1,1683 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg922-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="ataranga-sutra.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1884 -The Sacred Books Of East Vol 22 Of 50 Jain Sutras Part 1 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gaina-sutras-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+GAINA SUTRAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ataranga-sutra.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ATARANGA SUTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIRST BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECOND BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THIRD PART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FOURTH PART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lives-of-the-ginas.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LIVES OF THE GINAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-of-parsva.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LIFE OF PARSVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-of-arish7anemi.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LIFE OF ARISH7ANEMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epochs-of-the-intermediate-tirthakaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. EPOCHS OF THE INTERMEDIATE TIRTHAKARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-the-sthaviras.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LIST OF THE STHAVIRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-yatis.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. RULES FOR YATIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>subject on which some scholars still think it safe to speak with a sceptical caution, though this seems little warranted by the present state of the whole question for a large and ancient literature has been made accessible, and furnishes ample materials for the early history of the sect to all who</p>
+<p>Nor are willing to collect them.</p>
+<p>the nature of these</p>
+<p>We know to make materials such distrust them.</p>
+<p>sacred books that the old, avowedly of the</p>
+<p>Gainas are literature which we than older the</p>
+<p>Sanskrit are accustomed</p>
+<p>Regarding their antiquity, many call classical.</p>
+<p>those books can with the books vie oldest the northern Buddhists.</p>
+<p>latter works have the successfully been history of Buddha used materials the for and Buddhism, we reason why we can should find distrust the sacred books of the Cainas as an authentic source of their history.</p>
+<p>If they were full of contradictory in them would lead to statements, or the dates contained contradictory conclusions, we should be justified in viewing all theories based on such</p>
+<p>But materials with suspicion. the character of the Gaina literature differs little this also from the respect least from</p>
+<p>Buddhistical, at that of</p>
+<p>How so many the northern</p>
+<p>Buddhists.</p>
+<p>then that writers different age and origin are inclined accord a the Gaina sect from what can be deduced from their own literature ?</p>
+<p>The obvious reason is the similarity, real which</p>
+<p>European apparent, have discovered scholars</p>
+<p>Two sects which have between Cainism and Buddhism. so much in common could it was thought, have been not, independent from each but one sect must needs other, have grown out of, or branched joff from the other.</p>
+<p>This a priori opinion has prejudiced the discernment of manycritics, and still does so.</p>
+<p>In the following pages I shall tryto destroy this prejudice, and to vindicate that authority and credit of the sacred books of the Gainas to which they discussion with an begin our inquiry are entitled. about Mahavira, the founder or, at least, the last prophet enough</p>
+<p>Caina the church.</p>
+<p>seen that will known of him that he the is a invalidate suspicion sort of mystical person, invented or set up by a younger some age pretended sect centuries the their after assumed founder. The Gainas, both .Svetambaras and</p>
+<p>Digambaras, state that Mahavira was the son of king Siddhartha of Ku^apura or Ku^agrama.</p>
+<p>They would have us believe that Kundagrams. was a large town, and Siddh&amp;rtha a powerful monarch.</p>
+<p>But they have matter misrepresented the of things, just as the Buddhists overrating the real state</p>
+<p>For and 5uddhodana. did with regard</p>
+<p>Kapilavastu Ku^agrama is called in the A^arahga Sutra asawnivesa, the commentator a term which denoting a interprets</p>
+<p>It must therefore halting-place of caravans or processions.</p>
+<p>of which has have been an tradition insignificant place, in Videha (A/£aranga Sutra only recorded that it lay</p>
+<p>Yet by combining occasional hints in the Baud- 15, § 17). dha and Gaina scriptures we can, with sufficient accuracy, point out where the birthplace of Mahavira was situated</p>
+<p>Buddhists 1 we the Mahavagga read that the for</p>
+<p>Korfggama, was visited by Buddha, while sojourning the courtezan Ambapali and the Li/^avis of the neigh-</p>
+<p>From Ko/iggama he went to where bouring capital Vesali. theiVatikas 2 (lived).</p>
+<p>There he lodged in the A'atika Brick-</p>
+<p>, in the neighbourhood of which place the courtezan hall<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">1</a></sup><sup id="fnref:p10-2"><a class="footnote-ref" href="#fn:p10-2">2</a></sup> Ambapali</p>
+<p>Ambapalivana, which possessed park, she bequeathed on Buddha and the community.</p>
+<p>From there he went to Vesali, where he converted the general-in-chief</p>
+<p>Nirgranthas (of the lay-disciple of the</p>
+<p>"LkkhdiVs</p>
+<p>Now it £aina monks).</p>
+<p>is highly probable that the Ko/iggama of the Buddhists is identical with the Ku/zdfoggama</p>
+<p>Apart from the of the of the names,</p>
+<p>Gainas.</p>
+<p>similarity the mentioning of the iVatikas, apparently identical with the GraatWka Kshatriyas to whose clan Mahavfra belonged, and of Siha, the Gaina, point to the same direction.</p>
+<p>Ku;^agrama, therefore, was probably one of the suburbs ofVaLrali,</p>
+<p>This conjecture is borne out by the the capital of Videha. name Vesalie, i. e. Vaualika given to Mahavira in the Sutra-</p>
+<p>The commentator explains the passage krztanga question in two different ways, and at another place a third</p>
+<p>This inconsistency of opinion proves explanation is given. that there was no distinct tradition as to the real meaning of VaLralika, and so we are justified in entirely ignoring the artificial explanations of the later Gainas.</p>
+<p>Vai^alika apparently means a and</p>
+<p>Mahavfra native of Valval!:</p>
+<p>could rightly be called that when Ku/z^agrama was a suburb of Vauali,</p>
+<p>Green may be of Turnham just native called</p>
+<p>If then Ku/z^/agrama was scarcely more than Londoner. an outlying village ofVauali, it is evident that the sovereign of that village could at best have been only a petty chief. Indeed, though the £ainas fondly imagine Siddhartha to have been a powerful monarch and depict his royal state but glowing, typical yet their statements, colours, stripped of ornaments, bring rhetorical out the all fact</p>
+<p>Buddhaghosa explains this by saying thirdly, in the last clause, in the singular. that there were two villages of the same name on the shore of the same piece of</p>
+<p>The plural iVatika denotes, in my opinion, the Kshatriyas, the singular water.' is the adjective specifying Gm^akavasatha, which occurs in the first mention of the Mahavagga VI, 30, place the Mahaparinibbana-Sutta and the and must be supplied in the former book wherever Nadika is used in the singular. I think the form Nadika is wrong, and iVatika, the spelling of the Mahavagga,</p>
+<p>Mr. Rhys Davids is also mistaken in saying in the index to his transis correct.<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">3</a></sup><sup id="fnref:p11-2"><a class="footnote-ref" href="#fn:p11-2">4</a></sup> that Siddhartha was but baron for he frequently</p>
+<p>Kshatriya — his merely wife</p>
+<p>Troala" called far</p>
+<p>Devi,</p>
+<p>I remember, but always never styled queen,</p>
+<p>Whenever the Gnatrtks. Kshatriyas are men- Kshatriya/zi. tioned, they are never spoken of as Siddhartha's Samantas</p>
+<p>From all this or dependents, but are treated as his equals. it appears that Siddhartha was no king, nor even the head of his clan, but in all probability only exercised the degree of authority which in the East usually falls to the share of landowners, those belonging the recognised especially</p>
+<p>Still he may have enjoyed a aristocracy of the country. greater influence than many of his fellow-chiefs for he recorded to have been highly connected by marriage.</p>
+<p>His wife TrLrala was</p>
+<p>She is sister to iTe/aka, king of Vaij-ali 1 called Vaideht or Videhadatta 2</p>
+<p>, because she belonged to the reigning line of Videha.</p>
+<p>works aught know, Buddhist not mention, for</p>
+<p>; but they tell us that the government iTe/aka, king of VaLsali of Vesali was vested in a senate composed of the nobility and presided over by a king, who shared the power with a</p>
+<p>In Gaina books we viceroy and a general-in-chief 3 still have traces of this curious government of the Lii^avis for in the Nirayavali Sutra 4 it is related that king Ketaka, whom Kunika, al. A^ata^atru, king of ./Tampa, prepared to attack with a strong army, together the eighteen called confederate kings of Ka^t and Ko^ala, the 'Likkkavls and Mallakis, and asked them whether they would satisfy Kunika's demands or go to war with him.</p>
+<p>Again, on the death of Mahavira the eighteen confederate kings, mentioned above, in memory of that event 5 instituted a festival to be held but no separate mention is made of ^Te/aka, their pretended</p>
+<p>It is therefore probable that Ketaka. was simply sovereign.</p>
+<p>of equal power with one of these confederate kings and this, his power was checked by the them.</p>
+<p>In addition to<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">5</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">6</a></sup><sup id="fnref:p12-3"><a class="footnote-ref" href="#fn:p12-3">7</a></sup><sup id="fnref:p12-4"><a class="footnote-ref" href="#fn:p12-4">8</a></sup><sup id="fnref:p12-5"><a class="footnote-ref" href="#fn:p12-5">9</a></sup></p>
+<p>So we to understand constitution of Vesali.</p>
+<p>are enabled why the Buddhists took no notice of him, as his influence was not very great, and, besides, was used in the interest of</p>
+<p>But the £ainas cherished the memory of the their rivals.</p>
+<p>to whose uncle and maternal patron prophet, their influence we must attribute the fact, that VaLrali used to be a stronghold of Cainism, while being looked upon by the Buddhists as a seminary of heresies and dissent. We have traced the connection of Mahavira's family not of mere curiosity, which indiscriminately out collects all historical facts however insignificant in themselves, but for the reason that the knowledge of this connection enables us to understand how Mahavira came to obtain his success. By birth he as well as Buddha was a member of a feudal aristocracy similar to that of the Yadavas in the legends about Krishna, or that of the Rajpoots of the present day. In feudal are very strong and long family societies ties</p>
+<p>Now we know for certain that Buddha at remembered least addressed himself chiefly to the members of the aristocracy, that the Camas originally preferred the Kshatriyas to the Brahmans 2 is evident that both Mahavira and Buddha have made use of the interest and support of their families to propagate their order.</p>
+<p>Their prevalence over other rivals was certainly due in some degree to their connection with the chief families of the country. Through his mother Mahavira was related to the ruling in Magadha; dynasty daughter iTellana 3</p>
+<p>JTe/aka's for was married to Semya Bimbhisara 4 or Bimbisara, king of Magadha, and is praised by in Ra^agrzha.</p>
+<p>residing the Gainas and Buddhists, as the friend and patron of both<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">10</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">11</a></sup><sup id="fnref:p13-3"><a class="footnote-ref" href="#fn:p13-3">12</a></sup><sup id="fnref:p13-4"><a class="footnote-ref" href="#fn:p13-4">13</a></sup> Mahavira and Buddha.</p>
+<p>But Kunika or, as the Buddhists son by .ATellana, the Videhan call him, A^ata^atru his lady, showed no favour to the Buddhists in the earlier part years before Buddha's death he</p>
+<p>; only eight of his reign</p>
+<p>We should go wrong in believing him became his patron.</p>
+<p>For a man who avowedly to have sincerely been converted.</p>
+<p>, and waged war against his grandmurdered his father 2</p>
+<p>, is not likely to have cared much about theology. father 3 religious policy we may real motive in changing his His</p>
+<p>He planned to add Videha to his dominions, easily guess. just as his father had added Anga to his kingdom of Maga-</p>
+<p>; he therefore built the fort at Pa/aligrama 4 dha</p>
+<p>, in order not to repel but subdue the Va^ians or Vrigis, a tribe of Videha, and at last fixed a quarrel on the king of Vauali,</p>
+<p>As the latter was the maternal uncle of his grandfather.</p>
+<p>A^ata^atru, by Mahavira, attacking patron the this</p>
+<p>Now he some degree their sympathy. Gainas, lost rivals, the Buddhists, whom resolved on siding with their he formerly had persecuted as friends of his father's, whom,</p>
+<p>We know as has been said above, he finally put to death.</p>
+<p>in conquering Vai^ali, and that that Ag-ata-ratru succeeded he laid the foundation of the empire of the Nandas and</p>
+<p>With the extension of the limits of the empire Mauryas. of Magadha a new field was opened to both religions, over</p>
+<p>It was probably which they spread with great rapidity. this auspicious political conjuncture to which Gainism and success, while many similar chiefly owed their Buddhism sects attained only a local and temporal importance. The following table gives the names of the relations of call him when not speaking of Mahavira, or, as we should<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">14</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">15</a></sup><sup id="fnref:p14-3"><a class="footnote-ref" href="#fn:p14-3">16</a></sup><sup id="fnref:p14-4"><a class="footnote-ref" href="#fn:p14-4">17</a></sup> him</p>
+<p>Gainas, Vardhamana</p>
+<p>Gnka prophet of the trzputra 1</p>
+<p>Subhadra Suparsva</p>
+<p>Siddhartha</p>
+<p>Trisala or</p>
+<p>Ketsika.</p>
+<p>Videhadatta king of Vaisali</p>
+<p>Vardhamana Nandivardhana</p>
+<p>Sudarsana</p>
+<p>Bimbisara</p>
+<p>-ETellana king of Magadha married to</p>
+<p>Yasoda</p>
+<p>Anogga. m. to</p>
+<p>Kunika or A^atasatru</p>
+<p>Gamali</p>
+<p>Udayin, founder of tfeshavati.</p>
+<p>Paialiputra. I do not intend to write a life of Mahavira, but to full collect only such details which show him at once a distinct historical person, and as different from Buddha in the most</p>
+<p>Vardhamana was, important his particulars.</p>
+<p>like father,</p>
+<p>He seems to have lived a Kebyapa.</p>
+<p>in the house of his parents till they died, and his elder brother, Nandivardhana, succeeded to what principality they had.</p>
+<p>Then, at the age of twenty-eight, he, with the consent of those in power, career, which entered as the the</p>
+<p>India, just spiritual church in Roman Catholic countries, seems to have offered a field for the ambition of younger sons.</p>
+<p>For twelve years he led a life of austerities, visiting even the wild tribes of the country called RadM.</p>
+<p>first year he went</p>
+<p>After the</p>
+<p>From the end of these twelve years of pre-about naked 2 paratory self-mortification dates Vardhamana's Kevaliship. Since he was that time recognised omniscient, as prophet of the Cainas, or a Tirthakara, and had the titles Gina, Mahavira, &amp;c, which were also given to vSakyamuni. The last thirty years of his life he passed in teaching his religious system and organising his order of ascetics, which, as we have seen above, was patronised or at least countenanced chiefly by those princes with whom he was related through his mother, viz. iTe/aka, .Sre/zika, and Kunika, the<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">18</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">19</a></sup> kings of Videha, Magadha, and Anga.</p>
+<p>In the towns which these parts he spent almost lay in all the rainy seasons during his spiritual career though he extended his travels as far west and north as 6ravastl and the foot of the Hima-</p>
+<p>The names of his chief disciples, the eleven Ga/zalaya. dharas or apostles of the Gainas, as detailed in the Kalpa Sutra (List of Sthaviras, § i), are given without any variation by both of the church, the vSVetambaras divisions</p>
+<p>Of the details of Mahavira's life, menand Digambaras. tioned in the canonical books, his rivalry with, and victory over Go^ala, the son of Makkhali, and lastly, the place of</p>
+<p>Nor his death, the small town Papa, deserve to be noticed. are we by any means forced to rely on the tradition of the Gainas only, since for some particulars we have the testimony of the Buddhists also, in whose writings Mahavira is mentioned under his well-known name Nataputta, as the or Gaina monks and a head</p>
+<p>Niga^/^as the rival</p>
+<p>They only misstated his Gotra as that of Agni- Buddha.</p>
+<p>this particular they confounded him with vaLsyayana; his chief apostle Sudharman, the only one of all the apostles who survived him and took the lead in the church after his teacher's death. Mahavira being a contemporary of Buddha, they both had the same contemporaries, viz. Bimbisara and sons, Abhayakumara and the Li^^avis</p>
+<p>A^ata^atru, his and Mallas, Go^ala Makkhaliputra, whom we accordingly</p>
+<p>From the meet with in the sacred books of either sect.</p>
+<p>it appears, as we have seen above, that Buddhist Pi/akas Mahavira's followers were very numerous in VaLrali, a fact in perfect accordance with what the Camas that relate about his birth in the vicinity of that town, and which the same time well connection with the agrees with his this, some chief magistrate of the</p>
+<p>In addition to place.</p>
+<p>e. g. the Kiriyavada and the belief tenets of the Niga;z//zas, is inhabited by are mentioned that water the souls, perfect accordance with sacred books of the Buddhists, in<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">20</a></sup></p>
+<p>Gaina the Buddhists the</p>
+<p>Lastly, are correct creed.</p>
+<p>Papa assuming the town the scene</p>
+<p>Nataputta's death. Comparing this outline of Mahavira's life with that Buddha's, we can or nothing former detect in the little which can be suspected as having been formed after the</p>
+<p>The general resemblance between the latter by tradition.</p>
+<p>is due lives of both their being lives of ascetics, which from the nature of the things must present some uniformity, which certainly will appear greater to the mind of a European to that of an ancient Hindu. historian of our times than Some names of Mahavira's relations are similar to those of Buddha's</p>
+<p>\: the former's wife was Ya^oda, the latter's Ya.rodhara elder brother was Nandivardhana, the</p>
+<p>; the former's latter's step-brother Nanda; Buddha's name as a prince was Siddhartha, which was the name of Mahavira's father. But of these names proves anything, if the similarity proves no more than that names of this description were much used then among the Kshatriyas, as surely they were</p>
+<p>Nor is it to be wondered at that two Kshaat all times 1 triyas should have founded sects in opposition, or at least in disregard to the authority of the Brahmans.</p>
+<p>For, as I shall try to prove sequel, the Kshatriyas were the most in the the Brahmans would to become what likely of all call ' untrue ascetics.'</p>
+<p>shall now put side by side the principal events of Buddha's and</p>
+<p>Mahavira's order to demonstrate lives,</p>
+<p>Buddha was born in Kapilavastu, Mahatheir difference.</p>
+<p>; Buddha's mother died after in a village near Vai^ali vira his birth, Mahavira's parents lived to see him a grown-up man</p>
+<p>Buddha during and turned the ascetic lifetime father, Mahavira did against the after the will of his parents and with death the consent of those his</p>
+<p>Buddha power led austerities six years, for life</p>
+<p>; Buddha thought these years wasted Mahavira for twelve time, and that his penances were useless for attaining all end, Mahavira was convinced of the necessity of his his<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">21</a></sup></p>
+<p>some of them</p>
+<p>, and penances persevered even after</p>
+<p>Amongst becoming</p>
+<p>Buddha's</p>
+<p>Tlrthakara.</p>
+<p>opponents is by no means</p>
+<p>Makkhaliputra so prominent Go^ala amongst Mahavira's, nor among the former do we meet Camali, who caused the first schism in the Gaina church. All the disciples of Buddha bear other names than those</p>
+<p>Mahavira.</p>
+<p>this enumeration of differences, finish Buddha whereas</p>
+<p>Mahavira died</p>
+<p>Kusinagara, died Papa, avowedly before the former. I have dwelt so long on the subject of Mahavira's life in order to make the reader acquainted with facts which must question whether of Gainism was the decide the origin</p>
+<p>Though most scholars independent of Buddhism or not. do not go the length of denying that Mahavira and Buddha different persons, yet some will not admit that were this</p>
+<p>Professor Weber, the question decides issue.</p>
+<p>his learned treatise on the literature of the £ainas 2</p>
+<p>, says that he still regards 'the Gainas merely as one of the oldest</p>
+<p>According to my opinion,' he writes, sects ofBuddhism.</p>
+<p>is not precluded by the tradition about the origin of 'this its founder -having partly made use of another person than Buddha 5akyamuni; nay, even of one whose name frequently mentioned in Buddhist legends as one of Buddha's</p>
+<p>This rather suggests to me that contemporary opponents. the Cainas intentionally disowned Buddha, being driven to</p>
+<p>The number and this extremity by the animosity of sect.</p>
+<p>in the tradition of either sect importance of coincidences is, on the whole, overwhelming. regarding their founders Professor Weber's last argument, the very one on which he seems to base his theory, has, according to my opinion, been fully refuted by our preceding inquiry.</p>
+<p>This theory, in itself, would require the strongest proof before we could admit</p>
+<p>Generally, heterodox sects claim to be it as even probable. the most authentic and correct interpreters of the words and<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">22</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">23</a></sup></p>
+<p>If a begins tenets founders.</p>
+<p>recognise their sect another authority than that of the original founder of the main church, it either adopts another faith already in existence, or starts a new one.</p>
+<p>the first case the previous existence of the £aina faith in some form or other has to be</p>
+<p>; in the second we must suppose that the malcontent admitted Buddhists searched for an opponent of their scriptures Buddha, on whom they might foist their heretical theories, a course in which they were not followed by any other of the many</p>
+<p>Now, granted of Buddhism.</p>
+<p>for argument's sects sake, that they really did what they are charged with, they must have proceeded with the utmost dexterity, making use of, and slightly altering all occasional hints about the Niga;z//zas and Nataputta which they were able to hunt up their ancient scriptures, inventing new facts, and fabricating documents of their own, which to in the secret, would all, not seem just as trustworthy as those of their opponents.</p>
+<p>Indeed the Buddhistical and &lt;?aina traditions about Mahavira, the in, and the people with whom he circumstances lived, very well tally with, complete and correct each other that the most natural and plausible way to account for this fact, established, seems to be which our preceding inquiry has are, in the main, independent of each that both traditions other, and record what, at the time of their attaining a fixed form, was regarded as historical truth. We shall now consider the resemblance between Buddhism and Gainism which has struck so many writers on this topic and greatly influenced their opinion regarding their mutual</p>
+<p>Professor Lassen 1 adduces four points of coincirelation. dence which, according prove the his opinion, that Gainas have branched off from the Bauddhas.</p>
+<p>shall discuss them one after the other. Both sects give the same titles or epithets to their prophets:</p>
+<p>Sarva^a,</p>
+<p>Tathagata, Gina,</p>
+<p>Arhat,</p>
+<p>Mahavira,</p>
+<p>Sugata, Siddha, Buddha, Sambuddha, Parinivrzta, Mukta, &amp;c.</p>
+<p>All these words occur more or less frequently in the writings of</p>
+<p>; but there is this difference, that with the exception both sects</p>
+<p>Indibche Alterthumskunde, IV, p. 763 seq. of Gina, and perhaps vSrama^a, the preference is given to some set of titles by one sect, and set by the to another</p>
+<p>Sam-</p>
+<p>Buddha,</p>
+<p>Tathagata, and</p>
+<p>Sugata, rival sect;</p>
+<p>are common buddha and of vSakyamuni, only are titles</p>
+<p>The occasionally used of Mahavira.</p>
+<p>epithets case exactly reverse with regard to Vira and Mahavira, the usual</p>
+<p>More marked titles of Vardhamana.</p>
+<p>still is the difference with regard to Tirthakara, meaning prophet with the £ainas,</p>
+<p>What but founder of an heretical sect with the Bauddhas. then may be safely inferred from the peculiar choice which either sect made from these epithets and</p>
+<p>That the titles ? Gainas borrowed them from the older Buddhists ?</p>
+<p>I think</p>
+<p>For if these words had once been fixed as not.</p>
+<p>titles, or gained some special meaning beyond the one warranted etymology, they could only have been adopted it was not possible that a word which had</p>
+<p>But rejected. acquired some special meaning should have been adopted, original sense by those who borrowed but used in the</p>
+<p>The most natural construction we can from the Buddhists. put on the is, that there was and all times a facts number of honorific adjectives and substantives applicable</p>
+<p>These words were used as to persons of exalted virtue.</p>
+<p>their original meaning by all sects; but some epithets were selected as titles for their prophets, a choice in which they were directed either by the fitness of the word itself, or by the fact that such or such a word was already appropriated by heterodox highest sects for their title</p>
+<p>Thus the etymological meaning of Tirthakara authority. is founder of a religion, prophet, and accordingly this title was adopted by the Gainas and other sects, whereas the Buddhists did not adopt it in this sense, but in that of an heterodox or heretical teacher, showing thereby their enmity towards those who used</p>
+<p>Tirthakara as an honorific title. Again, Buddha is commonly used the same about as mukta, soul, and sense that liberated this meaning still employed in Gaina writings, whilst with the Buddhists the word has become a title of their prophet. The conclusion which only might forced from these is, that the Buddhists at the time when they formed facts their terminology were opponents of the</p>
+<p>Gainas, but not vice versa. Lassen, as a second argument in favour of the priority of Buddhism, adduces the fact that both sects worship mortal men, their prophets, like gods, and erect statues of them in</p>
+<p>As Buddhism and</p>
+<p>(?ainism excepted none their temples. of the many sects, the founders of which pretended, like Buddha or Mahavira, to omniscience and absolute perfection, have continued long enough to come within the reach of our knowledge—and all or many of them may, for aught we know, have given the same divine honours to their saints, as the Buddhists and Gainas did to their own prophets—it cannot be alleged that the practice of the Buddhists rather than of any other sect was imitated by the</p>
+<p>Gainas, or vice</p>
+<p>On the contrary, there is nothing in the notion of versa. Buddha that could have favoured the erecting of statues and temples for his followers to worship them, but rather much with kind that inconsistent adoration, this while the &lt;?ainas commit no inconsistency in worshipping</p>
+<p>But I believe that this worship Mahavira in his apotheosis. had nothing to do with original Buddhism or ffainism, that it did not originate with the monks, but with the lay community, when the people in general felt the want of a higher cult than that of their rude deities and demons, and when the religious development of India found in the Bhakti the supreme means of salvation.</p>
+<p>Therefore instead of seeing in the Buddhists the originals, and in the Gainas the imitators, with regard to the erection of temples and worship of statues, we assume that both sects were, independently from each other, brought to adopt this practice by the perpetual religious development of and of the influence irresistible the people in India. The third point of resemblance between both sects, the stress which is laid on the ahiwsa or not killing of living beings, will be treated more fully in the sequel.</p>
+<p>For this over</p>
+<p>Professor Lassen's fourth reason quickly pass argument, viz. that the Buddhists and Cainas measure the history of the world by those enormous periods of time which bewilder and awe even the most imaginative fancy. is true that regarding this the Gainas outdo the Buddhists, but they have the idea of such periods in common</p>
+<p>The not only with the latter but also with the Brahmans. main of the chronological system of the Cainas features equally differ from those of the Buddhists as from those of the Brahmans.</p>
+<p>For is impossible to derive the Utsarpi/zi and Avasarpi/zi eras, with their six Aras, from the Buddhistical four great and eighty smaller Kalpas, which are in the drama of the sucit were the acts and scenes cessive creations and dissolutions of the universe, nor from</p>
+<p>I am of opinion the Yugas and Kalpas of the Brahmans.</p>
+<p>Buddhists have improved</p>
+<p>Brahmanic that the the system the Yugas, while the</p>
+<p>£ainas invented their Utsarpim and Avasarpi;zi eras after the model of the day and night of Brahma. We have postponed the discussion of Professor Lassen's argument, ahi^sa, because the third will better treated together with the other moral of both precepts</p>
+<p>Professor Weber 1 has pointed out the near relation sects. existing between the five great vows of the Gainas and the sins and virtues of the Buddhists</p>
+<p>; and Profive cardinal fessor Windisch 2 has compared the Gaina vows (mahavrata) with the ten obligations of the Buddhists (dasasil). The Ten</p>
+<p>Precepts</p>
+<p>Buddhist the are the for ascetics following 3</p>
+<p>I take the vow not to destroy life.</p>
+<p>I take the vow not to steal.</p>
+<p>I take the vow to abstain from impurity.</p>
+<p>I take the vow not to lie.</p>
+<p>the vow from</p>
+<p>I take to abstain intoxicating drinks which hinder progress and virtue.</p>
+<p>I take the vow not to eat at forbidden times.</p>
+<p>the vow take from abstain dancing, singing, music, and stage plays.</p>
+<p>I take the vow not to use garlands, scents, unguents, or ornaments.<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">24</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">25</a></sup></p>
+<p>I take the vow not to use a high or broad bed.</p>
+<p>I take the vow not to receive gold or silver. The Buddhists have also Eight Precepts (a^angasila), of which the binding</p>
+<p>(pa/ziasila) are every first five only recommended Buddhist, while the rest are pious laymen 1 1. One should not destroy life. 2. One should not take that which is not given. 3. One should not tell lies. 4. One not become should drinker intoxicating drinks. 5. One should refrain from unlawful sexual intercourse — an ignoble thing. 6. One should not eat unseasonable food at nights. 7. One should not wear garlands or use perfumes. 8. One should sleep on a mat spread on the ground. The five Buddhist vows nearly agree with those of the Gaina ascetics, viz. 1. Not to destroy life (ahimsk). 2. Not to lie (sunrzta). 3. Not to take that which is not given (asteya). 4. To abstain from sexual intercourse (brahma^arya). 5. To renounce all interest in worldly things, especially to call nothing one's own (aparigraha). The is much more comprefifth precept of the £ainas hensive than the corresponding one of the Buddhists, but the other precepts are the same, in a different order, as Nos.</p>
+<p>The agreement is indeed so striking 1-4 of the Buddhists. that it would seem hard to avoid the conclusion that one sect</p>
+<p>Yet the question borrowed their precepts from the other. whether the Buddhists or the Gainas were the borrowers,</p>
+<p>It can be shown, howwould still remain an open one. ever, that neither the Buddhists nor the Cainas have in this originality, but that both have only regard any claim five vows of the Brahmanic ascetics (samnyaadopted the</p>
+<p>The latter must keep the following five vows 2 sin).<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">26</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">27</a></sup> i. Abstention from injuring living beings. 2. Truthfulness. 3. Abstention from appropriating the property of others.</p>
+<p>Continence.</p>
+<p>Liberality. And five minor vows 6. Abstention from anger. 7. Obedience towards the Guru. 8. Avoidance of rashness.</p>
+<p>Cleanliness. 10. Purity in eating. The first four great vows of the Sa//myasin agree with those of the Caina</p>
+<p>Bhikshu, and are enumerated the same order.</p>
+<p>It is therefore probable that the Cainas have borrowed their own vows from the Brahmans, not from the Buddhists, because latter have changed the order of the the vows, making truthfulness either the third or fourth cardinal virtue instead of giving it the second place. sides it is highly improbable that they should have imitated</p>
+<p>Buddhists, when they had the Brahmanic the ascetics much older and more respected models. It is worth remarking that the fifth great vow or precept is peculiar to each of the three religious systems, probably because the Brahmanic fifth vow, viz. liberality, could not the monks mendicants enjoined such the</p>
+<p>The and Buddhists</p>
+<p>£ainas</p>
+<p>Gainas were.</p>
+<p>previous Mahavira's time had only four great vows, since the fourth was included</p>
+<p>But</p>
+<p>Mahavira brought the the fifth. number of the vows again up to five, a number which seems to have been regarded as solemn, since the Buddhists have adopted their moral code.</p>
+<p>it likewise Our foregoing inquiry suggests where we have to look for the originals of the monastic orders of the Gainas and</p>
+<p>The Brahmanic ascetic was their model, from Buddhists. which they borrowed many important practices and instiis not an entirely tutions of ascetic</p>
+<p>This observation life.</p>
+<p>Professor Max Muller has already, in new one.</p>
+<p>his Hibbert Lectures</p>
+<p>(p. 351), started a similar opinion;</p>
+<p>likewise Professor Buhler, in his translation of the Baudhayana Sutra</p>
+<p>; and Professor Kern, in his History of Buddhism (passim)</p>
+<p>In order to show to what extent the life of Gaina in India. monks of the Brahmanic is but an imitation of the life</p>
+<p>I shall now compare the rules given to the latter ascetics, in Gautama's and Baudhayana's law-books 1 with the rules for (7aina monks.</p>
+<p>In most cases the Buddhists conform to the same rules this will also be briefly noticed. ii. 'An</p>
+<p>The not</p>
+<p>(any)</p>
+<p>store 2 .'</p>
+<p>ascetic possess shall Gaina and Buddhist monks are also forbidden to have anyfifth vow thing which they could</p>
+<p>See the call their own. of the Camas (aparigraha).</p>
+<p>Even those things which the monk Caina always about himself, clothes, carries alms-bowl, broom, &amp;c, are not regarded as his property, but as things necessary for the exercise of religious duties (dharmopakara^a) 12. '(He must</p>
+<p>This chaste/ the fourth great vow of the Camas and in Baudhayana, the of the fifth Buddhists.<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">28</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">29</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">30</a></sup><sup id="fnref:p25-4"><a class="footnote-ref" href="#fn:p25-4">31</a></sup><sup id="fnref:p25-5"><a class="footnote-ref" href="#fn:p25-5">32</a></sup><sup id="fnref:p25-6"><a class="footnote-ref" href="#fn:p25-6">33</a></sup><sup id="fnref:p25-7"><a class="footnote-ref" href="#fn:p25-7">34</a></sup><sup id="fnref:p25-8"><a class="footnote-ref" href="#fn:p25-8">35</a></sup><sup id="fnref:p25-9"><a class="footnote-ref" href="#fn:p25-9">36</a></sup></p>
+<p>' Abandoning all desires (for sweet food).'</p>
+<p>The same fifth great vow of is prescribed in the fourth clause of the is, besides, the apparent motive in many</p>
+<p>, and the Gainas 1 rules for the acceptance or rejection of alms. 17. 'He shall restrain his speech, eyes,</p>
+<p>(and)</p>
+<p>his his<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">37</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">38</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">39</a></sup><sup id="fnref:p26-4"><a class="footnote-ref" href="#fn:p26-4">40</a></sup><sup id="fnref:p26-5"><a class="footnote-ref" href="#fn:p26-5">41</a></sup><sup id="fnref:p26-6"><a class="footnote-ref" href="#fn:p26-6">42</a></sup><sup id="fnref:p26-7"><a class="footnote-ref" href="#fn:p26-7">43</a></sup><sup id="fnref:p26-8"><a class="footnote-ref" href="#fn:p26-8">44</a></sup><sup id="fnref:p26-9"><a class="footnote-ref" href="#fn:p26-9">45</a></sup><sup id="fnref:p26-10"><a class="footnote-ref" href="#fn:p26-10">46</a></sup><sup id="fnref:p26-11"><a class="footnote-ref" href="#fn:p26-11">47</a></sup><sup id="fnref:p26-12"><a class="footnote-ref" href="#fn:p26-12">48</a></sup> in allowing* a Gaina to eat only such vegetables, fruits, &amp;c. as have no trace of life left 1 21. 'Out of season he not dwell second night shall</p>
+<p>We have seen above that Mahavira in (the same) village.' carried out this precept whatever may have been the practice of the monks in general.</p>
+<p>' He may either shave or wear a lock on the crown of</p>
+<p>The Gainas have improved on this rule as they the head.' make baldness binding for all monks.</p>
+<p>According to Baudhayana 2 a Brahman on becoming an ascetic had to cause ' the hair of his head, his beard, the hair on his body, and</p>
+<p>The same practice, at least as regards his nails to be cut.' the cutting of the hair, was observed by the Cainas on the</p>
+<p>Hence same phrase: 'becoming bald occasion.</p>
+<p>the hair) to leave the house and enter the tearing out one's state of houselessness 3</p>
+<p>5 The reader</p>
+<p>' He shall avoid the destruction of seeds. will observe, in many passages of the second book of the AMranga Sutra, how careful</p>
+<p>Caina monks should injure eggs, living beings, seeds, sprouts, &amp;c. avoiding to It seems therefore that the £ainas have only generalised the above in applying all small beings of the rule animal and vegetable world.</p>
+<p>24. '(He towards indifferent creatures, shall</p>
+<p>(all) whether they do him an injury or a kindness/</p>
+<p>25. 'He shall not undertake (anything for his temporal or spiritual welfare).'</p>
+<p>The last two rules could just as well be taken from a sacred book of the</p>
+<p>Cainas, for they are full accordance</p>
+<p>Mahavira with the strictly carried drift of their religion.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">49</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">50</a></sup><sup id="fnref:p27-3"><a class="footnote-ref" href="#fn:p27-3">51</a></sup><sup id="fnref:p27-4"><a class="footnote-ref" href="#fn:p27-4">52</a></sup><sup id="fnref:p27-5"><a class="footnote-ref" href="#fn:p27-5">53</a></sup><sup id="fnref:p27-6"><a class="footnote-ref" href="#fn:p27-6">54</a></sup><sup id="fnref:p27-7"><a class="footnote-ref" href="#fn:p27-7">55</a></sup> or unpleasant occurrences, arising from divine powers, men, or animals 1 .'</p>
+<p>It is frequently said of the ascetic in the last</p>
+<p>' he does desire neither life stage of his spiritual career that nor death 2 .' There are some more precepts in Baudhayana which bear</p>
+<p>* With the three a close resemblance to such of the Gainas. means of punishment, (viz.) words, thoughts, and acts, he shall not injure created beings V is only an amplifi-</p>
+<p>This</p>
+<p>' Means of punishcation of the first great vow (see above). ment' is what the Camas call weapon (i-astra 4 ' He shall carry a cloth for straining w</p>
+<p>7ater for the sake of</p>
+<p>'He shall perform the necessary purifications purification.' with water which has been taken out</p>
+<p>(of a well or a tank) and has been strained 5</p>
+<p>These rules are strictly observed by the Caina monks.</p>
+<p>They also carry a cloth for straining</p>
+<p>{ a cloth water. The commentator Govinda explains pavitra, for straining water/ by</p>
+<p>' a bunch of Ku^a grass for removing</p>
+<p>If Govinda be right, and had the insects from the road 6 .'</p>
+<p>really old tradition, which</p>
+<p>I do not doubt, authority of a of the broom have here the Brahmanic counterpart (ra^ohara^a or padapro/zMana) with which the Caina monks sweep the road and the place where they walk or sit down, for removing insects. The outfit of a Brahmanic</p>
+<p>' sticks, a ascetic consists rope, a cloth for straining water, a water vessel, and an alms-</p>
+<p>The Caina monks also carry sticks, at least nowbowl 7/ remember a-days, though passage the</p>
+<p>Pi/akas</p>
+<p>They have expressly allowing use of a the stick.</p>
+<p>also a rope belonging to the alms-bowl 8 alms-bowl, and a</p>
+<p>Of the cloth water vessel 9 water, and the for straining broom, we have already spoken.</p>
+<p>The filter for the mouth (mukhavastrika) remains as the only article exclusively used<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">56</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">57</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">58</a></sup><sup id="fnref:p28-4"><a class="footnote-ref" href="#fn:p28-4">59</a></sup><sup id="fnref:p28-5"><a class="footnote-ref" href="#fn:p28-5">60</a></sup><sup id="fnref:p28-6"><a class="footnote-ref" href="#fn:p28-6">61</a></sup><sup id="fnref:p28-7"><a class="footnote-ref" href="#fn:p28-7">62</a></sup><sup id="fnref:p28-8"><a class="footnote-ref" href="#fn:p28-8">63</a></sup><sup id="fnref:p28-9"><a class="footnote-ref" href="#fn:p28-9">64</a></sup></p>
+<p>On the whole, therefore, the Cainas were by the Cainas.</p>
+<p>very much</p>
+<p>Brahmanic models, outfitted like their the Sa^nyasins or Bhikshus. ' Let him eat food, given without asking, regarding which nothing has been settled beforehand, and which has reached accidentally, so much only as him sufficient to sustain</p>
+<p>The reader c rules find on perusing the Gaina life 1 .'</p>
+<p>will<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">65</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">66</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">67</a></sup></p>
+<p>first two centuries of their church, confined, at least in the country, and small part of the therefore could not have been imitated by all the Sa/^nyasins thirdly, Gaulawgiver, was certainly older than tama, the the rise Buddhism.</p>
+<p>For</p>
+<p>Professor Buhler lower thinks that the of the Apastamba Sutra must for the composition limit</p>
+<p>Baudhayana be placed in the fourth or fifth century B.C. 1 is older than Apastamba according to</p>
+<p>Biihler 2</p>
+<p>, the distance in years between them must be measured rather by</p>
+<p>Again, Gautama centuries than by decades.</p>
+<p>is older than therefore, and perhaps Baudha- Baudhayana 3</p>
+<p>Gautama, yana, must have lived before the rise of Buddhism, and as the former teaches already the complete system of Brahmanic ascetism, he cannot have borrowed from the if Buhler should be wrong in his estima-</p>
+<p>But Buddhists.</p>
+<p>of the time when codes laws were those of sacred tion if they should turn out to be younger than composed, and the rise of Buddhism, they certainly cannot be so by many</p>
+<p>Even in that case, which is not a probable one, centuries.</p>
+<p>likely to have largely borrowed those not lawgivers are from the Buddhists whom the Brahmans at that time must</p>
+<p>They have despised as false pretenders of a recent origin. would certainly not have regarded laws as sacred which were</p>
+<p>On the other hand evidently appropriated from heretics. the Buddhists had no reason not to borrow from the Brahmans, because they greatly respected the the latter for</p>
+<p>Hence and moral sake of their superiority.</p>
+<p>intellectual the word Brahma/za as an the Cainas and Buddhists use it even to persons who title, applying did not honorific belong to the caste of Brahmans. It may be remarked that the monastical order of the Gainas and Buddhists though copied from the Brahmans were chiefly and originally intended for Kshatriyas. Buddha to noble and rich men, addressed himself in the line first pointed out by</p>
+<p>For as has been</p>
+<p>Oldenberg 4</p>
+<p>Professor<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">68</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">69</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">70</a></sup><sup id="fnref:p30-4"><a class="footnote-ref" href="#fn:p30-4">71</a></sup> Buddha, in his first sermon at</p>
+<p>Benares, speaks of his relithat yass' atthaya kulaputta sammad eva gion agarasma anagariyaw pabba£*anti:</p>
+<p>for the sake of which sons of noble families leave the house and enter the</p>
+<p>That</p>
+<p>Gainas gave houselessness 1 the too the state of Kshatriyas the preference over the Brahmans is proved by transfer of the embryo curious legend about the that Mahavira from the womb of the Brahman! Devananda to</p>
+<p>Kshatriya/zi Tmala, being that a that of the alleged Brahma^i or another woman of low family was not worthy to give birth to a Tirthakara 2 On the other hand it is probable that Brahmanic ascetics did not regard fellow-ascetics of other castes as quite their equals, though they were just as orthodox as themselves. For later times the opinion prevailed that only Brahmans were entitled to enter the fourth A^rama, and as a<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">72</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">73</a></sup></p>
+<p>this theory a verse of Manu, VI, 97, as Professor proof for Biihler informs me, was quoted.</p>
+<p>But not all commentators drew the same inference from that verse.</p>
+<p>Leaving aside certainly became, in this controverted point, it later times, the custom that a Brahman, as a rule, passed through four, a nobleman through three, a citizen through two, a .Sudra through one of the four Ajramas 1 From all this it becomes probable that the non-Brahmaascetics even in early times were regarded as an order nic and distinguished from the Brahmanic separate ascetics. We can understand position of non-Brahmanic that this ascetics led to the formation of sects inclining dissent.</p>
+<p>ascetics had such an origin, may be col- That the untrue is known that the lected from a remark of Vasish/^a. performance of religious ceremonies was discontinued by the ascetics, but some went beyond this and discontinued of the Veda.</p>
+<p>Against transgressors of this the recitation kind Vasish//£a 2 has the following quotation</p>
+<p>' Let him discontinue the performance of all ceremonies, but religious let him never discontinue the recitation of the Veda. neglecting the Veda he becomes a 5udra;</p>
+<p>therefore shall not neglect pronounced so eminhibition phatically presupposes the real occurrence of the practices</p>
+<p>If therefore some ascetics already had ceased forbidden. to recite the Veda, we may conclude that others began to disregard it as revelation and the highest authority.</p>
+<p>That those who were regarded as a sort of inferior ascetics, the non-Brahmanic ascetics, were most likely to make this step,</p>
+<p>We see thus that the germs of dissentis easy to imagine. ing sects like those of the Buddhists and the Cainas were contained in the institute of the fourth A^rama, and that the latter was the model of the heretical sects</p>
+<p>; therefore Buddhism and Cainism must be regarded as religions developed out of Brahmanism not by a sudden reformation, but prepared by a religious movement going on for a long time.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">74</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">75</a></sup> We have seen that neither the £aina legends about their last prophet, nor the ascetic life ordained for Caina monks, nor any other religious practices adhered to by the faithful, warrant our assuming that the Gaina sect has developed, in one way or other, out of the Buddhistical church. remains for me to show that the difference of both creeds is such as not to admit a as regards the principal tenets common origin.</p>
+<p>Whatever Buddha may have taught and thought about the state of Nirvana, whether he went the length to identify it with absolute non-existence, or imagined different from all we know or it to be a sort of existence is beyond doubt, and a striking feature of can conceive, the Brahmanic Buddha's combated philosophy, that theory of the Atman, as being the absolute and permanent the monadic soul, according to the pantheist well</p>
+<p>But the Gainas fully concur in the Brahmanic point of view. theory of the Atman, with only this difference, that they ascribe to the Atmans a limited space, while the Brahmans of the Sankhya, Nyaya, and Vaueshika schools contend that the</p>
+<p>On the other Atmans are co-extensive with the universe. hand, the Buddhistical theory of the five Skandhas with their numerous subdivisions have no counterpart in the psycho-</p>
+<p>A characteristic dogma of the Gainas logy of the Gainas. which pervades their whole philosophical system and code is the hylozoistic theory that not only animals of morals, and plants, but also the smallest particles of the elements, fire, water, and wind, are endowed with souls (^iva). earth, such dogma, on the other hand, contained in the</p>
+<p>To Indian philosophers the philosophy of the Buddhists.</p>
+<p>knowledge degrees omniscience various are</p>
+<p>The matters of great moment.</p>
+<p>Gainas have a theory of their own on head, and a terminology which this differs that of the Brahmanic philosophers and of the Budfrom</p>
+<p>(i) mati,</p>
+<p>Right knowledge, they say, fivefold: dhists.</p>
+<p>(2) sru ta, clear knowledge based on mati right perception</p>
+<p>(4) mana^- (3) avadhi, a sort of supernatural knowledge paryaya, clear knowledge of the thoughts of others; kevaia, degree of knowledge, the highest consisting is a fundamental</p>
+<p>This psychological theory omniscience.</p>
+<p>is always before the mind of the one of the</p>
+<p>Gainas, as authors of the sacred books when describing the spiritual</p>
+<p>But we search in vain for something career of the saints.</p>
+<p>We could analogous in the Buddhist scriptures.</p>
+<p>multiply the instances of difference between the fundamental tenets sects, but we of both abstain from fearing to tire the an enumeration of patience with all such reader's cases. Such tenets as the Gainas share with the</p>
+<p>Buddhists, both sects have in common with the Brahmanic philosophers, e. g.</p>
+<p>belief in the regeneration of souls, the theory of the the Karman, or merit and demerit resulting from former actions, which must take effect this or another birth, the belief that by perfect knowledge and good conduct man can avoid</p>
+<p>Even the the necessity of being born again and again, &amp;c. theory that from time immemorial prophets (Buddhas or same dogmas and Tirthakaras) have proclaimed the newed the sinking faith, has its Brahmanic counterpart</p>
+<p>Avataras of Vishnu.</p>
+<p>such the</p>
+<p>Besides, theory necessary consequence both of the Buddhistical and Caina</p>
+<p>For what Buddha or Mahavira had revealed was, creed. of course, regarded by the followers of either as truth and must have the only truth truth existed from the this the Veda of the Brahmans beginning of time, but like could the truth have remained unknown during the infinite space of time elapsed before the appearance of the prophet ?</p>
+<p>Buddhism would answer the pious believer Gainism, that was impossible</p>
+<p>; but the true faith was vealed in different periods by numberless prophets, and so</p>
+<p>The will be come.</p>
+<p>the time theory of former prophets seems, therefore, to be a natural consequence of it was not wholly unfounded on both religions besides,</p>
+<p>For the Nirgranthas facts, at least as regards the Gainas. are never spoken of in the Buddhist writings as a newly risen sect, nor Nataputta as their founder.</p>
+<p>Accordingly the Nirgranthas were probably an time old the sect Buddha, and Nataputta only the reformer of the</p>
+<p>Caina church, which may have been founded by the twenty-third</p>
+<p>But what seems Tirthakara, Par^va.</p>
+<p>is the astonishing fact that the £ainas and Bauddhas have hit on nearly the same number of prophets believed to have since the risen creation of the present order of things, the former worshipping twenty-four Tirthakaras, the latter twenty-five Bud-</p>
+<p>I do not deny that in developing this theory one sect dhas. was influenced by the other</p>
+<p>; but firmly believe that cannot be made out which of the two invented, sects first or borrowed from the Brahmans, this theory.</p>
+<p>For if the</p>
+<p>Buddhas were worshipped by the</p>
+<p>Buddhists twenty-five the</p>
+<p>Nirvana, the the centuries belief after first is common twenty-four Tirthakaras is equally old, to the Digambaras and 5vetambaras, who separated pro-</p>
+<p>However bably in the second century after the Nirvana.</p>
+<p>whether</p>
+<p>Buddhists the the question the decision</p>
+<p>&lt;9ainas originally invented the theory of the the succesmatters cannot sion prophets, influence the little; result to which the previous discussion has led us, viz. (i)</p>
+<p>ffainism had an origin independent from Buddhism, that it had a development of its own, and did not largely that borrow from the</p>
+<p>(2) that both and</p>
+<p>GsLinism sect;</p>
+<p>rival Buddhism owed to the Brahmans, especially the Sa?/myagroundwork and the philosophy, their sins, ethics, cosmogony. Our discussion has as yet been conducted on the suppositradition of the Cainas as contained tion that the in their sacred books may on the whole be credited.</p>
+<p>But the intrinsic value of this tradition has been called into question by a scholar of wide views and cautious judgment.</p>
+<p>Mr. Barth, in the Revue de THistoire des Religions, vol. iii, p. 90, admits that an historical personage is hidden under Nataputta, but inferences may be drawn from the he doubts that valid sacred books of the</p>
+<p>Cainas which, avowedly, have been reduced the fifth century A. D., or nearly a to writing thousand years after the foundation of the</p>
+<p>For, in sect.</p>
+<p>i the self-conscient and continuous existence of his opinion, the sect since that remote epoch, i. e. the direct tradition of records, has not yet been demonpeculiar doctrines and</p>
+<p>During many centuries,' he says,<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">76</a></sup> existence/ The tradition of the Gainas appears to Mr. Barth to have been formed of vague recollections in imitation of the Buddhist tradition. Mr. Barth seems his theory on the assumption to base in handing down that the Cainas must have been careless their sacred lore, since they formed, for many centuries, but a small and unimportant</p>
+<p>I cannot see the force of sect. this argument of Mr. Barth's.</p>
+<p>it more likely that a sect of which the not very numerous followers are scattered over a large country, or a church which has to satisfy the religious wants of a great multitude, will better preserve its original tenets and is impossible to decide traditions?</p>
+<p>The on a</p>
+<p>Jews and question grounds.</p>
+<p>the this priori Parsis may be adduced as instances in favour of the former view, the Roman Catholic church as one in favour of the</p>
+<p>But we are not obliged to rely on such generalities latter. in order to decide the question at issue with regard to the Cainas, for they were so far from having only dim notions of their own doctrines that they pronounced as founders of schisms those who differed from the great bulk of the faithful in comparatively unimportant details of belief.</p>
+<p>This fact is proved by the tradition about the seven sects of the vSVetambaras made known by Dr. Leumann 1</p>
+<p>The Digambaras also, who separated from the 5vetambaras probably in the second or third century after the Nirvana, differ from their rivals but little with regard to philosophical tenets</p>
+<p>; yet they were nevertheless stigmatised by the latter as heretics on account of their rules of conduct.</p>
+<p>All these facts show that the Camas, even previous to the redaction of their sacred books, had not a confused and undefined creed, which liable to become altered and defiled by would have been doctrines adopted from widely different religions, but one in which even the minutest details of belief were fixed. What has been said about the religious doctrines of the also be Cainas can proved of their historical traditions. For the teachers handed down detailed the lists several GaM^as 2</p>
+<p>, and those incorporated their sacred<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">77</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">78</a></sup> books, show that the Chinas did possess an interest in the his-</p>
+<p>I do not deny that a list of teachers may tory of their church. be invented, or an incomplete one filled up or made pakka, as the Hindus would say</p>
+<p>; the necessity of proving itself to be legitimately descended from a recognised authority may the names of a induce a invent line of teachers.</p>
+<p>sect But what have caused</p>
+<p>Gainas could the fabricate</p>
+<p>Ga/zas, and such a</p>
+<p>.Sakhas detailed teachers, list the Kalpa</p>
+<p>Of most that of the the details knew nothing beyond what they Gainas times later itself,—and that found in the Kalpa Sutra is unfortunately very little,—nor did they pretend to anything more.</p>
+<p>For all practical purposes the short list of Sthaviras, as it stands the Kalpa</p>
+<p>Sutra, would have been</p>
+<p>; the pre-sufficient so many bare containing servation the detailed list, names, proves that they must have had an interest for the members of the early church, though the more accurate knowledge of the times and events chronicled in that list was lost after some centuries. However, it is not enough to have proved that the Cainas. even before the redaction of their sacred books, possessed the qualities necessary for continuing their creed and tradition, and preserving them from corruptions caused by large borrowings from must systems other religious also show did do what they were that they qualified This the age of the extant leads discussion if we succeed</p>
+<p>For Caina in proving that the literature.</p>
+<p>least some of its oldest works were Gaina literature or at composed many they were before reduced centuries writing, we shall have reduced, if not closed, the gap separating the prophet of the Gainas from their oldest records. The redaction of the £aina canon or the Siddhanta took place, according to the unanimous tradition, on the council</p>
+<p>The date of of Valabhi, under the presidency of Devarddhi. this event, 980 (or 993) A.V., corresponding to 454 (or 467)</p>
+<p>is incorporated in the Kalpa Sutra (§ 148).</p>
+<p>Devard- A. D.1 dhi Gamn, says the tradition, perceiving the Siddhanta in</p>
+<p>It is possible, but not probable, that the date of the redaction fell sixty years later, 514 (527) A. D.</p>
+<p>see Kalpa Sutra, introduction, p. 15. danger of becoming caused to be written extinct,</p>
+<p>Before that time teachers made no use of written books. books when teaching the Siddhanta to novices, but after</p>
+<p>The time that they did use books.</p>
+<p>part latter this</p>
+<p>For statement books evidently olden times true. were it being the custom of the Brahmans to not used, rely rather on the memory than on the MSS., and in this they were, almost without doubt, followed by the Cainas use MSS. when and Buddhists.</p>
+<p>But now-a-days Yatis</p>
+<p>There teaching the is no sacred lore their novices. reason why we should not credit the tradition that this change in the method of instruction was brought about by Devarddhi Ga/zin for the event was of too great import-</p>
+<p>To provide every teacher or ance not to be remembered.</p>
+<p>least every Uplsraya with copies of the sacred books, Devarddhi Ga/zin must have issued a large edition of the Siddhanta.</p>
+<p>This is probably the meaning of the traditional record that Devarddhi caused the Siddhanta to be written hardly credible that the Gaina monks in books, for to write down what before have attempted should never they had to commit to memory</p>
+<p>; the Brahmans also have MSS. of their sacred books, though they do not use them</p>
+<p>These MSS. were intended in handing down the Veda. for private use, to aid the memory of the teacher.</p>
+<p>I make no doubt that the same practice was observed by the Gaina monks, the more so as they were not, like the Brahmans, influenced by any theory of their own not to trust to MSS., merely by but were induced the force of the prevalent custom to hand down their sacred lore by word of mouth. I do not maintain that the sacred books of the Gainas were for the same argument which originally written in books, has been brought forward prove</p>
+<p>Buddhist that the monks could have had no MSS., as they are never men-<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">79</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">80</a></sup> monks led a wandering but when the monks were life in UpaLsrayas exclusively belonging to themselves, settled they may have kept there their MSS.</p>
+<p>as they do nowa-days. Devarddhi's position relative to the sacred literature of the Gainas appears therefore to us in a different light from</p>
+<p>He probably what is generally believed to have been.</p>
+<p>existing MSS. arranged the already canon, taking down from the mouth of learned only such theologians works of which MSS. were not available.</p>
+<p>Of this canon a great many copies were taken, in order to furnish every seminary with books which had become necessary by the newly introduced change in the method of religious instruc-</p>
+<p>Devarddhi's</p>
+<p>Siddhanta edition of the therefore tion. only a redaction of the sacred books which existed before</p>
+<p>Any single passage in a his time in nearly the same form. sacred text may have been introduced by the editor, but the bulk of the Siddhanta is certainly not of his making. The text of the sacred books, before the last redaction of in such a vague form the Siddhanta, did not exist liable to if it were preserved only by the would have been memory of the monks, but it was checked by MSS. On this premise we now proceed to inquire into the date of the composition of the sacred books of the Cainas.</p>
+<p>Their own dogmatical theory that all sacred books were revealed by the to be shall only be first Tirthakara, noticed dis-</p>
+<p>We must try to discover better grounds for fixing missed.</p>
+<p>age when chief works</p>
+<p>Siddhanta were the the the composed. As single passages may have crept into the text at any time, we can draw no valid inferences from them, even they be sanctioned by Devarddhi's receiving them into his</p>
+<p>I attach therefore no great weight to the lists revised text. of barbarous or un-Aryan</p>
+<p>, nor to the mention of tribes 1 of which occurred 584 a. V.2 seven schisms, the last all Nothing is more common than that such details should be<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">81</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">82</a></sup> added as a in the text, by gloss, or be incorporated even those who transmitted it either in writing or in instructing</p>
+<p>But an argument of more weight is the fact their pupils.</p>
+<p>in the Siddhanta we find no of Greek that traces astronomy.</p>
+<p>fact the Gaina astronomy is a system of increabsurdity, which would have been impossible, dible its author had had the least knowledge of the Greek science. As the latter appears to have been introduced in India about the third or fourth century A. D., it follows that the sacred books of the Gainas were composed before that time. Another argument which offers itself for fixing the period of the composition of the sacred books,, is the language in which they are written.</p>
+<p>But, unfortunately, is not at clear all whether the sacred books have been handed down in that language in which they were composed, or in that in which they were pronounced, and transcribed in later generations, according to the then current idiom, till Devarddhi's edition put an end to the modernising of the language of the sacred books. I am inclined to believe the latter view to be correct, and look upon the absence of a self-consistent orthography of the Caina Prakrit of the gradual change of the as the effect vernacular language in which sacred books were the all MSS. of Gaina texts, the same word is not cited.</p>
+<p>in the same way.</p>
+<p>The always spelt differences of spelling the refer chiefly to retention, omission, or attenuation single consonants between vowels, and the retention of the vowels e,o, before two consonants, or their change in i, u.</p>
+<p>It is hardly possible that the different spellings of a word should all correctly represent the pronunciation of that word at any time, e.g. bhuta, bhuya; udaga, udaya, uaya; given lobha, but probably we must regard these loha methods of spelling as historical spellings, that is to say, that all different spellings presented in the MSS. which formed the for Devarddhi's materials of the Siddhanta, were edition looked upon as authentical and were preserved in all later copies of the sacred texts.</p>
+<p>If this assumption is correct, we</p>
+<p>I do not contend that no double forms of any word were current at any time, for there must have been a good many double forms, but I doubt that nearly every word should have existed in two or three forms. must regard the most archaic spellings as representing the pronunciation at or shortly after the epoch of the composition of the sacred books, and the most modern one as representing the pronunciation at or shortly before the redaction</p>
+<p>Now on comparing the Gaina Prakrit of the Siddhanta 1 especially in the oldest form attainable with the Pali on one side, and the Prakrit of Hala, Setubandha, &amp;c. on the other, will appear to approach more than the the</p>
+<p>Pali later</p>
+<p>We may therefore conclude that chronologically Prakrit. also the sacred books of the Cainas stand nearer those of the works the Southern Buddhists than of later Prakrit writers. But we can fix the date of the Caina literature between limits by means metres employed narrower of the still</p>
+<p>I am first book in the sacred books.</p>
+<p>of opinion that the and</p>
+<p>A/£aranga the</p>
+<p>Sutrakr/tanga the that Sutra may be reckoned among the most ancient parts of</p>
+<p>; the style of both works appears to me to the Siddhanta</p>
+<p>Now a whole prove the correctness of this assumption. lesson of the Sutrakrztanga Sutra is written in the Vaitaliya</p>
+<p>The same metre is used in the Dhammapadam and metre.</p>
+<p>But the Pali other sacred books of the Southern Buddhists. verses represent an older stage in the development of the Vaitaliya than those in the Sutrakntanga, as shall prove in a paper on the post-Vedic metres soon to be published in the Journal of the German</p>
+<p>Compared</p>
+<p>Oriental</p>
+<p>Society. with the common Vaitaliya verses of Sanskrit literature, a small number of which occur already in the Lalita Vistara, of the Sutrakn'tanga must be considered to the Vaitaliya represent an earlier form of the metre.</p>
+<p>Again, ancient Pali works seem to contain no verses in the Arya metre</p>
+<p>; at least there is none in the Dhammapadam, nor have</p>
+<p>I found one</p>
+<p>But both the A^aranga and Sutrakrz'tahga in other works.</p>
+<p>It might be objected that archaic spellings are due to the influence of the</p>
+<p>; but the Gainas must always have been so well acquainted knowledge of Sanskrit with Prakrit that they needed not any help from the Sanskrit to understand contrary, in their Sanskrit MSS. we frequently their sacred books.</p>
+<p>the</p>
+<p>Besides, some spellings cannot be meet with words spelt like Prakrit words. explained as Sanskriticisms, e.g. daraga for daraya, the Sanskrit prototype being daraka. contain each a whole lecture in Arya verses of a form which decidedly older than, and probably the parent of the common Arya.</p>
+<p>The in the younger parts is found latter in the Brahmanical of the Siddhanta, literature, both Prakrit and</p>
+<p>Sanskrit, and in the works of the Northern</p>
+<p>The form Buddhists, of the e. g. the</p>
+<p>Lalita Vistara, &amp;c. Trish/ubh metre in ancient Caina works is younger than literature and than that the</p>
+<p>Pali older that the Lalita</p>
+<p>Finally the</p>
+<p>Vistara.</p>
+<p>great variety artificial metres in which the greater number of the Gathas in the Lalita Vistara, &amp;c, is composed and which wanting are in the Gaina Siddhanta, seems to prove that the literary taste of the Gainas was fixed before the composition</p>
+<p>From facts we must conclude the latter works.</p>
+<p>all these that the chronological position of the oldest parts of the Caina literature is intermediate between the Pali literature</p>
+<p>Now the Pali and the composition of the Lalita Vistara. Pi/akas were written in books in the time of VslUsl Gamam, who began to reign 88 B.C.</p>
+<p>But they were in existence already</p>
+<p>Professor Max M tiller some before that time.</p>
+<p>centuries</p>
+<p>' We must sums up his discussion on that point by saying</p>
+<p>I can see, at present with satisfied therefore, so far as fixing the date, and the latest date, of a Buddhist canon at the time of the Second Council, 377 B.C. 1 '</p>
+<p>Additions and alterations may have been made in the sacred texts after</p>
+<p>; but as our argument is not based on a single that time passage, or even a part of the Dhammapada, but on the in this and other Pali metrical laws of a variety of metres books, the admission of alterations and additions in these books will not materially influence our conclusion, viz. that the whole of the Gaina Siddhanta was composed after the fourth century B. c. We have seen that the oldest works in the Gaina canon</p>
+<p>As this are older than the Gathas in the Lalita Vistara. work is said to have been translated into Chinese 65 A. D., we must place the of the extant</p>
+<p>Gaina origin literature</p>
+<p>If we may judge about before the beginning of our era.<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">83</a></sup></p>
+<p>in time of the questionable date from either the distance limit by the resemblance greater of the oldest less Gaina works in verse with such of the Southern and Northern Buddhists as regards metrical or stylistic peculiarities, should</p>
+<p>Gaina place the beginning the literature nearer the time of the Pali literature, rather than that of the Northern</p>
+<p>Buddhists.</p>
+<p>This agrees pretty well result</p>
+<p>For they say 1 that with a tradition of the 5vetambaras. after the twelve years' famine, while Bhadrabahu was the head of the church, the Ahgas were brought together by</p>
+<p>Now Bhadrabahu's the Sangha</p>
+<p>Pa/aliputra.</p>
+<p>death placed 170 A.v. by the 6Vetambaras, and 162 A. V. by the Digambaras; he therefore, according to the former, lived under iTandragupta, who to have ascended said the</p>
+<p>Professor Max Miiller assigns to iTandrathrone 155 A.V. gupta the dates 315-291 B.C.; Westergaard prefers 320 B.C. as a more likely date for iTandragupta, and so does Kern 2 However this difference matters little</p>
+<p>\: the date of the collection or, perhaps more correctly, the composition of the Gains, canon would fall somewhere about the end of the fourth or the beginning of the third century B. C.</p>
+<p>It is worth noticing, that according to the above-cited tradition, the Sangha of Pa/aliputra collected the eleven Angas without the assistance of Bhadrabahu.</p>
+<p>claimed by the the latter Digambaras for one of their teachers, and as the vSVetambaras, though doing the same,still continue the list of Sthaviras from Sambhutavi^aya, Bhadrabahu's fellow Sthavira, not from Bhadrabahu it seems the Angas, himself, to follow that brought together by the Sangha of Pa/aliputra, formed the canon of the vSVetambaras only, not that of the whole Gaina</p>
+<p>In that case we should not go wrong in placing the church. date of the canon somewhat later, under the patriarchate of Sthulabhadra, i. e. in the first part of the third century B. C. If the result of our preceding inquiry deserves credit and I see no counter arguments entitling us to mistrust our conclusion—the origin of the extant Caina literature cannot be placed earlier than about 300 B.C., or two centuries after<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">84</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">85</a></sup></p>
+<p>But we from the the are not origin this fact sect. obliged to assume that the Gainas in the time intermediate between last prophet and the composition their of their canon had to rely on nothing more solid than a religious and legendary tradition, never brought into a fixed form. In that case, Mr. Barth's objections to the trustworthiness</p>
+<p>Caina tradition would, be without the true, not</p>
+<p>However, we are told by the vSVetambaras, as well ground. as the Digambaras, that besides the Angas, there existed other and probably older works, of which</p>
+<p>Purvas, called</p>
+<p>The knowledge there were originally fourteen.</p>
+<p>of these Purvas was it became gradually totally lost, last till</p>
+<p>The tradition of the 6Vetambaras about the four-extinct.</p>
+<p>had teen Purvas</p>
+<p>Purvas been the fourteen this twelfth Anga,</p>
+<p>Drzsh/ivada, which corporated the the was</p>
+<p>But a lost before iooo A.V.</p>
+<p>detailed table of conit, and consequently of the Purvas, has survived tents of in the fourth Anga, the Samavayanga, and in the Nandi</p>
+<p>Whether the</p>
+<p>Purvas, contained the</p>
+<p>Drzsh/ivada, were the original ones, or, as I am inclined to believe, only abstracts of them, we cannot decide events all there has been a more detailed tradition about what they contained. Now we rule be crediting any should as a careful tradition about some lost book or books of great antiquity, because such tradition frequently invented author from furnish with authority his doctrines which they may be derived.</p>
+<p>But in our case, there are no grounds general and for suspecting the correctness of so</p>
+<p>For the Angas do old a tradition as that about the Purvas. not derive their authority from the Purvas, but are believed</p>
+<p>As a fraud, to be coeval with the creation of the world.</p>
+<p>tradition about the Purvas would the therefore unin-</p>
+<p>; but accepted as in with our telligible it well truth, falls views about development the</p>
+<p>£aina the literature. The name itself testifies to the fact that the Purvas were by a new for purva means superseded canon, former,<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">86</a></sup></p>
+<p>it is assuredly not by accident that the know-</p>
+<p>; and earlier 1 ledge of the Purvas is said to have commenced to fade away at the same time when the Angas were collected by the Sangha</p>
+<p>For after Bhadrabahu, only ten</p>
+<p>Pa/aliputra. out of the fourteen Purvas were known. This then is the most natural interpretation we can place on the tradition about the fourteen Purvas, that they were the oldest sacred books, which however were superseded by a new canon.</p>
+<p>But as regards the cause of the abolition of the old canon and the composition of a new one, we are left to conjecture, and only as such I shall give my opinion. We know that the Drzsh/ivada, which included the fourteen Purvas, chiefly with the dealt dr/sh/is philosophical</p>
+<p>It may be thence opinions of the Gainas and other sects. inferred that the Purvas related controversies held between</p>
+<p>The title pravada, which is Mahavira and rival teachers. added to the name of each Purva, seems to affirm this view. Besides, if Mahavira was not the founder of a new sect, but</p>
+<p>I have tried to prove, the reformer of an old one, very likely that he should vigorously have combated the he had opponents, and defended opinions those his</p>
+<p>The founder of a accepted or improved.</p>
+<p>religion has to his own system, he is not so much in danger to establish</p>
+<p>Now if the become a mere controversialist as a reformer. discourses of Mahavira, remembered and handed down by his disciples, were chiefly controversies, they must have lost their interest when the opponents of Mahavira had died and the sects headed by them had become extinct.</p>
+<p>Could such questions which were no contentions about philosophical more of any practical importance, and bickerings of divines all but forgotten, though these things were of paramount interest to the contemporary world, serve as a canon for later generations who lived in thoroughly changed circum-</p>
+<p>The want of a canon suiting the condition of the stances ?<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">87</a></sup></p>
+<p>in my community must have made felt, and itself led, opinion, to the composition of a new canon and the neglect of the old one. Professor A. Weber 1 assigns as the probable cause the Drzshz'ivada being that the development of the lost, vSvetambara sect had arrived at a point where the diversity of its tenets from those embodied in that book became too visible to be passed over.</p>
+<p>Therefore the Drzsh/ivada, which contained the Purvas, fell into neglect.</p>
+<p>I cannot concur in Professor Weber's opinion, seeing that the Digambaras also</p>
+<p>Purvas, and the Angas have the is not to boot.</p>
+<p>lost development</p>
+<p>Gainism probable the during the that two first centuries after the Nirvana should have gone on its two principal sects should have at so rapid a pace that been brought to the necessity of discarding their old canon.</p>
+<p>splitting of the church For, as stated above, after the two the philosophical system of the</p>
+<p>Gainas these sects is nearly the same with both remained stationary, since</p>
+<p>As regards ethics, both sects, is true, differ more. sects. But as the extant canon of the 5vetambaras is not falling into neglect, though many practices enjoined in it have long is not more probable that they since been abandoned, should have been more sensible on the same score at the time when the Purvas formed their canon.</p>
+<p>Besides, some of the Purvas are said to have continued to be extant long after the time which we have assigned for the formation of the new not by they canon.</p>
+<p>disappeared, last intentional neglect, I presume, but because the new canon</p>
+<p>Gaina doctrines, and put them light the set into clearer forward more systematically than had been done the controversial literature of the Purvas.</p>
+<p>discussion, which we here close, has, I hope, proved Our that the development of the Gaina church has not been, at any time, violently interrupted by some very extraordinary events; that we can follow this development from its true stages, and that Gainism beginning through different its is as much independent from sects, especially from other<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">88</a></sup></p>
+<p>We must Buddhism, as can be expected from any sect.</p>
+<p>to work out the future researches details, but leave removed the entertained by some hope have doubts, scholars, about the independence of the £aina religion and the value of its sacred books as trustworthy documents for the elucidation of its early history.</p>
+<p>for me to add a few remarks about the two It remains works which have been translated in this book. The A/£araftga is sometimes called, the</p>
+<p>Sutra, or, as Samayika</p>
+<p>, is the of the eleven Aiigas.</p>
+<p>It treats of first the a£ara, or conduct, which falls under the last of the four heads, or anuyogas, into which the sacred lore divided,</p>
+<p>Dharmakatha,</p>
+<p>Dravya, and</p>
+<p>ATara^akara/za. viz.</p>
+<p>Ga/zita, The Akaranga Sutra contains two books, or ^Srutaskandhas, very different from each other in style and in the manner in</p>
+<p>The which the subject subdivisions the treated. second book being called Kul&amp;s, or appendices, it follows first book</p>
+<p>That it was that only the really old.</p>
+<p>considered so even in later times, is apparent from a remark of vSilanka, who wrote the commentary, which is the oldest one</p>
+<p>For speaking of the mangala or auspicious senextant 2 tence which, according to a current theory, must occur at the beginning, in the middle, and at the end of each work, vSilanka points out as such the first sentence of the first lesson of the the first sentence of the lecture, first fifth fifth lecture, and the latter half of the 16th lesson of the verse in the fourth lesson of the eighth lecture of the first</p>
+<p>It is evident that he regarded the Akaranga Sutra book. as ending with the last-named passage, which is the last but one of the first book. The first book, then, is the oldest part of the Akaranga it is probably the old Akaranga Sutra itself to which</p>
+<p>For is complete treatises have been added. other<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">89</a></sup></p>
+<p>in rather enigmatical language the proit describes itself;</p>
+<p>The gress of the faithful towards the highest perfection. last lecture, a sort of popular ballad on the glorious suffering of the prophet, was perhaps added in later times, but as it stands now it serves well to illustrate and to set a high example of the true ascetic's</p>
+<p>But the greater part of life. the book in prose of the most bewildering kind.</p>
+<p>Frequently we meet with fragments only of sentences, or with sentences which it is impossible to construe.</p>
+<p>This reminds of the Brahmanical of the style</p>
+<p>Sutras</p>
+<p>; but there the last-named works difference, that the single this aphorisms are the necessary links in the logical concatenation of ideas, while in our book the single sentences or parts of sentences do not seem to be connected with one another</p>
+<p>They do in order to carry on the illustration of an idea. not read like a logical discussion, but like a sermon made up by quotations from some then well-known sacred books. In fact the fragments of verses and whole verses which are liberally interspersed in the prose text go far to prove the correctness of my conjecture;</p>
+<p>for many of these</p>
+<p>' disjecta membra</p>
+<p>' are very similar to</p>
+<p>Padas verses of verses occurring the</p>
+<p>Sutrakrztanga,</p>
+<p>Uttaradhyayana, and</p>
+<p>They must therefore be taken as Da^avaikalika</p>
+<p>Sutras.</p>
+<p>The same must standard allusions authorities. assumed of at least some prose sentences, especially those which are incomplete in themselves.</p>
+<p>Other passages again seem to be added to those quotations in order to explain or to complete them.</p>
+<p>I shall give a few specimens.</p>
+<p>read, aho ya rao ^atamke dhire; 1, 3 we is a this Pada of a Trish/ubh, and</p>
+<p>The accordingly a quotation.</p>
+<p>follow, saya agayapanna/ze, explain the words which quotation, aho ya rao = saya, ^*atameaning of that dhire = agayapanna/ze.</p>
+<p>The ma/ze text continues pamatte bahiya pasa.</p>
+<p>This is probably a Pada of a appamatte saya the *Sloka the sentence, rest parakkame^a, the moral application the pre-</p>
+<p>We should<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">90</a></sup></p>
+<p>The fore) being careful he should always exert himself. commentator however does not separate the quotations from the glosses, but takes all these passages as parts of in the way that one sentence, which he it has interprets in the text of my translation, p. 37. been rendered In this as in many other cases I have preferred to give in my translation the meaning which 5ilanka has given in his commentary.</p>
+<p>For is sometimes extremely difficult separate the quotations from the remaining text.</p>
+<p>I have never dared to do so when they could not be proved to be</p>
+<p>I had therefore to leave unnoticed all such parts of verses. passages which, as the one quoted above, might be taken as a Pada of a vSloka for in every prose work such passages</p>
+<p>They may, occur, though they never were meant for verse. therefore, only accidentally resemble parts of a 51oka too, though the great number of such passages our book</p>
+<p>The greatest difficulty however we is rather suspicious.</p>
+<p>if we were should quotaincur point out the prose tions, though there are certainly such, e.g,</p>
+<p>1, 1, sutta amu/zi, munino satatam ^agaranti.</p>
+<p>Such phrases differ in style from the</p>
+<p>; but it would rest of the prose part be impossible to draw the line between them and the work</p>
+<p>From what has been said, it will appear of the real author. how difficult is to do justice to such a work as the first book of the A^arafiga in the first attempt to translate In most cases I have contented myself with rendering the text according to the interpretation of the commentator.</p>
+<p>left to future labours to come nearer the meaning must be of the author than it has been preserved by the tradition of the scholiasts. Formerly the first book contained nine lectures instead of eight, one lecture, the Mahaparinna, being now lost.</p>
+<p>It was, according to some authorities, Samavayanga, Nandf, Avajyaka Niryukti, and Vidhiprabha the ninth but lecture; according of the A/£arahga Sutra, which to the Niryukti contains a systematic exposition of the subjects treated in the single lectures and lessons of the A^aranga itself, and<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">91</a></sup> to vSilanka and the other commentators, it was the eighth lessons, and treated of some</p>
+<p>It contained seven lecture.</p>
+<p>The fact that the same of ascetic life 1 details subjects in the second book probably occasioned the were treated</p>
+<p>' because it was superfluous V loss of the Mahaparinna, The second book consists of four parts (ATula) or appen-</p>
+<p>There were originally five .ATulas, but the fifth, the dices. Nisihiya^^a/za, is now reckoned as a separate work.</p>
+<p>The first and second parts lay down rules for conduct.</p>
+<p>Their different from first book, being is very that of the style</p>
+<p>The greatest rather cumbrous, and not at all aphoristical. difficulty in translating these parts is caused by the numerous technical terms, some of which remain obscure, notwithstanding the explanation of the commentary ; others again into Sanskrit by the scholiast, and are simply transcribed to be understood by the seem require definition us, who are modern Cainas.</p>
+<p>But different with frethe meaning quently reduced guessing technicalities which a Yati could explain at once.</p>
+<p>It is therefore</p>
+<p>India, who can that some scholars to be hoped avail of a Yati, turn themselves the will their attention to this subject, and get an authentic explanation of the many technical terms the meaning of which cannot scholar by the means of ascertained by a European £aina works only. The third and fourth iTulas have, according to the Parislshta. Parvan IX, been revealed to the eldest sister of Sthulabhadra by Simandhara, a Cina living in Purvavideha, a</p>
+<p>This tradition is very remarkable, as mythical continent. it assigns what we should call the composition of the two last parts of the AMranga Sutra to the same time when subject, was the Kalpa</p>
+<p>Sutra, which of a similar treats composed. The third it contains the part of great interest, as of Mahavira in the Kalpa materials from which the Life Sutra has been worked fact most of the prose out.</p>
+<p>in the Kalpa paragraphs occur with but small alterations<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">92</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">93</a></sup></p>
+<p>The latter work adds little that is material from an of view, but a great point deal of descriptions historical which have become typical and are to be found in other</p>
+<p>The Ak&amp;- Gaina works adapted to similar circumstances. ranga &amp;utra contains, besides the above-mentioned paragraphs, some verses which are wanting in the Kalpa Sutra. On comparing these verses with those in the eighth lecture first book, we become aware of the great difference of the of the AMrahga which between both portions subsists in Arya in both, kindred subjects are treated for verses, yet the difference in style and in the treatment of the metre is such as can only be explained by the assumption of a considerable distance of time. The latter part of the third -ATula, which treats of the five great vows, with their twenty-five clauses, calls for no furis anything more to be said about the ther remark</p>
+<p>; nor twelve verses which make up the fourth Kula, but that they are probably old, and have been added here for want of a better place.</p>
+<p>is based on my The translation of the A^aranga Sutra</p>
+<p>Pali Text</p>
+<p>, and the edition of the text the</p>
+<p>Society commentaries printed edition of the A^ain the Calcutta</p>
+<p>They are ranga Sutra.</p>
+<p>Tikdi of vSilanka, also called Tattvaditya, said to have in the 5aka year 798 or 876 a. D., with the been finished help of Vahari Sadhu. 2. Dipika of Cinaha/^sa</p>
+<p>Suri, a teacher of the Brzhat Kharatara GakMa.</p>
+<p>The Dipika is almost verbally copied from the</p>
+<p>71ka, which it pretends to reduce to a smaller</p>
+<p>But the reduction consists almost entirely in the compass.</p>
+<p>of vSilanka's comments omission the Niryukti verses, which form his introduction to every lecture and lesson.</p>
+<p>Balavabodha 3. Pansva^andra's or Gu^erati</p>
+<p>Gloss. some parts of the second book, which are not explained gloss was the older commentaries, only help in the this I had.</p>
+<p>It generally closely follows the explanation of the older commentaries, more especially that of the Dipika. About the Kalpa Sutra I have spoken at some length in<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">94</a></sup> the introduction to my edition of that work 1 to which refer the reader</p>
+<p>Since that time for further particulars. Professor Weber has taken up the subject in his treatise corrected some on the</p>
+<p>Sacred Books of the Gainas and ascertained that the whole Kalpa mistakes of mine.</p>
+<p>is incorporated as the eighth in the Da^alecture</p>
+<p>Professor Weber .srutaskandha, the fourth K/ieda, in my opinion that the c Rules</p>
+<p>' may be concurs for Yatis the work of Bhadrabahu 2</p>
+<p>' List of Sthaviras</p>
+<p>, and that the probably has been added by Devarddhl, the editor of the</p>
+<p>I do not think, however, that Devarddhi was Siddhanta. the author of the Life of Mahavira also, as Professor Weber</p>
+<p>For if it were the work of so well known a man, suggests. tradition would certainly not have allowed such a fact become forgotten.</p>
+<p>It was a different thing with the List of Sthaviras, which consists of four or five distinct treatises only put together and added to the Lives of the Cinas by the editor of the work. We cannot argue from the style of the Lives of the Ginas that that part must be younger than for the same difference of style occathe Rules for Yatis sioned by the diversity of the matter exists between the third Kula of the AMranga Sutra and the two preceding</p>
+<p>Nor can the meagreness of the contents be adduced ones. as an argument against the antiquity of the Lives of the they were probably Cinas, not* intended since for biobut served graphical purpose;</p>
+<p>treatises, liturgical for when images the of the Tirthakaras are worshipped the temples they are addressed with hymns, one of which sums up the Kalya/zakas or auspicious moments 3<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">95</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">96</a></sup><sup id="fnref:p52-3"><a class="footnote-ref" href="#fn:p52-3">97</a></sup><sup id="fnref:p52-4"><a class="footnote-ref" href="#fn:p52-4">98</a></sup><sup id="fnref:p52-5"><a class="footnote-ref" href="#fn:p52-5">99</a></sup><sup id="fnref:p52-6"><a class="footnote-ref" href="#fn:p52-6">100</a></sup> with these Kalya;^akas the Lives of the</p>
+<p>Cinas that are chiefly concerned, and fact seems prove that the this of mentioning the Kalya^akas custom in the worship is a very old one it would the Tirthakaras for otherwise conceive what could have induced an impossible author to treat so largely of so barren a subject as has been</p>
+<p>But whatever may be the age of done in the Kalpa Sutra. the several parts of the Kalpa Sutra, it is certain that this work has been held in high esteem by the Camas for more than a thousand</p>
+<p>It therefore deserves a place years.</p>
+<p>of translations from</p>
+<p>Sacred Books the this collection to make my translathe East.</p>
+<p>I could only have wished more worthy of the to make place where tion its in my if I have somewhat appearance but short fallen performance, I hope it will be accepted as an excuse that is not my own, I had to translate into a language which works of a literature which, notwithstanding all that has been done for still is all but virgin soil to us.</p>
+<p>HERMANN JACOBI. Munster, Westphalia,</p>
+<p>June, 1884.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="564" height="887">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 9–54 of the <a href="https://archive.org/details/wg922">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p10-1">
+<p>See Oldenberg's edition,</p>
+<p>p. 104 seq., of the</p>
+<p>pp. 231, 232; the</p>
+<p>translation, second part, Sacred Books of the East, vol. xvii.&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-2">
+<p>The passages in which the iVatikas occur seem to have been misunderstood by the commentator and the modern</p>
+<p>Rhys Davids</p>
+<p>in his transla-</p>
+<p>translators. tion of the Mahaparinibbana-Sutta (Sacred Books of the East, vol. xi) says in a</p>
+<p>\: 'At first Nadika is (twice) spoken of in the plural number</p>
+<p>; but then. note, p. 24&#160;<a class="footnote-backref" href="#fnref:p10-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>Nadika, near Patna.'</p>
+<p>It is apparent from the narrative in the Mahalation vagga that the place in question, as well as Ko/iggama, was near Vesali.&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-2">
+<p>See Weber, Indische Studien, XVI, p. 262.&#160;<a class="footnote-backref" href="#fnref:p11-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>See Kalpa Sutra, my edition, p. 1 13.</p>
+<p>Ketaka. is called the maternal uncle of Mahavira.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>See Kalpa Sutra, Lives of the Ginas, [Skt.] no</p>
+<p>; AHranga Sutra II, 15, [Skt.] 15.&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-3">
+<p>Tumour in the Journal of the Royal As. Soc. of Bengal, VII, p. 992.&#160;<a class="footnote-backref" href="#fnref:p12-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-4">
+<p>Ed. Warren, p. 27.&#160;<a class="footnote-backref" href="#fnref:p12-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-5">
+<p>See Kalpa Sutra, Lives of the Ginas.&#160;<a class="footnote-backref" href="#fnref:p12-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>The Gainas are very particular in stating the names and gotras of Mahavira's relations, ofwhom they have recorded little else. Kalpa Sutra, Lives of the Ginas, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>See Kalpa Sfitra, Lives of the Ginas, [Skt.] and 18.&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-3">
+<p>See Nirayavali Sutra, ed. Warren, p. 22.</p>
+<p>is commonly called by the</p>
+<p>She Buddhists Vaidehi</p>
+<p>in a Thibetan life of Buddha her name is Sribhadra, which reminds us of the name of Ketak&amp;'s wife Subhadra.</p>
+<p>See Schiefner in Memoires de PAcademie Imperiale de St. Petersbourg, tome iv, p. 253.&#160;<a class="footnote-backref" href="#fnref:p13-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-4">
+<p>He is usually called only Seraiya or tfrewika</p>
+<p>; the full name</p>
+<p>is given in the Dasasrutaskandha, Weber, Ind. Stud. XVI, p. 469.&#160;<a class="footnote-backref" href="#fnref:p13-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>That the same person</p>
+<p>is intended by both names</p>
+<p>is evident from the fact that according to Buddhist and Gaina writers he</p>
+<p>of Udayin or</p>
+<p>the father Udayibhaddaka, the founder of Pataliputra in the records of the Gainas and Brahmans.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>The story is told with</p>
+<p>; see Kern, Der</p>
+<p>the same</p>
+<p>details by the Buddhists Buddhismus und seine Geschichte in Indien, I, p. 249 (p. 195 of the</p>
+<p>original), and the Gainas in the Nirayavali Sutra.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-3">
+<p>See above.&#160;<a class="footnote-backref" href="#fnref:p14-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-4">
+<p>Mahaparinibbana-Sutta I, 26, and Mahavagga VI, 28, 7 seq.&#160;<a class="footnote-backref" href="#fnref:p14-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Nataputta in Pali and Prakrit.</p>
+<p>The Buddhists call him NigawMa Nataputta, i. e. Gwatnputra the Nirgrantha or Gaina monk.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>This period of his life is the subject of a sort of ballad incorporated in the A£aranga Sutra&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>See Kalpa Sutra, Lives of the Ginas, [Skt.] i^ampa, 3</p>
+<p>; Vaisali, 1 2 ; Mithila, 6</p>
+<p>; Pamtabhumi, 1</p>
+<p>; Papa, 1.</p>
+<p>; Alabhika, 1 Rag-agn'ha, 14</p>
+<p>; Bhadrika, 2</p>
+<p>; tfravasti, 1</p>
+<p>and perhaps</p>
+<p>of Pawitabhumi, All</p>
+<p>these towns, with the</p>
+<p>exception</p>
+<p>tfravasti, Alabhika, lay within the limits of the three kingdoms mentioned in the text.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>See Petersburg Dictionary, ss.vv.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>These twelve years of penance were indeed always thought essential for obtaining perfection, and every ascetic who endeavours to quit this</p>
+<p>life with the best claims to enter one of the highest heavens, or even Nirvana, has to undergo a similar course of preparatory penance, which lasts twelve years.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>Indische Studien, XVI, 210.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Fragment der Bhagavati, II, pp. 175, 187. Zeitschrift der Deutschen Morgenlandischen Gesellschaft, XXVIII, p. 222,&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>Rhys Davids, Buddhism, p. 160. note.&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Rhys Davids, Buddhism, p. 139.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Baudhayana II, 10, 18</p>
+<p>; see Buhler's translation, Sacred Books of the East, vol. xiv, p. 275.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>He must not change his residence during the rainy</p>
+<p>\: 'This rule shows that season 3.'</p>
+<p>Buhler remarks in a note the Vasso of the Bauddhas and Gainas is also derived from a Brahmanic source.'&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>He shall enter a village only in order to beg.'</p>
+<p>The Gainas are</p>
+<p>respect, as they allow a</p>
+<p>not so</p>
+<p>strict</p>
+<p>this monk to sleep in a village or town.</p>
+<p>However he must not stay too long 4</p>
+<p>Mahavira</p>
+<p>did not stay longer than one night in a village or five nights in a town 5</p>
+<p>shall beg late (after people have finished their meals), without returning twice 6 .' The £aina monks collect food in the morning or at noon, probably to avoid meeting</p>
+<p>They generally but once in a day go out with their rivals.</p>
+<p>; but one who has fasted for more than one day begging may go a begging twice a day 7&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>See</p>
+<p>Sacred Books of the East, vol.</p>
+<p>translation,</p>
+<p>ii, pp. 191, 192.</p>
+<p>Biihler's The numbers in the text refer to the paragraphs in Gautama's third book.</p>
+<p>The similar passages of Baudhayana are referred to in the notes.&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-4">
+<p>Compare Baudhayana II, 6, 11, 16.&#160;<a class="footnote-backref" href="#fnref:p25-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-5">
+<p>Baudhayana II, 6, 11, 20.&#160;<a class="footnote-backref" href="#fnref:p25-5" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-6">
+<p>A^aranga Sutra II,&#160;<a class="footnote-backref" href="#fnref:p25-6" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-7">
+<p>Kalpa Sutra, Lives of the Ginas, [Skt.] 119.&#160;<a class="footnote-backref" href="#fnref:p25-7" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-8">
+<p>Kalpa Sutra, Rules for Yatis,&#160;<a class="footnote-backref" href="#fnref:p25-8" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-9">
+<p>Baudhayana II, 6, 12, 22. This nearly agrees with the three Guptis of the actions.' Gainas, or the restraining of the mind, speech, and body 2&#160;<a class="footnote-backref" href="#fnref:p25-9" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>The&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>He shall wear a cloth to cover his nakedness 3 Gaina rules about dress are not so simple</p>
+<p>for they allow a Gaina to go naked or to wear one, two, or three garments, but a young, strong monk should as a rule wear but one robe 4</p>
+<p>Mahavira</p>
+<p>went</p>
+<p>naked 5</p>
+<p>and</p>
+<p>about</p>
+<p>did</p>
+<p>the</p>
+<p>as much Ginakalpikas, or those who tried</p>
+<p>to imitate him</p>
+<p>But they also were</p>
+<p>allowed</p>
+<p>cover</p>
+<p>possible.</p>
+<p>their nakedness 6</p>
+<p>19. 'Some (declare that he shall wear) an old rag after</p>
+<p>Baudhayana 7 says: 'He having washed</p>
+<p>shall wear a dress dyed yellowish-red.'</p>
+<p>This rule agrees more with the practice of the Buddhists than that of the Gainas. The latter are forbidden to wash or dye their clothes, but they must wear them in the same condition in which they are given 8 However, the Gainas have only carried</p>
+<p>into the extreme</p>
+<p>original intention of the Brahmanic the</p>
+<p>rule, viz. that the dress of ascetics should be as simple and mean as possible. For they seem</p>
+<p>to take a sort of pride</p>
+<p>in outdoing their Brahmanic</p>
+<p>regards rigorous</p>
+<p>conduct, mistaking</p>
+<p>rivals</p>
+<p>and nastiness</p>
+<p>the</p>
+<p>highest</p>
+<p>pitch</p>
+<p>filthiness</p>
+<p>for</p>
+<p>ascetic</p>
+<p>, while on the other hand the Buddhists studied to virtue 9 bring</p>
+<p>conduct</p>
+<p>accordance</p>
+<p>with</p>
+<p>the</p>
+<p>their</p>
+<p>dictates humanity.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>He shall not take parts of plants and trees except</p>
+<p>The</p>
+<p>become such</p>
+<p>have</p>
+<p>detached</p>
+<p>(spontaneously).' Gainas have the same</p>
+<p>precept, but they go</p>
+<p>farther</p>
+<p>still&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-4">
+<p>AHranga Sutra II, 15, v, [Skt.] 15.&#160;<a class="footnote-backref" href="#fnref:p26-4" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-5">
+<p>Kalpa Sutra, Lives of the Ginas, [Skt.] 118.&#160;<a class="footnote-backref" href="#fnref:p26-5" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-6">
+<p>AMranga Sutra II, 5,&#160;<a class="footnote-backref" href="#fnref:p26-6" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-7">
+<p>Baudhayana, I.e.&#160;<a class="footnote-backref" href="#fnref:p26-7" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-8">
+<p>Kalpa Sutra, Lives of the Ginas,&#160;<a class="footnote-backref" href="#fnref:p26-8" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-9">
+<p>AHranga Sutra I,</p>
+<p>[Skt.] 117.</p>
+<p>7, 1.&#160;<a class="footnote-backref" href="#fnref:p26-9" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-10">
+<p>L. c.&#160;<a class="footnote-backref" href="#fnref:p26-10" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-11">
+<p>A£aranga Sutra II,</p>
+<p>5, 2, 1, and I,&#160;<a class="footnote-backref" href="#fnref:p26-11" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-12">
+<p>Compare A^aranga Sutra II,&#160;<a class="footnote-backref" href="#fnref:p26-12" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>More than four months many sorts of living them</p>
+<p>out. beings gathered on his body, crawled about</p>
+<p>it, and caused&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>Always well guarded, he bore the pains (caused there pain 4 .' by) grass, cold, fire, flies, and gnats</p>
+<p>; manifold pains 5 .' with equanimity bore, underwent, and suffered</p>
+<p>all pleasant&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-3">
+<p>AHranga Sutra II,</p>
+<p>7, 6, and 8th Lesson.&#160;<a class="footnote-backref" href="#fnref:p27-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-4">
+<p>Baudhayana II, 10, 17, 10.&#160;<a class="footnote-backref" href="#fnref:p27-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-5">
+<p>Mumrfe bhavitta agarao arcagariyara pavvaie.&#160;<a class="footnote-backref" href="#fnref:p27-5" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-6">
+<p>AHranga Sutra I,&#160;<a class="footnote-backref" href="#fnref:p27-6" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-7">
+<p>AHranga Sutra&#160;<a class="footnote-backref" href="#fnref:p27-7" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Kalpa Sutra, Lives of the Ginas, [Skt.] towards the end.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>E. g. Kalpa Sutra, Rules for Yatis,&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>AHranga Sutra, p.&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-4">
+<p>Baudhayana II,</p>
+<p>1, note 2.</p>
+<p>6, 11, 23.&#160;<a class="footnote-backref" href="#fnref:p28-4" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-5">
+<p>Baudhayana II, 6, 11, 24, 25.&#160;<a class="footnote-backref" href="#fnref:p28-5" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-6">
+<p>See Professor Biihler's translation, p. 260, note.&#160;<a class="footnote-backref" href="#fnref:p28-6" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-7">
+<p>Baudhayana II, 10, 17, 11.&#160;<a class="footnote-backref" href="#fnref:p28-7" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-8">
+<p>AHrahga Sutra, p. 67, note 3.&#160;<a class="footnote-backref" href="#fnref:p28-8" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-9">
+<p>Though a monk is allowed to carry a water vessel besides</p>
+<p>his alms-bowl, still it is thought more meritorious to have but one bowl.&#160;<a class="footnote-backref" href="#fnref:p28-9" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>that only that food for begging 2</p>
+<p>is considered 'pure and acceptable' which</p>
+<p>been</p>
+<p>under</p>
+<p>has</p>
+<p>obtained</p>
+<p>exactly the same circumstances as have been laid down in the above</p>
+<p>of Baudhayana</p>
+<p>The</p>
+<p>for Brahmanic</p>
+<p>Budrule</p>
+<p>ascetics. dhists are not so strict in this regard, as they accept invitations for dinner, of course, prepared especially for them. From</p>
+<p>which we</p>
+<p>comparison</p>
+<p>have</p>
+<p>the</p>
+<p>just</p>
+<p>instituted between the rules for the Brahmanic ascetic and those for the £aina monk,</p>
+<p>it will be apparent that the latter is but a</p>
+<p>But now the question may be raised copy of the former. whether the Nirgrantha is a direct copy of the Sa^nyasin,</p>
+<p>For it might be assumed that the Niror an indirect one. grantha copied the Buddhist Bhikkhu, who himself was but a copy of the</p>
+<p>Sa^nyasin.</p>
+<p>I have hinted above,</p>
+<p>this suggestion</p>
+<p>is not a probable one, for there being a model of higher antiquity and authority, the Gainas would probably have conformed rather to</p>
+<p>it than to the less respected and second-hand model of their rivals, the Buddhists.</p>
+<p>But besides this primi facie argument against the assumption in question, the adoption of certain Brahmanic rules, noticed above, by the Ginas, which were not followed by the Buddhists, proves that the latter were not the model of the former.</p>
+<p>There remains another possibility, but a</p>
+<p>still more im-</p>
+<p>the Brahmanic probable one,</p>
+<p>viz. that</p>
+<p>ascetic copied</p>
+<p>the Buddhist Bhikkhu or 6aina monk.</p>
+<p>I say</p>
+<p>still more improbable, because, firstly, the Samnyksm makes part of the system of the four stages, or A^ramas, which</p>
+<p>if not so old as Brahmanism</p>
+<p>least much</p>
+<p>older than both</p>
+<p>itself, Buddhism and £ainism</p>
+<p>secondly, the Brahmanic ascetics were</p>
+<p>over</p>
+<p>India, while</p>
+<p>Buddhists were</p>
+<p>scattered</p>
+<p>the</p>
+<p>all&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Baudhayana II, 10, 18, 13.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>JUaranga Sutra II,&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Sacred Laws of the Aryas, part</p>
+<p>i, introduction, p. xliii.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>L. c. p. xxii.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>L. c. p. xlix.&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-4">
+<p>Buddha, sein Leben, &amp;c, p. 157 seq.&#160;<a class="footnote-backref" href="#fnref:p30-4" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Mahavagga I,</p>
+<p>6, 12.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>This legend is rejected as absurd by the Digambaras, but the &lt;SVetambaras</p>
+<p>is found in the AMranga, the Kalpa Sutra, staunchly uphold</p>
+<p>its truth. and many other books,</p>
+<p>it cannot be doubted that it is very old.</p>
+<p>However, it is not at all clear for what reason so absurd a legend could have been invented</p>
+<p>Yet I may be allowed to offer my opinion on this and have gained currency.</p>
+<p>I assume that Siddhartha had two wives, the Brahma?zi Devananda dark point.</p>
+<p>for the name of the real mother of Mahavira, and</p>
+<p>the Kshatriya/n</p>
+<p>Trisala the alleged husband of the former, viz. 2?tshabhadatta, cannot be very old, be-</p>
+<p>its Prakrit form would in that case probably be Usabhadirma instead of cause</p>
+<p>Besides, the name</p>
+<p>is such as could be given to a Gaina Usabhadatta.</p>
+<p>only,</p>
+<p>I therefore make no doubt that i?/shabhadatta has been not to a Brahman. invented by the Gainas in order to provide Devananda with another husband. Now Siddhartha was connected with persons of high rank and great influence</p>
+<p>It was, therefore, probably thought more through his marriage with Trisala. profitable to give out that Mahavira was the son, and not merely the step-son of Trisala, for this reason, that he should be entitled to the patronage of her</p>
+<p>the more</p>
+<p>easily have</p>
+<p>This</p>
+<p>could</p>
+<p>gained</p>
+<p>credence</p>
+<p>story relations.</p>
+<p>all Mahavira's parents were dead many years when he came forward as a prophet.</p>
+<p>totally have been erased from the But as the</p>
+<p>state of things could not</p>
+<p>real memory of the people, the story of the transfer of the embryos was invented. The latter idea was not an original conception of the Gainas, but it is evidently borrowed from the Puramc story</p>
+<p>transfer of the embryo</p>
+<p>of Krishna.</p>
+<p>of the from the womb of Devaki to that of Rohiwi.</p>
+<p>The worship of Krishna, seems to</p>
+<p>first centuries of the development of the Gaina have been popular during the</p>
+<p>Gainas have reproduced the whole</p>
+<p>history of Krishna., with creed</p>
+<p>for the</p>
+<p>life of the twenty-second Tirthakara, Arish/asmall alterations, in relating the nemi, who was a famous Yadava.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Max Muller, The Hibbert Lectures, p. 343.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>Chapter x, 4.</p>
+<p>Biihler's translation.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>the Gainas had strated. not become distinct from the numerous groups of ascetics who</p>
+<p>more than an obscure</p>
+<p>could</p>
+<p>not</p>
+<p>boast</p>
+<p>floating&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>See Dr. Klatt, Ind. Ant. XL&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>See Indische Studien, XVI.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>every movable thing, tioned in their sacred books, in which down to the smallest and least important domestic utensils, is in some way or other referred to 1 ,' the same argument, I say, holds good with regard</p>
+<p>to the Gainas as long as the&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Sacred Books of the East, vol. xiii, introduction, p. xxxiii.&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Among the</p>
+<p>latter Arava may denote the Arabs, as Weber thinks, or, as I prefer to think, the Tamils, whose language is called Aravamu by the Dravidians.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>See Weber, Indische Studien, XVI, p. 237.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Sacred Books of the East, vol. x, p. xxxii.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Paiisish/a Parvan IX, 55 seqq.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>Geschiedenis van het Buddhisme in Indie,</p>
+<p>ii, p. 266 note.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>See Weber, Indische Studien, XVI, p. 341 seqq.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>The Gainas explain the meaning of the word purva</p>
+<p>in the following way.</p>
+<p>The The Tirthakara himself taught the Purvas to his disciples, the Garaadharas. Garcadharas then composed the Angas.</p>
+<p>is evidently some truth in this</p>
+<p>There tradition, as it does not agree with the dogma of the Angas, being taught already</p>
+<p>See Weber, Indische Studien, XVI, p. 353. by the first Tirthakara.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Indische Studien, XVI, p. 248.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>See Professor Weber's remarks on the possible bearing of this name in the treatise I had so often occasion to quote, p. 243 seqq. It was not, however, the</p>
+<p>first commentary, for tfilanka mentions one by Gandhahastin. { Day and ceding one. therefore translate exerting himself and night steadfast/ i. e. always having ready wisdom.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Look, the careless stand</p>
+<p>outside,' (there-&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>See Weber, Indische Studien, XVI, p. 251 seq.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>See Calcutta edition, I, p. 435 seq., vv. 251-268.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Saisayatta«e«a, Weber,&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>The Ayarawga Sutta of the 9vetambara Jains, London, 1882.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>The Kalpa Sutra of Bhadrabahu, Leipzig, 1879.</p>
+<p>Abhandlungen fur die Kunde des Morgenlandes, VII, 1&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>That the&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-3">
+<p>Rules for Yatis&#160;<a class="footnote-backref" href="#fnref:p52-3" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-4">
+<p>must have been composed at least</p>
+<p>six genera-</p>
+<p>after Mahavira</p>
+<p>evident from [Skt.] 3-8, but probably the work tions</p>
+<p>still</p>
+<p>For in [Skt.] 6 the Sthaviras, who come immediately after the disciples of younger. the Garcadharas, are spoken of in some contrast to the&#160;<a class="footnote-backref" href="#fnref:p52-4" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-5">
+<p>Sramarcas Nirgranthas</p>
+<p>Yet the work cannot be comparatively young, because it of the present time.' appears from [Skt.] 28-30 that the Ginakalpa had not yet fallen</p>
+<p>into</p>
+<p>disuse, it had done in later times.&#160;<a class="footnote-backref" href="#fnref:p52-5" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-6">
+<p>The</p>
+<p>are described and the hymns</p>
+<p>in a modern work</p>
+<p>given</p>
+<p>rites</p>
+<p>called</p>
+<p>a MS.</p>
+<p>pu#a,</p>
+<p>of which</p>
+<p>the Deccan i^aturviwsatitirthankarawam</p>
+<p>belongs College.&#160;<a class="footnote-backref" href="#fnref:p52-6" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="ataranga-sutra.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. ATARANGA SUTRA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. ATARANGA SUTRA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

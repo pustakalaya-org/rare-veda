@@ -1,0 +1,863 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg922-text/third-part.html">
+<link rel="prev" href="second-book.html">
+<link rel="next" href="fourth-part.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. THIRD PART - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-third-part" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. THIRD PART
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1884 -The Sacred Books Of East Vol 22 Of 50 Jain Sutras Part 1 Of 2 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gaina-sutras-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+GAINA SUTRAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ataranga-sutra.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ATARANGA SUTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIRST BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECOND BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. THIRD PART
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-part.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. THIRD PART
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-third-part" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 THIRD PART
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fourth-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FOURTH PART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lives-of-the-ginas.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LIVES OF THE GINAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-of-parsva.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LIFE OF PARSVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-of-arish7anemi.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LIFE OF ARISH7ANEMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epochs-of-the-intermediate-tirthakaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. EPOCHS OF THE INTERMEDIATE TIRTHAKARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-the-sthaviras.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LIST OF THE STHAVIRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-yatis.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. RULES FOR YATIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-third-part" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 THIRD PART
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-third-part">Chapter 4: THIRD PART<a class="headerlink" href="#chapter-4-third-part" title="Permanent link">&para;</a></h1>
+<h2 id="41-third-part">4.1 THIRD PART<a class="headerlink" href="#41-third-part" title="Permanent link">&para;</a></h2>
+<p>that age lived the Venerable that period, Ascetic Mahavira, the five (most important moments of whose life happened) when the moon was in conjunction with the asterism Uttaraphalgunt 2 to wit: In Uttaraphalgunt he descended (from heaven), and having descended (thence), he entered the womb (of was removed Devanandd);</p>
+<p>Uttaraphalgunt the womb to the womb</p>
+<p>(of Devananda) from in Uttaraphalgunt he was born;</p>
+<p>in Utta- TrLrali);</p>
+<p>hair, he left the house, raphalgunt tearing out his and entered the state of houselessness in Uttarahighest knowledge and phalgunt he obtained the called Kevala, which infinite, supreme, intuition, and unimpeded, complete, unobstructed, perfect. But in Svati the Venerable One obtained final liberation 3</p>
+<p>When in this Avasarpi/zt era, the Sushama-sushama period, the Sushamd period, the Sushamadu^shamd period, and much of the Du^shamasusham&amp; time period had elapsed, seventy-five years nine and a half<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">1</a></sup><sup id="fnref:p245-2"><a class="footnote-ref" href="#fn:p245-2">2</a></sup><sup id="fnref:p245-3"><a class="footnote-ref" href="#fn:p245-3">3</a></sup> months of it being left</p>
+<p>; in the fourth month of summer, in the eighth fortnight, in the light fortnight day, while the moon was of Ash&amp;a%a, on sixth its</p>
+<p>Uttaraphalgunl, the Venerable conjunction with Ascetic MaMvfra descended from the great Vim&amp;na 1 and the all-prosperous</p>
+<p>Pushpottara, all-victorious which is like the lotus amongst the best (and highest flowers), and like the Svastika and Vardhamanaka amongst the regions, where he had lived celestial for twenty S&amp;garopamas till the termination of his allotted length of life, (divine) nature and existence (among gods).</p>
+<p>Here, forsooth, in the continent of Gambudvipa,</p>
+<p>Bharatavarsha, the southern it, in the southern brahmanical part of the part of place Ku/zdapura, he took the form of an embryo the womb</p>
+<p>Devinanda, of the</p>
+<p>G&amp;landharaya/za gotra, wife of the Brahma/za i?zshabhadatta, of the gotra of Ko^/ala, taking the form of a lion 2 The</p>
+<p>Ascetic Mahaknowledge the Venerable transaction) was vfra (with reference this three-he knew that he was to descend; he knew fold:</p>
+<p>; he knew not when he was that he had descended</p>
+<p>For that time has been declared to be descending. infinitesimally small. Then in the third month of the rainy season, the fifth fortnight, the dark (fortnight) of A^vina, on its thirteenth day, while the moon was in conjunction with Uttaraphalgunl, after the lapse of eighty-two day comthe eighty-third the days, current, passionate god reflecting on what was the</p>
+<p>(Indra), custom regard the established</p>
+<p>(with birth Tirthakaras), removed the embryo from the southern<sup id="fnref:p246-1"><a class="footnote-ref" href="#fn:p246-1">4</a></sup></p>
+<p>place Kund&amp;pura brahmanical of the the part northern Kshatriya part of the same place, rejecting the unclean matter, and retaining the clean matter, the womb lodged of Tri^ala of the the fetus Vasish//5a gotra, wife of the Kshatriya Siddhartha, of the Kasyapa gotra, of the clan of the</p>
+<p>Gn&amp;tris, and lodged the fetus of the</p>
+<p>KshatriyA^f TrLrali in the womb of Dev&amp;nandi</p>
+<p>Galandhar&amp;ya^a the gotra, wife of the Brahma^a i?zshabhadatta, of the gotra of Kodfala, in the southern brahmanical part of</p>
+<p>The knowledge of the place Ku^apuri. the</p>
+<p>Mahavlra Venerable Ascetic regard</p>
+<p>(with this</p>
+<p>\: he knew that he was to transaction) was threefold he knew that he was removed; he removed; also knew when he was being removed,</p>
+<p>In that period, in that age, once upon a time, after the lapse of nine complete months and seven and first month of summer, a half days, the in the second fortnight, the dark (fortnight) of Afaitra, on its thirteenth day, while the moon was in conjunction</p>
+<p>Uttaraphalgunl, the KshatriyaM Tmala, perwith gave healthy birth perfectly fectly herself, healthy (boy), the Venerable Ascetic Mahavira.</p>
+<p>in which the Kshatriya^i Tmala, that night perfectly healthy herself, gave to a birth perfectly</p>
+<p>Venerable healthy the</p>
+<p>Ascetic</p>
+<p>Mah&amp;vira,</p>
+<p>(boy), there was one great divine, godly lustre (originated) by descending and ascending gods and goddesses the orders</p>
+<p>Bhavanapatis, Vyantaras, four 6yotishkas, and Vim&amp;navasins</p>
+<p>; and in the conflux of gods the bustle of gods amounted to confusion 1</p>
+<p>In that night, &amp;c, the gods and goddesses rained</p>
+<p>Cf. Kalpa Sfitra, § 97. down one great shower of nectar, sandal powder, gold, and pearls 1 flowers, and goddesses gods that night the</p>
+<p>(of the above-mentioned orders) performed the four customary ceremonies of auspiciousness and honour, and his anointment as a Tlrthakara. Upwards time when from</p>
+<p>Venerable the the in the womb of the Kshatri- Mah&amp;vlra was placed y£/d Trisala, that family's (treasure) of gold, silver, corn, jewels, shells, precious riches, pearls, stones,</p>
+<p>When and increased 2 corals the parents</p>
+<p>Venerable</p>
+<p>Mahavira had the</p>
+<p>Ascetic come aware of the of the tenth after lapse this, and performance day, the the purification, they prepared much drink, sweetmeats, and food,</p>
+<p>; and having invited a host of friends, near spices and remote they portioned distributed, relatives, out, bestowed</p>
+<p>(the above-mentioned materials) ^rama^as, Brahma/zas, paupers, beggars 3</p>
+<p>, eunuchs, to those who wanted &amp;c, and distributed gifts make presents</p>
+<p>; then they gave a dinner to the host and near remote and friends, relatives, after dinner they announced the name</p>
+<p>(of the child)</p>
+<p>' Since the prince was placed their guests the womb of the Kshatriya/zi Tmala, this family's (treasure) of gold, silver, riches, corn, jewels, pearls, stones, and corals increased shells, precious therefore the prince shall be called Vardhamana (i.e. the Increasing)/</p>
+<p>The Venerable</p>
+<p>Mahavira was attended</p>
+<p>Ascetic by five nurses</p>
+<p>\: a wet-nurse, a nurse to clean him,<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">5</a></sup> one to dress him, one to play with him, one to carry him</p>
+<p>; being transferred from the lap of one nurse to that of another, he grew up on that beautiful ground, paved with mosaic of precious stones, like a -Afampaka 1 tree growing in the glen of a mountain. Then the Venerable Ascetic Mahavira, after his intellect had developed and the childhood had passed away, lived in the enjoyment of the allowed, noble, fivefold joys and in) sound, pleasures</p>
+<p>(consisting touch, taste, colour, and smell 2 The Venerable Ascetic Mahavira belonged to the Ka^yapa gotra.</p>
+<p>His three names have thus been recorded by tradition</p>
+<p>\: by his parents he was called Vardhamana, because he is devoid of love and hate</p>
+<p>(i. e. Ascetic), because he sus- (he is called) Sra.ma.na. tains dreadful dangers and fears, the noble nakedthe name ness, and world the miseries the Venerable Ascetic Mahavira has been given to him by the gods</p>
+<p>The Venerable Ascetic Mahavira s father belonged to the Kasyapa he had three names gotra</p>
+<p>Sid-</p>
+<p>.Srey&amp;^sa, and £asa^sa 4</p>
+<p>His mother dhirtha, had belonged and three the</p>
+<p>Vasish//£a gotra, names</p>
+<p>His</p>
+<p>Trisala, Videhadatta, and</p>
+<p>Priyakari/ei.</p>
+<p>to the Klsyapa paternal uncle Suparcva belonged</p>
+<p>His eldest brother, Nandivardhana, and his gotra.</p>
+<p>sister, Sudarcana, belonged both to the Kaeldest wife Yaroda syapa</p>
+<p>His belonged the gotra.</p>
+<p>His daughter, who belonged to Kau/zafinya gotra. the Kasyapa gotra, had two names: A nogg a, and<sup id="fnref:p249-1"><a class="footnote-ref" href="#fn:p249-1">6</a></sup><sup id="fnref:p249-2"><a class="footnote-ref" href="#fn:p249-2">7</a></sup></p>
+<p>His granddaughter, who belonged to Priyadarcand. the Kausika gotra, had two names</p>
+<p>\: 6eshavatf and Yasovati</p>
+<p>The Venerable Ascetic Mahavfra's parents were worshippers of P&amp;rcva and followers of the .Srama-</p>
+<p>During many years they were followers of the .Srama/zas, and for the sake of protecting the six classes of lives they observed, blamed, repented, confessed,</p>
+<p>On a bed and did penance according to their sins. of Kara-grass they rejected all food, and their bodies dried up by the last mortification of the flesh, which</p>
+<p>Thus they died in the proper is to end in death. month, and, leaving their bodies, were born as gods in Adbhuta</p>
+<p>Thence descending</p>
+<p>Kalpa.</p>
+<p>the after termination of their allotted length of life, they will, in Mahavideha, with their departing breath, reach wisdom,</p>
+<p>Nirabsolute perfection, liberation, final vtoa, and the end of all misery. In that period, in that age the Venerable Ascetic Mahavlra, a Gn&amp;tri</p>
+<p>Kshatriya,</p>
+<p>GVzatrzputra, a Viof Videha, deha, son of Videhadatt&amp;, native years amongst of Videha, prince lived the thirty householders under the name of 'Videha 2/ After his parents had gone to the worlds of the his promise, he gave up gods and he had fulfilled gold and and chariots, and troops his his silver, distributed, portioned out, and gave away his valuable treasures</p>
+<p>(consisting riches, corn, gold, pearls, distributed among those who wanted &amp;c, and</p>
+<p>Thus he gave away during make presents to others.</p>
+<p>first month of winter, in the a whole year.</p>
+<p>In the first fortnight, in the dark (fortnight) of Marga^iras, its tenth day, while the moon was in conjunction with Uttaraphalguni, he made up his mind to retire from the world. A year before the best of £inas will retire from the world, they continue to give away their property, from the rising of the sun. One krore and eight lacks of gold is his gift at the rising of the sun, as if it were his morning meal. Three hundred and eighty-eight krores and eighty lacks were given in one year.</p>
+<p>iii.</p>
+<p>The Ku^aladharas of VaLsrama^a, the Laukanfifteen Karmatika and Maharddhika gods in the bhitmis 1 wake the Ttrthakara.</p>
+<p>In Brahma Kalpa and in the line of K&gt;zsh;zas, the Laukintika Viminas eightfold and are infinite number,</p>
+<p>These orders of gods wake the best of &lt;£inas, the</p>
+<p>\: 'Arhat! propagate the religion which Venerable Vira is a blessing to all creatures in the world</p>
+<p>When the gods and goddesses (of the four orders</p>
+<p>Gyotishkas, and Vi-</p>
+<p>Bhavanapatis,</p>
+<p>Vyantaras, had become of the Venerable aware manav&amp;sins Ascetic Mahaviras intention to retire from the world, they assumed their proper form, dress, and ensigns, proper pomp and ascended with splendour, their together with their whole retinue, their own vehicles and chariots, and rejecting all gross matter, retained</p>
+<p>Then they rose and with only the subtile matter.</p>
+<p>excellent, quick, swift, rapid, divine motion that the gods they came down again crossing numberless in Cambucontinents and oceans till they arrived<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">8</a></sup> dvipa at the northern Kshatriya part of the place Ku/zdapura in the north-eastern quarter of it they suddenly halted. •Sakra, the leader and king of the gods, quietly and slowly stopped his vehicle and chariot, quietly and slowly descended from it and went</p>
+<p>There apart. he underwent a great transformation, and produced by magic a great, beautiful, lovely, fine-shaped divine pavilion which was ornamented with many designs in precious stones, gold, and pearls.</p>
+<p>In the middle part of that divine pavilion he produced one great throne of the same description, with a footstool. Then he went where the Venerable Ascetic Mahivtra was, and thrice circumambulating him from left to right, he praised and worshipped him.</p>
+<p>Leading him to the divine pavilion, he softly placed him with the face towards the east on the throne, anointed him with hundredfold and thousandfold refined oil, with perfumes and decoctions, bathed him with pure water, and rubbed him with beautifying cool sandal 2</p>
+<p>, laid</p>
+<p>He clad him on a piece of cloth worth a lack.</p>
+<p>pair of robes that the smallest breath light carry them away; would they were manufactured city, praised by in a famous clever soft as artists, the fume of horses, interwoven with gold by skilful masters, and ornamented with designs of flamingos. Then (the god) decked him with necklaces of many and fewer strings, with one hanging down over his breast and one of one row consisting pearls, with a garland, a golden string, a turban, a diadem, wreaths of precious stones, and decorated him with<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">9</a></sup><sup id="fnref:p252-2"><a class="footnote-ref" href="#fn:p252-2">10</a></sup></p>
+<p>and garlands, sashes the ribbons, scarves, like Kalpavrzksha. The god time, underwent for a second then, produced by transformation, and magic the great great palankin, called Tsfandraprabha which a thousand men carry.</p>
+<p>(This palankin) was adorned with pictures of wolves, bulls, horses, men, dolphins, birds^ monkeys,</p>
+<p>^arabhas 2 yacks, elephants, antelopes, tigers, lions, creeping plants, and a train of couples of Vidy&amp;dharas it had a halo of thousands of rays it was decorated with thousands of brilliant glittering lustre was mild and bright the eyes rupees its it shone with heaps and could not bear light;</p>
+<p>its hung it was and masses with pearls;</p>
+<p>strings ribbons, and with golden excellent necklaces, it was embellished with tremely beautiful designs of lotuses and many other cupola was plants its adorned with many precious stones of five colours, it was and conspicuous, with lovely, bells flags; beautiful, splendid, magnificent. This palankin was brought for the best of £inas, who it was hung free from old age and death with wreaths and garlands of divine flowers, grown in water or on dry ground, vii.</p>
+<p>In the middle of the palankin (was) a costly throne covered with a divine cloth, precious stones and silver, with a footstool, for the best of £inas.</p>
+<p>viii.</p>
+<p>He wore on chaplet and a diadem, his head a his body was shining, and he was adorned with many</p>
+<p>; he had put on a robe of muslin worth ornaments a lack.</p>
+<p>I. e. shining like the moon.<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">11</a></sup> After a fast of three days, with a glorious resolution he ascended the supreme palankin, purifying all by his light, sat on throne, and £akra and i^ana, on his both sides, fanned him with chowries, the handles of which were inlaid with jewels and precious stones, xi.</p>
+<p>it was uplifted by men, covered with front</p>
+<p>; behind the gods carried</p>
+<p>\: the joyful horripilation Suras and Asuras, the Garu^as and the chiefs Nagas.</p>
+<p>xii. The Suras carried it on the eastern side, and the Asuras on the southern one on the western side</p>
+<p>N&amp;gas</p>
+<p>Garudas and the the the carried northern side.</p>
+<p>xiii.</p>
+<p>As a grove blossom, or a lotus-covered lake in autumn looks beautiful with a mass of flowers, so did (then) the firmament with hosts of gods.</p>
+<p>xiv.</p>
+<p>As a grove of Siddhartha of Karaikara 2 or of Aampaka 3 looks beautiful with a mass of flowers, so did (then) the firmament with hosts of gods.</p>
+<p>In the skies and on earth the sound of musical instruments produced by hundreds of thousands of excellent drums, kettle-drums, cymbals, and conches was extremely pleasant, xvi.</p>
+<p>Then the gods ordered many hundreds of actors perform a very kinds concert of four rich stringed instruments and drums, cyminstruments bals and wind-instruments, xvii.</p>
+<p>At that period, in that age, in the first month of dark the the winter, fortnight,</p>
+<p>(fortnight)</p>
+<p>first of M&amp;rgaiiras, on its tenth day, called Suvrata 4<sup id="fnref:p254-1"><a class="footnote-ref" href="#fn:p254-1">12</a></sup><sup id="fnref:p254-2"><a class="footnote-ref" href="#fn:p254-2">13</a></sup><sup id="fnref:p254-3"><a class="footnote-ref" href="#fn:p254-3">14</a></sup> the Muhilrta called Vi^aya, while the moon was in conjunction with the asterism Uttaraphalguni, when the shadow had turned towards east, and the the</p>
+<p>Paurushi 1 was days over, fasting three after first without taking water, having put on one garment, the Venerable</p>
+<p>Mahavira,</p>
+<p>Ascetic palankin his Aandraprabhcl, which only a thousand men can carry, gods, men, and</p>
+<p>Asuras with the train left place Ku^apura</p>
+<p>Kshatriya northern part of the by the high way for the park Gn&amp;tri Sha^a.</p>
+<p>There, just at the beginning of night, he caused the palankin Aandraprabhci stop quietly on a slightly raised untouched ground, descended from quietly sat quietly down on a throne with the face towards the east, and took off all his ornaments and finery.</p>
+<p>The god Vai^rama^a, prostrating himself 2</p>
+<p>, caught up the finery and ornaments of the Venerable Ascetic Mahavira</p>
+<p>Mahavira in a cloth of flamingo-pattern. then plucked out with his right and left (hands) on the right and left (sides of his head) his hair in five</p>
+<p>But leader and king</p>
+<p>6akra, the handfuls.</p>
+<p>of the gods, falling down before the feet of the Venerable Ascetic Mahavira, caught up in a cup of the hair diamond, and brought requesting permission, his them</p>
+<p>Milk</p>
+<p>Ocean.</p>
+<p>After the Venerable the Ascetic Mahavira had plucked out his hair five handfuls (as described above), he paid obeisance to spirits, and vowing to do no sinful all liberated act,</p>
+<p>At that moment the he adopted the holy conduct.<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">15</a></sup><sup id="fnref:p255-2"><a class="footnote-ref" href="#fn:p255-2">16</a></sup> whole assembly of men and gods stood motionless, like the figures on a picture. At the command of .Sakra, the clamour of men and gods, and sound the of musical instruments ceased, when</p>
+<p>Mahavtra suddenly chose holy the conduct, xviii. Day and night following that conduct which is a blessing to all animated and living beings, the zealous gods listen to him with joyful horripilation, xix. When</p>
+<p>Venerable</p>
+<p>Mahavtra had the</p>
+<p>Ascetic adopted which produced the holy conduct that state of soul in which the reward of former actions is temporarily counteracted, he reached the knowcalled Mana/^paryaya 1</p>
+<p>, by which he knew ledge the thoughts of all sentient beings, with five organs, which defective, and possess are not a developed in the two and half continents</p>
+<p>(living) intellect,</p>
+<p>Then he formed the following and the two oceans.</p>
+<p>I shall for twelve years neglect my body resolution and abandon the shall with care equanimity bear, undergo, and suffer all calamities arising from divine powers, men or animals 2</p>
+<p>The Venerable Ascetic Mahavtra having formed resolution, and neglecting his body, arrived this village Kummdra when only one the</p>
+<p>Muhtirta the day remained.</p>
+<p>Neglecting his body, the Vene-</p>
+<p>Ascetic Mahavtra meditated on rable his</p>
+<p>Self, blameless blameless wandering, lodgings, straint, kindness, avoidance of sinful influence (sa^- vara), chaste life, in patience, freedom from passion, contentment circumspectness, practising control, and walking the religious postures path acts<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">17</a></sup></p>
+<p>fruit of good Nirvana and liberation, which is the</p>
+<p>Living thus with equanimity conduct.</p>
+<p>bore, endured, sustained, and suffered calamities arisall and ing from powers, men, animals, with divine undisturbed and mind, careful of body, unafflicted speech, and mind. The Venerable Ascetic Mahavira passed twelve this way of during the years thirteenth life year in the second month of summer, in the fourth of Vaiictkha, on the fortnight, light</p>
+<p>(fortnight)</p>
+<p>its the Muhurta</p>
+<p>Suvrata, tenth day, called called the moon was Vi^aya, while conjunction with</p>
+<p>Uttaraphalguni, when the shadow had the asterism first wake was east, and turned towards the the over, outside of the town GVzmbhikagrama on the northern bank of the river -ffz^upalika 2</p>
+<p>, in the field of the householder Samaga, in a north-eastern direcfar from a Sal tion from an old temple 3</p>
+<p>, not tree, a squatting position with joined heels exposing himself to the heat of the sun, with the knees high and the head low, in deep meditation, in the midst</p>
+<p>, the comof abstract meditation, he reached Nirvi/za 4 full, the unobstructed, unimpeded, plete and infinite and supreme, best knowledge and called intuition,</p>
+<p>When the Venerable One had become Kevala. (25) an Arhat and £rina, he was a Kevalin, omniscient and objects, he knew comprehending conditions all all world, of gods, men, and demons; whence of the<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">18</a></sup><sup id="fnref:p257-2"><a class="footnote-ref" href="#fn:p257-2">19</a></sup><sup id="fnref:p257-3"><a class="footnote-ref" href="#fn:p257-3">20</a></sup><sup id="fnref:p257-4"><a class="footnote-ref" href="#fn:p257-4">21</a></sup> they come, where they go, whether they are born as men or animals (/§yavana), or become gods or hell-beings (upapada)</p>
+<p>their food, drink, doings, desires, open and secret deeds, their conversation and gossip,</p>
+<p>; he saw and knew all and the thoughts of their minds conditions in the whole world of all living beings. (26) On the day when the Venerable Ascetic MaMreached</p>
+<p>Kevala, gods vira the the the four orders of) Bhavanapatis, Vyantaras, Gyotishkas, and Vimanavasins descended and from, ascended</p>
+<p>(as on the moment heaven, of his see birth, above, §7).</p>
+<p>Then when the Venerable Ascetic Mahavira had reached knowledge and intuition, he the highest reflected on himself and the world first he taught the law to the gods, afterwards to men.</p>
+<p>The Venerable Ascetic Mahavira endowed with the highest knowledge and intuition taught the five great vows, with their clauses, the six classes of lives to the .5rama/zas and Nirgranthas, to Gautama, &amp;c.</p>
+<p>The six classes of lives are earth-body, &amp;c. (down to) animals.</p>
+<p>i. The first great vow, Sir, runs thus renounce killing of living beings, whether all or gross, whether movable or immovable. subtile Nor myself beings cause shall living</p>
+<p>(nor kill</p>
+<p>As long as to do it, nor consent to others</p>
+<p>I confess and blame, repent and exempt mylive, thrice threefold way 1 self of these in the sins, speech, and body. mind,</p>
+<p>I. e. acting, commanding, consenting, either in the past or the present or the future. There are five clauses. The first clause runs thus A Nirgrantha is careful in his walk, not careless 1 The Kevalin assigns as the reason, that a Nirgrantha, his walk, might (with feet) hurt or careless his</p>
+<p>Hence a injure or displace living beings.</p>
+<p>kill Nirgrantha is careful in his walk, not careless in his walk. This is the first clause,</p>
+<p>Now follows the second clause A Nirgrantha searches into his mind (i.e. thoughts and intentions).</p>
+<p>If his mind is sinful, blamable, intent on works, acting on impulses 2</p>
+<p>, produces cutting and splitting (or division and dissension), quarrels, faults, and pains, injures living beings, or kills creatures, he should not employ such a mind in action sinful, &amp;c, then he but if, on the contrary, is not may put action. This is the second clause.</p>
+<p>Now follows the third clause</p>
+<p>Nirgrantha speech searches into his his</p>
+<p>(all down speech sinful, blamable, &amp;c.</p>
+<p>kills creatures, he should not utter that speech.</p>
+<p>But sinful, &amp;c, then he may on the is not contrary, utter This is the third clause.</p>
+<p>Now follows the fourth clause A Nirgrantha is careful in laying down his uten-</p>
+<p>The Kevalin sils of begging, he is not careless in</p>
+<p>\: A Nirgrantha who is careless in laying down says utensils of begging, might hurt or displace or his<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">22</a></sup><sup id="fnref:p259-2"><a class="footnote-ref" href="#fn:p259-2">23</a></sup></p>
+<p>Hence a injure or of living sorts beings.</p>
+<p>kill all in laying down Nirgrantha careful his utensils of begging, he is not careless This is the fourth clause. Now follows the fifth clause A Nirgrantha eats and drinks after inspecting his food and drink</p>
+<p>; he does not eat and drink without</p>
+<p>The Kevalin says his food and drink. inspecting If a Nirgrantha would eat and drink without inspecting his food and drink, he might hurt and displace</p>
+<p>Hence sorts of living beings. or injure or kill all eats and drinks a Nirgrantha inspecting after his food and drink, not without doing so. This is the fifth clause.</p>
+<p>this way the great vow correctly practised, executed, explained, followed, established, effected according to the precept.</p>
+<p>is, Sir, the first great vow</p>
+<p>This</p>
+<p>\: Abstinence from killing any living beings, ii. The second great vow runs thus</p>
+<p>I renounce all vices of lying speech (arising) from anger or greed fear mirth.</p>
+<p>neither</p>
+<p>I shall myself speak lies, nor cause others to speak lies, nor consent to the speaking of lies by others.</p>
+<p>I confess and blame, repent and exempt myself of these sins in the thrice threefold way, in mind, speech, and body.</p>
+<p>There are five clauses.</p>
+<p>The first clause runs thus</p>
+<p>A Nirgrantha speaks after deliberation, not with-</p>
+<p>The Kevalin says</p>
+<p>\: Without deliout deliberation. beration a Nirgrantha might utter a falsehood in his speech. A Nirgrantha speaks after deliberation, not without deliberation. This is the first clause, Now follows the second clause A Nirgrantha comprehends (and renounces) anger,</p>
+<p>\: A Nirgrantha</p>
+<p>The Kevalin says he is not angry. who is moved by anger, and is angry, might utter</p>
+<p>A Nirgrantha, &amp;c. a falsehood in his speech. This is the second clause. Now follows the third clause A Nirgrantha comprehends (and renounces) greed,</p>
+<p>\: A Nirgrantha</p>
+<p>The Kevalin says he is not greedy. who is moved by greed, and is greedy, might utter</p>
+<p>A Nirgrantha, &amp;c. a falsehood in his speech. This is the third clause. Now follows the fourth clause A Nirgrantha comprehends (and renounces) fear,</p>
+<p>\: A Nirgrantha</p>
+<p>The Kevalin says he is not afraid. who is moved by fear, and afraid, might utter</p>
+<p>A Nirgrantha, &amp;c. a falsehood in his speech. This is the fourth clause. Now follows the fifth clause A Nirgrantha comprehends (and renounces) mirth,</p>
+<p>\: A Nirgran-</p>
+<p>The Kevalin says he is not mirthful. tha who is moved by mirth, and is mirthful, might</p>
+<p>A Nirgrantha, &amp;c. utter a falsehood in his speech. This is the fifth clause.</p>
+<p>In this way the great vow is correctly practised, followed, &amp;c. This is, Sir, the second great vow. iii. The third great vow runs thus</p>
+<p>I renounce all taking of anything not given, either in a village or a town or a wood, either of little or much, of small or great, of living or lifeless things.</p>
+<p>neither take myself what is not given, nor I shall cause others to take it, nor consent to their taking</p>
+<p>As long as</p>
+<p>I confess and blame, &amp;c.</p>
+<p>I live,</p>
+<p>(all down to) body. There are five clauses. The first clause runs thus A Nirgrantha begs after deliberation, for a limited</p>
+<p>The ground, not without</p>
+<p>Kevalin deliberation.</p>
+<p>If a Nirgrantha begs without deliberation for says ground, he might take what is not given. a limited A Nirgrantha, &amp;c. This is the first clause,</p>
+<p>Now follows the second clause A Nirgrantha consumes his food and drink with permission (of his not without superior), perhis</p>
+<p>The Kevalin says</p>
+<p>If a Nirgrantha conmission. sumes his food and drink without the superiors might what permission, eat not given. A Nirgrantha, &amp;c. This is the second clause. Now follows the third clause A Nirgrantha who has taken possession of some ground, should always take possession of a limited</p>
+<p>The Kevalin says it and for a fixed time. part of If a Nirgrantha who has taken possession of some ground, should take possession of an unlimited part of it and for an unfixed time, he might take what is</p>
+<p>A Nirgrantha, &amp;c. not given. This is the third clause. Now follows the fourth clause A Nirgrantha who has taken possession of some ground, should constantly have his grant renewed. The Kevalin says</p>
+<p>If a Nirgrantha has not constantly his grant renewed, he might take possession</p>
+<p>A Nirgrantha, &amp;c. of what is not given. This is the fourth clause. Now follows the fifth clause A Nirgrantha begs for a limited ground for his co-religionists after deliberation, not without deliber-</p>
+<p>The Kevalin says</p>
+<p>If a Nirgrantha should ation.</p>
+<p>deliberation, he might take possession beg without</p>
+<p>A Nirgrantha, &amp;c. of what is not given. This is the fifth clause. In this way the great vow, &amp;c. This is, Sir, the third great vow.</p>
+<p>iii. iv. The fourth great vow runs thus all sexual pleasures, either with gods I renounce or men or animals.</p>
+<p>I shall not give way to sensuin the foregoing paragraph down ality, &amp;c.</p>
+<p>(all as to) exempt myself. There are five clauses. The first clause runs thus A Nirgrantha does not continually discuss topics</p>
+<p>The Kevalin relating to women.</p>
+<p>If a Nirsays grantha discusses such topics, he might fall from the law declared by the Kevalin, because of the destruction or disturbance of his peace. A Nirgrantha, &amp;c. This is the first clause.</p>
+<p>Now follows the second clause</p>
+<p>A Nirgrantha does not regard and contemplate the</p>
+<p>The Kevalin says lovely forms ofwomen.</p>
+<p>If a Nirgrantha regards and contemplates the lovely forms</p>
+<p>A Nirgrantha, &amp;c. of women, he might, &amp;c.</p>
+<p>This is the second clause.</p>
+<p>Now follows the third clause his mind the does not</p>
+<p>Nirgrantha recall formerly had with and amusements pleasures</p>
+<p>The Kevalin says women.</p>
+<p>If a Nirgrantha recalls to his mind the pleasures and amusements he formerlyhad with women, he might, &amp;c. A Nirgrantha, &amp;c. This is the third clause. Now follows the fourth clause A Nirgrantha does not eat and drink too much, nor does he drink liquors or eat highly-seasoned dishes. The eat and</p>
+<p>Kevalin</p>
+<p>If a Nirgrantha says did drink too much, or did drink liquors and eat highly-seasoned dishes, he might, &amp;c. A Nirgrantha, &amp;c. This is the fourth clause. Now follows the fifth clause A Nirgrantha does not occupy a bed or couch affected 1 by women,</p>
+<p>The animals, eunuchs. Kevalin says</p>
+<p>If a Nirgrantha did occupy a bed or affected by women, animals, or eunuchs, he couch</p>
+<p>A Nirgrantha, &amp;c. might, &amp;c. This is the fifth clause. In this way the great vow, &amp;c. This is, Sir, the fourth great vow. v. The fifth great vow runs thus I renounce all attachments 2</p>
+<p>, whether little or much,</p>
+<p>I mysmall or great, living or lifeless</p>
+<p>; neither shall self form such attachments, nor cause others to do so, &amp;c. (all down to) so, nor consent to their doing exempt myself. There are five clauses. The first clause runs thus If a creature with ears hears agreeable and disagreeable sounds, it should not be attached to, nor delighted with, nor desiring of, nor infatuated by,<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">24</a></sup><sup id="fnref:p264-2"><a class="footnote-ref" href="#fn:p264-2">25</a></sup></p>
+<p>disturbed by nor covetous nor the agreeable</p>
+<p>The</p>
+<p>Kevalin disagreeable says sounds.</p>
+<p>affected by</p>
+<p>Nirgrantha thus the pleasant unpleasant sounds, he might</p>
+<p>(see above, fall, IV, 1).</p>
+<p>sounds, which impossible not hear ear, the mendicant should avoid love or reach the hate, originated by them.</p>
+<p>agreeable and with ears hears creature disagreeable sounds. This is the first clause, Now follows the second clause creature with eyes sees agreeable and dis- If a agreeable forms (or colours), it should not be attached, &amp;c, to them. The Kevalin says, &amp;c.</p>
+<p>rest as the</p>
+<p>(the last and forms for hear</p>
+<p>Substitute only see clause. and sounds). This is the second clause.</p>
+<p>Now follows the third clause organ with smell smells creature it should not be agreeable or disagreeable smells,</p>
+<p>(The rest as above. attached to them.</p>
+<p>Substitute smell and nose.)</p>
+<p>This is the third clause.</p>
+<p>Now follows the fourth clause</p>
+<p>If a creature with a tongue agreeable or tastes attached, &amp;c, should not be disagreeable tastes,</p>
+<p>(The</p>
+<p>Substitute taste them.</p>
+<p>above.</p>
+<p>rest and tongue.)</p>
+<p>This is the fourth clause.</p>
+<p>Now follows the fifth clause</p>
+<p>If a creature with an organ of feeling feels agreeshould not able disagreeable touches,</p>
+<p>(The rest as above. attached to them.</p>
+<p>Substitute feel and touch.) This is the fifth clause. In this way the great vow, &amp;c. (see above), He who is well provided with these great vows and their twenty-five clauses really Houseless, precepts, and he, according to the sacred lore, the the way correctly executes, practises, follows, according establishes, and, the precept, plains, effects them.</p>
+<p>End of the</p>
+<p>Fifteenth</p>
+<p>Lecture, called the</p>
+<p>Clauses.</p>
+<p>FOURTH PART.</p>
+<p>SIXTEENTH LECTURE,</p>
+<p>CALLED</p>
+<p>THE LIBERATION. The creatures</p>
+<p><em>Scan pages 245–266 of the <a href="https://archive.org/details/wg922">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p245-1">
+<p>Bhavawl</p>
+<p>The bMvanas are</p>
+<p>subdivisions of the</p>
+<p>great</p>
+<p>five vows.&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-2">
+<p>Kalpa Sutra, [Skt.] 1.&#160;<a class="footnote-backref" href="#fnref:p245-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-3">
+<p>Hatthottara in the original.&#160;<a class="footnote-backref" href="#fnref:p245-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-1">
+<p>Vimanas are palaces of the gods.</p>
+<p>Cf. Kalpa Sutra, [Skt.] 2.&#160;<a class="footnote-backref" href="#fnref:p246-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-1">
+<p>The next word, bhivvuffzdaga, has been left out in the translation.&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-1">
+<p>Michelia Champaka.</p>
+<p>Cf. Kalpa Sutra, [Skt.] 10.</p>
+<p>Cf. Kalpa Sutra, [Skt.] 108.&#160;<a class="footnote-backref" href="#fnref:p249-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-2">
+<p>The spaced words are Prakrit, the Sanskrit form of which cannot be made out with certainty.&#160;<a class="footnote-backref" href="#fnref:p249-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>Those</p>
+<p>inhabited by men who parts of the world which</p>
+<p>are</p>
+<p>called Karmabhumi.</p>
+<p>In Gambu-</p>
+<p>are religious</p>
+<p>duties, practise dvipa they are Bharata, Airavata, and Videha.&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-1">
+<p>Deva^a^daya in the original.</p>
+<p>My translation is but a guess.&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-2">
+<p>Gorfrsha and red sandal.&#160;<a class="footnote-backref" href="#fnref:p252-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>A fabulous animal with eight legs.&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-1">
+<p>White mustard.</p>
+<p>Cassia Fistula.&#160;<a class="footnote-backref" href="#fnref:p254-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-2">
+<p>Michelia Champaka.&#160;<a class="footnote-backref" href="#fnref:p254-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-3">
+<p>Correct suvvatewaw in the printed text.&#160;<a class="footnote-backref" href="#fnref:p254-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>Wake, Yama, or time of three hours.&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-2">
+<p>Ga/rctuvayapaafie,</p>
+<p>the Guzerati Balbodh</p>
+<p>according</p>
+<p>this means making obeisance to the Lord of the world by touching his</p>
+<p>Another MS. has</p>
+<p>\: Then *Sakra the chief and king of the gods. feet.&#160;<a class="footnote-backref" href="#fnref:p255-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>Or Mana/&#36;paryaya.</p>
+<p>Cf. Kalpa Sutra, [Skt.] 117.&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>Gambhiyag&amp;ma in Prakrit.&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-2">
+<p>U^upaliyd in Prakrit.&#160;<a class="footnote-backref" href="#fnref:p257-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-3">
+<p>Or, a temple called Vi^ayavartta.&#160;<a class="footnote-backref" href="#fnref:p257-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-4">
+<p>Nivva^e or nevvawe;</p>
+<p>it may also be an adjective, belonging to</p>
+<p>final nirvana, which is reached</p>
+<p>This is of course not the nirvazza.</p>
+<p>body, but that state which the orthodox</p>
+<p>dissolution of the at the philosophers call ^tvanmukti.&#160;<a class="footnote-backref" href="#fnref:p257-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-1">
+<p>This could also be translated</p>
+<p>\: he who is careful in his walk is a Nirgrantha, not he who is careless.&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-2">
+<p>Atfhayakare explained by karmasravakari.&#160;<a class="footnote-backref" href="#fnref:p259-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>This may mean belonging to, or close by.&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-2">
+<p>This means the pleasure in external objects.&#160;<a class="footnote-backref" href="#fnref:p264-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-book.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. SECOND BOOK">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. SECOND BOOK
+</div>
+</div>
+</a>
+<a href="fourth-part.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. FOURTH PART">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. FOURTH PART
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

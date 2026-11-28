@@ -1,0 +1,1376 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg921-text/skilfulfulness.html">
+<link rel="prev" href="introductory.html">
+<link rel="next" href="a-parable.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. SKILFULFULNESS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-skilfulfulness" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. SKILFULFULNESS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1884 -The Sacred Books Of East Vol 21 Of 50 Buddhism The Saddharma Pundarika Or The Lotus Of The True Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lotus-of-the-true-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE LOTUS OF THE TRUE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. SKILFULFULNESS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="skilfulfulness.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. SKILFULFULNESS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-skilfulfulness" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SKILFULFULNESS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="a-parable.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A PARABLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="disposition.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DISPOSITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="announcement-of-future-destiny.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ANNOUNCEMENT OF FUTURE DESTINY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ANCIENT DEVOTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="destiny-of-the-five-hundred-monks.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DESTINY OF THE FIVE HUNDRED MONKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="destiny-of-ananda-rahula.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DESTINY OF ANANDA, RAHULA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-preacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PREACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apparition-of-a-stupa.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. APPARITION OF A STUPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exertion.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. EXERTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peaceful-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PEACEFUL LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="issuing-of-bodhisattvas.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ISSUING OF BODHISATTVAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-life-of-the-tathagata.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. DURATION OF LIFE OF THE TATHAGATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-piety.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OF PIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meritoriousness-of-joyful-acceptance.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MERITORIOUSNESS OF JOYFUL ACCEPTANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advantages-of-a-religious-preacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. ADVANTAGES OF A RELIGIOUS PREACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sadaparibhuta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SADAPARIBHUTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transcendent-power-of-the-tathagatas.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TRANSCENDENT POWER OF THE TATHAGATAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spells.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SPELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion-of-bhaishagyaraga.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ANCIENT DEVOTION OF BHAISHAGYARAGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gadgadasvara.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. GADGADASVARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-all-sided-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE ALL-SIDED ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ANCIENT DEVOTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="encouragement-of-samantabhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. ENCOURAGEMENT OF SAMANTABHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-skilfulfulness" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SKILFULFULNESS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-skilfulfulness">Chapter 3: SKILFULFULNESS<a class="headerlink" href="#chapter-3-skilfulfulness" title="Permanent link">&para;</a></h1>
+<h2 id="31-skilfulfulness">3.1 SKILFULFULNESS<a class="headerlink" href="#31-skilfulfulness" title="Permanent link">&para;</a></h2>
+<p>causes in themselves they do so by means of skilfulof knowledge, by arguments, ness, by the display reasons, fundamental ideas, interpretations, and sug-</p>
+<p>By a variety of skilfulness they are able gestions. to release creatures that are attached to one point</p>
+<p>The Tath&amp;gatas, &amp;c, ^riputra, have or another.</p>
+<p>skilfulness and acquired the highest perfection</p>
+<p>; they are endowed with the display of knowledge wonderful properties, such the display of free and unchecked powers 1 knowledge;</p>
+<p>; the the independent sence of hesitation the conditions 2 the organs the strength the constituents Bodhi 3</p>
+<p>; emancipations 4</p>
+<p>; the contemplations</p>
+<p>; medi-</p>
+<p>The</p>
+<p>; the degrees of concentration of mind. tations expound Tath&amp;gatas, are able</p>
+<p>.Sariputra, things and have something wonderful and various</p>
+<p>Enough, ^driputra, let it suffice to say, marvellous. that the Tathagatas, &amp;c, have something extremely<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">1</a></sup><sup id="fnref:p77-2"><a class="footnote-ref" href="#fn:p77-2">2</a></sup><sup id="fnref:p77-3"><a class="footnote-ref" href="#fn:p77-3">3</a></sup><sup id="fnref:p77-4"><a class="footnote-ref" href="#fn:p77-4">4</a></sup></p>
+<p>None but a Tathagata, ,5ariwonderful, .S&amp;riputra. putra, can impart to a TathAgata those laws which</p>
+<p>And all laws, .Sariputra, are the TatMgata knows. taught by the Tath&amp;gata, and by him alone</p>
+<p>; no one all laws, what they are, how they are, but he knows like what they of what characteristics and of are, what nature they are. And on that occasion, to set forth the same subject more copiously, the Lord uttered the following stanzas</p>
+<p>Innumerable are the great heroes in the world that embraces gods and men</p>
+<p>; the totality of creatures is unable to completely know the leaders. 2. None can know their powers and states emancipation, their absence of hesitation and Buddha properties, such as they are. 3. Of yore have</p>
+<p>I followed in presence of ko/is of Buddhas the good course which is profound, subtle, difficult to understand, and most difficult to find.</p>
+<p>during an</p>
+<p>After pursuing career that inconnumber have ceivable koris</p>
+<p>./Eons, of enlightenment the terrace discovered the fruit thereof. 5. And therefore</p>
+<p>I recognise, like the other chiefs of the world, how it is, like what is, and what are its characteristics.</p>
+<p>It is impossible to explain it;</p>
+<p>it is unutterable; nor is there such a being in the world 7. To whom this law could be explained or who it when explained, with would be able to understand</p>
+<p>Bodhisattvas, those who are firm exception of the resolve. 8. As to the disciples of the Knower of the world, those who have done their duty and received praise</p>
+<p>SKILFULNESS.</p>
+<p>Sugatas, who from freed from faults and the are have arrived the last stage of bodily existence, the 6rina-knowledge lies beyond their sphere.</p>
+<p>this whole sphere were full of beings like •Sarisuta, and if they were to investigate with combined efforts, they would be unable to comprehend the knowledge of the Sugata. 10. Even if the ten points of space were full of if they were full of such as the sages like thee, ay, rest of my disciples, 11. And beings combined were those vestigate the knowledge of the Sugata, they would, all together, not be able to comprehend the Buddha-knowledge in its whole immensity.</p>
+<p>of space were</p>
+<p>If the ten filled with points Pratyekabuddhas, free from faults, gifted with acute faculties, and standing the stage of their last reeds and bamboos numerous existence, the woods 13. And number of if combined for an endless myriads of ko/is of /Eons, they were to investigate a part only of my superior laws, they would never real meaning. find out its</p>
+<p>If the ten points of space were full of Bodhidone sattvas who, after having duty under their many ko/is of Buddhas, investigated all things and many new preached sermons, entering after vehicle</p>
+<p>If the whole world were full of them, as of dense reeds and bamboos, without any interstices, and if all combined were to investigate the law which the Sugata has realised<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">5</a></sup></p>
+<p>If they were going on investigating for many as the sand of the ko/is of -#Lons, incalculable and Ganges, with undivided subtle attention wit, even then that (knowledge) would be beyond their ken.</p>
+<p>unable such</p>
+<p>Bodhisattvas are fall of the Ganges, were back, numerous as the sand it would it with undivided investigate attention, lie beyond their ken. prove to</p>
+<p>Profound are the laws of the Buddhas, and</p>
+<p>I myself know all inscrutable and faultless. subtle them as well as the £rinas do in the ten directions of the world. 1 9. Thou, 6ariputra, be in what the full of trust</p>
+<p>The £ina speaks no Sugata falsehood, declares. the great Seer who has so long preached the highest truth.</p>
+<p>disciples here, those who have</p>
+<p>I address all set out reach enlightenment</p>
+<p>Pratyekathe activity at my buddhas, those who roused are</p>
+<p>, and those who have been released from Nirv&amp;^a 1 the series of evils.</p>
+<p>It is by my superior skilfulness that</p>
+<p>I explain the law at great length the world large.</p>
+<p>whosoever to one are attached deliver point another, and show the three vehicles 2 The eminent disciples in the assembly headed by A^ata-Kau^inya, the twelve hundred Arhats faultless and self-controlled, the other monks, nuns, male and female lay devotees using the vehicle of disciples, and those who had entered the vehicle of Pratyeka-<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">6</a></sup></p>
+<p>SKILFULNESS.</p>
+<p>\: What of them made buddhas, this reflection all may be the cause, what the reason of the Lord so</p>
+<p>Tathaextremely the of the extolling skilfulness</p>
+<p>' Profound it by saying, gatas ?</p>
+<p>of his extolling the law by me discovered;* of his it by extolling all disciples and Pratyeka-</p>
+<p>' It is difficult for saying,</p>
+<p>But as yet the Lord has buddhas to understand it/ declared no more than one kind of emancipation, and therefore we also should acquire the Buddha-</p>
+<p>We do not catch the laws on reaching Nirvana. meaning of this utterance of the Lord. And</p>
+<p>6&amp;riputra, who apprehended the venerable the doubt and uncertainty of the four classes of the audience and guessed their thoughts from what was passing in his own mind, himself being in doubt about</p>
+<p>\: What, O Lord, law, then said to the Lord the the cause, what the reason of the Lord so repeatedly and extremely extolling the skilfulness, knowledge,</p>
+<p>Why does he and preaching of the Tathagata ?</p>
+<p>' Profound it by saying, is the law repeatedly extol by me discovered difficult to understand the</p>
+<p>Never before have mystery of the Tath&amp;gatas/ heard from the Lord such a discourse on the law.</p>
+<p>audience, O These four of the</p>
+<p>Lord, are classes overcome and doubt</p>
+<p>Therefore with perplexity. may the Lord be pleased to explain what the Tathato, when gata alluding repeatedly extolling the profound law of the Tath&amp;gatas. On that occasion the venerable .Sariputra uttered the following stanzas 22. Now first does the Sun of men utter such a</p>
+<p>' I have acquired the powers, emancipations, speech and numberless meditations/ 23. And thou mentionest the terrace of enlightenment without any one asking thee</p>
+<p>; thou mentionest the mystery, although no one asks thee. 24. Thou speakest unasked and laudest thine own thou mentionest thy having obtained knowcourse; ledge and pronouncest profound words.</p>
+<p>in my mind and of 25. To-day a question rises beings these striving after self-controlled, faultless</p>
+<p>\: Why does the £ina speak in this manner? Nirvana 26. Those who the enlightenment aspire Pratyekabuddhas, the nuns and monks, gods, Nagas, goblins, Gandharvas, and great serpents, are talking together, while looking up to the highest of men, 27. And ponder in perplexity.</p>
+<p>Give an elucidaall the disciples of Sugata here tion, great Sage, to assembled. 28. Myself have reached the perfection (of virtue), still, O taught by the supreme Sage have been in my position highest of men feel some</p>
+<p>! even to me</p>
+<p>(of duty) shown doubt whether the course final sanction by Nirvana. shall receive its 29. Let thy voice be heard, O thou whose voice resounds like an egregious kettle-drum</p>
+<p>! proclaim thy</p>
+<p>The legitimate sons of Gim. here law such as standing and gazing at the £ina, with joined hands 30. As well as the gods, N&amp;gas, goblins, Titans, numbering thousands sand the ko/is, like Ganges and those that aspire superior eighty thousand lightenment, here standing, fully in number;</p>
+<p>of provinces and</p>
+<p>Further, the kings, rulers paramount monarchs, who have flocked hither from are now standing thousands of ko/is of countries,</p>
+<p>\: How with joined hands, and thinking respectful, are we to fulfil the course of duty ?</p>
+<p>SKILFULNESS. The venerable .Sariputra having spoken, the Lord to him</p>
+<p>\: Enough, of no said</p>
+<p>.Sariputra use explaining this matter. Why ?</p>
+<p>Because, .Sariputra, the world, including the gods, would be frightened if this matter were expounded. But the venerable</p>
+<p>.Sariputra entreated the Lord</p>
+<p>\: Let the Lord expound, a second time, saying let the Sugata expound this matter, for in this assembly, O Lord, there are many hundreds, many thousands, many hundred thousands, many hundred thousand beings who have seen myriads of koris living former Buddhas, who are intelligent, and will believe, value, and accept the words of the Lord. The venerable .Sariputra addressed the Lord with this stanza clearly, O most eminent of £inas 32. Speak this assembly there are thousands of living beings and towards respectful the affectionate, trustful, the law by thee</p>
+<p>; they will understand Sugata pounded. And the Lord said a second time to the venerable</p>
+<p>\: Enough, Sariputra is of no use ex- Sariputra matter, the world, including the plaining this for gods, would be frightened, Sariputra, if this matter were expounded, and some monks might be proud and come to a heavy fall 1 And on that occasion uttered the Lord the following stanza 33. Speak no more of it that I should declare this</p>
+<p>This knowledge is too subtle, inscrutable, and law! there are so many unwise men who in their conceit and foolishness would scoff at the law revealed.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">7</a></sup></p>
+<p>third time the venerable ^riputra entreated</p>
+<p>\: Let the Lord expound,</p>
+<p>Lord, saying the let the</p>
+<p>In this assembly, O Sugata expound this matter. Lord, there are many hundreds of living beings my equals, and many hundreds, many thousands, many hundred thousands, many hundred thousand myriads of ko/is of other living beings more, who in former births have been brought by the Lord to full ripe-</p>
+<p>They will believe, value, and accept what the ness. Lord declares, which shall tend to their advantage, weal, and happiness in length of time. On that occasion the venerable .5ariputra uttered the following stanzas law, O thou most high of men 34. Explain the</p>
+<p>Here are thouson, beseech I, thine eldest thee.</p>
+<p>of ko/is of beings who are to believe in the sands law by thee revealed. 35. And beings former those that births so long and constantly have by thee been brought maturity and now are all standing here with full joined hands, they, too, are to believe in this law. 36. Let the Sugata, seeing the twelve hundred, my equals, and those who are striving after superior enlightenment, speak to them and produce in them an extreme joy. When</p>
+<p>Lord time heard the the third the for entreaty of the venerable 6ariputra, he spoke to him</p>
+<p>\: Now that thou entreatest the TatMgata as follows</p>
+<p>I will answer thee. a third time, 6clriputra,</p>
+<p>Listen then, .SSriputra, take well and duly heart what I am saying</p>
+<p>I am going to speak. Now it happened that five thousand proud monks, nuns, and lay devotees of both sexes in the congregation rose from their seats and, after saluting with</p>
+<p>SKILFULNESS. their heads the Lord's feet, went to leave the assem-</p>
+<p>Owing to the principle of good which there is bly. in pride they imagined having attained what they had not, and having understood what they had not Therefore, thinking themselves aggrieved, they went the Lord by to which leave the assembly, his silence showed assent. Thereupon</p>
+<p>Lord addressed venerable the the</p>
+<p>\: My congregation, been has .Sariputra</p>
+<p>.Sariputra,</p>
+<p>, freed from the trash cleared from the chaff 1 firmly established in the strength of faith.</p>
+<p>It is good, those proud are gone away.</p>
+<p>ones that .Sariputra, Now</p>
+<p>I am going to expound the matter, .S&amp;riputra. ' Very well, Lord/ replied the venerable .Sariputra. The Lord then began and said It is but now and then, .Sariputra, that the Tathagata preaches such a discourse on the law as this. Just as but now and then is seen the blossom of the glomerous fig-tree, Sciriputra, so does the Tathagata but now and then preach such a discourse on the</p>
+<p>I speak what</p>
+<p>Believe me, Sariputra; law.</p>
+<p>real,</p>
+<p>I speak what is right. I speak what is truthful,</p>
+<p>It is difficult to understand the exposition of the mystery of the Tathagata, in elucidating the for</p>
+<p>.Sciriputra</p>
+<p>I use hundred thousands of various law, Sariputra, skilful means, such as different interpretations, indinot by explanations, cations, illustrations.</p>
+<p>to be found that the law reasoning,</p>
+<p>.Sariputra, is beyond of reasoning, and must the pale<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">8</a></sup> learnt from</p>
+<p>For, the</p>
+<p>Tathctgata.</p>
+<p>.Sariputra, for a object, a sole aim, verily a sole lofty object, the Buddha, the Tathctgata, &amp;c, lofty aim that</p>
+<p>And what is that sole object, appears in the world. that sole aim, that lofty object, that lofty aim of the Buddha, the Tathctgata, &amp;c, appearing in the world ? To show all creatures the sight of Tath&amp;gata-knowledge 1 does the Buddha, the Tathagata, &amp;c, appear in the world to open the eyes of creatures for the sight of Tathcigata-knowledge does the Buddha, the</p>
+<p>This, O 6ari- Tathctgata, &amp;c, appear in the world.</p>
+<p>is the sole object, the sole aim, the sole purputra,</p>
+<p>Such pose of his appearance the world.</p>
+<p>then, is the sole object, the sole aim, the lofty .Sariputra,</p>
+<p>And lofty aim of the Tathctgata. object, the achieved by the Tathagata. For, .Sariputra, I do show sight of Tathagata-knowledge; all creatures the d o open the eyes of creatures for the sight of Tathci-</p>
+<p>I do firmly establish the gata-knowledge, .Sctriputra;</p>
+<p>I do teaching of Tathctgata-knowledge, .Sariputra teaching of Tathagata-knowledge on the lead the</p>
+<p>By means of one sole vehicle 2 right path, Sariputra.</p>
+<p>.Sariputra, do the</p>
+<p>Buddha-vehicle, teach wit, is no second vehicle, nor the law creatures there</p>
+<p>This is the nature of the law, .Sariputra, third. universally the</p>
+<p>For, world, directions.</p>
+<p>all</p>
+<p>Tathagatas, &amp;c, who the times .Sctriputra, all countless, innumerable past existed spheres for the weal of many, the happiness directions all of many, out of pity to the world, for the benefit, weal, and happiness of the great body of creatures,</p>
+<p>Or, to rouse all creatures by the display of Tathagata-knowledge.<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">9</a></sup></p>
+<p>SKILFULNESS.</p>
+<p>the law to gods and men with and who preached directions and able means, such as several indications, various arguments, reasons, illustrations, fundamental ideas, interpretations, paying regard to the whose and dispositions creatures inclinations those Buddhas temperaments are manifold, all have and preached law</p>
+<p>Lords, the</p>
+<p>.Sariputra, creatures by means of only one vehicle, the Buddha-vehicle, which omniscience;</p>
+<p>leads finally showing identical with creatures the sight all Tathagata-knowledge opening with the eyes of Tathagata-knowledge the creatures for sight admonishing) by the awakening with the dis-</p>
+<p>Tathagata-knowledge 1 play with sight) leading the teaching of TatMgata-knowledge on the</p>
+<p>Such is the law they have preached to right path. creatures. And those creatures, .Sariputra, who have heard the law from the past Tathagatas, &amp;c, have all of them reached supreme, perfect enlightenment. And</p>
+<p>&amp;c, who the</p>
+<p>Tath&amp;gatas, shall exist countless, innumerable spheres future, .S&amp;riputra, for the weal of many, the happidirections all of many, ness out of pity the world, the for happiness of the great body of weal, and benefit, creatures, and who shall preach the law to gods and men (&amp;c, as above till) the right path.</p>
+<p>Such is the</p>
+<p>And law they preach those shall creatures.</p>
+<p>.Sariputra, who hear the law from creatures, shall future Tathagatas, &amp;c, shall all of them reach the supreme, perfect enlightenment. And the Tathdgatas, &amp;c, who now at present are 1 One MS. has Tath&amp;gata^anadejanapratibodhana the other °darjana° instead of °dejana°. staying, living, existing, 6&amp;riputra, in countless, innudirections, &amp;c, and who are merable spheres all preaching the law to gods and men (&amp;c., as above</p>
+<p>Such law the the they are right path. till)</p>
+<p>And those creatures, preaching to creatures.</p>
+<p>.Sctriputra, who law from hearing are the the present Tathagatas, &amp;c, all of them reach supreme, shall perfect enlightenment. I myself also, .Sariputra, am at the present period a Tath&amp;gata, &amp;c, for the weal of many (&amp;c, till) mani-</p>
+<p>I myself also, .S&amp;riputra, am preaching the law fold;</p>
+<p>Such is the law to creatures (&amp;c, till) the right path.</p>
+<p>And those I preach to creatures.</p>
+<p>creatures,</p>
+<p>.Sariputra, who now are hearing the law from me, shall of them supreme, perfect enlightenment.</p>
+<p>reach all it must be understood that In this sense, .Sariputra, nowhere in the world a second vehicle is taught, far less a third. Yet, .S&amp;riputra, when the Tathigatas, &amp;c, happen to appear at the decay 1 of the epoch, the decay of creatures, the decay of besetting sins 2</p>
+<p>, the decay of</p>
+<p>; when they appear views, or the decay of lifetime amid such signs of decay at the disturbance of the</p>
+<p>; when are much epoch creatures tainted, full greed and poor of goodness in roots then,</p>
+<p>.Sariputra, the Tathagatas, &amp;c, skilfully, to desiguse, one and</p>
+<p>Buddha-vehicle the nate that sole</p>
+<p>Now, the appellation threefold vehicle.</p>
+<p>.Sari-</p>
+<p>Pratyekabuddhas such disciples, Arhats, putra,<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">10</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">11</a></sup></p>
+<p>SKILFULNESS. who do not hear their actually being called to the Buddha-vehicle by the Tath&amp;gata, who do not perceive, nor heed</p>
+<p>Sciriputra, should not be those, acknowledged as disciples of the Tathagata, nor as Arhats, nor as Pratyekabuddhas. Again, Sariputra, if there be some monk or nun pretending to Arhatship without an earnest vow to reach supreme, perfect enlightenment and saying,</p>
+<p>I am am standing too high 1 for the Buddha-vehicle, in my last appearance in the body before complete Nirvi/za/ then, Sariputra, consider such a one to be is improper</p>
+<p>For, .Sariputra, conceited.</p>
+<p>unfit, that a monk, a faultless Arhat, should not believe in the law which he hears from the Tathagata his</p>
+<p>I leave out of question when the Tathdpresence.</p>
+<p>shall have reached complete gata for at</p>
+<p>Nirvci/za</p>
+<p>.Sariputra, when the Tathathat period, that time, be none gata shall be wholly extinct, there shall who either knows by heart or preaches such Sutras</p>
+<p>It will be under other Tathagatas, &amp;c, that as this. they are to be freed from doubts.</p>
+<p>In respect to these believe my things words, value them,</p>
+<p>Sariputra, take them to heart for there is no falsehood in the</p>
+<p>There but one vehicle, Tath&amp;gatas,</p>
+<p>S&amp;riputra. .Sariputra, and that the Buddha-vehicle. And occasion this matter that forth set more</p>
+<p>Lord copiously the the uttered following stanzas<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">12</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">13</a></sup> 37. No less than five thousand monks, nuns, and devotees of both of unbelief and lay sexes, full conceit,</p>
+<p>Remarking went, defective this slight, training and were, away as they order foolish to beware of damage. 39. The Lord, who knew them to be the dregs of</p>
+<p>They have no the congregation, exclaimed 1 sufficient merit to hear this law. 40. My congregation is now pure 2 from freed removed and the the only chaff;</p>
+<p>trash pith remains. 41. Hear from me, .Sariputra, how law has this been discovered by the highest man 3</p>
+<p>, and how the mighty Buddhas are preaching it with many hundred proofs of skilfulness.</p>
+<p>know and the conduct, the disposition beings various inclinations kotfs living</p>
+<p>I know actions and this world the their various good they have done before.</p>
+<p>initiate in this (law) by 43. Those living beings the aid of manifold interpretations and reasons</p>
+<p>; and by hundreds of arguments and illustrations have in one way or another, gladdened all creatures.</p>
+<p>and both</p>
+<p>Sutras stanzas legends, utter<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">14</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">15</a></sup><sup id="fnref:p90-3"><a class="footnote-ref" href="#fn:p90-3">16</a></sup></p>
+<p>SKILFULNESS.</p>
+<p>9 and prodigies, besides hundreds of intro- £atakas 1 ductions and curious parables.</p>
+<p>show ignorant with low the</p>
+<p>NirvciTza dispositions, who have followed no course of duty under many ko/is are bound of Buddhas, continued existence and wretched. 46. The self-born one uses such means to manifest Buddha-knowledge, but he shall never say them, Ye also are to become Buddhas 2 47. Why should not the mighty 3 one, after having right time, speak, now that he waited for the perceives the right moment is come ?</p>
+<p>This is the fit opportunity, met somehow, of commencing the position of what really is. 48. Now the word of my commandment, as contained in nine divisions 4</p>
+<p>, has been published according to the varying degree of strength of creatures. Such</p>
+<p>I have shown is the device in order to introto the knowledge of the giver duce (creatures) boons. 49. And to those in the world who have always been wise, good-minded, compassionate pure, sons<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">17</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">18</a></sup><sup id="fnref:p91-3"><a class="footnote-ref" href="#fn:p91-3">19</a></sup><sup id="fnref:p91-4"><a class="footnote-ref" href="#fn:p91-4">20</a></sup> of Buddha and done thei rduty under many ko/is of</p>
+<p>I make known amplified Stitras. Buddhas will</p>
+<p>For endowed they are with such gifts mental disposition and such advantages of a blameless outward form x that</p>
+<p>I can announce to them shall become Buddhas benevolent and future compassionate. 51. Hearing which, all of them will be pervaded become with</p>
+<p>(at the thought)</p>
+<p>delight shall</p>
+<p>And Buddhas pre-eminent in the world.</p>
+<p>perwill again ceiving conduct, reveal amplified their Sfitras. 52. And those are the of the Leader, disciples who have listened to my word of command.</p>
+<p>One in memory suffices, no single stanza learnt or kept doubt of it, to lead all of them to enlightenment. 53. There is, indeed, but one vehicle;</p>
+<p>there is no third anywhere nor a in the world, apart second, from the case of the Purushottamas using an expedient to show that there is a diversity of vehicles. 54. The Chief of the world appears in the world</p>
+<p>He has but one to reveal the Buddha-knowledge.</p>
+<p>; the Buddhas do not bring aim, indeed, no second over (creatures) by an inferior vehicle. 55. There where the self-born one has established himself, and where the object of knowledge is, of whatever form or kind</p>
+<p>; (where) the powers, the stages of meditation, the emancipations, the perfected faculties there the beings also shall be established. (are);</p>
+<p>should be guilty of envy, should after<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">21</a></sup></p>
+<p>SKILFULNESS. reaching the spotless eminent state of enlightenment, any one</p>
+<p>That the establish inferior vehicle. would not beseem me.</p>
+<p>There envy whatever</p>
+<p>I am jealousy, no desire, nor</p>
+<p>Therefore passion. the Buddha, because the world follows my teaching 1</p>
+<p>When, splendidly marked with</p>
+<p>(the thirty-</p>
+<p>I am this whole two)</p>
+<p>illuminating characteristics, world, and, worshipped by many hundreds of beings, I show the (unmistakable) stamp of the nature the law;</p>
+<p>\: How will 59. Then, 6ariputra, think thus all mark beings by the the thirty-two characteristics</p>
+<p>Seer, who his own sheds accord his self-born all over the world ? lustre 60. And</p>
+<p>I am and while thinking pondering, my vow when and been wish has fulfilled</p>
+<p>I no more 2 reveal Buddha-knowledge. accomplished,</p>
+<p>If, O son of .Sari 3</p>
+<p>I spoke to the creatures, ' Vivify in your minds the wish for enlightenment/ they would astray and ignorance their all never catch the meaning of my good words. 62. And considering them such, and that to be they have not accomplished their course of duty in</p>
+<p>(I see how) they are attached previous existences, and devoted sensual pleasures, infatuated desire and blind with delusion.<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">22</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">23</a></sup><sup id="fnref:p93-3"><a class="footnote-ref" href="#fn:p93-3">24</a></sup> 63. From lust they run into distress</p>
+<p>; they are tormented in the six states of existence and people the cemetery * again and again</p>
+<p>; they are overwhelmed with misfortune, as they possess little virtue. 64. They are continually entangled in the thickets is and of (sectarian) theories, such is not;</p>
+<p>as, 'It is thus and</p>
+<p>In trying not thus/ to get a decided opinion on what is found in the sixty-two (heretical) theories they come to embrace falsehood and continue in 65. They are hard to correct, proud, hypocritical, hence they do crooked, malignant, ignorant, dull not hear the good Buddha-call, not once in ko/is of births. 66. To</p>
+<p>I show a device and those, son of .Sari,</p>
+<p>When</p>
+<p>Put an end to your trouble. say</p>
+<p>I perceive make vexed them with mishap creatures see Nirvana. 67. And so do all those laws that are reveal</p>
+<p>And the ever holy and correct from the very first. son of Buddha who has completed his course shall once be a Gina.</p>
+<p>is but my skilfulness which prompts me to for there is but one vehicle manifest three vehicles is also but one instruction by and one track 2</p>
+<p>; there the leaders. 69. Remove all doubt and uncertainty; and should<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">25</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">26</a></sup><sup id="fnref:p94-3"><a class="footnote-ref" href="#fn:p94-3">27</a></sup></p>
+<p>SKILFULNESS. there be any who feel doubts, (let them know that) the Lords of the world speak the truth is the this only vehicle, a second there is not. 70. The former Tathagatas also, living in the past for innumerable ^Eons, the many thousands of Buddhas who are gone to final rest, whose number can never be counted, 71. Those highest of men 1 have all of them re-by means of vealed most holy laws illustrations, reasons, and arguments, with many hundred proofs of skilfulness. 72. And of them have but one manifested all vehicle and introduced but one on by one earth vehicle have they led to full ripeness inconceivably many thousands of ko/is of beings. 73. Yet the</p>
+<p>Chinas possess various and manifold means through which the Tath&amp;gata reveals to the world, including the gods, superior enlightenment, in consideration of the inclinations and dispositions (of the different beings). 74. And world who the hearing are all have heard the law from the mouth of the Tathagatas, given alms, followed the moral precepts, and patiently accomplished the whole of their religious duties</p>
+<p>75. Who have acquitted themselves point of zeal and meditation, with wisdom reflected on those and performed laws, several meritorious actions, all of them reached enlightenment. have</p>
+<p>76. And such beings as were living patient, subdued, and disciplined, under the rule of the £inas of of them times, have those reached enlightenall ment.</p>
+<p>1 Purushottam&amp;&amp; 77. Others also, who paid worship to the relics of many departed thousands the erected</p>
+<p>&lt;9inas, Stftpas made of gems, gold, crystal, silver, 78. Or built Stftpas of emerald, cat's eye</p>
+<p>, pearls,</p>
+<p>; they have all of egregious lazuli, or sapphire lapis them reached enlightenment. 79. And those who erected Stfipas from marble, sandal-wood, or eagle-wood</p>
+<p>; constructed Sttipas from Deodar or a combination of different sorts of timber; 80. And who in gladness of heart for the built Cinas Sttipas of bricks or clay; or caused mounds of forests and wildernesses to be earth raised dedication to the £inas 81. The little boys even, who in playing erected here and there heaps of sand with the intention of dedicating them as Sttipas to the Ginas, they have all of them reached enlightenment.</p>
+<p>all who caused jewel images</p>
+<p>Likewise have to be made and dedicated, adorned with the thirty-two characteristic signs, reached enlightenment.</p>
+<p>Others who of Sugatas made had images seven the precious of copper substances, all of them reached enlightenment. brass, have 84. Those who ordered beautiful statues of Sube made gatas lead, iron, plaster clay, have &amp;c. 85. Those who made images (of the Sugatas) on painted walls, with complete limbs and the hundred holy signs, whether they drew them themselves or had them drawn by others, have &amp;c*<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">28</a></sup></p>
+<p>SKILFULNESS.</p>
+<p>men boys, who</p>
+<p>Those even, whether during the lesson or in play, by way of amusement, made upon the walls (such) images with the nail or a piece of wood,</p>
+<p>Have of them reached enlightenment;</p>
+<p>all they have become compassionate, and, by rousing many Bodhisattvas, have saved ko/is of creatures. 88. Those who offered flowers and perfumes relics of the Tath&amp;gatas, to Stiipas, a mound of the earth, images of clay or drawn on a wall 89. Who caused musical instruments, drums, conch trumpets, and noisy great drums to be played, and raised the rattle of tymbals at such places in order to celebrate the highest enlightenment; 90. Who caused sweet cymbals, tabors, flutes of — * or sugar-cane lutes, small drums, reed-pipes, to be made, have all of them reached enlightenment. 91. Those who</p>
+<p>Sugatas made celebrate the iron cymbals resound, — (?) or small drums 2</p>
+<p>; who sang a song sweet and lovely; 92. They have all of them reached enlightenment. By paying various kinds of worship to the relics of the Sugatas, by doing but a relics, by for the little making resound were it but a single musical instrument 93. Or by worshipping were it but with a single<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">29</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">30</a></sup><sup id="fnref:p97-3"><a class="footnote-ref" href="#fn:p97-3">31</a></sup><sup id="fnref:p97-4"><a class="footnote-ref" href="#fn:p97-4">32</a></sup> flower, by drawing on a wall the images of the Sugatas, by doing worship were it even with distracted thoughts, one shall course of time see ko/is of Buddhas. 94. Those who, when of a in presence</p>
+<p>Stupa, have offered salutation, be in a their reverential complete form or by merely joining the hands</p>
+<p>; who, were it but for a single moment, bent their head or body; 95. And who at Sttipas containing relics have one single time said: Homage be to Buddha</p>
+<p>! albeit they all have did it with distracted thoughts, attained superior enlightenment 96. The creatures who in the days of those Sugatas, whether already extinct 1 or still in existence, have heard no more than the name of the law, have all of them reached enlightenment. 97. Many ko/is of future Buddhas beyond imagination and measure shall likewise reveal this device as £inas and supreme Lords.</p>
+<p>Endless the these shall skilfulness leaders of the world, by which they shall educate 2 to that Buddha-knowledge which ko/is of beings free from imperfection 3<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">33</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">34</a></sup></p>
+<p>SKILFULNESS.</p>
+<p>Never has there been any being who, after hearing the law of those (leaders), shall not become Buddha 1 fixed vow of the Tathais the for this</p>
+<p>\: Let me, by accomplishing my course of duty, gatas lead others to enlightenment. 100. They are in future days many to expound thousand kotfs of heads of the law in their Tathathe law by showing the gataship they shall teach sole vehicle before-mentioned. 10 1. The line of the law forms an unbroken continuity and the nature of always properties its</p>
+<p>Knowing this, the Buddhas, the highest manifest. of men, shall reveal this single vehicle 2 102. They shall reveal the stability of the law, its being subjected to its unshakeable perfixed rules, petuity in the world, the awaking of the Buddhas on the elevated terrace of the earth, their skilfulness.</p>
+<p>all directions of space are standing Bud- 103.</p>
+<p>like sand of the Ganges, honoured by gods dhas, and men</p>
+<p>; these also do, for the weal of all beings in the world, expound superior enlightenment. 104. Those Buddhas while manifesting skilfulness at the same time, display various vehicles though, indicating the one single vehicle</p>
+<p>\: the supreme place<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">35</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">36</a></sup><sup id="fnref:p99-3"><a class="footnote-ref" href="#fn:p99-3">37</a></sup> 105. Acquainted as they are with the conduct of all mortals, with their peculiar dispositions and pre-with due regard to their strenuousvious actions;</p>
+<p>and vigour, as well the ness their inclination, Buddhas impart to them.</p>
+<p>their lights 106. By dint of knowledge the leaders produce many illustrations, arguments, and reasons; and considering how the creatures have various inclinations they impart various directions. 107. And myself the leader the chief also, £inas, am now manifesting, for the weal of creatures now living, this Buddha enlightenment by thousands of ko/is of various directions.</p>
+<p>I reveal the law in its multifariousness with 108. regard to the inclinations and dispositions of creatures. I use different means to rouse each according to his</p>
+<p>Such is the might of my knowledge. own character.</p>
+<p>I likewise see the poor wretches, deficient in 109. wisdom and conduct, lapsed into the mundane whirl, retained in dismal places, plunged in affliction incessantly renewed.</p>
+<p>Fettered as they are by desire like the yak tail, continually blinded by sensual pleasure, its they do not seek the Buddha, the mighty one</p>
+<p>; they do not seek the law that leads to the end of pain. in. Staying in the states of existence, they six are benumbed stick unmoved their senses, the low views, and suffer pain on pain.</p>
+<p>For those feel a great compassion. 112. On enlightenment have the terrace three weeks searching and ponremained full, dering on such a matter, steadily looking up to the tree there (standing). 113. Keeping in view that king of trees with an</p>
+<p>SKILFULNESS. unwavering gaze walked round foot its</p>
+<p>\: This law is wonderful and lofty, whereas (thinking) creatures are blind with dulness and ignorance. 114. Then it was that Brahma entreated me, and so did Indra, the four rulers of the cardinal points, Mahesvara, l^vara, and the hosts of Maruts by thousands of ko/is 2 1 15. All stood with joined hands and respectful, while myself was revolving the matter in my mind</p>
+<p>\: What shall</p>
+<p>At the very time</p>
+<p>I do ? (and thought)</p>
+<p>I am uttering syllables 3</p>
+<p>, beings are oppressed that with evils.</p>
+<p>they not heed the ignorance 116.</p>
+<p>their will</p>
+<p>I announce, and law in consequence of it they will incur some penalty.</p>
+<p>It would be better were I never</p>
+<p>May my quiet extinction take place this to speak. very day</p>
+<p>But on remembering former Buddhas the 117. and thought): Nay, their skilfulness, also will manifest this tripartite Buddha-enlightenment. 118. When</p>
+<p>I was thus meditating on the law, the other Buddhas in all the directions of space appeared to me in their own body and raised their voice, crying ' Amen. 119. 'Amen, first Leader of the world!</p>
+<p>Solitary, now that thou hast come to unsurpassed knowledge,<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">38</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">39</a></sup><sup id="fnref:p101-3"><a class="footnote-ref" href="#fn:p101-3">40</a></sup> and art meditating on the skilfulness of the leaders of the world, thou repeatest their teaching.</p>
+<p>' We also, being Buddhas, will make clear the 1 20.</p>
+<p>for men highest word 1</p>
+<p>, divided three into parts; (occasionally) have low inclinations, and might perchance from ignorance not believe (us, when we say), Ye shall become Buddhas.</p>
+<p>' Hence we will rouse many Bodhisattvas by 121. the display of skilfulness and the encouraging of the wish of obtaining fruits/ 122. And</p>
+<p>I was delighted to hear the sweet voice in the exultation of my heart of the leaders of men saints, 'The words said the blessed the eminent sages are not spoken vain.</p>
+<p>'I, too, will act according to the indications 123. of the wise leaders of the world</p>
+<p>; having myself been born in the midst of the degradation of creatures, have known agitation in this dreadful world.'</p>
+<p>I had come to that conviction, O son 1 24. When of 6^ri, I instantly went to Benares, where I skilfully preached the law the that law</p>
+<p>Solitaries 2 five which is the base of final beatitude. 125. From that moment the wheel of my law has been moving 3</p>
+<p>, and the name of Nirvana made its the name of appearance the world, well Arhat, of Dharma, and Sangha. 126. Many years have I preached and pointed to the<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">41</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">42</a></sup><sup id="fnref:p102-3"><a class="footnote-ref" href="#fn:p102-3">43</a></sup></p>
+<p>SKILFULNESS.</p>
+<p>and end of wretchedness the stage</p>
+<p>Nirvi/za,</p>
+<p>Thus mundane</p>
+<p>I used to speak existence.</p>
+<p>all times. 127. And when</p>
+<p>.S3,riputra, the children of</p>
+<p>I saw, of men by many thousands the highest ko/is, numberless, striving after the supreme, the highest enlightenment 128. And when such as had heard the law of the £inas, owing to the many-sidedness of (their) skilfulness, had approached me and stood before my face, all of them with joined hands, and respectful 129. Then</p>
+<p>I conceived the idea that the time had come for me to announce the excellent law and to reveal supreme enlightenment, for which task</p>
+<p>I had been born in the world. 130. This (event) to-day will be hard to be understood by the ignorant who imagine they see 1 here a sign, as they are proud and</p>
+<p>But the Bodhidull. sattvas, they will listen to me. 131. And free from hesitation and highly felt</p>
+<p>I began speaking cheered</p>
+<p>; putting aside all timidity, in the assembly of the sons of Sugata, and roused them to enlightenment. 132. On beholding such worthy sons of Buddha (I said): Thy doubts also will be removed, and these twelve hundred (disciples) of mine, free from imperfections, will all of them become Buddhas. 133. Even as the nature of the law of the former 2 is my law mighty saints and the future £inas is, so<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">44</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">45</a></sup> free from any doubtfulness, and it is such as</p>
+<p>I to-day preach it to thee. 134. At certain times, at certain places, somehow do the leaders appear in the world, and after their they, whose view appearance boundless, will</p>
+<p>1 a similar law. one time or another preach</p>
+<p>It is most difficult to meet with this superior 135. law, even in myriads of ko/is of -^Eons ; very rare are the beings who will adhere to the superior law which they have heard from me.</p>
+<p>the blossom of the glomerous 136. Just figalbeit sometimes, at some places, and tree is rare, somehow it is met with, as something pleasant to see for everybody, as a wonder to the world including the gods I 37- (So wonderful) and far more wonderful is the</p>
+<p>Any one who, on hearing a good law</p>
+<p>I proclaim. exposition of it, shall cheerfully accept it and recite but one word of it, will have done honour to all Buddhas. 138. Give up all doubt and uncertainty in this</p>
+<p>I am king of the law respect;</p>
+<p>declare that the</p>
+<p>I am (Dharmara^a)</p>
+<p>urging others enlighten-</p>
+<p>I am here without ment, but disciples. 1 39. Let this mystery be for thee, .Sariputra, for all disciples of mine, and for the eminent Bodhisattvas, who are to keep this mystery. 140. For the creatures, when at the period of the</p>
+<p>, are vile and bad; they are blinded<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">46</a></sup><sup id="fnref:p104-2"><a class="footnote-ref" href="#fn:p104-2">47</a></sup></p>
+<p>SKILFULNESS. by sensual fools, and never turn their the desires, minds to enlightenment.</p>
+<p>this one and 141. (Some) beings, having heard sole vehicle 1 manifested by the £ina, will in days to it, reject the Sfttra, and go down come swerve from to hell. 142. But those beings who shall be modest and supreme and after the the highest pure, striving to them enlightenment, unhesitatingly shall set forth the endless forms of this one and sole vehicle. 143. Such is the mastership of the leaders; that</p>
+<p>They have spoken in many their skilfulness.</p>
+<p>understand mysteries 2 hence difficult (them). 144. Therefore try to understand the mystery 3 of the Buddhas, the holy masters of the world forshall become all doubt and uncertainty</p>
+<p>\: you sake Buddhas rejoice</p>
+<p>Or, rather, learnt this way.<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">48</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">49</a></sup><sup id="fnref:p105-3"><a class="footnote-ref" href="#fn:p105-3">50</a></sup><sup id="fnref:p105-4"><a class="footnote-ref" href="#fn:p105-4">51</a></sup></p>
+<p>III.</p>
+<p>CHAPTER</p>
+<p>III.</p>
+<p>Then the venerable</p>
+<p>.Sariputra, pleased, glad, and charmed, with delight cheerful, thrilling joy, his joined hands towards the Lord, and, stretched looking up the Lord with steady gaze, ad-</p>
+<p>I am astonished, amazed, dressed him in this strain O Lord</p>
+<p>I am in ecstasy to hear such a call from the</p>
+<p>For when, before</p>
+<p>I had heard of this law Lord.</p>
+<p>I saw other Bodhisattvas, and heard from the Lord, that the Bodhisattvas would in future get the name</p>
+<p>I felt extremely sorry, extremely vexed of Buddhas, to be deprived from so grand a sight as the Tatha-</p>
+<p>And whenever, O for my gata-knowledge.</p>
+<p>Lord,</p>
+<p>I was visiting the caves of rocks or daily recreation mountains, wood thickets, lovely gardens, rivers, and</p>
+<p>I always was occupied with the same roots of trees, i Whereas the entrance and ever-recurring thought into the fixed points 1 of the law is nominally 2 equal, we have been dismissed by the Lord with the inferior</p>
+<p>Instantly, however, O Lord, vehicle/ felt that</p>
+<p>Or, elements.<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">52</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">53</a></sup> III.</p>
+<p>our own</p>
+<p>For had we was not the</p>
+<p>Lord's.</p>
+<p>fault, regarded the Lord at the time of his giving the all-demonstration the surpassing the law, that exposition of supreme, perfect enlightenment, then, O Lord, we have become adepts should those</p>
+<p>But understanding because, without the laws.</p>
+<p>the moment mystery the</p>
+<p>Lord, of the Bodhisattvas not being assembled, heard only in a meditated, minded, took hurry, caught, heart lessons pronounced on the the law, therefore, first day and used night</p>
+<p>Lord, pass self-to-day, O have reached</p>
+<p>(But)</p>
+<p>Lord, reproach.</p>
+<p>to-day, O Lord,</p>
+<p>I have become complete extinction to-day, O Lord,</p>
+<p>I am wholly come calm rest to-day, O Lord,</p>
+<p>I have reached Arhatship;</p>
+<p>to-day, O Lord,</p>
+<p>I am the Lord's eldest son, born from his into existence by the law, made by the law, sprung law, inheriting from the law, accomplished by the law.</p>
+<p>left me, O Lord, now that My burning has</p>
+<p>I have law, which</p>
+<p>I had not heard this wonderful learnt before, announced by the voice from the mouth of the Lord. And occasion the venerable that</p>
+<p>.S&amp;riputra addressed the Lord in the following stanzas</p>
+<p>I am charmed</p>
+<p>I am astonished, great Leader,</p>
+<p>; now</p>
+<p>I feel no doubt any more to hear this voice</p>
+<p>I fully ripe for the superior vehicle. 2. Wonderful of the Sugatas;</p>
+<p>the voice 1 dispels the doubt and living beings pain all gone now that</p>
+<p>I, freed from imperpain also fections, have heard that voice (or, call).</p>
+<p>I was taking my daily recreation or was</p>
+<p>3. When</p>
+<p>Rather, call.</p>
+<p>SADDHARMA-PlLZV7)ARfKA.</p>
+<p>III. walking in woody thickets, when betaking myself to the roots of trees or to mountain caves,</p>
+<p>I indulged in no other thought but this how am deluded vain thoughts whereas laws the nominally, faultless are, equal,</p>
+<p>I in future not preach the superior law in the shall world ? 5. 'The thirty-two characteristic signs have failed me, and the gold colour of the skin has vanished all the (ten) powers and emancipations have likewise</p>
+<p>O how have</p>
+<p>I gone astray at the equal been lost. laws</p>
+<p>' The secondary signs also of the great Seers, specific signs, and the eighteen the eighty excellent</p>
+<p>O how am uncommon properties have failed me. I deluded!' 7. And when</p>
+<p>I had perceived thee, so benign and merciful to the world, and was lonely walking to take my daily recreation,</p>
+<p>' I am excluded from</p>
+<p>I thought: that inconceivable, unbounded knowledge nights, O</p>
+<p>Days and</p>
+<p>Lord, passed always thinking of the same subject</p>
+<p>I would ask the Lord</p>
+<p>I had lost my rank or not. whether reflections, O Chief of £inas,</p>
+<p>In such constantly passed my days and nights</p>
+<p>; and on seeing many other Bodhisattvas praised by the Leader of the world, 10. And on hearing this Buddha-law,</p>
+<p>I thought: 'To be sure, this is expounded mysteriously 1 an inscrutable, subtle, and which science, faultless is announced by</p>
+<p>Ginas on the terrace of enthe lightenment/<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">54</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">55</a></sup> III. 1 1. Formerly I was attached to (heretical) theories, being a wandering monk and in high honour (or, of the same opinions) with the afterwards heretics 1</p>
+<p><em>Scan pages 77–108 of the <a href="https://archive.org/details/wg921">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p77-1">
+<p>Here will be meant the ten powers, whence the epithet of Daja-</p>
+<p>a Buddha;</p>
+<p>enumerated</p>
+<p>S. Hardy's bala</p>
+<p>applied</p>
+<p>they</p>
+<p>are Manual,</p>
+<p>Other enumerations</p>
+<p>count</p>
+<p>or seven</p>
+<p>p. 379.</p>
+<p>four,</p>
+<p>five, powers.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-2">
+<p>Or rather, the uncommon, not vulgar properties which distin-</p>
+<p>these dve/nkadharmas, also</p>
+<p>saints from the vulgar; guish the called buddhadharmas,</p>
+<p>number;</p>
+<p>eighteen</p>
+<p>S. Hardy's</p>
+<p>are Manual, p. 381.&#160;<a class="footnote-backref" href="#fnref:p77-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-3">
+<p>The seven Bodhyahgas, viz. recollection, investigation, energy, joyfulness, calm, contemplation, and equanimity.&#160;<a class="footnote-backref" href="#fnref:p77-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-4">
+<p>Vimoksha, vimukti,</p>
+<p>for which</p>
+<p>see Burnoufs Appendix</p>
+<p>According to the view there expressed the the Lotus, p. 824 sqq. eight Vimokshas are as many states of intellect which the thinking</p>
+<p>effort to emancipate himself from the sage is going through in his</p>
+<p>There</p>
+<p>also a</p>
+<p>threefold Viversatile world;</p>
+<p>cf. Lotus, p. 543.</p>
+<p>it may be commoksha, mentioned by Childers, Pali Diet., p. 270; pared with the threefold &gt;£itta-vimukti in the Yoga system;</p>
+<p>see Comm. on Yogas&amp;stra, 2, 27.&#160;<a class="footnote-backref" href="#fnref:p77-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Or rather, a new career. Or, who by me are established in Nirvana.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>The word y&amp;na in the text also means 'a career, course.'&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>Or, commit a great offence.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>One of the [Skt.] has nishpralava, which ought to be nishpal&va;</p>
+<p>another has nishpudgalava.</p>
+<p>Both</p>
+<p>imaginary words are no doubt the result of an unhappy attempt to Sanskritise a Prakrit nippalava by scribes unacquainted with the Sanskrit palava</p>
+<p>The right form occurs below, stanza 40. (Pali paldp a).&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>Rather and properly, one sole course.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>One MS. has °kash^yeshu in the plural, literally 'the dregs/&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>Klcrakashaya, which Burnouf renders by 'la corruption du</p>
+<p>I think we might paraphrase the term used in mal/</p>
+<p>text by</p>
+<p>the</p>
+<p>time when</p>
+<p>the</p>
+<p>sins or saying,</p>
+<p>the</p>
+<p>besetting</p>
+<p>natural</p>
+<p>depravities show themselves</p>
+<p>their very worst.&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>According to the reading utsann a; another MS. has u^^^inna,&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>exclu/</p>
+<p>The the reading followed by Burnouf, for he renders</p>
+<p>it by form ukkMnna. could the more easily creep in, because instead of utsannawe often find u^^anna, which, in</p>
+<p>fact, I believe to be</p>
+<p>for the word may be</p>
+<p>derived from jad, the</p>
+<p>true form,</p>
+<p>akin Latin cedo,</p>
+<p>Greek</p>
+<p>the</p>
+<p>usual spelling, however,</p>
+<p>is ut-</p>
+<p>kckcktiku; sanna.&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>The two preceding stanzas and the half of this stanza make no</p>
+<p>It appears that the maker of the prose part of the Lord's speech. text has worked upon the older text in poetry, and on this occasion</p>
+<p>The has been at a loss how to connect the latter with the former.</p>
+<p>is easily explained on the assumption that the verses conmatter tained the ancient text, and therefore were treated with the greatest scruples.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>*Suddha; Burnouf rendering 'ayant de</p>
+<p>foi' has followed another reading, jraddha.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-3">
+<p>The</p>
+<p>term</p>
+<p>used</p>
+<p>well-known</p>
+<p>Purushottama,</p>
+<p>epithet Vishnu.&#160;<a class="footnote-backref" href="#fnref:p90-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Moralising tales and fables, so-called birth stories.</p>
+<p>Of the Pali version of those tales a part has been edited by Professor Fausboll and translated by Dr. Rhys Davids.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>The</p>
+<p>one MS. has yushme pi bud-</p>
+<p>reading</p>
+<p>uncertain; dheka (!) bhavishy atheti;</p>
+<p>another yushmaipi buddhehi bhavishati(!).&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-3">
+<p>Tayin; here one might translate the word by</p>
+<p>c able, clever/&#160;<a class="footnote-backref" href="#fnref:p91-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-4">
+<p>The nine</p>
+<p>divisions, according to the</p>
+<p>matter, of Scripture, are</p>
+<p>Southern with</p>
+<p>the</p>
+<p>Buddhists,</p>
+<p>Sutta, Geya, Veyyakara^a, Gatha, Udana, Itivuttaka, G&amp;taka, Abbhutadhamma, and Vedalla, to which answer</p>
+<p>Northern</p>
+<p>enumeration</p>
+<p>Sutra, Geya, Vaiyakarawa,</p>
+<p>the Gatha, Udana, Ityukta (or Itivn'ttika), G^taka, Adbhutadharma, and Vaipulya;</p>
+<p>see Burnouf, Introduction, p. 51 sqq.&#160;<a class="footnote-backref" href="#fnref:p91-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>The text has: tathahi te dsaya^ampadahi visuddharupayasamanvit&amp;'bhut.</p>
+<p>rather an unhappy attempt</p>
+<p>This abhiit is at Sanskritising a Prakrit ahim or ahu, than a</p>
+<p>singular used for</p>
+<p>Sam pad and ay a are nearly synonymous terms. a plural.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Anubodhat, which may be rendered otherwise, '(because the world) perceives me/&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>One MS. reads £a, 'and/ for na, 'not/&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-3">
+<p>Sarisuta, otherwise *Sariputra.</p>
+<p>*Sar ika or s arik &amp; is the Turdus</p>
+<p>other names Salica, one</p>
+<p>of whose</p>
+<p>masc. duta.</p>
+<p>dutf, hardly a mere play of chance that -Sariputra in ^ullavagga VII, 4 is praised as being an excellent duta.&#160;<a class="footnote-backref" href="#fnref:p93-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Ka/d^si vardhenti.</p>
+<p>This</p>
+<p>is a</p>
+<p>strangely altered ka/asiz# vardhenti, Pali ka/asi#z v&amp;dd/ienti;</p>
+<p>see iTullavagga XII,</p>
+<p>1, 3,</p>
+<p>cf. the expression ka/asiva^/^ano in £ataka (ed. Fausboll) and I, p. 146, and the passage of Apastamba II,</p>
+<p>9, 23, 4 (in Buhler's transl. p. 156), where</p>
+<p>cemeteries, *Sma,yanani, by the commentator&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>fresh births/ Haradatta, are said to denote&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-3">
+<p>Or, method.&#160;<a class="footnote-backref" href="#fnref:p94-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Karketana, a certain precious stone, which, according to the</p>
+<p>is a kind of cat's eye.</p>
+<p>rather looks as</p>
+<p>it were dictionaries, the Greek xaXjeqdoMo?.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>The [Skt.] have ekonna^/a, which I do not understand</p>
+<p>; Bur-</p>
+<p>it would seem, has read ekotsava,</p>
+<p>translation has nouf,</p>
+<p>for his&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>ceux qui ne servent que pour une fete.'&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-3">
+<p>Two words are doubtful; one MS. has ^alamaw^uka va</p>
+<p>v&amp; — maddrak&amp; m&amp;md2ik&amp; v&amp;;</p>
+<p>another g-alamaddraka is not impossible that maddraka</p>
+<p>is essentially the same with Sanskrit mandra, which</p>
+<p>said to be a kind of drum.</p>
+<p>Burnouf&#160;<a class="footnote-backref" href="#fnref:p97-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-4">
+<p>qui ont battu l'eau, frappe* dans leurs mains.' renders the words by&#160;<a class="footnote-backref" href="#fnref:p97-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Or, expired, and more grandly</p>
+<p>The</p>
+<p>entered</p>
+<p>Nirvana.</p>
+<p>real</p>
+<p>all men meaning of the</p>
+<p>of stanza 74</p>
+<p>will be</p>
+<p>contents</p>
+<p>that</p>
+<p>seq. who</p>
+<p>under</p>
+<p>past</p>
+<p>doing</p>
+<p>lived</p>
+<p>Sugatas,</p>
+<p>past</p>
+<p>days,</p>
+<p>after acts of piety, have</p>
+<p>finished with reaching enlightenment,</p>
+<p>i. e. with dying.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>Vinayati, to train, educate, also means to carry away, remove.</p>
+<p>Such</p>
+<p>enlightenment, Buddha-</p>
+<p>terms</p>
+<p>death.</p>
+<p>perfect knowledge, &amp;c, when they are</p>
+<p>veiled or euphemistic expressions death, may be compared with the phrase 'to for</p>
+<p>see</p>
+<p>the</p>
+<p>truth,' which in some parts of Europe is quite common, especially among of blessed rest. No less common as synonymous with country people, dying. the expression nirv^^am pajyati, to see Nirvana.&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>The text has eko 'pi</p>
+<p>satvo na kada£i tesha^, *Srutv&amp;na dharmam na bhaveta buddha^.</p>
+<p>*9rutvana answers, of course, to a</p>
+<p>cf. Vedic pity&amp;nam, Pacini VII, 1, 48. Prakrit sutv&na;&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>Viditva Buddha</p>
+<p>prakarayishyanti 'mam</p>
+<p>dvipadanam</p>
+<p>uttamd,</p>
+<p>The ekay&amp;naw.</p>
+<p>an example</p>
+<p>of Prakrit</p>
+<p>elision</p>
+<p>Pali Sandhi, frequent in the stanzas.&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-3">
+<p>Y&amp;na</p>
+<p>where</p>
+<p>one</p>
+<p>here</p>
+<p>properly denotes way,</p>
+<p>place going&#160;<a class="footnote-backref" href="#fnref:p99-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Tasyaiva hesh/^e, i.e. Prakrit he/Me, Sanskrit adhastat.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>The story slightly differs from what is found in the Mahavagga,</p>
+<p>far as the number of weeks Lalita-vistara, and other works, in so</p>
+<p>There is generally reckoned as seven.</p>
+<p>are, however, other discre-</p>
+<p>for which pancies between</p>
+<p>the</p>
+<p>the</p>
+<p>various</p>
+<p>sources,</p>
+<p>relations I must refer to Mahavagga I, 5</p>
+<p>cf. Bigandet,</p>
+<p>; Lalita-vistara, p. 5 1 1; Legend, p. 112.&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-3">
+<p>The text has var^dn,</p>
+<p>i. e. colours, letters.&#160;<a class="footnote-backref" href="#fnref:p101-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Properly,</p>
+<p>the word pada in</p>
+<p>the most</p>
+<p>lofty place;</p>
+<p>the</p>
+<p>text means place, spot, word, subject, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>A^ata-Kauflflfinya and the four others mentioned in the opening chapter.&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-3">
+<p>In chap. VII we shall see that the wheel was put in motion at</p>
+<p>before, by the</p>
+<p>Tathagata Maha-</p>
+<p>inconceivably</p>
+<p>long</p>
+<p>period bhi^la^anabhibhu.&#160;<a class="footnote-backref" href="#fnref:p102-3" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>One would rather expect 'who imagine not to see, fail to see,' but the words of the text do not admit of such an interpretation.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>Yathaiva tesh&amp;m purima^a Tayinam, anagatanaw</p>
+<p>ka, Ginana dharmat&amp;, mamapi esM</p>
+<p>tathaiva 'haw derayi adya</p>
+<p>vikalpavar^ita, tubhyaw. five depravities 2&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Dcrayu^, plural; Burnouf seems to have read the singular.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-2">
+<p>The five kashayas</p>
+<p>are summarily indicated in Dhammapada</p>
+<p>As the 115 by 'ragadi.'</p>
+<p>list of kle^as, Lalita-vistara, p. 348 seq., commences with rag a, there can be no doubt that Burnouf was</p>
+<p>five kashayas to be synonymous with the</p>
+<p>in supposing the right</p>
+<p>The corresponding number</p>
+<p>of k lepras.</p>
+<p>items</p>
+<p>the</p>
+<p>are</p>
+<p>list variously</p>
+<p>given.&#160;<a class="footnote-backref" href="#fnref:p104-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>The word in the text</p>
+<p>is sandhava^anai^, evidently synonymous with sandh&amp;bhashya.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>Sandh&amp;, by Burnouf rendered</p>
+<p>'langage</p>
+<p>e'nigmatique.' comparing the different meanings of sandha and sandhaya, both</p>
+<p>Pali, I am led</p>
+<p>to suppose that sandha- (and Sanskrit and sandh&amp;ya-) bhashita (bhashya) was a term used</p>
+<p>the</p>
+<p>sense&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-3">
+<p>speaking (speech) in council, a counsel/ scarcely differing from mantra.</p>
+<p>In both words secrecy is implied, though not expressed. If we take the term</p>
+<p>as synonymous with mantra, the connection</p>
+<p>skilfulness, and sandha-</p>
+<p>upayakau,ralya, between</p>
+<p>diplomacy,</p>
+<p>fiovXr) and bh&amp;shita</p>
+<p>the Gothic word run a, both</p>
+<p>clear.</p>
+<p>The</p>
+<p>garuni,</p>
+<p>have</p>
+<p>taken</p>
+<p>sect</p>
+<p>theistical fivarrjpiov;</p>
+<p>avufiovXiov.&#160;<a class="footnote-backref" href="#fnref:p105-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-4">
+<p>God's counsel/ but I cannot produce a warrant it in the sense of</p>
+<p>By Hiouen Thsang, the term sandh&amp;yais transfer</p>
+<p>guess. this</p>
+<p>as we know from Professor Max lated by</p>
+<p>'in a hidden</p>
+<p>sense/ Miiller's note, in his edition of the Va^ra^/^edika, p. 23.&#160;<a class="footnote-backref" href="#fnref:p105-4" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Tulye nama dharmadhatupravcre vayaw— niryatita^. The terms</p>
+<p>ambiguous, and open</p>
+<p>various</p>
+<p>interpretations.</p>
+<p>are The Tibetan version has, according to Burnouf,&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>in an equal intro-</p>
+<p>at least thus much duction to the domain of the law/ from which</p>
+<p>Burnouf</p>
+<p>had</p>
+<p>tulye, not</p>
+<p>tulya,</p>
+<p>reads.</p>
+<p>that</p>
+<p>the</p>
+<p>text results, Tulye prave^e</p>
+<p>to be a</p>
+<p>so-called absolute</p>
+<p>I take</p>
+<p>locative</p>
+<p>case. As to the plural</p>
+<p>it refers to -Sariputra.&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Sandhaya;</p>
+<p>the Chinese translation by Kumara-^iva, accord-&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>suivant la convenance/ ing to Stan. Julien's version, has&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introductory.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. INTRODUCTORY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. INTRODUCTORY
+</div>
+</div>
+</a>
+<a href="a-parable.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. A PARABLE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. A PARABLE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
