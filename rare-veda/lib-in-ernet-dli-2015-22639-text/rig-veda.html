@@ -1,0 +1,1218 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-22639-text/rig-veda.html">
+<link rel="prev" href="hindu-settlements.html">
+<link rel="next" href="matter-and-spirit.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. RIG VEDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-rig-veda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. RIG VEDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Veda And Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDA AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aryan-race.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ARYAN RACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="comparative-lore.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. COMPARATIVE LORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-settlements.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. HINDU SETTLEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. RIG VEDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="rig-veda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. RIG VEDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-rig-veda" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 RIG VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="matter-and-spirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MATTER AND SPIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="origins-of-sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ORIGINS OF SANKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gospel-and-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. GOSPEL AND GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sign-of-the-cross.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE SIGN OF THE CROSS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. NARAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mother-kali.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. MOTHER KALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramaism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. RAMAISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="historic-setting.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HISTORIC SETTING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="our-debt-to-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. OUR DEBT TO INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="afterword.html" class="md-nav__link">
+<span class="md-ellipsis">
+AFTERWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-rig-veda" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 RIG VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-rig-veda">Chapter 4: RIG VEDA<a class="headerlink" href="#chapter-4-rig-veda" title="Permanent link">&para;</a></h1>
+<h2 id="41-rig-veda">4.1 RIG VEDA<a class="headerlink" href="#41-rig-veda" title="Permanent link">&para;</a></h2>
+<p>is the Veda, that is, “vision” or “wisdom”; religious lore</p>
+<p>Vedic poetry embodies is meant.</p>
+<p>Its most vital the nature cult of the ancient pantheon.</p>
+<p>charms</p>
+<p>Atharva</p>
+<p>Rig. portions are chants, The planetary bodies after which the seven days of the week are named vibrate in musical agreement like the</p>
+<p>The rhythm of the heptaseven strings of the lyre.</p>
+<p>is repeated, on chord cosmic scale, in the concord</p>
+<p>In Plato’s Academy at Athens, special of the spheres. attention was given to the teaching of astronomy and</p>
+<p>Cosmic rhythm was first formulated in metrical music. and medical spells of Atharva magic, and subsequently intoned by priests in the ringing metres and sacrificial</p>
+<p>These hymn-weavers of word-swing of the Rig Veda.</p>
+<p>applied the harmony old of spheres to music, not in but in the seed-form of incipient Hellenic perfection, genius; they found the seven notes of the octave. very word “ gamut ”</p>
+<p>is derived from Sanskrit</p>
+<p>(scale) grama which means,</p>
+<p>Vedic ag-gr-egate tones. teachers the second rung on picturesquely alluded</p>
+<p>“ strong bull ”</p>
+<p>tone ladder</p>
+<p>(rishabha),</p>
+<p>“ middle ”</p>
+<p>fourth</p>
+<p>(madhyama), next</p>
+<p>(panchana), and so on. ‘ Native musihigher as fifth clans monosyllabized seven long-winded words;</p>
+<p>as “ ri, ma, pa</p>
+<p>5, came to be known notes Still further developments of the musical scale have to be recorded.</p>
+<p>adopted</p>
+<p>Indian gamut, but assigned</p>
+<p>Persia “ ma ” and “ pa ” the next lower place in the rhyth-</p>
+<p>Making allowance phonetic changes, mic for order. “ re, ma, fa ”</p>
+<p>in the Persian scale refer to notes 2, 3 migrated</p>
+<p>Indo-Iranian notation medieval Arabs who were but not creative, lavishly responded to every art and science.</p>
+<p>In the beginning of the eleventh century, a learned Benedictine, Brother Guido, matchless maestro of musical Arezzo, perfected</p>
+<p>With old eastern orchestration.</p>
+<p>slight alterations still in use, “ ut, the Sanskrit monosyllables are re, mi, being familiar terms in every music sol, school throughout the world.</p>
+<p>Rig contains about a thousand lyrics, arranged</p>
+<p>These chants and carols, ten cycles of song.</p>
+<p>extolling deified nature, were sung in choral processions to the accompaniment music.</p>
+<p>Priestly sages, treading measure, hymned solemn</p>
+<p>Reigennature gods.</p>
+<p>the Germans render “ Rig Veda ”, comweisheit, dance and bines song, also narrates vividly, ballad fashion, how Aryan colonists subdued and civilized the colored man in the Punjab.</p>
+<p>The Rig hymnal blends war minstrelsy with nature mythology. 1</p>
+<p>Sanskrit ruch or rich, changed to rig before the letter<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">1</a></sup></p>
+<p>Nature Worship</p>
+<p>It was an anachronism of the past generation etymologists to connect the ar-able soil with “ Aryan ”,</p>
+<p>Blond a name which was coined in nomadic times. migrants from the north, a sturdy race of hunters and</p>
+<p>Punjab herdsmen, overran anterior age. The victorious tribesmen were not wild cavemen, but barter transactions suspicious utterly clannish, every that entered their primitive settleoutsider ment from the aranya</p>
+<p>Pur-</p>
+<p>(alien ground, woodland). chasers looked on a salesman from a not clan, their alien, and as an enemy, own, as an until the ari steady growth deals converted intertribal the alien<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">2</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">3</a></sup></p>
+<p>nomadic wealth</p>
+<p>(pecunia).</p>
+<p>constituted Latin pecus, cattle-dealers, and invested capitalists were early are both derived from cattle and capital live-stock; “ caput ” (head of cattle).</p>
+<p>The ancient Punjab ranchmen eagerly watched and brooded over the fierce</p>
+<p>Science recognizes immutable laws; friendly elements.</p>
+<p>agencies operating in blind nareligion reveres divine</p>
+<p>Hidden primitive fancy with awe;</p>
+<p>forces strike ture.</p>
+<p>the germs of pagan gods, were proelemental spirits, was with chant</p>
+<p>Agni, pitiated sacrifice.</p>
+<p>fire, idolized as the god of presides restless spirit fire;</p>
+<p>the domestic over cheerful blaze hearth, also over the deadly flash of lightning.</p>
+<p>Black monster were transformed clouds cloud-monsters;</p>
+<p>spiteful god thunder-growl growling thunderer;</p>
+<p>Indra cleaves and scatters the foul giant brood in cloud-land. Equinoctial gales were personified as Maruts or lashing storm-gods;</p>
+<p>dashing attend on</p>
+<p>Indra cavaliers trees and of the raging elements.</p>
+<p>Rustling fight running brooks, star and fell and wood, each flower, became the sacred of an shrine indwelling energy or</p>
+<p>Nature's gay-tinted diversity was tenanted with deity.</p>
+<p>ghost and roseate dawn was faiiy, goblin. elf, transfigured by the creative magic of Vedic poesy to a rosy-fingered maid, fair Ushas, the blushing daughter of father sky, while the sky itself, varuna in Sanskrit, received homage and honor benign father of mortals and immortals.</p>
+<p>The Sungod this way the Aryan both sun cult light, fire religion, was instituted in India, the symbolism and Veda being the sacred repository of that bright faith. The zodiacal aspects of the aurora borealis or arctic fire lived on in sagalore; their Vedic residue are the devas,</p>
+<p>Hindu beaming luminaries celestial gods. hierarchy guarded, rigidly fixed, rigorously sparkling gems of Rig lyrics which were orally transmitted from generation sire son, after generation,</p>
+<p>A snatch the priestly households of Aryan</p>
+<p>India. of a Vedic prayer, as old as the hills, invokes the sungod to kindle holy thoughts in his Aryan worshipers. His Sanskrit name is Savitar or stimulator; hence the is known as savitri. short prayer to the sun</p>
+<p>Unto this day devout Hindus make daily practice sitting cross-legged in the grey morning twilight on the shores of the sacred stream, as did their pious forebears thousands of years ago.</p>
+<p>Awaiting the advent of Aurora’s delicate tints which will presently shoot tongues of flame across the illumined vault of heaven, they utter and mutter that holy mantra or Sanskrit spell:</p>
+<p>Tat savitur vareniam</p>
+<p>Bhargo devasya dhimahi</p>
+<p>Dhiyo yo nah prachodayat!</p>
+<p>Savita'r’s flame adorable—</p>
+<p>Enkindle noble thoughts</p>
+<p>We meditate the sungod’s light:</p>
+<p>name Another</p>
+<p>Pushan.</p>
+<p>archaic sun provides herd and herdsman with fire and fodder, and makes the barley grow for broth and bread.</p>
+<p>Pushan guides migrant shepherds to grassy plains and the cool is timepiece and " pathfinder ” waterfront; he</p>
+<p>(pathi-</p>
+<p>“ Lead of the pastoral age.</p>
+<p>fat pastures, krit) god guide on</p>
+<p>Keep prowling</p>
+<p>Pushan, bright high wolves from fleecy flocks, and highway robbers off our path!”</p>
+<p>sings an later age early</p>
+<p>Rig-weaver. Pushan the good developed a pastor pontiff; shepherd supplies his flock with food spiritual.</p>
+<p>V a r u n a as Uranus</p>
+<p>Varuna, the Vedic sky-god, recurs</p>
+<p>Hymns, to god Varuna, Greek mythology.</p>
+<p>dedicated are the oldest and sublimest in the whole Vedic collection.</p>
+<p>Wide-ruling Varuna fashioned creation</p>
+<p>He fixed the hills and set the golden herbage, his command the crystal streams are running,</p>
+<p>The earth is his, and we are in his keeping.</p>
+<p>was</p>
+<p>Vedic custom, slaying after flaying hides, and dry them deer or to^spread the cattle, the warm sunshine.</p>
+<p>Deerskins were worn, and woven</p>
+<p>The very Vedic metaphors “ to weave textures too. a poem ” and “ clouds woven in the sky ” prove that</p>
+<p>A Vedic art of weaving must have been known. praises Varuna, cosmic minstrel architect, this fashion Varuna stretched the land out like an oxhide Which slaughtermen spread in the blazing sunshine. He wove gay silver streaks in the blue heavens, And flowery in mother earth's green tints vesture. following Varuna hymn breathes yet lofty, the Hebrew psalms; lowly, spirit The path of ships across the sea. The soaring eagle's flight he knows. The course of every wind that blows. And all that was and is to be. Thinking they are not overheard, Two plotters sit and scheme alone;</p>
+<p>all are known, Their fancied secrets Varun dwells in their midst, a third. As mother-birds their pinions spread To guard from harm their cowering brood, Varuna!</p>
+<p>mighty, wise and good. Keep us from evil which we dread. Or in a modern recast:</p>
+<p>leave me</p>
+<p>They reckon ill who out.</p>
+<p>In fancy's flight I am the wings;</p>
+<p>I am the doubter and the doubt,</p>
+<p>And I the hymn, the brahmin sings.</p>
+<p>I n d r a</p>
+<p>Varuna was all very well as a pastoral god, but when the blond Aryans slaughtered and enslaved the dusky aliens, and in the blood-soaked Punjab, settled martial deity to urge them on to they needed a more deeds of valor and aggression.</p>
+<p>later portions of the Veda, god Varuna takes a backseat, the fore-the Hindu pantheon being assigned most place</p>
+<p>Indra, reckless rumbler in the storm-lashed irate</p>
+<p>Indra became the national god of the stout Vedic sky.</p>
+<p>who smote even heroes native blackskins, piercing thunderbolts shatter and scatter black monsterclouds.</p>
+<p>Indra, our songs call loud to you.</p>
+<p>As lowing to their milch calves kine.</p>
+<p>Help us to smash the nigger-brood.</p>
+<p>Indra rushes fury warring into elemad</p>
+<p>March winds howling mid ments, maruts, gleams of blinding lightning, drive his thundering car. The banner which the maruts unfurl is a wheel on fire, after the passing sun-flooded azure suggesting the</p>
+<p>The martial maruts are decked with storm.</p>
+<p>glityellow-maned lions or armor, roar tering like</p>
+<p>Their entangled savage tuskers wild, jungle. golden star-spangled night-sky.</p>
+<p>armlets flash like Sings a Vedic myth-weaver</p>
+<p>On flashing lightning-cars ye ride,</p>
+<p>And gleam in martial pomp and pride.</p>
+<p>Your heads a golden helmet crests,</p>
+<p>And glittering mail adorns your breast. Vanaspatis or jungle that venerable lords, forest fall crashing before the fierce assault of Indra's trees, storm troopers who make the mountains rock and reel</p>
+<p>Vanaspati, vanaspati!</p>
+<p>You venerable jungle tree, forest’s leaf-crowned majesty</p>
+<p>Dread maruts make the mountains rock,</p>
+<p>E’en you fall crashing at the shock.</p>
+<p>destructive mood</p>
+<p>In such a fierce,</p>
+<p>Wild elephants rush through the wood.</p>
+<p>The Dragon</p>
+<p>Fight</p>
+<p>Indra the murky cleaves giant clouds; he is the Vedic giant-killer.</p>
+<p>During winter the cloud-giant holds the golden sunshine and the silver rain captive in his god</p>
+<p>Indra dingy but spring cloud-castle, genial smashes the dungeon in the sky, releases the sleeping beauty, and pours salubrious showers on the parched and thirsty earth.</p>
+<p>The powerful nature drama, comprising the annual spring and warfare boisterous elements of the defeat of wrinkled winter, became a fruitful source of</p>
+<p>A Vedic song narrates the over-</p>
+<p>Indian theatre. throw of Vritra, the black winter goblin of beclouded skies,</p>
+<p>The monster cloud whose magic powers</p>
+<p>Withheld from earth the genial showers.</p>
+<p>Whose demon-hosts from age to age</p>
+<p>Unceasing war with Indra wage,</p>
+<p>Who, times unnumbered, crushed and slain, is born again,</p>
+<p>Fall after fall</p>
+<p>And evermore renews the strife</p>
+<p>In which again he forfeits life. Every</p>
+<p>Indra triumphs spring over the hideous hellhound, vapor-wrapt Vritra, even as the Nordic champion over the</p>
+<p>Nibelungs or nebular glories mists</p>
+<p>The narrative of the dragon fight ends sunless Arctis. thus:</p>
+<p>And bound by demon-spell no more,</p>
+<p>The clouds pour forth their liquid store.</p>
+<p>And mother earth, now brown and bare,</p>
+<p>Will soon a nuptial green robe wear.</p>
+<p>U s h a s</p>
+<p>Vedic loveliest daintiest all deities the golden dawn, the maiden-goddess</p>
+<p>Ushas. morning twilight pearl and amber/'</p>
+<p>grades 113th song in the first Rig ring or cycle begins:</p>
+<p>Idam sreshtham jyotisham jyotir agat;</p>
+<p>Your light has come, of all the lights fairest! The enthused heaps image minstrel on image, comparison on comparison, as he gazes in adoration on the glimmer rosy eastern first sky, fair goddess Ushas:</p>
+<p>Sweetly you smile, O goddess fair.</p>
+<p>all your youthful grace.</p>
+<p>Disclosing</p>
+<p>Your bosom bright, your radiant face.</p>
+<p>of your golden lustre hair.</p>
+<p>So shines a fond and winning bride</p>
+<p>Who robes her form in brilliant guise,</p>
+<p>And to her lord’s admiring eyes</p>
+<p>Displays her charms with artless pride. Or virgin, by her mother decked, Who, glorying in her beauty, shows In every glance her power.—She knows All eyes to fix, hearts to subject. Or actress who by skill and song And dance and graceful gestures light. And many-colored vestures bright. Enchants the eager-gazing throng. Or maid who (wont her limbs to lave In some cool stream deep in the wood. Girt round by sylvan solitude) Emerges fairer from the wave. Our poet adores the dawn as Shelley the skylark: Like a poet hidden In the light of thought, Singing hymns unbidden, is wrought Till the world To sympathy with hopes and fears it heeded not; Like a high-born maiden In a palace tower, Soothing her love-laden secret hour Soul With music sweet as love which overflows</p>
+<p>Like a glow-worm golden</p>
+<p>In a dell of dew,</p>
+<p>Scattering unbeholden</p>
+<p>Its aerial hue</p>
+<p>Among the flowers and grass which screen it from the view;</p>
+<p>Like a rose embowered its own green leaves,</p>
+<p>By warm winds deflowered.</p>
+<p>Till the scent it gives too much sweet these</p>
+<p>Makes faint with heavy-winged thieves. Ushas has dawned on the earliest generations of men, and therefore is the oldest goddess.</p>
+<p>She also dawns on the present race, and will rejuvenate her ancient charms time,—the ever-youthful Ushas. until the end if a modem term the Sunday schools of ancient India, may be applied to a feature of antiquity, children were asked nature riddles brahmin-teachers, their for</p>
+<p>Who example:</p>
+<p>youngest oldest yet</p>
+<p>The answer was of course:</p>
+<p>Ushas! and then deity?</p>
+<p>would explain the nature and priestly preceptor</p>
+<p>A Vedic song runs beauty of the rosy-fingered maid. in this strain:</p>
+<p>Fair Ushas, though through years untold</p>
+<p>You have Jived on, yet you are bom</p>
+<p>Anew on each succeeding mom,</p>
+<p>And so you are both young and old-</p>
+<p>Their round our generations run,</p>
+<p>The old their place depart,</p>
+<p>Springs ever up a younger race,</p>
+<p>While you, immortal dawn, look</p>
+<p>All those who watched for you of old</p>
+<p>Are gone, and now</p>
+<p>’tis we who gaze</p>
+<p>On your approach.</p>
+<p>In coming days</p>
+<p>Shall other men youi beams behold.</p>
+<p>at dawn daily energized toiler rising feels vitalized by Ushas:</p>
+<p>When Ushas grey gloom, pierces</p>
+<p>Birds flutter forth from every brake,</p>
+<p>Hard toilers from earned sleep awake,</p>
+<p>Ready their labor resume.</p>
+<p>let your genial rays</p>
+<p>Bright goddess,</p>
+<p>Bring to our homes abundant wealth steeds and with health sons, cattle,</p>
+<p>And joy of heart and length of days.</p>
+<p>was</p>
+<p>Vedic age joyous but optimistic, still when the Aryans descended the hot jungles of the Gangetic plain, their poetry turned contemplative, and philosophy they began pessimistic; their ascetic to view this earth as a vale of tears, and earth life as the shadow of death.</p>
+<p>It was in epical times that the Ganges valley was brahminized; Rig lyrics, being conhardly ever mention the Punjab, the sacred fined river.</p>
+<p>Y a m a</p>
+<p>Yama, the primogenitor of the human race, was the hence departed.</p>
+<p>mortal, first first first</p>
+<p>Vedic Hindus abodes entered dead,</p>
+<p>They propitiated Yama invoked him as god of death.</p>
+<p>holy hymns and</p>
+<p>There sweet with offerings. legend of princess Savitri who snatched her husband's soul from Yama's net by charming the angel of death woman's with tender suaveness song.</p>
+<p>a woman's tongue simple courage heart wrought miracles:</p>
+<p>Like to an image of dark gold she seemed,</p>
+<p>That miracle, with eyes purple and soft petals,—that pure lotus perfect wife.</p>
+<p>(Arnold)</p>
+<p>is the moral and meaning of Single-minded love, that the Sanskrit legend, love that faithful life, mains loyal beyond even conquers grave, Yama, the agony of death.</p>
+<p>But episode was composed touching</p>
+<p>Savitri which marks</p>
+<p>Aryan heroic age advance down the Ganges.</p>
+<p>In Vedic India we can watch the making</p>
+<p>Yama, prince of the dead being still first-born and first-departed;</p>
+<p>Yama first took the hidden road</p>
+<p>By which in long procession men his unknown abode.</p>
+<p>Pass on to king Yama then!</p>
+<p>Pay homage</p>
+<p>Our fathers all that way have passed,</p>
+<p>And that same path we too shall trace,</p>
+<p>And every new succeeding race</p>
+<p>Of mortal men, while time shall last. Yama means twin, twilight, and signified in the polar like Roman Janus, home, the winter solstice; the janifrom departed speak, portal tor, light its rejuvenation in January. (pitriyana)</p>
+<p>Burial Rites</p>
+<p>From the god of death it is but a step to the funeral</p>
+<p>Burial and cremation were equally prevalent service.</p>
+<p>A Sanskrit in Vedic dirge gives the very de-</p>
+<p>India. tails of the this particular instance last rites. deceased was an noble</p>
+<p>His officer lineage.</p>
+<p>right hand holds a handsomely carved bow, the emblem of prowess dead his military profession. archer's nearest kinsman, maybe a son or a brother, takes the bow from his cold and rigid hand:</p>
+<p>Often you spanned this wood to slay the foe;</p>
+<p>From your stiff hand silent bow.</p>
+<p>take priest then consecrates the corpse:</p>
+<p>in the lap of kindly mother earth!</p>
+<p>Rest take new drooped your</p>
+<p>Dissolve, ere spirit birth.</p>
+<p>“ may you be shielded from death and de- Literally, dug, and the hearse grave struction.” lowered, invokes broadofficiating cleric breasted mother:</p>
+<p>Earth, open wide!</p>
+<p>shroud, bed him; mother, throw</p>
+<p>Your warm garb round your latest babe below.</p>
+<p>brahmin another chant funeral bids elements which compose the body, now that is dead, to return to the everlasting cosmic source whence they have sprung:</p>
+<p>First must each severed element</p>
+<p>That joined to form your living frame region whence it came,</p>
+<p>Flit</p>
+<p>And with its parent-source be blent. The breath the wind, the eye to the return is to sun, the astral or ethereal parts to the starry skies:</p>
+<p>shall your earthy Earth parts absorb, Your life-breath to the winds shall fly. Your to the starry sky, astrals Your eyes shall seek the solar orb. All imperfections leave behind, Assume your ancient frame once more, Each limb and sense you had before, From every earthly taint refined. And now shine with glory forth bright, With intenser, nobler;</p>
+<p>blest life With large capacity taste fuller measure delight. Ideals which in humble wise You worshiped HERE with doubt and awe Shall THERE withdraw darkening veil Which their glory from your hid eyes. is now become to your All that obscure plain shall expanded</p>
+<p>Deva, means faculties.</p>
+<p>ideal, literally<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">4</a></sup></p>
+<p>“ Let The above rejoin the is a rendering.</p>
+<p>free life</p>
+<p>The Vedic age believed body/* says the text.</p>
+<p>was not although death, that faith forbirth after</p>
+<p>There</p>
+<p>Rig prayer mulated for until later. immortality “ in undecaying worlds wherein the light is set, and everlasting lustre shines” of heaven</p>
+<p>(9,113).</p>
+<p>9. Wedding</p>
+<p>Bells</p>
+<p>From the gloomy to the gay, from burial to bridal, from funeral rites to wedding bells!</p>
+<p>Before the Vedic parental home, her guardian-spirit, bride left virginity, was humorously asked to leave spirit of his ward younger future alone, attend her sisters; they too need suitable husbands:</p>
+<p>Away from here!</p>
+<p>girl has found a this husband.</p>
+<p>Look in Aryan homes out for other daughters,</p>
+<p>And leave the willing bride with her fond bridegroom. The brahmin then exhorts the blushing bride:</p>
+<p>Enter new your home, household's mother,</p>
+<p>The lady-matron of your gathered people! The groom grasps her hand with the prescribed words:</p>
+<p>that we may gain good grasp your hand fortune,</p>
+<p>And jointly reach old age, a hundred winters.</p>
+<p>More hundred autumns.”</p>
+<p>archaic Literally, passages give the normal span of life as sata hima, a hundred snowdrifts or winters which means a hundred</p>
+<p>Hoary tradition locates the Vedic ancestry years.</p>
+<p>" sata hima ”</p>
+<p>Latin are colder climes.</p>
+<p>affinities " centum ”</p>
+<p>“ hiems</p>
+<p>French cent hiver. Himalay means wintry abode.</p>
+<p>As recollections of ice glaciers and faded from snow, polar bears, Hindu the word winter was replaced by mind,</p>
+<p>" fourteen days ”</p>
+<p>America have tumn, just supplanted old-fashioned fortnight, likewise reminiscence of the Arctic way of reckoning by nights, moons and winters.</p>
+<p>mounts</p>
+<p>Vedic bride next nuptial car which for the occasion.</p>
+<p>In fragrant is specially built timber the newly-weds ride to their home where another priest receives and blesses them before the consecrated hearth; god Agni is to witness their family union and brahmin domestic happiness.</p>
+<p>chants with lifted hands:</p>
+<p>Be never parted, dwell ye here, of human</p>
+<p>Reach full span life,</p>
+<p>With sons and grandsons sport and play.</p>
+<p>the young wife to nag or be is warned, not Finally shrewish wife and gentle-tempered.</p>
+<p>obedient bear to your husband</p>
+<p>Revere the gods, heroes,</p>
+<p>Bring blessings on your home by innate sweetness.</p>
+<p>Gambler’s Plaint</p>
+<p>Gambling and betting are not peculiar to our age,</p>
+<p>The tenth Rig cycle has but are as old as mankind.</p>
+<p>“ Gambler's a song under the caption</p>
+<p>Plaint ”.</p>
+<p>away from poor cannot keep club-house fool dance-hall and gaming-house as (sabha) which was</p>
+<p>Vedic club-men played cards nor well.</p>
+<p>neither billiards, but dice-berries tempt the gambler;</p>
+<p>dice. he cannot resist, and despondent:</p>
+<p>feels</p>
+<p>Last month ye waved and nodded on nut-tree,</p>
+<p>Ye now bewitch me on the spreading dice-board.</p>
+<p>Your eyes laugh merrily like foaming mead-cups,</p>
+<p>Prepared with milk, wild honey and sweet woodruff.</p>
+<p>tipplers did not know beer or wine, but drank Vedic</p>
+<p>The honey-intoxicant place of our mead.</p>
+<p>took cocktail and highball.</p>
+<p>At noon</p>
+<p>I promise not to play at night-time.</p>
+<p>But then my boon-companions will desert</p>
+<p>The music of the dice thrills and enthrals like a lover to his sweetheart.</p>
+<p>steal forth gambler game-house hurries musing;</p>
+<p>Tonight I'm sure to win</p>
+<p>! he thinks elated.</p>
+<p>the brown dice cruelly oppose him,</p>
+<p>Alas!</p>
+<p>He leaves his earnings at the gaming-table.</p>
+<p>Rush For Wealth</p>
+<p>The Vedic age was as mad after name and fame and money but payment was made our own,</p>
+<p>" Running kind than kine rather coin.</p>
+<p>after cows " may be freely rendered “ rush for wealth."</p>
+<p>Many brahmins wanted law, practised rich clients; army men looked out for wives from wealthy medical influential clans, profession</p>
+<p>" The ways of men wished for important cases.</p>
+<p>are hums our young but poet, motives different,"</p>
+<p>their purposes they are mill-grinders alike, medicine-men, poets.</p>
+<p>priests satire little</p>
+<p>Karur means aham, begins:</p>
+<p>“karur poet creative mind cr-eating, poet. literally</p>
+<p>Karur aham bhishag, tato I am a poet, and father is a bhishag or medical practitioner.</p>
+<p>Upala-prakshini nana, mother is a mill-grinder; she grinds meal on an upala</p>
+<p>Indian women still operate the quern or or millstone.</p>
+<p>Vedic enjoyed hand-mill.</p>
+<p>Their considersisters liberty and but had to do able measure latitude, household such as spinall the necessary drudgery, ning and weaving, cooking and grinding.</p>
+<p>Tato bhishag,</p>
+<p>Upala-prakshini nana.</p>
+<p>a medicine-man, and nana Tata mill-grinder.</p>
+<p>the Sanskrit for daddy and mamma, Tata and nana,</p>
+<p>Spanish ninyo, mother's boy. are babies'</p>
+<p>talk like The two words nursery, and the whole savor of ditty reads vaudeville snatch like orilittle ginal.</p>
+<p>The carpenter desires a smash,</p>
+<p>The medicine-man fractured bone.</p>
+<p>And brahmins wealthy patronage.</p>
+<p>Karur aham, tato bhishag,</p>
+<p>Upalaprakshini nana,</p>
+<p>Dad leech, and</p>
+<p>I weave is a songs,</p>
+<p>The mater grinds meal in a quern, all have various thoughts and plans.</p>
+<p>wants smith customers, village</p>
+<p>Horses a light car, frogs a pool,</p>
+<p>We show our diff’rent ways.</p>
+<p>skill the meaning There controversy about considerable the much poem;</p>
+<p>were short disputed verses perhaps sung at a Vedic masque.</p>
+<p>Masques</p>
+<p>Ve d burst</p>
+<p>Prior spring's advent, equinoctial gales massive monster clouds which overhang through gloomy aided by his shock sky.</p>
+<p>Indra, troops, fray, and maruts, kills the winter-giant in the vernal sets the cloud-jailed showers</p>
+<p>Rain refreshes the free.</p>
+<p>and makes golden soma-herbage uplands, fertile grow, the elating forerunner of the purple vine. dic masques were performed</p>
+<p>Spring</p>
+<p>Festival, and ended with a som-libation offered to Indra whose were reckoned equal drinking-bouts his battlefeats. 1</p>
+<p>Mead was prepared from som,</p>
+<p>Avestic haom, a juicy</p>
+<p>German means</p>
+<p>“seim"</p>
+<p>herbal herb.</p>
+<p>honey-fluid, sap, grape</p>
+<p>Greek cognates bear the Iranian</p>
+<p>Hyes, juice.</p>
+<p>initial.</p>
+<p>is nursed by the hyads the exhilarating spirit of grape, skit, with a our poetic possible that quite was calling on dramatic invocation</p>
+<p>Indra, refrain it was meant for a pageant or for a fruitful year.</p>
+<p>scaffolding might have been setting and masque, follows.</p>
+<p>The karu, being spokesman and precentor, leads who storm-gods in golden chorus are clad breastplates and shining armor.</p>
+<p>tread gleaming sword-dance in honor of their captain Indra. spokesman then introduces</p>
+<p>Tata six stage celebrants. and Nana represent the senescent season, the barrenness of the dying year;</p>
+<p>fertility of the the resourceful new year sounds the the aged couple.</p>
+<p>death-knell smith and next appear medicineare village man.</p>
+<p>one fashions and creates, other heals by charm</p>
+<p>Both chant.</p>
+<p>signify productive enter two mumenergy.</p>
+<p>Last restorative all mers, capped with a horse's and</p>
+<p>Leapfrog's head.</p>
+<p>a messenger frog, croaks fruitful rain, spring.</p>
+<p>of may and Hobby-horse, decked with bunsprigs ting, prances gaily.</p>
+<p>six masqueraders,</p>
+<p>All</p>
+<p>Tata Nana, Smith and Leech,</p>
+<p>Bull-frog and Hobby-horse, are wreathed with leaves, and fresh green sing chorus all have diff'rent thoughts and plans,</p>
+<p>And show our in various ways.</p>
+<p>skill in the cold and humid winter rain-stars, and lies lifeless</p>
+<p>Bacchus months;</p>
+<p>sacred revives spring.</p>
+<p>light out Vedic northern procreated pressed light lore, soma. (suta)</p>
+<p>like</p>
+<p>Spokesman</p>
+<p>(karu):</p>
+<p>I sing.—This old man is a leech.</p>
+<p>The mater fills the quern with grain.</p>
+<p>The ways of men are different.</p>
+<p>Chorus</p>
+<p>Pour forth for Indra sparkling som</p>
+<p>Spokesman to the mummers):</p>
+<p>(pointing</p>
+<p>The carpenter desires a smash.</p>
+<p>The medicine-man a fractured bone, village smith rich customers.</p>
+<p>Leap-frog, jump hobbyhigh!</p>
+<p>prance, horse Poor Tata and Nana have been given rough treatment</p>
+<p>New-year young inclement season</p>
+<p>But the medicine-man battered, bruised and expiring. rejuvenates old pop and grannie;</p>
+<p>his leechcraft transof budding May. forms them children blithe</p>
+<p>Masque taken;</p>
+<p>collection close showman gratefully acknowledges the donations.—The</p>
+<p>Vedic diverges widely, interpetation of lyrics its infancy. still in</p>
+<p>See the last note to " Marionettes and Pantomimes "</p>
+<p>author’s</p>
+<p>Indian Theatre.</p>
+<p>The Jungle Fay</p>
+<p>From</p>
+<p>The subjoined nature romance!</p>
+<p>satire song, dainty and romantic, needs interpretative music. Setting and situation are simple enough.</p>
+<p>wood, anxious farmer, belated homestead reach before his his nightfall.</p>
+<p>loses way in the dense aranya or forest, and feels bewildered.</p>
+<p>Vedic was age each superstitious tree meadow, brook wood, seemed with elves alive</p>
+<p>The aranya was fabled to be haunted by and fairies.</p>
+<p>fay, and the aranyani or jungle to her loving protechero commends tion our timid as a devout his soul, Catholic might cross himself, and mutter an Ave Maria</p>
+<p>The song begins: under similar circumstances.</p>
+<p>Aranyani, aranyani!</p>
+<p>0 jungle o jungle fay, fay, is the homestead of my kin?</p>
+<p>Where</p>
+<p>You too seem lost mid forest trees,</p>
+<p>1 wonder if YOU are afraid?</p>
+<p>The cuckoo's call awakes response</p>
+<p>From feathered throats on waving boughs.</p>
+<p>The wild and joyous woodland notes</p>
+<p>Delight the happy jungle fay. Belated wand'rers in the wood Can see nightfall wondrous sights:</p>
+<p>grazing kine.</p>
+<p>far-off village, And timber hewn by unseen hands. They hear the wailing and the moan Of the creaking felled giant, carts.</p>
+<p>flit across the. mind Strange fancies When darkness falls on rustling trees. The wood-fay never harms soul, Unless she is provoked to wrath. She lives on cool and luscious fruit. And rests on a soft couch of moss. Fragrant with many a spice is she, Berry and herb grow lavishly. My song extols jungle fay. Refuge and mother of shy deer.</p>
+<p>Folk-Poetry Folk-songs were as popular in Vedic times as in the Homeric age.</p>
+<p>There is a snatch of a plowman’s song in the Rig collection:</p>
+<p>let the plowshare furrow the dark Merrily sod!</p>
+<p>let the plowboy drive his oxen! Merrily A peasant-lass, waiting for her lover, mutters a slumber-charm:</p>
+<p>Sastu mata, sastu pita,</p>
+<p>Sastu swa, sastu vispatih!</p>
+<p>mother,</p>
+<p>Sleep, sleep,</p>
+<p>Sleep, father, sleep!</p>
+<p>Watchdog sleep!</p>
+<p>household, sleep!</p>
+<p>Slumber deep, fall asleep! The same sentiment swayed Lord William's ladybird, Ellen:</p>
+<p>The knight's to the mountain, bugle wind;</p>
+<p>to greenwood lady's</p>
+<p>Her garland to bind.</p>
+<p>The bow'r of Burd</p>
+<p>Ellen</p>
+<p>Has moss on the floor,</p>
+<p>That the step of Lord William silent and sure.</p>
+<p>15. Even</p>
+<p>Song is an Even from</p>
+<p>Vedic contribution lyrics last Song;</p>
+<p>word-painting again rich waits for descriptive music.</p>
+<p>The day draws in, night spreads her wings.</p>
+<p>The goddess with a thousand eyes,</p>
+<p>Adorned in star-embroidered robe.</p>
+<p>Queenly, majestic, she dispels</p>
+<p>Her younger sister's rosy tints;</p>
+<p>The gloaming pales before the night.</p>
+<p>Immortal your night!</p>
+<p>blaze silver hill and lowland far and wide:</p>
+<p>Fills</p>
+<p>Chase gloom and darkness from the land!</p>
+<p>night! you</p>
+<p>Blest approach;</p>
+<p>silently seek our welcome resting-place,</p>
+<p>As birds fly home to their warm nest.</p>
+<p>Each villager now goes to rest, kine and wild</p>
+<p>All living things, fowl,</p>
+<p>E'en restless eagles go rest.</p>
+<p>The herds are in shed and pen, safe</p>
+<p>Goddess, keep wolves and thieves away, till morn.</p>
+<p>Protect gracious night,</p>
+<p>The Arctic Nest</p>
+<p>Goddess, keep wolves and thieves away!</p>
+<p>the Aryans</p>
+<p>Punjab, migrant Before entered herdsmen had contend, with prowprairie-wolves, ling round their primitive homesteads in more northern as Khiva or Merv, latitudes such between</p>
+<p>Aral lake and Afghanistan. Mount Meru, sacred in Sanskrit has been the mountainous located fancifully lore, two homonyms have</p>
+<p>Merv, but tracts south of in common. nothing safer conjecture aligns Arctis with the fabled mountain where the sun (Vishnu)</p>
+<p>rises seven-starred Wain, year, and where once</p>
+<p>Meru never fading Great</p>
+<p>Bear, suggests sets. miniscence of frozen skies, swept by boreal storms (the mad maruts), and of the north pole itself.</p>
+<p>The Hindu tableland, haunted by ravedescent from the</p>
+<p>Iranian is now nous wolves,</p>
+<p>But generally accepted. moter conception that glaciation once chilled the polar drove man that rock nest, floods drift-ice shelters where prehistoric Aryans had to fight with the</p>
+<p>And yet there still flouted as untenable. cave-bear, time when Aryans were cavemen. must have been They wielded crude stone-axes, and grappled with the grim both parties displaying savage strength.</p>
+<p>grizzly,</p>
+<p>The cataclysm, traditionally known as the deluge, narrated</p>
+<p>Genesis event.</p>
+<p>Tilak, far-off brilliant Hindu astronomer and archaeologist, has read the Rig Veda.</p>
+<p>These recollections of Arctic into life fame won certainly re-echo ancestral</p>
+<p>Iran. lyrics But breath away when almost takes one’s</p>
+<p>Tilak that Rig conditions which atmospheric depicts insists</p>
+<p>The northern can only the aurora relate borealis.</p>
+<p>sky light suffuses</p>
+<p>Arctic clear transparent like</p>
+<p>The green-edged fan across veil.</p>
+<p>tiptoes silently wide horizon; subdued tints of the soft afterglow coax</p>
+<p>" Great gleaming star-groups.</p>
+<p>brightest Bear ”, named after the polar bear or ice-bear which</p>
+<p>The Rig Veda describes once confronted the Aryans. how sparkling darts of milky white begin to dance and in mad frolic, like daintiest prance, to leap and bound, playing hide-and-seek mild moonlight. elves The skies ring out a sudden symphony ia radiant hues. Cream, yellow, drifting, span in red, gold, silver, all celestial panorama motion swaying swift like gay-lined every curtain, fold.</p>
+<p>A throb, a sudden glimmer fair!</p>
+<p>a sob,</p>
+<p>And magic-like</p>
+<p>The nebula has vanished thin air.</p>
+<p>Spent are the shafts of the ethereal pike.</p>
+<p>(Aagard)</p>
+<p>Vedic name trimmed Saptarksh, saptarshi,</p>
+<p>The word is derived from Sanskrit for the Great Bear.</p>
+<p>(seven) and riksha sapta</p>
+<p>(bear), but popularly connoted with since polar bears are absent from rishi</p>
+<p>(seer), from they</p>
+<p>Septentrion, India are classical soil. dipt and maimed for the same reason, signifies "north'</p>
+<p>Arktos, the Greek form riksha, has three as well. meanings:</p>
+<p>hence bear, great bear, north;</p>
+<p>arctic northern.</p>
+<p>compounded northern of nitrogen light this explains the green-edged fan.</p>
+<p>eleccrystals;</p>
+<p>sunrays brings out green inherent tints tricity</p>
+<p>When the crystal flakes which flock in the upper air. sun bombards these dancing specks of dust, the aurora dust accounts borealis appears.</p>
+<p>Crystalline also for the blue color of the sky.</p>
+<p>may sumfascinating theory thus</p>
+<p>Tilak's zone was marized.</p>
+<p>antediluvian times polar habitable, and tenanted by man.</p>
+<p>Elemental upheavals shape condigeological climatic altered</p>
+<p>Throughout aeons one tions of this changeable earth. terrestrial revolution succeeded another.</p>
+<p>last Ice Age catastrophic thaw came.</p>
+<p>melted.</p>
+<p>Glaciers was followed by a deluge.</p>
+<p>The flood forced the Aryan</p>
+<p>From where now Spitzgerm-man to migrate south.</p>
+<p>may seas he have pushed on to bergen rises in icy Finnish swamps, and the amber-yielding littoral of even mother Lithuania;</p>
+<p>further south</p>
+<p>Volga's sleepy shores and the breezy slopes of Caucasus.</p>
+<p>But</p>
+<p>When is modern geography.</p>
+<p>history dawns, this all Aryan</p>
+<p>Urals and found between the troglodytes are from Carpathian</p>
+<p>Mountains,</p>
+<p>Baltic</p>
+<p>As butterflies emerge from the chrysalis, Caspian Sea.</p>
+<p>pastoral modes primitive hunters adopted these and began</p>
+<p>Then bulldog raise cattle.</p>
+<p>fights life, ensued over tenure best grassland.</p>
+<p>was upshot</p>
+<p>Indo-European ultimate split spread; the Aryan migration and linguistic distribution over India and Europe.</p>
+<p>Transcending the Stars An ancient Norse scald speculates on primeval chaos:</p>
+<p>Twas time’s first dawn</p>
+<p>When naught yet was,</p>
+<p>Nor time nor sea</p>
+<p>Nor rolling wave.</p>
+<p>Earth was not there</p>
+<p>Nor heaven above,</p>
+<p>Naught save a void,</p>
+<p>A yawning gulf,</p>
+<p>But verdure none.</p>
+<p>(Edda,</p>
+<p>Voluspa). A Vedic bard enlarges on the thought of chaotic conyawning changed fusion, declares that desire</p>
+<p>The throb of eternal life made chaos to cosmic order.</p>
+<p>“ appearance ”</p>
+<p>non-reality).</p>
+<p>(asat;</p>
+<p>literally its phenomena hidden; manifest mirror reflects</p>
+<p>" reality ”</p>
+<p>Sages between discriminate create</p>
+<p>(sat). sat and asat; they alone see Being entangled in non-</p>
+<p>Name after name has been bestowed by priest being.</p>
+<p>poet ultimate pair opposites this</p>
+<p>God compound universe nature, spirit shadow, boundless and substance matter, essence and semblance, sat and asat: finite,</p>
+<p>When naught yet was,</p>
+<p>No change, form,</p>
+<p>Nor sky nor air,</p>
+<p>Nor day nor night,</p>
+<p>Dark covered dark.</p>
+<p>Then rose desire,</p>
+<p>The primal seed create.</p>
+<p>life</p>
+<p>Sages who search</p>
+<p>Deep in their hearts</p>
+<p>Know that</p>
+<p>Desire which links</p>
+<p>Sat and</p>
+<p>(Rig asat.</p>
+<p>129). Extremes touch each other.</p>
+<p>Rig lyrics take the loftiest the same time transcendentalism, flights dip primitive cave-dwellers.</p>
+<p>into life span, and bewhole covers a vast collection historic yoAd that arctic calendar and gives glimpses documenting seasonal thus riddling festivals, cords of paleolithic rocks.</p>
+<p>Anthology</p>
+<p>The above Rig quotations are taken from various</p>
+<p>Jungle Fay and Even Song have translations;</p>
+<p>been paraphrased by entire Rig author.</p>
+<p>treasure of song is divided in ten each cycles, sacred ring or a hundred sub-rondo comprising about lyrics. joined eighteen are commended for a first reading:</p>
+<p>Sunrise 1,115</p>
+<p>Morning Chant 1,124</p>
+<p>Forgive our</p>
+<p>0 Varuna! 2.28 sins,</p>
+<p>Children</p>
+<p>Bharatas pass 3,33 safely across the divided waters</p>
+<p>Plowman’s Song 4,57</p>
+<p>His works praise him 5,85 shall</p>
+<p>Fighting in Iran 6,27 the Ten</p>
+<p>Thanksgiving for victory after 7,83</p>
+<p>Kings’</p>
+<p>Battle</p>
+<p>The Earth is the Lord’s 7,87</p>
+<p>Nature Riddles 8.29</p>
+<p>Rush for Wealth 9,112</p>
+<p>Funeral Dirge 10,18</p>
+<p>Gambler’s Sorrow 10,34</p>
+<p>Marriage Rite 10,85</p>
+<p>Humorous Reflections of a Herbalist 10,97</p>
+<p>Even Song 10,127</p>
+<p>When naught yet was 10,129</p>
+<p>The Jungle</p>
+<p>Fay. 1 10,146 into German by</p>
+<p>18 have been All translated</p>
+<p>Hillebrandt (Gottingen,</p>
+<p>1913;</p>
+<p>152 pages).</p>
+<p>MATTER AND SPIRIT The fate and fortune of graziers as well as farmers largely determined by freaks and nature’s fancies.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0058.jpg" alt="Page 58 of the scan: a picture, a plate or a page with little text." loading="lazy" width="506" height="778">
+<figcaption><strong>Scan page 58.</strong> Page 58 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 23–58 of the <a href="https://archive.org/details/in.ernet.dli.2015.22639">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p24-1">
+<p>expresses rush and rhythm, glow and</p>
+<p>glee, dance and Akin song.</p>
+<p>is riksha,</p>
+<p>the glossy grizzly or white polar bear.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Loyal, noble, true ”, pedlar to an Aryan or friend.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Aryan ”,</p>
+<p>rendering</p>
+<p>given</p>
+<p>is a choice the</p>
+<p>usual</p>
+<p>When</p>
+<p>dominant afterthought-</p>
+<p>the</p>
+<p>joint-households began</p>
+<p>they</p>
+<p>as homesteads</p>
+<p>selected</p>
+<p>isolated</p>
+<p>settle,</p>
+<p>family by spots</p>
+<p>the wilderness,</p>
+<p>each</p>
+<p>itself, near a</p>
+<p>By slow wood</p>
+<p>or stream</p>
+<p>or on</p>
+<p>the</p>
+<p>degrees</p>
+<p>hillside. farming and villages sprung up in north-western India.</p>
+<p>depends largely on</p>
+<p>Pastoral</p>
+<p>th^ clemency</p>
+<p>life</p>
+<p>rainfall make the</p>
+<p>and disfavor</p>
+<p>Sunshine</p>
+<p>nature.</p>
+<p>A sudden hailgreen grass grow, and provide fodder. storm might decimate or destroy a whole herd;</p>
+<p>cattle,</p>
+<p>A parallel case of semasiology</p>
+<p>is Latin hos-tis (enemy) which</p>
+<p>recurs</p>
+<p>English</p>
+<p>trade expanse</p>
+<p>changed</p>
+<p>gues-t; hostility</p>
+<p>hospitality.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>god.”</p>
+<p>What luminary, then</p>
+<p>are pagan</p>
+<p>gods</p>
+<p>but</p>
+<p>idols and personified</p>
+<p>ideals? The good</p>
+<p>that you performed on</p>
+<p>earth. Each noble impulse,</p>
+<p>selfless deed, Shall THERE</p>
+<p>its ample meed,</p>
+<p>receive And</p>
+<p>shall determine your new</p>
+<p>birth.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="hindu-settlements.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. HINDU SETTLEMENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. HINDU SETTLEMENTS
+</div>
+</div>
+</a>
+<a href="matter-and-spirit.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. MATTER AND SPIRIT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. MATTER AND SPIRIT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
