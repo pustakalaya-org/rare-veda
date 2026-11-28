@@ -1,0 +1,973 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-b24864882-text/contents.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>CONTENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Arctic home in the Vedas (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-arctic-home-in-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ARCTIC HOME IN THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="contents.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX TO CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-vedic-passages.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF VEDIC PASSAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-the-avestic-passages.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF THE AVESTIC PASSAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="contents">CONTENTS<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h1>
+<h2 id="contents_1">CONTENTS<a class="headerlink" href="#contents_1" title="Permanent link">&para;</a></h2>
+<p>The Historic Period—Preceded by myths and traditions—The Science of Mythology —Fresh impulse given to it by Comparative</p>
+<p>Philoand languages —The logy—Unity of Aryan races system of intheory of Asiatic Home—Recent terpreting myths, and the dis-</p>
+<p>ArcbaBology —Requiring coveries in Geology and revision of old theories—^The unintelligible—New key to</p>
+<p>Vedas still partially discoveries —The Ages of supplied by recent their interpretation Iron, Bronze and Stone—Represent difEerent stages of civilization times —The Ages in Prehistoric not necessarily synchronous in different countries—Distinction between Neolithic and Paleolithic, and Old Stone Age —^The Geological or New eras and periods —Their correlation with the three Ages of Iron, Bronze and Stone —Paleolithic Age probably inter-glacial —Man in Quarternary and Tertiary eras —Date of the Neolithic Age —5000 B. C. from lake-dwellings —Peat-mosses of Denmark—Ages of</p>
+<p>Oak and</p>
+<p>Beach, Fir—Date of the</p>
+<p>Paleolithic or the commencement of the Postperiod —Different Glacial</p>
+<p>European and American estimates geologists —Freshness of fossil deposits in Siberia—Favours American estimate of 8000 years —Neolithic races —Dolicho-cephalic,</p>
+<p>Brachy-cephaitc—Modern from</p>
+<p>European descended races them —Controversy as to which of these</p>
+<p>Primitive represent the Aryans in Europe—Different views of German and French writers —Social condition of the Neolithic races and the primitive Aryans —Dr. Schrader’s view—Neolithic Aryan race in Europe cannot be regarded as autochthonous —Nor descended from the Pala3olithic man —The question of the original Aryan home still unsettled.</p>
+<p>PAGE</p>
+<p>Tub</p>
+<p>Glacial</p>
+<p>Period. Geologic il cliinnte —Uaiforin and ages —Duo to difgontle in early wiiter —Climatic distribution of land and ferent changes in the Quarternary era —The Glacial epoch — Its existence undoubtedly proved —Extent glaciation —At least two</p>
+<p>Glacial periods — land —Mild and Accompanied elevation depression regions —Various climate even in the genial inter-glacial</p>
+<p>Arctic theories regarding the cause of the Ice Age stated—Lyell’s theory changes—Showing of geographical long duration of the</p>
+<p>Glaciai period —Croll’s theory —Effect of the precession of the equinoxes intensity of seasons—The cycle of 21,000 the duration years —The effect enhanced by the eccentricity of the earth’s orbit — Maximum difference of 33 days between the duration of sumwinter —Sir mer and regarding the</p>
+<p>Itobert</p>
+<p>Ball’s calculations hemisphere in summer and winter average heat received by each —Short and warm summers and long and cold giving winters, epoch—Dr.</p>
+<p>Croll’s extraordinary estimate</p>
+<p>Glacial rise</p>
+<p>Glacial epoch —Based on the maxigarding the the duration mum value of the eccentricity of the earth’s orbit—Questioned by geologists—Sir</p>
+<p>Ball’s and Newcomb’s astronomers and</p>
+<p>Robert evidenceview —Croll’s estimates inconsistent with geological Opinions of Prof, Geikie and Mr. lludleston—Lon duration of the Glacial period —Summary of results</p>
+<p>III.</p>
+<p>The</p>
+<p>Arctic</p>
+<p>Regions.</p>
+<p>early times —Probable also a Circum-polar continent in Existence of the time—Necesperiod —Milder climate in the [ntcr-glacial sity of examining Vedic Myths —Difference between</p>
+<p>Polar and circumpolar characteristics —The precession of the equinoxes used as chronometer in Vedic chronology —Characteristics of the North hemisphere—Spinof the celestial</p>
+<p>The horizontal motion Pole ning round of the stars without rising or setting —The Sun rising each —Aurora</p>
+<p>South —A day and a night of six months the and long morning fortnightly moonlight, Borealis—Continuous</p>
+<p>PAGI evening twilights—Dawn lasting from 45 to 60 days—The Polar year —The darkness of the Polar night reduced only to two, or two and a half, months —Dr. Warren’s description of the Polar davn with its revolving splendours—Characteristics of regions to the South of the North Pole—Stars moving<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">1</a></sup></p>
+<p>PAGE darkness —Similar Greek dicates period total traditions —Norse Twilight of the Gods —The idea of half-yearly day and night of the Gods thus proved to be not only</p>
+<p>Indo-Iranian, but Indo-Germanic —A sure indication of an original Polar home.</p>
+<p>CHAPTER V.</p>
+<p>The</p>
+<p>Vedic Dawns.</p>
+<p>in the Rig-Veda—The Deity fully Dawn-hymns the most beautiful personification —First described, unobscured by hints about the long duration of dawn —Recitation of a thousand verses, or even lasts —Three or the dawn the whole</p>
+<p>Rig-Veda, while long dawn —^The same infive-fold divison of the dawn —Both imply a ferred from the two words Ushas and Vyushli —^Three Rig-Vedic hitherto misunderstood, discussed — long dawns, passages about appearance of days between the Long several first interval light and sunrise—Expressly mentioned in the Rig-Veda, VII, 76,<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">2</a></sup></p>
+<p>PAOK</p>
+<p>Long Dav and Long</p>
+<p>Night.</p>
+<p>night—Vritra long living in Indepcadcnt evidence about the long darkness —^Expressions or long night long darkness denoting darkness —Prayers to reach safely the end of Anxiety to reach night —A night, other boundary of which the the other end according to the Atharva Veda —The Taittirlya was not known due to fears entertained Samhita, explains that these prayers were by the ancient priests that the night would not dawn —Not caused</p>
+<p>Sayana—Description of supposed nights as by long winter days and nights in the Kig-Veda —Divided into bvo typical pairs viritpe —Viruiie means<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">3</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">4</a></sup></p>
+<p>PAGE —Evidence from literature —The families of sacrificers sacrificial in primeval times —Called</p>
+<p>‘ our ancient fathers in the Rig-Veda —Atharvan and Aiigiras traced to Indo-European period —Navagvas and Dashagvas, the principal species of the Aiigirases—Helpfight with Vula —They ed Indra in his finished their sacrificial months —The sun dwelling darkness —Ten session ten months’ sacrifices indicate only ten months of sunshine, followed by the long night —Etymology of Navag-a and Dashagva —According to SHyana the words denote persons sacrificing for nine or ten months —Prof.</p>
+<p>improbable —The ad-</p>
+<p>Lignana’s explanation jective Viriqjas applied to the Aiigirases—Indicates other varieties of these sacrificers —Saptagu, or seven Hotris or Vipras —Legend of pirghatamas —As narrated in the MahabhArata —A protege of Ashvins in the Rig-Veda —Growing old in the tenth yuqa—Meaning of yuga discussed —MdnushA yuyd means<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">5</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">6</a></sup></p>
+<p>PAGE practice —Plainly indicates an ancient sacrificial was au ancient year of ten months —Comparison with the old Eoman year of ten months or 304 days—How the rest of 360 days were disposed of by the liomans not yet known —They represented a long period of legend of the Dashagvas —Thus leaddarkness according to the theory —Prof. Max</p>
+<p>Muller the threefold ing to the</p>
+<p>Arctic nature of cows in the Vedas —Cows as dawns rain and animals, in the Rig-Veda—Ten months’ Cows’ walk thus means or days and nights —350 oxen the ten months’ duration of ordinary days of Helios —Implies a night of ten days —The stealing of Apollon’s oxen by Hermes —Cows stolen by Vritra in the Vedas—Represent the stealing of day-cows thereby causing the long night—Further the Vedas —Classification of the Somaevidence from sacrificial and Ahina —A sacrifices—DifEerence between Ekdha hundred nightly sacrifices—Annual Sattras like the Gavdm-ayanam —Motherein —Other modificadel out-line or scheme ceremonies tions of the same —All at present based upon a civil year —But lasted for ten months in ancient times —Night-sacrifices now inday-sacrifices —The reason why the former excluded amongst nights is yet unexplained —Appropriately actend only over 100 counted for on the Arctic theory —Soma juice extracted at night sacrifice even now —The in the Ait-j-dtra, or the trans-nocturnal</p>
+<p>Rdtri Sattras were the analogy applied to other night- sacrifices sacrifices of the long night in ancient times—Their object —Soma to help him</p>
+<p>Indra exclusively offered his fight libations against Vala —Shata-rdtra represented the maximum duration of the long night —Corroborated by Aditi’s legend of seven months’ sunshine —Explains why Indra was called Shata-kratu in the Puranas —The epithet misunderstood by Western scholars —Similarsacrifices —The and Ashvamedha between Soma ity epithet in the Ve- Shata-kratu, unlike other epithets, never paraphrased das —Implies that it was peculiar or proper to Indra—Dr. Haug’s view that kratu means a sacrifice in the Vedas —Hundred forts or imrah (cities) of Vritra —Explained as hundred seats of darkness or nights —Legend of Tishtrya’s fight with Apaosha in the Avesta</p>
+<p>Vritra —Tishtrya’s —Only a reproduction fight with</p>
+<p>Indra’s as lasting from one to a hundred the fight described nights Avesta —Forms an independent corroboration of hundred nightly sacrifices —^The Soma phrase sato-karahe found in the Avesta —^The meaning and nature of Ati-rdtra discussed —Means a trans-nocturnal Soma sacrifice at either end of the long night —Production of the cycle of day and night therefrom —Hence a fitting in-</p>
+<p>Satlras —Marked the troduction to the annual close of the long period of sunshine —Satlra, Atinight and the beginning of the rdtra, night-sacrifices and Ali-rdtra again thus formed the yearly round of sacrifices in ancient times —Clearly indicate the existence the ancient year —Ancient of a long darkness of 100 nights in sacrihcial system thus corresponded with the ancient year —Adap to the new home efEected by the Br^hmanas, tation of both like</p>
+<p>Calendar —The importance of Numa’s reform in the old Romen the results of sacrihcial evidence</p>
+<p>Myths— The</p>
+<p>Vedic</p>
+<p>Captive Direct evidence for the Arctic theory summed up —Different nature of evidence —Schools of m)rthological</p>
+<p>Mythological the interpretation —The naturalistic or the Nairukta school —Its theories—^The it —^The Storm theory, Dawn theory and the myths explained by Indra and Vritra —The Vernal theory, the Ashvins’ exploits —Vritra’s legend usually explained by the Storm theory —Simultaneous effects of Indra’s conquest over Vritra—The release of waters, the of the dawn and the production release of cows, the recovery the sun —Vedic authorities in support of their simultaneous character —Passages place and the time of the conflict —^The simultaneous relating the Dawn or the unexplained by nature left Storm theory —Battle not fought in the atmosphere above, as imseason —Misinterplied by the Storm theory —Nor in the rainy pretation of words like/;ar«aia, girt, adri, (tc.—The Storm theory necessary —The in every respect —New explanation inadequate explained —^They waters are celestial nature aerial real waters, and not the waters of rain —Vedic bards knew of a region earths’ —^The contrary view of Wallis<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">7</a></sup></p>
+<p>PAGE</p>
+<p>The sun stop- Express passages froni the Avesta to that efiEect ping for a long time in waters—Avestic passages in support thereof —Its efEect on the disposal of corpses —Darkness synchronous</p>
+<p>Its long durawith the cessation of the flow of waters in winter tion —Cosmic circulation of waters in other mythologies</p>
+<p>Express that the tight with Vritra was annual and fought texts showing in winter —Inexplicable except on the Arctic theory</p>
+<p>The exact date of Indra’s fight with Vritra preserved in the Eig-Veda —The meaning of chatvdrimsJiydm sharadi explained —Shamhara real of Sharad —Denotes the commencement found on the 40th day of the long night —Vedic passages shewing Sharad to be the last season of sunshine —Paleogra^rhical evidence for reckoning time seasons —Similar</p>
+<p>•—100 autumnal</p>
+<p>Avesta reckoning in the of the watery demon with ice exforts of Vritra and the killing plained —^The seven rivers released by Indra —Cannot be terrestrial, nor the rivers of the Panjaub —The interpretation of</p>
+<p>Western scholars examined and rejected —The between the connection pointed out —The origin of the seven rivers and the seven suns in the Avesta —Probably phrase Hapta-hindu a transference of in the new home — Vritra’s an old mythological name to a place in origin —Captive yearly waters represent the legend</p>
+<p>Arctic light and the darkness in the ancient</p>
+<p>Arctic struggle between</p>
+<p>233</p>
+<p>Vedic Myths—The</p>
+<p>Matutinal</p>
+<p>Deities. Vernal theory and the legends of the Ashvins—The part played by the Ashvins in the struggle for waters and light—Intelligible only on the Arctic theory—^Their exploits and legends—Saving or rejuverescuing from nating, the ocean, or restoring the eye-sight or</p>
+<p>Atri, Vandana &amp;c.—All light, to Chyavina, Rebha, Bhujyu, daily dawn or plained at present as referring to the rescue of the of the winter sun—But the the vernal restoration of the powers theory fails to explain references to blindness or darkness veral legends—Nor does it account for the duration of the distress of the Ashvins’ proteges—Nor of the place of the character for saved—Bottomless from which proteges were distress the dark ocean really means the nether world—A bowl with bottom up and mouth downwards indicates the inverted hemisphere of the Hades—Legend of</p>
+<p>Rijrashva—The slaughter of a hundred sheep represents the conversion a hundred days into so many nights stoiy of Saptavadhri or the seven-eunuch, praying for safe delivery after ten months of gestation—Remains unexplained up to the present—The interior of heaven earth is conceived in the womb the eda in which the sun moves when above the</p>
+<p>Ten months’ gestation horizon thus represents months the ten is above the horizon—Praj^er when the Sun for safe delivery dicates the perils of the long nighl^Riddle or paradox a child becoming invisible as soon as born—The story of the hidden Agni refers to the same phenomenon—Probable origin of the</p>
+<p>J’uranic</p>
+<p>KJrttikeya—Superiority of ilie Arctic over</p>
+<p>Kumlra story the</p>
+<p>Veruai theory explaining of the Ashvinsthe legends The stealing Sfirya’s wheel —The meaning of legend indra’s daaha-prapitve discussed— indicates darkness on the completion of</p>
+<p>Vishnu’s three strides—Different opinions about their ten months nature quoted—Vishnu’s strides represent the yearly course of the sun—And his third invisible step represents the nether world— Vishnu’s opprobrious name, Sliipivisbta-Represents the dark the diseased sun during the long</p>
+<p>The</p>
+<p>Arctic night three of Savitri, Agni abodes the</p>
+<p>Ashvins compared step —Tlie</p>
+<p>Vish-</p>
+<p>Trita Aptya—Trita, nu’s third legend or the of the year—The third, represents the third part</p>
+<p>Indo Germanic origin of the legend—The Apas—Their character and nature scribed—Seven-fold and ten-fold division of things in the</p>
+<p>Vedic literature—Various instances seven-fold and ten-fold division collected—This two-fold division probably due seven and the</p>
+<p>Arctic region—The Dashaten months’ period of sunshine in the fight—Represents rajna with struggle ten-fold division of the darkness—Brihaspati his lost wife in the Rig-Veda—The ten non-sacrificing kings and Rilvana compared—Mythical element in mythology—Hathe Ramilyana probably derived from the Vedic</p>
+<p>V rishilkapi—Was numiin</p>
+<p>Ram3,yana copied from Homer Both may have a common source—Conclusion,</p>
+<p>The</p>
+<p>Ave8tic</p>
+<p>Evidence.</p>
+<p>stated —Different views of evidence Nature of Avestic scholars re-exaininiDg the subject — garding its character —Necessity of rkot An abstract of the first Fargard of the Vendidad —Sixteen lands equivalents &amp;c. — their modem created by Ahura Mazda with Airyana Vaejo, the first created land represents the Paradise of the position —Damesteter, Iranians —Different views regarding its Spiegel and others locate it in the east; Haug</p>
+<p>Bunsen in the<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">8</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">9</a></sup></p>
+<p>XII.</p>
+<p>OOMPABATIVE The value of Comparative Mythology as corroborative evidence —Its case —Tlie use in the present ancient calendars of the Aryan races —Tlie plurality</p>
+<p>European of Dawns in the Lettish, the Greek mythology —The the</p>
+<p>Celtic</p>
+<p>Koman ancient year ten months and Numa’s reform thereof —Plutarch’s view —Improbabihtyof</p>
+<p>Lignana’s theory pointed out—The ancient Celtic year</p>
+<p>Closed with the last day of October and marked the commencement winter and darkness —The winter feast celebrated on the day —The mid-suuuner feast of Lugnassad first of the August —The commencement of summer first of May the</p>
+<p>The date of the battle of Moytura —Similar duration of the old Norse year —Comparison with the</p>
+<p>Greek calendar —AH ancient indicate six months’</p>
+<p>light and six months’</p>
+<p>darkness -Corroboraphilology —Two tion derived from comparative divisions of the times —The Maid of Nine Forms in the Celtic year in primeval mythology —The Nine paces of Thor in the Norse legend —Compared with the</p>
+<p>Vedic Navagvas and Vifra Navaza in the Avesta —Balder’s home in the heavens —Indicates the long</p>
+<p>Arctic day</p>
+<p>Slavonic story of Ivan and his two brothers—Continuous —The night in Ivan’s home —Comparison with the Vedic legend of Trita —The Slavonic winter demon —The story of Dawn and Gloaming in the Finnish mythology —Indicates a long day of four weeks —Celtic and Teutonic legends representing the</p>
+<p>Sun-god’s annual darkness —Baldur and Hodur, struggle with</p>
+<p>Cuchulainn and Fomori —Temporary sickness and indisposition of gods and heroes —Prof.</p>
+<p>thereon —The</p>
+<p>Ehys’</p>
+<p>views afEliction indicates winter darkness —Celtic and Teutonic myths indicating long continuous day and night —All point to a primeval home in the Arctic region —Recent ethnological researches in favour of</p>
+<p>European home referred to —Indicate northern Germany or Scandinavia —The necessity of going still farther North —Prof. Rhys suggests Finland or White Sea —Not inconsistent with the theory which seeks to human race —Prof. make the North Pole the home of the whole Rhys’ method and conclusion —Primeval Arctic home established alike by the traditions of the eastern and western Aryas —Its relation with the general theory about the cradle of the human race at the North Pole explained</p>
+<p>PAQE</p>
+<p>XIII.</p>
+<p>the</p>
+<p>Histoey oub Kesults The</p>
+<p>Beaeing</p>
+<p>Peimitive Aeyan</p>
+<p>Otjltuee and</p>
+<p>Religion.'</p>
+<p>of the Arctic home summed up —They clearly Proofs of the theory spot in the Arctic regions, indicate a Polar home, but the exact undeterminable —An Arctic that is, north of Europe or Asia, still according to geology times home only in inter-GIacial possible —Ancient 'Vedic chronology and calendar examined —The interera and the between the commencement the Post-Glacial val to it, be so great as</p>
+<p>8,000 years according cannot, Orion period —Supported by the moderate estimate of the xmerican geologists. —Pur^nic chronology of yugas, maiwa7itaras and Jcaljias —KahgachS,rya’s and Aiyer’s views thereon —Later Puranic system evolvyugas of since cycle of four</p>
+<p>10,000 years, ed out of an original the last deluge —^The theory of<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">10</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">11</a></sup></p>
+<p>PACK or the differentiation of human races according to colour or lanuntraceable —The origin guage still of Aryan man and religion lost in geological antiquity —Theological views regarding the origin and character cf the Vedas summarised —Differently supported by writers on the different schools of philosophy —Patanjali’s and Vyasa’s view that the Vedas were lost in the last deluge and repromulgated in</p>
+<p>Huhslance, if not in form, at the beginning of the new age —The four periods into which the Post-Glacial era may be divided on astronomical grounds —Compared with the characteristics of the four yugas given in the Aitareya Brtlhmana —Theological and historical views regarding the origin dc., of the</p>
+<p>Vedas columns and compared —Vedic stated in parallel textSj showing that the subjecl mailer of the hymns is ancient though the lanyumay be new, cited —Vedic deities and their exploits age all said to be ancient —Improbability of Dr. Muir’s suggested reconciliation —Vedas, or rather Vedic religion, shown to be inter-G facial in subslance though post-Glacial in form —Concluding remarks.</p>
+<p>414 General Index</p>
+<p>467 Index of Vedic and Avestic Passages.</p>
+<p><em>Scan pages 19–32 of the <a href="https://archive.org/details/b24864882">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p21-1">
+<p>obliquely and a few rising and setting as in the tropical zone—The southeraly direction</p>
+<p>Sun —A long</p>
+<p>long night, but of less than six</p>
+<p>day and of the months’ duration —Supplemented by the alternations</p>
+<p>of ordinary days and nights for some time during the year —Long dawn, but of shorter duration than at the Pole—Comparison with the features</p>
+<p>in the tropics —Summary of Polar and Circum-polar of the year characteristics,</p>
+<p>CHAPTER IV.</p>
+<p>The</p>
+<p>Night</p>
+<p>of the</p>
+<p>Gods.</p>
+<p>calendar —A year of six</p>
+<p>by the Vedic sacrifices,</p>
+<p>regulated</p>
+<p>luni-solar seasons and twelve months, with an intercalary month in the Tait-</p>
+<p>Saihhitil —The same in the Kig-Veda —Present r(;sults tiriya the Vedic mythology —All presuppose a home in the temperate or</p>
+<p>research still necessary —The spethe tropical zone—J3ut further</p>
+<p>explained —Polar</p>
+<p>Rig-Veda</p>
+<p>tests found in cial character of</p>
+<p>the the Rig-Veda —Indra</p>
+<p>heavens with</p>
+<p>and</p>
+<p>supporting</p>
+<p>a pole,</p>
+<p>the moving them like a wheel —A day and a night</p>
+<p>of six months, in the form of the half-yearly day and night of the Gods —Found in the Sftrya Siddhanta and older astronomical Samhitas —Bhaskar^.-</p>
+<p>explained —Gods’</p>
+<p>day</p>
+<p>mentioned by chlrya’s</p>
+<p>and</p>
+<p>night</p>
+<p>error</p>
+<p>to by Yaska —The description of Meru or the Manu and referred</p>
+<p>Malidbliilrata —In North</p>
+<p>Aranyaka</p>
+<p>Pole</p>
+<p>the</p>
+<p>the Taittiriya —Tlie passage in the Taittiriya Brilhmana about the year-long day of the Gods —Improbability</p>
+<p>as founded</p>
+<p>it except</p>
+<p>of explaining on the observation of nature —Parallel passage in the Vendidad—</p>
+<p>clearly established by the context —The Vara Its Polar character of Yima in the Airyana Vaejo —^The sun rising</p>
+<p>and setting there only once a year —The Devaydna</p>
+<p>in the Rig-</p>
+<p>and the</p>
+<p>PitriySna Veda —Probably</p>
+<p>of the year,</p>
+<p>like</p>
+<p>represent</p>
+<p>the oldest</p>
+<p>division</p>
+<p>the Gods —The path of Mazda in the the day and the</p>
+<p>night of Parsi scriptures —Death during</p>
+<p>regarded</p>
+<p>inauspicious</p>
+<p>Pitiiyana</p>
+<p>suggested —Death</p>
+<p>BildarHyana’s view —Probable</p>
+<p>explanation</p>
+<p>scriptures —Probably induring winter or</p>
+<p>Pitriy3,na in the Parsi&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>—Siyana’s explanation artificial and unsatisfactory —Existence of many dawns before sunrise —Reason why dawn is addressed in</p>
+<p>the Rig-Veda—^The</p>
+<p>not honorific—</p>
+<p>plural address the plural in Nor denotes dawns of consecutive days —Proves a team of continuous dawns —The last</p>
+<p>the Taittiriya Sam-</p>
+<p>confirmed by</p>
+<p>view hita, IV, 3, 11 —Dawns as 30 sisters—Direct authority from the Taittiriya Brilhmana for holding that they were continuous or unseparated —SHyana’s explanation of 30 dawns examined</p>
+<p>Thirty</p>
+<p>single dawn— Rotatory dawns</p>
+<p>steps</p>
+<p>described</p>
+<p>thirty</p>
+<p>mentioned</p>
+<p>the</p>
+<p>the dawn,</p>
+<p>like a wheel,</p>
+<p>directly motion</p>
+<p>the same appointed place day by day Rig-Veda —Their reaching</p>
+<p>closely-gathered dawns —Results —All indicate</p>
+<p>a team of thirty summed up —Establish</p>
+<p>of the Vedic dawns</p>
+<p>the Polar character</p>
+<p>Vedic dawn —The</p>
+<p>duration of the</p>
+<p>the</p>
+<p>variation Possible</p>
+<p>car explained —Direct</p>
+<p>Dawn’s</p>
+<p>shattering</p>
+<p>the</p>
+<p>Indra legend</p>
+<p>so described were</p>
+<p>the events</p>
+<p>that the dawns passages showing of a former age—The Vedic Dawns</p>
+<p>Polar</p>
+<p>in character.</p>
+<p>Appendix to Chapter V.</p>
+<p>113 Thirty Dawns. The —One bright, dark and&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>—Second</p>
+<p>described&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>of various</p>
+<p>pair,</p>
+<p>and</p>
+<p>not</p>
+<p>colours</p>
+<p>lengths varying</p>
+<p>first —Durations of days and nights on</p>
+<p>difiEerent from the Ahant^ the globe examined —Ahaiii can only be a couple of the long Arctic day and night —Described as forming the right and left, or the opposite sides of the Year in the Taittiriya Aranyaka</p>
+<p>^The sun is</p>
+<p>in the midst of the described in the Rig-Veda as unyoking his car sky —And thereby</p>
+<p>mischief —Represents the</p>
+<p>retaliating Ddsa's</p>
+<p>night —Summary</p>
+<p>of evidence regarding</p>
+<p>and</p>
+<p>the long long day</p>
+<p>and long night —Ushas</p>
+<p>as Dakshin&amp;axiA</p>
+<p>and</p>
+<p>Sftrya long day</p>
+<p>. 123 Dakshina's son —Probably imply the southerly course of both.</p>
+<p>CHAPTER VII.</p>
+<p>Months and</p>
+<p>Seasons. Evidence of rejected calendar generally preserved in sacrificial rites by conservative priests —Varying number of the months of sunshine in the Arctic region —Its effect on</p>
+<p>considered</p>
+<p>sessions</p>
+<p>of the sUn in the Vedas —^The legend of</p>
+<p>sacrificial —Seven-fold</p>
+<p>character Aditi —She presents her seven</p>
+<p>away</p>
+<p>sons to the gods and</p>
+<p>casts the eighth —Varioue explanations of the legend</p>
+<p>in the Brahmanas and the Taittiriya Aranyaka —Twelve suns understood</p>
+<p>to be the</p>
+<p>literature —By</p>
+<p>analogy seven suns twelve month-gods in</p>
+<p>later</p>
+<p>sunshine —Different</p>
+<p>seven months must have once suns were believed to be necessary to produce different seasons —</p>
+<p>indicated</p>
+<p>or purvyam yugam</p>
+<p>former</p>
+<p>belongs</p>
+<p>the</p>
+<p>age,</p>
+<p>legend Aditi’e&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>human ages,’ and</p>
+<p>the Rig-Veda —Two&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>human not always</p>
+<p>tribes</p>
+<p>passages proof thereof —Interpretations of Western scholars examined and rejected —Mdnmhd yuyd denoted months after the long dawn and before the long night —Dlrghatamas</p>
+<p>represents the sun setting in</p>
+<p>tenth month —Mdnushd yuyd</p>
+<p>nights —The the</p>
+<p>and</p>
+<p>continuous</p>
+<p>times —A Rig-Veda jiassage bearing on</p>
+<p>in ancient Jit'c seasons discussed —The year</p>
+<p>seasons</p>
+<p>described</p>
+<p>five</p>
+<p>residing waters— Indicates darkness</p>
+<p>night —Not made up by</p>
+<p>of the long</p>
+<p>out of six —The explanacombining any two consecutive seasons tion in the BrAhmanas improbable—Summary.</p>
+<p>148</p>
+<p>CHAPTER VIII.</p>
+<p>The</p>
+<p>Walk.</p>
+<p>Oows’ The Pravargya ceremony —Symbolises</p>
+<p>the revival of the yearly sacri-</p>
+<p>he&amp;toA in GJiarma or Mahdvirafice—Milk</p>
+<p>representing</p>
+<p>seed</p>
+<p>into it—^The two</p>
+<p>of pouring</p>
+<p>milk Mantras used on</p>
+<p>the occasion creating the five, and the ten of Vivasvat —Indicate the death of the year after five seasons or ten months —The tradition about the</p>
+<p>the sky —Annual</p>
+<p>—Their type, the</p>
+<p>falling beyond sun Gavdm-ayaiiam or the Cows’ walk—Lasted for 10 or 12 months</p>
+<p>BrAhmana—Two</p>
+<p>passages from the</p>
+<p>Aitareya</p>
+<p>the according</p>
+<p>the Gavdm-ayamim—Mention</p>
+<p>SaiiihitA describing Taittiriya months’ duration of the Sattra, but give no reason except that it&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>below</p>
+<p>refuted</p>
+<p>the</p>
+<p>three —The real meaning of rajas, Nir-riti,</p>
+<p>ardliau and samudram ex-</p>
+<p>aerial waters —Nether world, plained —Cosmic circulation of</p>
+<p>the</p>
+<p>aerial waters —Avestic</p>
+<p>passages describing the circulahome of</p>
+<p>explained —Sarasvati and Ardvi</p>
+<p>of waters cited and</p>
+<p>Sftra tion</p>
+<p>rivers —The</p>
+<p>plants and</p>
+<p>rain</p>
+<p>source of</p>
+<p>are</p>
+<p>celestial</p>
+<p>all Antlhita</p>
+<p>fight —Simultaneous</p>
+<p>release of</p>
+<p>nature</p>
+<p>Vritra’s ^The waters and light is intelligible, if both have the same source —Both</p>
+<p>real stopped by Vritra’s encompassing the waters in the lower world —</p>
+<p>apertures in the mountains (parvatas) on the The closing of</p>
+<p>the horizon —The movement of the waters and</p>
+<p>the sun</p>
+<p>co-related&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>far north—Darmesteter’s argument examined—Airyana Vaejo can-</p>
+<p>Yangnhi —Identification not be determined from the position of Rangha with the Caspian Sea or the westernmost</p>
+<p>doubt-</p>
+<p>river fi,l—Eangha is probably the same as Rasa in the Rig-Veda, X, 75,&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>—Unsoundness of Damresteter’s reasoning —The position of the Airyana Vaejo must bo determined from its special</p>
+<p>characteristics</p>
+<p>in the Avesta —^The passage where</p>
+<p>ten months’ winter is found said to be such a characteristic cited —Ten months’ winter</p>
+<p>first introduced into the happy land by Angra Mainyu—Indicates that before the fiend’s invasion there must have been ten months summer and two months winter in the land —Sudden change in the Polar</p>
+<p>researches —Two</p>
+<p>confirmed by</p>
+<p>geological</p>
+<p>latest climate</p>
+<p>fully</p>
+<p>Arctic night</p>
+<p>with</p>
+<p>long</p>
+<p>necessarily synchronous months</p>
+<p>winter —^The tradition about seven months summer and five months winter also refers to the original climate in the Airj'ana Vaejo —Mentioned in the Bundahish —Not inconsistent with</p>
+<p>the tradition of</p>
+<p>original passage —Both posten months summer</p>
+<p>recorded in the</p>
+<p>regions —Similar</p>
+<p>statements in the Rig-Veda sible in the</p>
+<p>Arctic —Coincidence between seven months</p>
+<p>summer, the legend of Adi-</p>
+<p>Shambara,</p>
+<p>with</p>
+<p>pointed</p>
+<p>out</p>
+<p>and</p>
+<p>the</p>
+<p>date</p>
+<p>of Indra’s</p>
+<p>fight —Summary of the second Fargard —Yima’s Vara in the Airyana Vaejo —Annual sunrise and a year-long day therein —Shows that</p>
+<p>located near the North Pole and not to the Airyana Vaejo must be</p>
+<p>of Iran —The account too graplijc to be imaginary or mythe east thical —Represents the advent of the Glacial epoch in the land—It is the oldest human</p>
+<p>testimony to the advent of the</p>
+<p>Ice-age, stroying the Arctic home —Special importance of the Avestic evidence pointed out —Fully corroborated by scientific evidence—Migration from</p>
+<p>Airyana</p>
+<p>Vaejo</p>
+<p>rendered necessary</p>
+<p>glaciation —Sixteen lands in</p>
+<p>the first Fargard therefore represent successive</p>
+<p>Asia —Establishes the</p>
+<p>of migration</p>
+<p>Central</p>
+<p>historical stages character of the first Fargard —^The legend of deluge in the Shatapatha Brfdimana —Probably refers to the same event as the Aves tic legends —Other Vedic passages indicating</p>
+<p>the northern origin of Indian Aryas —Conclusion</p>
+<p>to be drawn from</p>
+<p>Vedic and</p>
+<p>the</p>
+<p>.335 Avestic evidence combined&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>unknown to Manu&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>divine</p>
+<p>years and VyUsa —Adopted by later writers who could not</p>
+<p>believe that</p>
+<p>age —^The</p>
+<p>of 10,000</p>
+<p>in the Krita</p>
+<p>tradition they</p>
+<p>original</p>
+<p>lived</p>
+<p>with Vedic chronology</p>
+<p>deluge fully in accord years since the last —And also with the American estimate of 8,000 B. C.</p>
+<p>for the be-</p>
+<p>period —All</p>
+<p>prove the</p>
+<p>existence of a ginning of the Post-Glacial Polar Aryan home before 8,000 B. C. —Trustworthiness</p>
+<p>the ancient traditions and the method of preserving them —The theory</p>
+<p>origin of the whole human race not inconsistent with of the Polar</p>
+<p>Arctic Aryan home —Current views regarding the theory of the</p>
+<p>culture and religion examined —Primitive Aryan primitive Aryan</p>
+<p>cannot now be man and Iris</p>
+<p>treated</p>
+<p>post-Glacial</p>
+<p>civilisation —Certain</p>
+<p>civilization and culture by</p>
+<p>destruction of</p>
+<p>the primeval the Ice Age —Shortcomings</p>
+<p>in the civilisation of the</p>
+<p>defects Neolithic Aryan</p>
+<p>races in Europe must, therefore, be</p>
+<p>ascribed to a post-diluvian relapse into barbarism — Life and calendar in the inter-GIacial Arctic home—Devaydtia and Pitriyilna and the deities</p>
+<p>period —^The</p>
+<p>the</p>
+<p>ancient worshipped</p>
+<p>during</p>
+<p>the</p>
+<p>sacrifices Aryan race —^The degree of</p>
+<p>civilisation reached by the undivided</p>
+<p>Arctic home —The results</p>
+<p>of Comparative Philo- Aryans in their logy stated—^The civilisation</p>
+<p>disclosed by them must be taken to be the minimum</p>
+<p>predicated of</p>
+<p>the un-</p>
+<p>that can he</p>
+<p>or the divided Aryans—^The culture of the undivided Aryans higher than</p>
+<p>lowest,</p>
+<p>age —Use</p>
+<p>of metal</p>
+<p>coins the culture</p>
+<p>of the Stone or</p>
+<p>the Metal among them highly probable —Beginnings of the Aryan language&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

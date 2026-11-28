@@ -1,0 +1,902 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-b28710885-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. CHAPTER (8) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-chapter-8" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. CHAPTER (8)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu mythology : Vedic and Purānic (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU MYTHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-mythology-the-vedic-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. HINDU MYTHOLOGY. THE VEDIC DEITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. CHAPTER (8)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. CHAPTER (8)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-8" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER (8)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-inferior-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE INFERIOR DEITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER (16)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER (21)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER (22)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER (23)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-8" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER (8)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-chapter-8">Chapter 9: CHAPTER (8)<a class="headerlink" href="#chapter-9-chapter-8" title="Permanent link">&para;</a></h1>
+<h2 id="91-chapter-8">9.1 CHAPTER (8)<a class="headerlink" href="#91-chapter-8" title="Permanent link">&para;</a></h2>
+<p>VISHNU AND LAKSHMI.</p>
+<p>Vishnu. Vishnu of the Hindu called the second person</p>
+<p>Tri-</p>
+<p>\: but though second, it must not inurti, or Triad called is regai’ded as in any way inferior be supposed that he</p>
+<p>In some books Brahma to Brahma.</p>
+<p>is said to be the first cause of all things, in others it is as strongly asserted that Vishnu has this honour</p>
+<p>; while in others it is claimed</p>
+<p>As Brahma’s special work is creation, that of lor</p>
+<p>Siva. Vishnu</p>
+<p>In the following passage from is preservation.</p>
+<p>“ Padma Purana,”</p>
+<p>is taught that Vishnu the the supreme cause, thus identifying him with Brahma, ami</p>
+<p>\:— “ In the also that his special work to 'preserve ginning of creation, the great Vishnu, desirous of creating the whole world, became threefold</p>
+<p>Creator, Preserver, to create this world, the Supreme</p>
+<p>In order Destroyer. Spirit produced from the right side of his body himself as Brahma;</p>
+<p>in order preserve the then, world, side Vishnu and produced from order his left destroy the world, he produced from the middle of his</p>
+<p>Some worship Brahma, body the eternal</p>
+<p>Siva.</p>
+<p>others</p>
+<p>Siva but</p>
+<p>Vishnu, one *yet Vishnu, others threefold, creates, preserves, and destroys let the pious therefore make no difference between the three.” The essence of the teaching of the “Vishnu Parana” is given in a few lines.*</p>
+<p>“Listen to the complete compendium the Parana</p>
+<p>The according tenor.</p>
+<p>its world was produced from Vishnu exists in him its continuance and cessation; he is the cause of is the</p>
+<p>Immediately afterwards as follows;—“G-lory li3unn addressed world.”</p>
+<p>is a to him which commences the supreme unchangeable,</p>
+<p>Vishnu, of one holy, eternal,<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">1</a></sup></p>
+<p>; to him who nature, the mighty over universal all</p>
+<p>(Vishnu), and Sankara Hiranyagai’hha (Brahma), Hari and</p>
+<p>Destroyer (Siva)</p>
+<p>the</p>
+<p>Creator,</p>
+<p>Preserver, of the</p>
+<p>As will be noticed later on, Siva is commonly world.”</p>
+<p>By those who make called Mahadeva (the great god). him the supreme object of worship, Vishnu is commonly this was originally a name of called Narayana, though Brahma.</p>
+<p>These generally, to a large extent, disregard incarnations, and address their praise to him as the his</p>
+<p>And frequently he is indicated by the greatest of all. word Ishwar (God), as though he were</p>
+<p>But the God. this term is far more frequently employed for Siva.</p>
+<p>“ The word Vishnu the Puranas is generally said to be derived from the root vis (to enter)</p>
+<p>; entering or pervading the universe, agreeably to the text of the</p>
+<p>‘ Having Vedas then created that</p>
+<p>(world), after-</p>
+<p>‘ Matsya Purana,’ wards enters into</p>
+<p>According to the the name alludes to his entering into the mundane egg;</p>
+<p>‘ Padma Purana,’ it refers to his entering according to the into or combining with Prakriti, as Purush or spirit.” *</p>
+<p>In the “Bhagavata Purana ”f is the following legend</p>
+<p>;— “ Once when to show the of Vishnu the superiority holy sages were performing a sacrifice on the banks the Sarasvati, a dispute arose amongst them as to which</p>
+<p>They sent Bhrigu, the of the three gods was greatest.</p>
+<p>first went son of Brahma, to ascertain this point. to the heaven of Brahma, and, desirous of discovering court without paying him the entered the truth, his usual honours.</p>
+<p>Incensed</p>
+<p>Brahniii this disrespect, it was caused glowed with anger; but recollecting that his own of wrath which son, he assuaged the fire had risen in his mind.</p>
+<p>Bhrigu then proceeded to Kailasa<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">2</a></sup> but when Maheshwara (Siva) hastened to embrace him as a brother, he turned away from the proffered embrace. Enraged at such misconduct, the god, seizing his trident,</p>
+<p>; but Parvati fell at his prepared to kill the divine sage feet, and by her words appeased the anger of her lord, Bhrigu next went to Vishnu’s heaven, and kicked the god’s breast, as he lay slumbering in the lap of Lakshmi. The lord, rising from his couch, and bowing respectfully</p>
+<p>‘ Welcome thee, 0 thus addressed him Bhrigu, Brahman Be seated for a little, and deign to excuse fault which through ignorance</p>
+<p>I have committed the [in not performing duties due to a guest], and the hurt</p>
+<p>Having which your tender foot must have received thus spoken, he rubbed the foot of Bhrigu with his own</p>
+<p>‘ To-day am and honoured hands, added, highly</p>
+<p>! hast imprinted on my breast vessel, since thou, 0 lord</p>
+<p>When Vishnu had the dust of thy sin-dispelling foot.’</p>
+<p>Bhrigu was affected by finished speaking, these benevolent he was and words, that unable reply, departed devout emotion whilst tears silence,</p>
+<p>On his narrating his adventures rushed from his eyes. to the saints on the banks of the Sarasvati, their doubts were immediately believed Vishnu</p>
+<p>; they dispelled be the greatest of the three gods, because he was exempt from impatience and passion.” “ Padma</p>
+<p>Purana ” * the</p>
+<p>Sim represented admitting Vishnu’s superiority to</p>
+<p>Addressing himself. wife, he says</p>
+<p>“ I will acquaint thee with the his real</p>
+<p>\: know then that he essence and form of Vishnu truth Naiayana, the Supreme- Spirit, and Parabrahma (the great Brahma), without beginning or end, omniand omnipresent and unchangeable, scient, eternal, supremely happy.</p>
+<p>Hiranyagarbha, and</p>
+<p>Siva,<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">3</a></sup></p>
+<p>But it is imj)ossihle for me, or Brahma, or the I myself. gods, to declare the greatness of Vasudeva, the originator and lord of the universe.”</p>
+<p>In the “ Varaha Parana” * the .special work of Vishnu</p>
+<p>;—“ The supreme god Narayana as preserver is described having conceived the thought of creating this universe, it was necessary that considered also that it should be</p>
+<p>‘ but as it was created protected after it is impossible for an incorporeal being to exert action, let me produce from my own being, by means of corporeal essence whom I may protect the world.’</p>
+<p>Having thus reflected, his own the pre-existing Naniyana created from sub-on whom he stance an ungenerated and form, divine</p>
+<p>‘ Be thou the framer bestowed these blessings all thing.s, 0 Vishnu</p>
+<p>Be thou always the protector of the and adored men.</p>
+<p>thou the three worlds, all omniscient and almighty</p>
+<p>; and do thou at all times of Brahma and</p>
+<p>The complish the wishes the gods.’</p>
+<p>resumed then Supi’eme nature.</p>
+<p>Spirit his essential for which he as he meditated on the purpose A^ishnu, had slumber been produced, sank into a mysterious and imagined production the his</p>
+<p>.sleep things, a lotus sprang from his navel.</p>
+<p>In the various lotus Brahma and</p>
+<p>Vishnu, appeared centre this of his body, was beholding the production delighted.” The phraseology of this passage gives countenance what was of some of in the worship before, that said</p>
+<p>Hindus, Narayana identical with regarded the Brahma the Supreme.</p>
+<p>black man pictures Vishnu represented hand arms with one holds club four discus, with chakra, another third shell</p>
+<p>Hindu Mythology,” p. 24G.</p>
+<p>Keiinetly, in the fourth a lotus. He rides upon the bird Garuda, and is dressed in yellow robes.</p>
+<p>The following description of Vaikuntha, the heaven of Vishnu, is from the Mahabharata.* is made entirely of gold, and is 80,000 miles in circumference.</p>
+<p>All its buildings are made of jewels.</p>
+<p>The pillars and ornaments the</p>
+<p>The buildings are precious stones.</p>
+<p>waters</p>
+<p>Ganges crystal the from the higher fall heavens on the head of Druva;</p>
+<p>from thence into the hair of the seven Rishis</p>
+<p>; and from thence they fall and form a river.</p>
+<p>Here are also five pools containing blue, and white red, lotuses.</p>
+<p>seat glorious the meridian sitting on white lotuses, is Vishnu sun,</p>
+<p>; and on his right hand Lakshmi, who shines like a continued blaze of lightning, and from whose body the fragrance of the lotus extends 800 miles. This is worshipped not only under the name deity and in the form of Vishnu, but also in one of his many</p>
+<p>Whenever any incarnations.</p>
+<p>calamity great occurred in the world, or the wickedness of any of its inhabitants proved an unbearable nuisance to the gods, Vishnu, as Preserver, had to lay aside his invisibility, come to earth in some form, generally Imman, and, when his woi’k was done, he returned again</p>
+<p>There is no to the skies.</p>
+<p>certainty as to the number of times he has become incarnate. Some Puranas describe ten Avataras, as they are called some mention twenty-four; and sometimes declare that they</p>
+<p>Ten is the commonly are innumerable.</p>
+<p>received number, and these are the most important ones.</p>
+<p>They will be considered in due order.</p>
+<p>Of these ten, nine have already been accomplished one, the Kalki, is still future. “ Some</p>
+<p>Avataras of an these are entirely cosmical</p>
+<p>* Ward. character ; othei’S, however, are probably based on hiswhich was personage torical the leading events, gradually endowed with divine attributes, until he was regarded as the incarnation of the deity himself.”</p>
+<p>In the “ Matsya Parana ” * is the following legend, which gives manifold and a reason varied appearances for the this deity</p>
+<p>“ The having been asuras</p>
+<p>(demons, non-suras)</p>
+<p>lit. repeatedly defeated by the</p>
+<p>(gods), and deprived suras sacrifices, were meditating to withof all share of the contest, when draw from the unavailing</p>
+<p>Sukra, their propitiate Siva by preceptor, determined severe from him</p>
+<p>(penance), and a charm procure tajias means of which they could conquer.</p>
+<p>Having left them said amongst purpose, themselves, for this the asuras ‘ As our preceptor has laid aside his arms and assumed the ascetic dress, how shall we be able to gain a victory</p>
+<p>Let us seek refuge with the mother of over the suras Kavya</p>
+<p>(Sukra), and endure till he shall this distress</p>
+<p>; and then let us fight</p>
+<p>Having thus return resolved, they hastened to Kavya’s mother, who, protecting them, me, and no said, ‘Fear not! remain near danger shall approach you</p>
+<p>“ The protected, were seeing the thus asuras suras, to attack them, when the goddess in anger thus about addressed Indra</p>
+<p>‘ If thou desist not, I will deprive you</p>
+<p>Alarmed at her angry of the sovereignty of heaven.’ words, and dreading her magic power, Indra was yielddesire, when Vishnu appeared and ing to her said</p>
+<p>‘ Yield assist you</p>
+<p>The goddess him, will not, for observing that Indra was protected by Vishnu, angrily said, ‘Now behold how the contending the foes let power of my devotions both Indra and subdue shall</p>
+<p>Keniietly, “ Ilinfln Mytliology,” p. 244.</p>
+<p>likely</p>
+<p>‘ How shall we they asked each other, liberate ourselves from</p>
+<p>Indra then</p>
+<p>Vishnu, said this difficulty ? ‘ Hasten to conquer before she has finished her invocations, or we shall be defeated</p>
+<p>Then Vishnu, considering the detriment that must be incurred by the gods should the mother of Kavya bring her incantations to a of a woman issue, deemed slaying that the successful was under such circumstances allowable, seized his discus, and smote off her</p>
+<p>Bhrigu, seeing head.</p>
+<p>this horrid deed of the slaughter of a woman and the death wife, was incensed, and thus cursed his violently</p>
+<p>‘ Since thou hast knowingly murdered a woman, Vishnu</p>
+<p>’ he after-thou shalt be born seven times amongst men</p>
+<p>‘ but each wards somewhat modified its force as he said, for the advantage of the world, and for shall be birth the restoration of justice.’ ”</p>
+<p>to know the character of the tapas interesting (penance) by which Sukra hoped to gain power over the</p>
+<p>He was to imbibe the smoke of a gods.</p>
+<p>fire of chaff his head downwards with for a thousand years.</p>
+<p>feat, and by accomplished pleased this difficult Siva, that he gave him many boons, including that</p>
+<p>But the asuras did not profit superiority over the gods. long by this penance as they were of their preceptor, deceived by the preceptor of the gods, who, assuming Sukra’s form, gave them bad advice, which they followed to their hurt.</p>
+<p>“ Vishnu Purfma ” * the</p>
+<p>In the to be hoped benefits</p>
+<p>The quesfor from the worship of Vishnu are taught.</p>
+<p>“ By what acts can men free themselves is asked, tion from Yama ? ”</p>
+<p>The reply given is that which was once told by a holy Muni who his former recollected births,</p>
+<p>Pp. 287-290. and and what was was, will</p>
+<p>“ Yama, beholding one of his servants accurately told.” with a noose to him and in his hands, whispered said, ‘ Keep clear of the worshippers of Madhusudana (Vishnu). I am lord of all men, the Vaishnavas (worshippers</p>
+<p>I was appointed by Brahma Vishnu) excepted. strain mankind, and regulate the consequences of good</p>
+<p>But he who worships Hari and evil in the universe.</p>
+<p>He who through holy knowledge independent of me. diligently adores the lotus-foot of Hari is released from sin, and you must avoid him all the bonds of as you</p>
+<p>‘ He who</p>
+<p>And again would fire fed with pleases oil.’ Vishnu obtains all terrestrial enjoyments, heaven, and a</p>
+<p>; and, what is best of all, final liberation place in heaven whatever he wishes, and to whatever extent, whether much or it when Achyuta (the undelittle, he receives caying one) is content with him.’ ”</p>
+<p>The means by which the favour of this god is to be</p>
+<p>\:—“ The supreme Vishnu obtained are then explained propitiated by a man who observes the institutions order, and no other path purificatory practices caste, the way</p>
+<p>He who him.</p>
+<p>please offers sacrifices, he who murmurs to him prayer, prays sacrifices him; he who injures living creatiu-es, injures him:</p>
+<p>for pleased with him</p>
+<p>Kesava Hari is most things.</p>
+<p>all who who good never does others abuse, utters</p>
+<p>; who never covets another’s wife calumny, or untruth who and towards another’s wealth, bears ill-will</p>
+<p>; who never slays any animate none beats nor</p>
+<p>; who is ever diligent in the service of the animate thing gods, of the Brahmans, and spiritual preceptor;</p>
+<p>his who is ever desirous of the welfare of all creatures, of his children, and of his own soul in whoso pure heart no of love and is derived from the imperfections pleasure the duties enjoined hatred. by scriptural authority for eveiy caste and condition of life is he who best worships Vishnu is no other there mode,” Of all the deities now reverenced in India, Vishnu in his many forms has perhaps the largest number of wor-</p>
+<p>; and the account life and shippers of his the praises presented to him occupy a very large portion of the later Hindu</p>
+<p>This pre-eminence was certainly not scriptures.</p>
+<p>in the Vedic Age, the following passage recognized will show following verses:—'May the Rig-Veda are the the gods preserve us from the place from which Vishnu</p>
+<p>Vishnu strode over the seven regions the earth.</p>
+<p>in three places he planted strode over this [universe]</p>
+<p>step] was enveloped in his</p>
+<p>[the world his step his</p>
+<p>Vishnu, the unconquerable preserver, strode three dust.</p>
+<p>is probably the germ of steps.' *</p>
+<p>In these verses there the Dwarf Incarnation, and also of the attribute of Pre-</p>
+<p>The interpretations of two commentators of the server.</p>
+<p>\:—One regards him three strides of Vishnu are as follows ‘ as a god, who, in what are called his three strides, manifested in a threefold form as Agni on earth, as Indra or Vayu in the atmosphere, and as the Sun in heaven</p>
+<p>‘ the rising, the other interprets Vishnu’s three strides as culmination, and setting of the sun.’ ” t</p>
+<p>Vishnu, in the Rig-Veda, is said “to have established the heavens and the earth to contain all the world in his to have, with Indra, made the atmosphere wide, strides stretched out the worlds, produced the Sun, the Dawn,</p>
+<p>; to have received the homage of Varuna and Fire</p>
+<p>; whilst as having no greatness described within his limit</p>
+<p>Muir, 0. S. T., iv. C3.</p>
+<p>Ibid. iv. 78</p>
+<p>Ibid. the ken</p>
+<p>The of present or future beings.</p>
+<p>attributes ascribed to Vishnu in some of these passages are such</p>
+<p>Rig-Veda, they the latter stood alone the that, might he was suppose that regarded lead</p>
+<p>But</p>
+<p>Vedic the</p>
+<p>Rishis the all the chief gods. Indra is associated with Vishnu even in some of those texts in which the latter is most highly magnified nay, in one place, the power by which Vishnu takes his three being derived from described</p>
+<p>Indra; strides another text, Vishnu is represented as celebrating Indra’s whilst in another verse, Vishnu praise to have is said generated by been</p>
+<p>Soma.</p>
+<p>that the also fact hymns and verses which are dedicated to the praises of extremely numerous, Indra, Agni, whilst are the etc., entire hymns and separate in which Vishnu verses ai’e much</p>
+<p>. Vishnu fewer celebrated introduced of laudation among other as the subject ci’owd divinities, from which he is there in no way distinguished</p>
+<p>From fact we being in any respect superior.</p>
+<p>this may conclude that he was regarded by those writers as on a footing of equality with the other deities.</p>
+<p>Further,</p>
+<p>Rig- Veda contains numerous in which the the texts Rishis ascribe to Indra, Varuna, and other goils, the same and and which awful attributes functions are hiofh .spoken of in other hymns as belonging to Vishnu. If then we look to the large number of texts in which some of the other gods are celebrated, and to the comparatively small number in which Vishnu of those exclusively or prominently magnified, we shall come the conclusion that the latter deity occupied a somewhat subordinate place in the estimation and affections of the ancient Rishis.” *</p>
+<p>Amongst the thousand names of Vishnu, the following,<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">4</a></sup> in addition known Madhusudana, the destroyer of Madhu;</p>
+<p>and Kaitawere two conqueror</p>
+<p>Kaitabha.</p>
+<p>These the bhajit, demons who issued from Vishnu’s ear as he lay asleep on the serpent Sesha at the end of a Kalpa,* and were about to destroy Brahma, as he sat on the lotus which navel, when this deity slew them, sprang from Vishnu’s and hence obtained these names Vaikunthanath, “ The Lord of Paradise.” Kesava, “ He who has excellent hair.”</p>
+<p>“ Made Madhava, honey descendant Madhu.” Swayambhu, “ The self-existent one.” Pitamvara, “ He who wears yellow garments.” Janarddana, “ He who causes the people to worship.” Vishvamvara, “ The protector of the world.” Hari, “ The saviour lit. he who takes possession of. Ananta, “ The endless.” Damodara, “ Bound with a rope.” Mukunda, “ The deliverer.” Purusha, “ The man,” or “ The spirit.” Purushottama, “ The supreme man or spirit.” Yajneswara, “ The lord of sacrifice.”</p>
+<p>Lakshmi. Lakshmi, or very commonly Sri, is the wife of Vishnu, and under various names appears in this relation in his</p>
+<p>“As the of the worlds, the various incarnations.</p>
+<p>lord god of gods, Janarddana descends amongst mankind</p>
+<p>Thus, when various shapes; so does his coadjutor Sri.</p>
+<p>Aditi, Lakshmi was Hari born dwarf, the son</p>
+<p>See part ii. chap. x. appeared from the lotus as Padma, or Kamala; when he was born as Kama (Parasurama) of the race of Bhrigu,</p>
+<p>; when he was Raghava (Ramachandra), she was Dharani when was and was</p>
+<p>Krishna, was she she</p>
+<p>Sita Rukmini.</p>
+<p>In the other descents of Vishnu she was his</p>
+<p>If he takes a celestial form, she appears associate.</p>
+<p>if a mortal, she becomes divine mortal transtoo, forming her own person agreeably to whatever character it pleases Vishnu to assume.” *</p>
+<p>There are two somewhat contradictory accounts of her</p>
+<p>“Vishnu</p>
+<p>Parana”</p>
+<p>“The the explains origin;</p>
+<p>this.f divinities Dhata and Vidhata were born to Bhrigu by Khyati, as was a daughter Sri, the wife of Narayana, the</p>
+<p>The question is commonly god of gods.”</p>
+<p>is asked, “ It said that Sri was born from the sea of milk, when it was ambi’osia; how then can you say that she churned for was the daughter of Bhrigu and Khyati</p>
+<p>In answer to this question, a most elaborate account of her virtues</p>
+<p>“ Sri, the bride of Vishnu, the mother of the is given world, is eternal, imperishable as he is all- pervading, so</p>
+<p>Vishnu she is omnipresent.</p>
+<p>is meaning, she is speech</p>
+<p>; Vishnu is understanding, Hari is polity, she is prudence</p>
+<p>; he is righteousness, she she is intellect is devotion</p>
+<p>Sri earth, Hari is the its support.</p>
+<p>In a word, of gods, and men,</p>
+<p>Hari male animals, that called all Lakshmi is termed female is all that is nothin"</p>
+<p>there read, “ Her</p>
+<p>Later on f wo else than they.”</p>
+<p>birth first was as the daughter of Bhrigu and Khyati it was at a subsequent period that she was produced from the sea, the ocean by the demons and at the churning the gods.” The account of the churning of the ocean, to</p>
+<p>Avhich<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">5</a></sup> found the Eamayana, and several of the Puranas; though there are some discrepancies, they agree in the main. The reason for this great act is as follows saint named Durvaras, a portion of Siva, was travelling, when he met a celestial nymph with a sweet-smelling garland, which at his request she gave to him.</p>
+<p>Excited scent, he was dancing, when he met vith the</p>
+<p>Indra, leated on his elephant.</p>
+<p>To please the mighty god, the presented him with garland, who laint the placed</p>
+<p>The jpon his elephant’s head.</p>
+<p>elephant his turn<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">6</a></sup> becoming excited, seized the garland with his trunk and</p>
+<p>Durvaras, seeing his it upon the ground.</p>
+<p>gift threw slighted, cursed the god in his anger, and told him that</p>
+<p>From his kingdom should be overwhelmed with ruin.</p>
+<p>to wane for though he that time Indra’s power began forgiveness, the Brahman’s anger was not to be sought</p>
+<p>As the effects of the curse were experienced appeased. by the gods, they, fearing they should be overcome by told them he the asuras, fled to Brahma for help.</p>
+<p>; that Vishnu alone could do could not assist them this,</p>
+<p>Brahma conducted whom advised them seek.</p>
+<p>sufficiently lauded him,</p>
+<p>; and, having to Vishnu them caused him to lend a willing ear to their req^uest.</p>
+<p>verse, from the “Vishnu lines,* put into the following Purana,” we have their prayer, Vishnu’s advice and its result<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">7</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">8</a></sup><sup id="fnref:p156-3"><a class="footnote-ref" href="#fn:p156-3">9</a></sup> Thus by the god of gods advised, the host United in alliance with the demons. Straightway they gathered various herbs, and cast them</p>
+<p>; then they took the mountain Into the waters To serve as churning-staff, and next the snake To serve as cord, and in the ocean’s midst Hari himself, present in tortoise form, Became a pivot for the churning-staff. Then did they churn the sea of milk</p>
+<p>; and first Out of the waters rose the sacred cow God-worshipped Surabhi—eternal fountain Of milk and offerings of butter next. While holy Siddhas wondered at the sight, With eyes all rolling, Varuni uprose Goddess of Wine.</p>
+<p>Then from the whirlpool sprang Fair Parijata, tree of Paradise, delight Of heavenly maidens, with its fragrant blossoms Perfuming the whole world.</p>
+<p>Th’ Apsarasas, Troop of celestial nymphs, matchless in grace. Perfect in loveliness, were next produced. Then from the sea uprose the cool-rayed moon, Which Mahadeva seized terrific poison Next issued from the waters—this the snake-gods Claimed as their own.</p>
+<p>Then, seated on a lotus. Beauty’s bright goddess, peerless Sri, arose Out of the waves</p>
+<p>; and with her, robed in white. Came forth Dhanvantari, the gods’ physician. High in his hand he bore the cup of nectar Life-giving draught—longed for by gods and demons.” Sri’s appearance the sages were enraptured, the eavenly choristers sang praises, and her the celestial</p>
+<p>Ganga and the other sacred yrnphs danced before her, her, and the heavenly elephants took breams followed their pure waters in golden vessels and poured them</p>
+<p>The sea of milk presented her with a wreath pon her.</p>
+<p>; and the artist of the gods decorated unfading flowers</p>
+<p>Thus bathed, attired, and with lovely ornaments. domed, the goddess, in the presence of the gods, cast erself upon the breast</p>
+<p>Hari, and, reclining' there.</p>
+<p>the gods, who were enraptured with gazed upon her. Siva was most violent and wished to possess himself of</p>
+<p>From the demons she turned away hence they her. were miserable.</p>
+<p>Seeing the cup of nectai’, they tried to it, when Vishnu, assuming the appearance seize beautiful woman, attracted attention, whilst their the</p>
+<p>The result was that in the gods quaffed the divine cup. conflict which followed the gods were successful. The following account of Sri is from the Ramayana</p>
+<p>“ When many a year had fled,</p>
+<p>Up floated, on her lotus bed,</p>
+<p>A maiden fair, and tender-eyed,</p>
+<p>In the young flush of beauty’s pride.</p>
+<p>She shone with pearl and golden sheen.</p>
+<p>And seals of glory stamped her queen.</p>
+<p>On each round arm glowed many a gem.</p>
+<p>On her smooth brows a diadem.</p>
+<p>Eolling in waves beneath her crown.</p>
+<p>The glory of her hair rolled down.</p>
+<p>Pearls on her neck of price untold,</p>
+<p>The lady shone like burnished gold.</p>
+<p>Queen of the gods, she leapt to land,</p>
+<p>A lotus in her perfect hand.</p>
+<p>And fondly, of the lotus sprung,</p>
+<p>To lotus-bearing Vishnu clung.</p>
+<p>Her, gods above and men below</p>
+<p>As Beauty’s Queen and Fortune know.” * extract, Lakshmi, or noticed this last</p>
+<p>Sri, regarded as the goddess of Love, Beauty, and Pi’osperity. When a man is growing is said that Lakshmi rich, to dwell with him has come</p>
+<p>; whilst those in adversity are spoken of as “forsaken of Lakshmi.”</p>
+<p>pictures she is painted as a lady of a bright golden colour, seated on a lotus, with two arms.</p>
+<p>“ The name of Lakshmi as that of a goddess does not</p>
+<p>Griffiths’s “ Eamayana,” occur in the Rig-Veda, though the word itself is found in its signification as prosperity.” * Lakshmi is known also by the following names Haripriya, “ The beloved of Hari.” Padma, “ The Lotus,” and Padmalaya, “ She who dwells on a lotus.” Jaladhija, “ The ocean-born.” Chanchala, “ The fickle one.” Lokamata, “ The mother of the world.”<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">10</a></sup></p>
+<p><em>Scan pages 142–159 of the <a href="https://archive.org/details/b28710885">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p143-1">
+<p>Vishnu PuiTuia,” p. G07.&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>Vishnu rinfina,” p. 3, note. t Kennedy, “Hindu ]Iythology,”</p>
+<p>jt. 240.&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>Kennedy, “ Hindu Mythology,”</p>
+<p>ji. 24C.&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>Muir, 0. S. T,,&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>Vislmu PiiiTma,” p. 80.</p>
+<p>Pi^ge 50,</p>
+<p>t Page 80.&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>Vislinu Parana,” book</p>
+<p>i. chap. ix.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>The gods addressed the mighty Vishnu thus&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>Conquered in battle by the evil demons. We fly to thee for succour;</p>
+<p>soul of all, Pity and by thy might deliver us Hari, the lord, creator of the world, Thus by the gods implored, all graciously Replied, ‘Your strength shall be restored, ye gods Only accomplish what I now command Unite yourselves in peaceful combination</p>
+<p>collect all plants and herbs With these your foes</p>
+<p>cast them Of diverse kinds from every quarter;</p>
+<p>; take Mandara, Into the sea of milk The mountain, for a churning stick, and Viisuki,</p>
+<p>together churn The serpent, for a rope The ocean to produce the beverage Source of all strength and immortality Then reckon on mine aid</p>
+<p>I vdll take care Your foes shall share your toil, but not partake In its reward, or drink th’ immortal draught.’&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-3">
+<p>Indian Wisdom,” p. 49D.&#160;<a class="footnote-backref" href="#fnref:p156-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>Muir, 0.</p>
+<p>S. T., iv. 348.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. CHAPTER (7)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. CHAPTER (7)
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. CHAPTER (9)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. CHAPTER (9)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
