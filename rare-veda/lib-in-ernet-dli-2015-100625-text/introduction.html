@@ -1,0 +1,1847 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-100625-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=b721235249"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rgvedic Culture (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rgvedic-culture.html" class="md-nav__link">
+<span class="md-ellipsis">
+RGVEDIC CULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>but this period seemed to me too and remote early the development that depicted civilisation like the Rgveda and</p>
+<p>I surmised must have sea that this existed down to later Geological periods, probably the</p>
+<p>Pleistocene, and even the Post-Pleistocene, when the ancestors of modern man many undoubtedly flourished parts the woild, especially in India and Europe, with a civilisation not unlike early beginnings</p>
+<p>Rgvedic the civilisation.</p>
+<p>After the</p>
+<p>Rgvedic</p>
+<p>India</p>
+<p>January publication early</p>
+<p>1921, came</p>
+<p>Wadia's accidently across</p>
+<p>Geology</p>
+<p>India which mentions the existence a Pleistocene Sea covering</p>
+<p>Gangetic trough at the foot of the Himalayan Range, — the sea that undoubtedly lasted thousand several years till</p>
+<p>“ the waste it was gradually filled up by the high lands and alluvium brought clown by</p>
+<p>Himalayan the the rivers, the Sone and the two large rivers of Central India, vis., and unexpectedly</p>
+<p>Chambal.</p>
+<p>This confirmed the the surmise 1 had made</p>
+<p>Rgvddic</p>
+<p>India about the existence this sea down to very</p>
+<p>Geological regards late period.”</p>
+<p>Rajputana existence sea the the</p>
+<p>Pleistocene meagre period, the evidence very but Mr.</p>
+<p>Wadia still transgressions n</p>
+<p>“marine which speaks of caused portions of RSjputana to invaded occasionally the encroachments encroachments the</p>
+<p>Arabian such</p>
+<p>Sea, lasting time. 4 probably for thousands years surmise when</p>
+<p>Rgvedic</p>
+<p>Saras vati is that in times the flowed right<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">1</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">2</a></sup> are also mentioned in the Rgveda, the physical features Rajputana must have consisted of patches sandy deserts, a sea or the arm of a sea and projecting inland, lakes salt swampy low inundated occasionally the levels, sea, all of which combined to cut</p>
+<p>Punjab the from</p>
+<p>Southern off</p>
+<p>Age few</p>
+<p>Stone very the India.</p>
+<p>relics fact, civilisation have been discovered</p>
+<p>Rajputana, which goes to show that it was shunned but completely not inhabited, by the Palaeolithic and Neolithic savages</p>
+<p>Southern</p>
+<p>India, the more so, because the deserts them with did not supply game any food, them enough upon which they nor afford which could the ancient subsist.</p>
+<p>Lastly, tradition</p>
+<p>Agastya the extraordinary sipping ascribes feat the Vindhya the ocean dry, and depressing the top</p>
+<p>Hills in order to be able to go to unmistakably pointed the south to the existence of a sea in Rajputana</p>
+<p>Rgvedic times and even later.</p>
+<p>On the top come unexpectedly these evidences all independent very guesses proofs, intelligent least, about the existence of a sea about 50,000 years ago extending</p>
+<p>Arabian</p>
+<p>Sea from through</p>
+<p>Rajputana and right the</p>
+<p>Bay Northern</p>
+<p>India the</p>
+<p>Bengal, cutting the off Punjab, such then was, from</p>
+<p>Southern</p>
+<p>India, an interesting and volume fascinating</p>
+<p>Outline entitled the of History written</p>
+<p>Wells,- and pubf have any not seen lished in</p>
+<p>1920.</p>
+<p>previous editions must been book, but the present edition have this same time as Rgvedic India about the</p>
+<p>, and the press both agree remarkable that several important matters, looked at from different stand-points, though,</p>
+<p>Mr. Wells gives course, our conclusions are two different. maps one book, page</p>
+<p>39, showing<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">3</a></sup></p>
+<p>’Possible</p>
+<p>"EUROPE Fourth Ice Age (about and years ago).”</p>
+<p>another</p>
+<p>50,000 page 45, which shows possible outline the their later age years ago).” palaeolithic</p>
+<p>(35,000</p>
+<p>25,000 first map shows Southern India entirely cut off from the</p>
+<p>Punjab, Kashmir and Gamlharri connecting sea the</p>
+<p>Arabian Sea with the Bay of Bengal, which closely resembles the two in my book Rgvedic India. maps</p>
+<p>I have sketched and printed and</p>
+<p>Turkestan and high lands</p>
+<p>Bactria parts Central Asia and the whole of the Tibetan plateau are shown map by deep and covered hence</p>
+<p>Wells’</p>
+<p>ice,</p>
+<p>Sea</p>
+<p>Mediterranean uninhabitable.</p>
+<p>Asiatic occupies an immense area from the western</p>
+<p>Mongolia confines</p>
+<p>Minor South-Eastern</p>
+<p>Asia broadly connected</p>
+<p>Russia. with Turkey and</p>
+<p>Balkan the</p>
+<p>Peninsula including</p>
+<p>Greece. The European Mediterranean Sea into two is divided inland and</p>
+<p>Northern lakes</p>
+<p>Africa connected seas, with</p>
+<p>Europe</p>
+<p>Italy and Southern through</p>
+<p>Spain.</p>
+<p>Alpine region and the Pyrenees and the whole of</p>
+<p>Northern</p>
+<p>Europe,</p>
+<p>North-Western</p>
+<p>Germany, including</p>
+<p>Russia,</p>
+<p>Scandinavia, Great Britain and Ireland and</p>
+<p>Europe parts</p>
+<p>Central are all covered by a vast sheet of</p>
+<p>Great Britain and Ireland ice. form parts of the Continent, and Neanderthal men only live in atfd roam over and</p>
+<p>Northern</p>
+<p>Central</p>
+<p>Wells</p>
+<p>Gaul. observes that the map “ represents the present our state knowledge of the geography</p>
+<p>Europe and</p>
+<p>Western</p>
+<p>Asia at a period which we ago”</p>
+<p>guess years and</p>
+<p>50,000 which according to him corresponds</p>
+<p>“the</p>
+<p>Ncanderthaler Age.”</p>
+<p>The second map at page 45 of which</p>
+<p>Wells’</p>
+<p>hook,</p>
+<p>Europe and</p>
+<p>Western represents a possible outline</p>
+<p>Asia</p>
+<p>“ when the true men were about 35,000 to 25,000 years ago,</p>
+<p>Western shows replacing</p>
+<p>Neanderthalers</p>
+<p>Europe,”</p>
+<p>the the physical features of the two continents to nearly the</p>
+<p>(pww alterations same as 50,000 years excepting * for ago, here and there.</p>
+<p>For example, separated the the sea that was</p>
+<p>Southern and Punjab and the</p>
+<p>Himalayas from</p>
+<p>India, stretched from end to has had end, uninterrupted conits tinuity broken, and a sea to the immediate east of the Punjab</p>
+<p>“ Eastern</p>
+<p>Sea ” (which is undoubtedly the</p>
+<p>Rgveda)</p>
+<p>the</p>
+<p>Gangetic plains, and broad covers a large portion of the</p>
+<p>Rajputana and whole covers part the gulf iht* province of Lower Sindh.</p>
+<p>There thus some connecland tion between the Punjab and parts</p>
+<p>Rajputana must that emerged from have</p>
+<p>Mediterranean the sea.</p>
+<p>Asiatic remains much same two the before.</p>
+<p>inland seas now covered</p>
+<p>European the region lakes have and Mediterranean had only slight alterations,</p>
+<p>Asia as much Minor and South-Eastern</p>
+<p>Europe remain connected</p>
+<p>Great and each other years ago. with</p>
+<p>50,000</p>
+<p>Britain Ireland still remain annexed to the continent, and the present North Sea and</p>
+<p>Channel are being and the</p>
+<p>British slowly conditions receding gradually outlined.</p>
+<p>Glacial are the north of Great Britain and Ireland, Germany, and Central and</p>
+<p>A wide Northern Russia, most of which is frozen land.</p>
+<p>belt runs from the confines</p>
+<p>Mongolia of steppes along the</p>
+<p>Mediterranean, southern coasts of the Asiatic through right and</p>
+<p>Minor and</p>
+<p>Southern Asia</p>
+<p>Central</p>
+<p>Europe,</p>
+<p>Gaul, occupying the grounds uncovered and forests are ice, advancing immediately south the this b'df.</p>
+<p>1 hese were approximately the physical two features the contiyears according nents about 35,000 to ago,</p>
+<p>25,000</p>
+<p>“ the true men w ere replacing the Neanderthalers Wells, when in Western Europe.</p>
+<p>But who were these Neanderthalers and their successors, “ the true men ”</p>
+<p>As Northern</p>
+<p>Europe</p>
+<p>Central garded by European and American scholars the original cradle of the Aryan race, it will not be uninteresting give here a brief account of the Neanderthalers and predetheir</p>
+<p>“ the cessors</p>
+<p>Europe, well successors their true men</p>
+<p>Fo. this purpose will have recourse again the</p>
+<p>“ Among pages of Mr. Wells’ book, the Outline of History the earliest evidences of some creature, either human erjr high least more man-like than any living ape upon earth, are number and very roughly chipped and stones flints</p>
+<p>These were shaped so as to be held in the hand.</p>
+<p>probably</p>
+<p>These implements used hand-axes.</p>
+<p>early</p>
+<p>(‘eoliths’) are ofLen so crude and simple that there was for a long time a controversy whether they were to regarded natural them or artificial productions.</p>
+<p>date the earliest is put by geologists as Pliocene, that say, before the</p>
+<p>Age.</p>
+<p>occur throughout First Glacial</p>
+<p>'They also the</p>
+<p>First Interglacial Period.”</p>
+<p>“ At Trinil in Java, which are strata said corre-</p>
+<p>American spond the later</p>
+<p>Pliocene, the either there have been and European</p>
+<p>Age, found some?</p>
+<p>First fee scattered bones of a creature, such makers the these may was implements have been creature early not a man, nor was ape it an arboreal chimpanzee.</p>
+<p>the like It has been named</p>
+<p>Pithecanthropus naturalists erectus</p>
+<p>We cannot (the walking ape-man).</p>
+<p>say that direct human ancestor, but we may guess who that the creatures must over world have scattered these first stone tools the and been and our kindred, that ancestor closely similar men</p>
+<p>While was beast kind these early like ‘ submen were running about Europe four hundred five mammoths, thousand years ago, there were rhinoceroses, huge hippopotamus, a giant and and beaver, bison wild</p>
+<p>There were and wild world.</p>
+<p>also horses, cattle their</p>
+<p>There are no the sabre-toothed tiger still abounded.</p>
+<p>traces were tigers at that time in Europe, but of lions or true there bears, otters, wolves and a wild boar ”</p>
+<p>(p. 35-36).</p>
+<p>human</p>
+<p>Next, we come jaw-bone, found across at Heidelberg at a depth of 80 feet from the sand-pit surface</p>
+<p>Second in deposits which are said belong the</p>
+<p>Interyears abouj</p>
+<p>2oo,ooo</p>
+<p>Period,</p>
+<p>200,000 later, #or glacial</p>
+<p>The owner jaw-bone been 250,000 years ago.</p>
+<p>has this named Homo Heidelberpensis, world not lived remotely unlike</p>
+<p>(lie world of the sub-man still earlier the first implements;</p>
+<p>found show that the deposits in which were there elephants, horses, bison, a moose, rhino ceroses, and so forth with it in the world, but the sabre-toothed tiger was declining and the lion was spreading over Europe.</p>
+<p>(known implements of period the</p>
+<p>Chellian period)</p>
+<p>this are a very considerable advance upon those</p>
+<p>Pliocene the</p>
+<p>They are well-made but very much Age.</p>
+<p>than any bigger truly human man may implements.</p>
+<p>Heidelberg have had a very big body and large forelimbs ”</p>
+<p>Next, “ in a deposit ascribed</p>
+<p>Third the</p>
+<p>Interglacial Period, which may have begun</p>
+<p>100,000 years ago, and lasted 50,000 years, the smashed pieces of a whole skull turn was at Piltdovvn in Sussex.</p>
+<p>According to Dr.</p>
+<p>Keith, there man “ a fairly large brain in the Piltdown with arrangement and development of convolutions, not very unlike those</p>
+<p>' l we of modern drawing man,"</p>
+<p>and shall justified mental the conclusion potential ability that, far modern had reached standard.”</p>
+<p>This concerned, the the Dawn man.</p>
+<p>named</p>
+<p>Eoanthropus been has creature Then in the</p>
+<p>Fourth</p>
+<p>Age, about</p>
+<p>Glacial</p>
+<p>50.000 years ago,</p>
+<p>Homo Neanderthalman who flourished a type of called man</p>
+<p>Neanderthal account called the ensis among human remains having been found other places was Neanderthal</p>
+<p>Dusseldorf)</p>
+<p>near certainly not descended from Eoanthropus jaw-bone but like make the Heidelberg jaw-bone, possible that the</p>
+<p>Homo and heavier</p>
+<p>Heidelbergensis&gt; thousand clumsier centuries before him, was of his blood and race.”*2 jaw was</p>
+<p>Wells says that</p>
+<p>Heidelberg if the that of a Neanderthaler, and is no if there estimate error the</p>
+<p>Neanderthal</p>
+<p>Race age then the the that jaw, more</p>
+<p>200,000 years.”</p>
+<p>{Op. cit . p. 43), lasted out</p>
+<p>&lt;ij for</p>
+<p>^than</p>
+<p>The Antiquity of Man</p>
+<p>401.</p>
+<p>Keith,</p>
+<p>The Outline of History,</p>
+<p>Wells, p. 39. The Neanderthal men were acquainted with the use fire, and sought shelter under and</p>
+<p>They rock-ledges caves.</p>
+<p>mammoth hunted and killed such giant creatures the</p>
+<p>“ spears the cave bear, or even flic rein-deer, with wood, wooden clubs, and those big pieces flint they behind left</p>
+<p>( Chellian</p>
+<p>’ and</p>
+<p>’ implements ” (p.40).</p>
+<p>‘ Moustierian them, the</p>
+<p>*• but They partly ate their kill where they brought fell back the big marrow bones cave crack the and eat</p>
+<p>They did not speak very sparingly, at leisure. ’* all and had nothing language.</p>
+<p>should</p>
+<p>'They that call women used skins to wrap them, and probably about the dressed the skins.</p>
+<p>The type of the “ first true men ”</p>
+<p>( Homo who</p>
+<p>Sapiens) supplanted or exterminated the Neanderthalers was, accord-</p>
+<p>“ probably</p>
+<p>South ing</p>
+<p>Wells, developed</p>
+<p>Asia or North Africa, or in lands now submerged in the</p>
+<p>Mediterranean hundreds were basin</p>
+<p>For they centuries power acquiring skill of hand and and and bulk limb, brain in that still unknown environment.</p>
+<p>They were</p>
+<p>*a Iv far above the Neanderthal a hieveu gence, when come aid they our ken, the.</p>
+<p>first inr already split into two or more very distinctive races.</p>
+<p>These new-comers did not migrate into Europe sense the strict of the word, but rather, century century the climate ameliorated, they followed the food and plants to which they new were accustomed, as those spread into realms that the was opened was them.</p>
+<p>vegetation receding, ice increasing, big game of all sorts was more becoming abunand conditions pasture dant.</p>
+<p>Steppe-like conditions, were herds wild shrub, bringing with ‘them vast horse.</p>
+<p>new human these Ethnologists</p>
+<p>(students race)</p>
+<p>class human races in one same species as ourselves, and with all races subsequent to them, under one common name spacjfic of Homo Sapiens.</p>
+<p>human and</p>
+<p>They had bram-cases quite were necks anatomically</p>
+<p>Their teeth and hands.</p>
+<p>their is supposed that they entered ours are ” (pp. 43 and 44).</p>
+<p>home</p>
+<p>Europe environments from into their original between 40,000 and 25,000 years ago.</p>
+<p>Cro-Magnon</p>
+<p>As in the grotto were discovered first main complete one type skeletons these Later the Palaeolithic men,—these true men,—they spoken are</p>
+<p>They were Cro-Magnards.</p>
+<p>tall people with very broad faces, prominent noses, and all things considered, astonishcapacity of the woman in the brain ingly big brains. Cro-Magnon cave exceeded that of the average male to-day-”</p>
+<p>the Later Paleolithic True Men</p>
+<p>This was one type of</p>
+<p>But there was also another type of them, and Europe.</p>
+<p>their cave skeletons have been discovered</p>
+<p>Grimaldi near the</p>
+<p>Hence are spoken of as the Grimaldi Race. Mentone.</p>
+<p>they These skeletons are “ of a widely contrasted type, with the Negroid that point rather groid characteristics type.</p>
+<p>that we have to deal doubt can in this period 'Flere with at least two, and probably more, highly divergent races of true men ”</p>
+<p>The Cro-Magnards had probably been an Asiatic r^ce, and the Grimaldis an African. u Both of these human a human main had hand, races fore-brain, dispossessed Homo</p>
+<p>They own.</p>
+<p>our intelligence very like and Neanderthalensis from his caverns stone quarries. And they agreed with modern Ethnologists, it would seem, in regarding him as a different</p>
+<p>Unlike most savage species. conquerors, who take the women the defeated side their own and interbreed with them, it would seem that the men would have nothing do with the Neanderthal true race, women or men.</p>
+<p>is no trace of any</p>
+<p>There intermixture between the races n</p>
+<p>These Later Palaeolithic men of Europe hunted and killed horse-flesh, and wild horses, as they were very fond of they</p>
+<p>They make probably tamed some of them.</p>
+<p>could nice</p>
+<p>They carved drawings and carvings.</p>
+<p>bones and horns, drew and and they and painted the cave-walls.</p>
+<p>cliffs</p>
+<p>“ They Probably they painted had also bodies.</p>
+<p>their</p>
+<p>They properly domesticated watched and animals all. drew and killed and ate.</p>
+<p>They do not seem to have cooked</p>
+<p>Perhaps they scorched and their food.</p>
+<p>grilled but they had could not have done because cooking more, they</p>
+<p>Although they had clay available, and although implements. there are several Palaeolithic clay figures on record, they had no pottery—</p>
+<p>They had no cultivation of grain or vegetables of any sort....</p>
+<p>These hunters lived on open steppes for two hundred centuries or so, ten times the length of the Christian</p>
+<p>They were, perhaps, overtaken growth the era.</p>
+<p>the European forests, as the climate became milder and damper. When the wild horse and the rein-deer diminished in Europe, and human newer culture, with a greater power type over food-supply, a greater tenacity of and settlement, promen bably a larger social organization</p>
+<p>Rein-deer arose, the had to learn fresh ways of living or disappear</p>
+<p>. Apparently the Grimaldi type of men disappeared has altogether from Europe ” (pp. 50-5</p>
+<p>As regards the</p>
+<p>Cro-Magnon race, is surmised that they may have mingled with their successors, moved away the Neolithic men, with the rein-deer Siberia and North America which was connected</p>
+<p>Asia with</p>
+<p>“ There of their blood in most thRse streak days.</p>
+<p>is a much stronger streak, European peoples to-day, and there the* Mongolian and</p>
+<p>American if not a predominant strain races ”</p>
+<p>“ the Neolithic phase of</p>
+<p>Wells opinion that human affairs began in Europe about 10,000 or years</p>
+<p>12,000 men stage</p>
+<p>But probably had reached the</p>
+<p>Neolithic ago.</p>
+<p>Neolithic men years earlier.</p>
+<p>some thousands of elsewhere came slowly into Europe from the south or south-east as the way and gave and open steppes forest the rein-deer</p>
+<p>These modern</p>
+<p>Neolithic</p>
+<p>European conditions” people possessed polished stone implements, kn&#36;w *the rudimentary arts of agriculture, though they mainly lived the domesticated chase, made pottery and cooked their food,</p>
+<p>“ There cattle, sheep, goats and pigs and tamed the dog. no great break,” says Mr. Wells, u no further sweeping away of one kind of man and replacement by another kind between our own the appearance of the Neolithic way oi and living</p>
+<p>There are invasions, conquests, extensive emigrations time.</p>
+<p>a whole carry on and and but races intermixtures, the continue to adapt themselves to which they the areas into began opening of the Neolithic Age.</p>
+<p>the settle Neolithic men of Europe were men white the ancestral</p>
+<p>They may have been of a commodern Europeans.</p>
+<p>darker plexion than many of their descendants cannot that is no speak</p>
+<p>But there real break in culture with certainty. from their time onward until we reach the age of coal, steam, began and power-driven machinery that the eighteenth century ”</p>
+<p>“ We do not know yet the</p>
+<p>Further on Mr. Wells writes region in which the ancestors of the white and whitish</p>
+<p>Neolithic peoples worked their way up from the</p>
+<p>Pakeolithic stage it was somewhere about of human development.</p>
+<p>Probably now some</p>
+<p>Asia, submerged South- 17estern region or the Indian Ocean</p>
+<p>Mediterranean</p>
+<p>Sea beneath the that while the Neanderthal men still lived their hard the lives bleak climate glaciated</p>
+<p>Europe, ancestors of the the white men developed the rueje arts of their Later Pakeolithic</p>
+<p>But they do not seem to have developed the artistic period.</p>
+<p>their more</p>
+<p>European northerly kindred, the skill of</p>
+<p>Later</p>
+<p>And through the hundred centuries Pakeolithic races.</p>
+<p>Rein-deer men were under comparatively unliving while progressive conditions upon the steppes of France,</p>
+<p>Germany and Spain, these more favoured and progressive people to the vi re mastering agriculture, learning south develop their appliances, taming the dog, domesticating cattle, and, as the</p>
+<p>North mitigated, and the climate the equatorial climate grew tropical, r spreading northward.</p>
+<p>inoft</p>
+<p>All these early</p>
+<p>They chapters of our story have yet to disinterred.</p>
+<p>will found</p>
+<p>Asia Minor, Persia probably</p>
+<p>, Arabia, India or North lie beneath the Mediterranean waters.</p>
+<p>Africa, or they Twelve thousand years ago, or thereabouts—wc are too still roughest chronology—Neolithic early anything but the peoples were scattered all</p>
+<p>Europe, over</p>
+<p>North and</p>
+<p>Africa</p>
+<p>They were peoples at about the level of many Asia.</p>
+<p>the Polynesian islanders of the last century, and they were the most advanced peoples in the world.”</p>
+<p>Mr. Wells statement quite definite the in his that white Neolithic people of Europe who were the direct ancestors of the modern</p>
+<p>European had races not their original</p>
+<p>South - Western cradle in Europe, but in</p>
+<p>Asia or some submerged</p>
+<p>Mediterranean</p>
+<p>Sea region the the</p>
+<p>Indian Ocean.</p>
+<p>Most of the modern</p>
+<p>European races speak different</p>
+<p>Aryan forms of the tongue, and have descended claim</p>
+<p>The white from the original stock of the Aryan</p>
+<p>Neorace. lithic peoples of Europe were, therefore, undoubtedly Aryans and had tbmr original</p>
+<p>Europe , but not cradle, certainly in either in some submerged regions or in</p>
+<p>South-Western</p>
+<p>Asia</p>
+<p>The mention submerged including Persia and India.</p>
+<p>of the regions becomes necessary sake of argument, and a for the it has absolutely no practibut fair presentation of the case nobody would</p>
+<p>For ever able ascertain cal value.</p>
+<p>been the whether any region, long ago submerged, had ever</p>
+<p>; and hence on the original cradle of a race all speculations</p>
+<p>We have, thereand futile. subject would be extremely idle fore, to search South-Western Asia for the original cradle of names</p>
+<p>Aryan</p>
+<p>Wells suggests</p>
+<p>Asia the the race. Minor, Persia , Arabia, India or North Africa as the probable maybe</p>
+<p>North Africa</p>
+<p>But left out places of this cradle.</p>
+<p>peopled by it was</p>
+<p>Negroid probably the the reckoning, as men had race, the same which</p>
+<p>Grimaldi belonged.</p>
+<p>the</p>
+<p>Mesopotamia and Arabia For similar</p>
+<p>Asia</p>
+<p>Minor, reasons is admitted on hands that also should be eliminated, as all were people. these countries the cradles</p>
+<p>«the</p>
+<p>Sersutic and</p>
+<p>Aryan culture civilisation there are traces and</p>
+<p>Minor and</p>
+<p>Asia found here there still Mesopotamia, must they due other causes than having been the original cradles probability their the and</p>
+<p>Aryans, conthe emigration, colonization, viz.</p>
+<p>The only two of South - Western quests etc.</p>
+<p>other regions Asia which may claim to b the original cradle of the Aryans</p>
+<p>India and and l&gt;otli Northern</p>
+<p>Persia.</p>
+<p>India are, therefore, who Persia were inhabited ancient times people called themselves Aryans</p>
+<p>, and claimed to have lived in these regions, and developed their from therein time civilisation immemorial.</p>
+<p>and</p>
+<p>Aryans</p>
+<p>Iranians</p>
+<p>Persia the Sapta-Sindhavah</p>
+<p>Punjab)</p>
+<p>were</p>
+<p>(the ancient etbnologically same one people, speaking one and language nearly the it, having nearly the same myths, and or different dialects of worshipping nearly the same Gods.</p>
+<p>The descendants of the still inhabit these regions with a literature and civilisapeople</p>
+<p>Aryan tion which are regarded as the the race.</p>
+<p>earliest It seems, therefore, extremely strange that Mr. Wells, while diligently searching the Aryan cradle in South-Western Asia, and naming India and Persia as two of the probable cradles, and did not take the ancient history, culture of the literature; Aryans of India and the Iranians of Persia into his consideration to come to a definite conclusion on the subject, and declare with unfaltering cradle of the flryan voice that the original race was either the two contiguous regions of</p>
+<p>Persia and the Punjab, or some them.</p>
+<p>other region close</p>
+<p>But probabmodern</p>
+<p>Europe</p>
+<p>Scholarship the verdict</p>
+<p>Oriental and</p>
+<p>America, which has original cradle fixed the the without much Aryans</p>
+<p>Europe either in Northern or</p>
+<p>Central show him from making such a bold reason, deterred and and compelled him consistent declaration, seek refuge under a vague and general statement that the original</p>
+<p>“unknown.”</p>
+<p>Yes, “ un-</p>
+<p>Aryans must remain cradle of the known ”</p>
+<p>at any remain for ever, for so long rate, it will prominent as the angle* vision the</p>
+<p>Oriental prftsegt</p>
+<p>They scholars of Europe and America remains unchanged. Jiave turned their research-telescopes to all possible directions from</p>
+<p>Asia</p>
+<p>Central the</p>
+<p>Arctic regions, and from the Arctic regions to Northern and Central</p>
+<p>Europe, and even to Asia Minor and</p>
+<p>Mesopotamia ,''•excepting India and</p>
+<p>Persia and arc content to believe that</p>
+<p>Central Europe was the original cradle of the race, in spite of unmistakable and even positive geological and ethnological proofs and evidences to the</p>
+<p>! They could not but declare the Rgveda to contrary be the earliest work</p>
+<p>Aryan extant of the race</p>
+<p>; but probably not studying it with that spirit of detachment absolutely necessary truths, and for the discovery of historical having their vision away circumscribed turned limited, their telescope wrong being have focussed they to a point,</p>
+<p>“failed to the many struck and impressed by and wonderful startling the above-named proofs, found interspersed pages of in the ancient Scripture, about the hoary</p>
+<p>Rgvedic culantiquity of ture and civilisation, and about their origin and development in the Land of the Seven</p>
+<p>Punjab from</p>
+<p>Rivers or the</p>
+<p>Later and Neolithic times.</p>
+<p>If they had clone this, and Palaeolithic sweep a broad allowed they their vision directions, all come would undoubtedly have conclusion the that the original cradle of the white</p>
+<p>Neolithic peoples of</p>
+<p>Europe, the ancestors of the present European races, was</p>
+<p>Punjab in the whence</p>
+<p>South-Western</p>
+<p>Asia, and they situated</p>
+<p>Tran, with Aryan speech and entered into Europe</p>
+<p>Neolithic culture when had years the ice peror 20,000 ago, about</p>
+<p>15,000 from</p>
+<p>Southern and Central</p>
+<p>North manently receded to the Europe.</p>
+<p>ft has been pointed above that the map of India of 50,000</p>
+<p>Wells, agrees years ago, as sketched its salient the Punjab features with the geographical description Sapta-Sindhavah, as can be gathered from the Rgveda.</p>
+<p>These salient features must have continued to exist down</p>
+<p>35,000 later, and and even it is quite natural years ago,</p>
+<p>25,000 and reasonable to infer that the composition of *sofhe the</p>
+<p>Rgveda must be as old as hymns the verses ancient</p>
+<p>Of course, the language which the present that period. hymns the Rgveda have been clothed was not exactly the language of those ancient times, and there is evidence the Rgveda of the old archaic language having been transitself formed, recast and polished into the language of times, later so as to make</p>
+<p>The great sage Visvamitra it intelligible to all.</p>
+<p>“ Born from the heaven e’en in the days aforetime, declares wakening, sung aloud in holy synod, auspicious, clad in white hymn and shining raiment , this is the ancient our forefathers. "</p>
+<p>Nothing can be more explicit than iii. 39, the recasting of the old archaic language.</p>
+<p>There about this is also distinct mention of Three Ages in the Rgveda viz., the and Ancient,</p>
+<p>Medieval, the during which the</p>
+<p>Later, the</p>
+<p>One hymns were composed. Rgvedic verse says made worshipper, by conservatory has sacrifice,</p>
+<p>In dr a</p>
+<p>May to my presence to obtain new him bring present. wealth, him who has been exalted by praises, whether ancient,</p>
+<p>Vet medieval or recent another verse iii.</p>
+<p>“ Yea, here were they who, same three Ages the points born of old, have served thee, thy ancient friends time,</p>
+<p>Bethink thee now of active Worker.</p>
+<p>these, Invoked of thou midmost and and many, youngest.”</p>
+<p>the recent, the the hymns</p>
+<p>Rgveda present were, (Rv. vi. 2i, the literature of the Aryans, buf there not the oldest therefore, still older hymns came down were older and which the generations “ clad in</p>
+<p>Aryans from generations Rgvedic white and shining raiment, ” and the period when hymns the is now lost in the impenetrable composed began first</p>
+<p>As Professor Bloomfield once observed darkness of the past. "The language and literature of the Vedas is, by means, it the real beginnings of Aryan as to place with primitive</p>
+<p>These in all probability and in due moderation, all life more "</p>
+<p>of years thousands and</p>
+<p>“ this several r£ach back curtain, which seems to shut off our vision at 4,500 B. C., may</p>
+<p>We can, prove in the gnd a veil of thin gauze.” 1 therefore, it for granted that the mention of the Eastern Sea safely take</p>
+<p>Quoted in Tilak’s Arctic Home in the Vedas Preface to the immediate east of the Punjab, and of a sea in Rajputana</p>
+<p>11s back to a period about 35,000 or 25,000 years ago, carries when these seas may have actually existed.</p>
+<p>&lt;l Between 40,000 and 25,000 years ago ” says Mr. Wells the Fourth Glacial Age softened towards more temperate human type came upon the scene (of conditions, different</p>
+<p>Homo it would seem, exterminated</p>
+<p>Neander- Europe), and, new type was probably developed in South</p>
+<p>This thalensis.</p>
+<p>now Asia or North Africa submerged lands the</p>
+<p>These Mediterranean men.</p>
+<p>basin ”</p>
+<p>already pointed out, were divided into two distinct types, one of which</p>
+<p>Grimaldi men belonged, and the was</p>
+<p>Negroid which the other Asiatic to which belonged the men called Cro-Magnards, who had come from South Asia.</p>
+<p>very say difficult which part of South Asia these people had emigrated to from</p>
+<p>Arabia was the early cradle of the Semites who only Europe. came into prominence after the Sumerians had established kingdom in Chaldea in comparatively recent times.</p>
+<p>Mesopotahad been peopled primitive savages mia before the Sumerians came there by sea, and founded colony. only other country in South Asia must, therefore, be India, or more</p>
+<p>Punjab apeak correctly, the ancient including Gandhara, which was the cradle of the</p>
+<p>Aryans, and where was being evolved by them.</p>
+<p>type higher civilisation numerous Aryan tribes that inhabited that land, only five the were developing a homogeneous civilisation, while the other lagged behind in the race and remained in the various tribes and</p>
+<p>These stages of their evolution,</p>
+<p>Palaeolithic</p>
+<p>Neolithic. tribes proved a clog in the wheel of Aryan progress, and the advanced thought it necessary to purge advancing tribes and remove them altogether from the country, and war extermination or expulsion went on vigorously for a considerof wage Aryan able length</p>
+<p>Tribes time.</p>
+<p>after tribes the country, who nomads were from and expelled hunters passed through the Western mountain passes out into Western Asia and the wide world beyond.</p>
+<p>Probably they commingled blood with that of the Mongolian nomadic savages their state of evolution in Western Asia, and the amalgamasimilar type became Mongolian on account of the pre-potence of ted latter race, though the language of the mixed humanity this became</p>
+<p>Aryan</p>
+<p>These men must have crudest form.</p>
+<p>its poured into Europe, as the ice gradually receded towards the laying bare which were north, the vast plains gradually converted into grassy steppes, attracting thereto vast herds of wild horses, deer and other herbivorous animals which supplied men the new-comers with plenty of game.</p>
+<p>These gradually the Neanderthalers from their caves and haunts, dispossessed and them to have drove away.</p>
+<p>intermixture appears taken place between these “ True Men ” and the Neanderthalbecame</p>
+<p>Cro-Magnards then masters the the ers.</p>
+<p>and</p>
+<p>Europe thousands of years with the situation, held men of the Grimaldi race who had emigrated the north</p>
+<p>Africa and were probably the ancestors of the Iberians. from The reason why there is a Mongolian streak blood the modern</p>
+<p>European is best explained by the theory the races of Aryo-Mongolian emigration from India and Western</p>
+<p>Asia into Europe between 40,000 and 30,000 years ago.</p>
+<p>This race</p>
+<p>First True Men in Europe lived undisturbed for about the until they were ousted from possession 20,000 years in their and amalgamated</p>
+<p>Aryan batches</p>
+<p>Neolithic turn, savages who kept pouring into the continent, with higher</p>
+<p>“from</p>
+<p>South or South-East as the type civilisation, the rein-deer and the open steppes gave way to forest and modern</p>
+<p>These Neolithic Aryans also undoubt- European conditions.”</p>
+<p>and</p>
+<p>Punjab edly emigrated from their original cradle in the</p>
+<p>Aryan and and them GandhSra, took with such culture</p>
+<p>They mixing help language as they could not possessed.</p>
+<p>of the Aryo-Mongolian Cro-Magnards blood with that their became and the lb^ians or and</p>
+<p>Grimaldi the the people, modern</p>
+<p>Europe. ancestors the races civilised advanced settled Aryans of the Punjab were a white race, but nomadic</p>
+<p>Aryan savages were of a the dark complexion in consequence their wandering habits and exposure the inclemencies and various vicissitudes of climate.</p>
+<p>Hence they</p>
+<p>“ black-skinned ” were and</p>
+<p>Data* called</p>
+<p>‘‘ blacks,”</p>
+<p>and Dasyits by the Rgvedic Aryans.</p>
+<p>They changed the colour of however, their long skin, residence the northern latitudes of Europe, which were colder than the comparatively hot plains of the Punjab and the temperate wilds of GandhSra and Iran.</p>
+<p>We thus find that the geological evidences that i have cited in my book, Rgvedic India</p>
+<p>, in support of the physical description of the ancient Sapta Sindhavah as found in the</p>
+<p>Rgveda, ancient Aryans applicable to the history of the perfectly are time immemorial, and there inhabiting that country from</p>
+<p>I was anywhere, nothing absurd about them.</p>
+<p>mistaken was in the fixing of the age when there was actually a different distribution of land and water</p>
+<p>Northern which</p>
+<p>India, for geologists (more than the present humble writer) were res-</p>
+<p>The reference in the Rgveda to the existence ponsible. seas to the immediate east, west and south of the Punjab, and the prevalence of a cold climate in Rgvedic times, is undoubtmay</p>
+<p>Vfhatever doubts have the minds existed now been scholars on have these points our dispelled present geological knowledge which has brought the proofs well within the range of historical speculation, if not actual no reason why</p>
+<p>; and there</p>
+<p>European and historical record American Oriental scholars should not view the question of altogether new</p>
+<p>Aryans from this the original cradle of the</p>
+<p>I have no doubt would arrive that they at the stand-point.</p>
+<p>especially when same conclusion as Hiave done, is admitted that the Neolithic Aryan-speaking peoples, the ancestors came modern</p>
+<p>European</p>
+<p>Europe from the of the races, south or south-west of Asia about io,ooo«or ia,oop y%ars ago.</p>
+<p>of Europe by the Neo- If Mr. Wells’ account of the peopling lithic races be found and admitted to be theory correct, the of a European cradle of the Aryan race must be given up for good as untenable, absurd, and unhistorical.</p>
+<p>I will now deal second with the the objection, viz. Aryans in India had begun to develop a comparatively decent civilisation some 25,000 or 30,000 years ago, how is it that they have not been able to advance more than they have actually</p>
+<p>Dr. Sten Konow done during this long period?</p>
+<p>Christireviewing my book,</p>
+<p>Rgvedic India ana University, while made following the pages</p>
+<p>Calcutta periodical, 1 the</p>
+<p>Indian mind for</p>
+<p>I have always admired the observations</p>
+<p>During which the periods its high intellectual faculties. am able to control,</p>
+<p>I see how always been it has capable of producing new and fresh fruits.</p>
+<p>Now, however, we are asked same</p>
+<p>Aryan mind that the had, believe effects, all development hundreds millenniums reached the higest would inference has only possible that ago.</p>
+<p>during remained practically untold millenniums, stationary been unit has, during the greater part that of its existence, productive and barren, and its growth and development, that which we were wont has extended over to admire, such a it becomes comparision with vast period that insignificant in</p>
+<p>Germanic such nations, as for instance,</p>
+<p>For they the ones. were certainly than two thousand barbarians less years still ago, and in spite of that they may now compare, and in some who even</p>
+<p>Indo-Aryans had respects with the favourably, developed, we are told, a marvellous hundreds of civilisation thousand years ago.”</p>
+<p>I gave a reply to the point raised by the learned reviewer, in the August number of the same periodical, which</p>
+<p>1 cannot do better than partly reproduce</p>
+<p>But before doing so, here. I must frankly state here that</p>
+<p>I was consistently led to speak<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">4</a></sup> proofs at my disposal about the existence of a sea over the Gangetic trough remote geological in a</p>
+<p>But subseperiod.</p>
+<p>modified my quent geological proofs have considerably esticivilisation may now be mate, and the beginnings of Rgvedic put down at a period, some</p>
+<p>25,000 or</p>
+<p>30,000 years ago, already discussed the previous</p>
+<p>But even pages.</p>
+<p>this period would probably appear and too early too long Dr. Sten Konow not to apply to observations quoted</p>
+<p>Hence the reply</p>
+<p>1 gave him, which above.</p>
+<p>partly reproduced below, may still be found apposite</p>
+<p>I have nowhere said in my book</p>
+<p>(Rgvedic India)</p>
+<p>that</p>
+<p>‘ had</p>
+<p>Aryan mind reached development the the highest in Rgvedic times.</p>
+<p>I have said</p>
+<p>All that that the</p>
+<p>Aryans, emerging during from period, after this state</p>
+<p>‘ attained a nomadic existence comparatively high state</p>
+<p>Rgvedic hymns</p>
+<p>Further,</p>
+<p>‘the were culture’</p>
+<p>557). composed during long period, there distinct to hymns reference in the sacred</p>
+<p>Scripture had been that composed in the early and and hymns middle ages the composed were the later age of Rgvedic times that hymns language ancient the iii. 32, also underwent a thorough change, and had recast the more refined dialect of the later age.</p>
+<p>hymns</p>
+<p>In fact, the old came down new to the Aryans of the age graceful later robes</p>
+<p>, as a Rsi has felicitously expressed the</p>
+<p>All the idea. hymns</p>
+<p>Rgveda were and the that find collected redacted comparatively recent times, not certainly sequence and according to their dates of composition, but according to their happening to fall with certain groups, and we need not, therefore, be surprised if we occasionally come across certain hymns that bear them the stamp hymns more modernity along with that are admittedly</p>
+<p>The above extracts# from ancient’</p>
+<p>India</p>
+<p>Jigvedic</p>
+<p>(p. 557). would go to show that the development of Rgvedic civilisaextended over long period tion time, consisting</p>
+<p>Of course, we do know anything of three ages.</p>
+<p>not about</p>
+<p>; but we may safely surmise, the extent of each age considering how slowly did move, each age early that civilisation must extended some have over thousands years. should always bear mind was progress that necessarily extremely slow in early human, matter the that,</p>
+<p>Aryan account complete society early isolation its and communication from, absence the with the outer made much world which also, by the way, had advance not</p>
+<p>And towards brings the question civilisation.</p>
+<p>this</p>
+<p>Konow raised by Dr. Sten about the improbability the extremely slow development ot</p>
+<p>Aryan mind during the enormously long period modern</p>
+<p>Certain time.</p>
+<p>nations, it is true, have advanced by leaps and bounds the path of progress and high degree attained culture the coming course of a few centuries into contact with the original high culture of peoples who, had their isolation, own developed independent exertions slowly their and laboriously through long untold nay centuries, millen-</p>
+<p>The history of modern Japan may be niums.</p>
+<p>here cited an instance.</p>
+<p>She has taken than three-quarters less century to come to the front-rank the nations civilised her own and of the world.</p>
+<p>herself resources</p>
+<p>If left her island home, she would probably have taken millenniums present stage development.</p>
+<p>reach the her owed Germanic and nations present culture also their</p>
+<p>Roman, civilisation to a successful assimilation the high come Celtic and Slavonic cultures with which they had into themselves splendid contact their isolabut, if left tion, they would have advanced, during probably not the last two thousand years, much beyond the stage civilisaancient kitchen-middens.</p>
+<p>revealed their tion, aboriginal tribes like the Juangs of Orissa and the</p>
+<p>Puliyers and Mund&amp;vegs of Southern India are stone age the still though consequence their isolation, civilisation the Pandyas some the Cholas and</p>
+<p>Dravidian peoples like high thousands ago attained culture years through their having come</p>
+<p>Aryan contact with higher into culture and extremely misleading civilisation.</p>
+<p>therefore, compare the rate of progress made by some modern nations with that made by an ancient people</p>
+<p>Indo-Aryans the like who, having been completely from cut outer world the off and surrounded savage neighbours, had, through their unaided develop exertions, a civilisation own, their</p>
+<p>One genius need consistently with peculiar their not, therefore, be surprised to find the slow growth civilisation lndo-Aryans and the slow rate of progress during the thousand long period of time.</p>
+<p>Before the three years, last they had not come into contact with any who peoples might</p>
+<p>They moved be regarded as their superiors or even equals.</p>
+<p>same groove, cut out old their fore-fathers the thousands and thousands of years and ago, carefully religithem bequeathed preserving treasures ously the and countless generations of developing ancestors, their unique and unique with civilisation religious social rites human any customs which have no counterparts society</p>
+<p>Only on the</p>
+<p>Indo-Aryan face the globe.</p>
+<p>those tribes who emigrated to foreign countries from time time took which, having been with ttoem portion culture their transplanted in foreign soils, either amidst did not flourish was some uncongenial environments, transformed into else beyond recognition. thing</p>
+<p>But this process helped also and to uplift the then ancient world, spread civilisation over Western Asia, Egypt and Europe.</p>
+<p>It is against the Law of Nature to produce continually, and or in quick succession, without sufficient rest recupera-</p>
+<p>And this law also holds good human the case tion.</p>
+<p>It is wrong to suppose communities.</p>
+<p>Aryan mind that the ‘has always been capable cf producing new and frasji fruits.’ This is reading history on wrong</p>
+<p>Indo-Aryan line. mind has undoubtedly produced new and but fresh fruits, only after sufficiently long intervals, as evidenced the</p>
+<p>Vedas production of the different which unmistakable bear internal evidence, both geographical and historical, of having composed one been from periods separated different</p>
+<p>The Brahmanas were another by long stretches time. composed when the became</p>
+<p>Yedic complicated too rituals</p>
+<p>Mantras from understood perusal easily the and they were</p>
+<p>Aranyakas,</p>
+<p>Upanisads followed by the the and the Sutras, not surely quick succession, but after-shows long intervals, covered by thousands</p>
+<p>This years.</p>
+<p>of the Aryan mind. the gradual and natural growth</p>
+<p>Nothing can be more view misleading from historical point than to apply the measure of progress made in modern times within a limited period to the circumstances of ancient times, which were so different from those of our own.</p>
+<p>“ The putting forth of a amount stupendous energy is invariably succeeded period languor inactivity, and depression both in the nations life of individuals. ‘ Professor Flinders</p>
+<p>Times</p>
+<p>Petrie says</p>
+<p>January the</p>
+<p>‘ has insisted that culture</p>
+<p>He estimates 1921 is intermittent.</p>
+<p>duration of any period of culture at about average the</p>
+<p>1500</p>
+<p>He has traced eight such periods ancient % Egypt.‘ years. This may be true of</p>
+<p>Egypt.</p>
+<p>But ancient regards India, and non-production must periods production have the been number, during which the Aryan mind larger far oscillated and progressed slowly but surely towards a higher culture, both material and but more than spiritual, spiritual which was destined</p>
+<p>Sten material, achieve.</p>
+<p>accepting my Konow’s against view objection, therefore, about the long period of the slow d evelopment of the Aryan mind, stage by stage, does not seem to stand on firm ground.</p>
+<p>“There evidence historical periods national</p>
+<p>Has Rome activity ,and inactivity extending over centuries. achieved anything very great the downfall after the Empire ?</p>
+<p>Does Greece van lead the civilisation still</p>
+<p>? Where is the greatness of the ancient Persians now ? Europe And where is the greatness of ancient Egypt,</p>
+<p>Babylonia and Assyria? What has become again of the ancient civilisations of Peru and Mexico sparks lives have last their probably been extinguished for ever, to revive no</p>
+<p>But more. there was and has been an uninterrupted continuity in the life civilisation of the Indo-Aryans, showing that of the ancient possesses a strong acquired in the course vitality, ages, through strenuous self-exertion and hard self-culture.”</p>
+<p>apply</p>
+<p>Professor</p>
+<p>Flinders Petrie’s estimate of the average duration of any period of culture (which, by the way, is a very modest estimate)</p>
+<p>growth and development of the Vedic culture, we shall lind that there were at least ten periods from time composition culture the the the this hymns down</p>
+<p>Rgvedic the period of the Sutras^ earliest sc holars have put down at which European</p>
+<p>500 with</p>
+<p>Admitting for the sake of which, of course, not agree. argument that estimate this correct, find that the period of the composition of the earliest hymns of the Rgveda goes back to 15,000 years before 500 B.</p>
+<p>C., or to about 17,500</p>
+<p>The ten periods years ago from our present</p>
+<p>Vedic time.</p>
+<p>three ages, mentioned in the culture roughly consisted the hymns were Rgvecfh itself, during which the composed, and gradually advanced from the nomadic and pastoral to culture the agricultural stage of its evolution, and the different periods of the Sama-veda</p>
+<p>Yajur-veda</p>
+<p>Atharva-veda, the the the Brahmanas,</p>
+<p>Aranyakas. the Upanisads and the Sutras.</p>
+<p>the comments hymns necessary of the further are the</p>
+<p>The Sdma-veda which Rgveda.</p>
+<p>contents derives its chiefly from 'the Eighth and especially the Ninth Book which the</p>
+<p>“ resembles Soma-book of</p>
+<p>Rgveda</p>
+<p>Yajar-veda the the having been compiled exclusively for ritual applications the verses, of which its consists, are all meant be chanted at the ceremonies of the Soma sacrifice*</p>
+<p>Remoye*d*from their</p>
+<p>Modern Review (Calcutta), Vol. XXX, No. 2, pp. 213-214. context in the,Rgveda, they are strung together without interdepending their nal connection, their significance solely form these stanzas appear in relation to particular rites.</p>
+<p>spoken they were the text of the S§Lma-veda, as the Rgveda only in the way from those of recited, differing</p>
+<p>The Sama-veda of marking the accent.</p>
+<p>only the is, therefore, book of words employed by the class of Udgatr priests the Soma assume proper stanzas character their sacrifice.</p>
+<p>Its of musical Sdtnans or chants only in song-books the various ganas, which indicate the prolongation, the repetition, called and the interpolation of syllables necessary in singing, just</p>
+<p>European publications when the words are done often in the Rgveda we given below the musical notation .” 1</p>
+<p>While mention of various sacrifices, viz. the horse-sacrifice, the find was bull-sacrifice, as well as the Soma-sacrifice, the last only for elaboration in a later age with probably a change selected of culture, which resulted in the compilation of the Sama-veda hymns the Rgveda being mainly invocations of the Gods, their contents are largely mythological.</p>
+<p>Special interest this mythology, because it represents an eatlier attaches is to be found in any other literature. stage of thought than Though the mythological phase presented by</p>
+<p>Rgveda the contains many conceptions comparatively primitive, yet previous ages ”'1 inheritedfrom</p>
+<p>There indication</p>
+<p>Rgveda of the existence of the caste-system in the sense the in which we now understand it, and the life led by the people was partly pastoral and partly agricultural, with the patriarchal 4 stamp impressed on their domestic, social and political institutions.</p>
+<p>While the Rgveda does not mention any of the provinces to the east of the Punjab, except casually mentioning the name the Ganga and</p>
+<p>Yamuna, any river, mountain or the province of Southern India, “ the Yajur-veda introduces us not</p>
+<p>Macdonell’s Hist, of Sansk.</p>
+<p>Lit ., Ch.</p>
+<p>vii, 171.</p>
+<p>Op. Cit p. 67. only to a geographical area different from that of the JRgveda^ but also to a new epoch of religious and social life</p>
+<p>India.</p>
+<p>is now found to lie farther to centre of Vedic civilisation</p>
+<p>VVe hear no more of the</p>
+<p>Indus and the east.</p>
+<p>tributaries, its for the geographical data of all the recensions of the Yajurveda point to the territory in the middle of Northern India occupied</p>
+<p>Kurus and by the neighbouring peoples the</p>
+<p>Panchfllas.”</p>
+<p>existence of the Hindu caste-system, and the find “ not only do we find the four castes firmly established as the main divisions of Indian society in the Yajurveda , but, as one of the later books of the Vajasaneyi most of shows,</p>
+<p>Samhitfi known mixed the in later times are already found to castes exist. The social as well as the religious condition of the Indian people, therefore, now bear an aspect essentially different from</p>
+<p>Rgveda 1 the</p>
+<p>Snakethose revealed the Rgveda now is unknown in as an worship which appears</p>
+<p>That, however, which impresses element in Indian religion.</p>
+<p>the Yajurveda the stamp of a new epoch is the character</p>
+<p>The relative^ importance the worship which it represents.</p>
+<p>has now of the Gods and of the sacrifice in the older religion the Rgveda the object of devotion was become inverted. the Gods, for the power of bestowing benefits on mankind was lie in their hands alone, while the sacrifice was only believed to a means of influencing their will favour of the offerer.</p>
+<p>itself has become the centre of</p>
+<p>Yajurveda the the sacrifice performance thought and desire, its correct every detail now power being so great that it not important.</p>
+<p>Its all merely influences but compels the Gods to do the will the officiating priest. By means of iL the Brahmans may, fact, hands.” 3 There hold the Gods in their are also said introduced altogether new ceremonies</p>
+<p>“ such human the and to the the the universal sacrifice sacrifice, sacrifice,</p>
+<p>The God names is called by the Manes.”</p>
+<p>Rudra of Isana and Mahadeva. “ The language the Mantra por^on of the</p>
+<p>Cit., Chap,</p>
+<p>Ibid., p, 182-183.</p>
+<p>vii,</p>
+<p>174.</p>
+<p>Ibid,, pp, 184*185. Yajurveddy though distinctly representing a stage, yet later on the whole agrees with that of the Rgveda , while separated from that of classical Sanskrit by a considerable interval.”</p>
+<p>was composed in a still much later</p>
+<p>Atharva-veda period when the Aryans knew the whole country</p>
+<p>Ganfrom</p>
+<p>Mujavat and Balhika in the north and west down dhara, the to Magadha and Atiga in the east.</p>
+<p>It was possiv. 22). ble for the Aryans to advance as far as Magadha and Anga in this period, as the lands began to be gradually reformed from covering the Gangetic trough. The language of this the sea Veda is “ from a grammatical point of view decidedly later</p>
+<p>Rgveda, but earlier than that of the Brahthan the that remark ible</p>
+<p>In vocabulary mauas.</p>
+<p>is chiefly the large number popular words which it contains, and which from lack of opportunity do not appear elsewhere</p>
+<p>It does most advanced not represent the religious the beliefs most priestly class, but popular is a collection of the spells current among the masses, who always preserve more primipowers. The demoniac notions with regard five spirit which breathes in is that of prehistoric age.”</p>
+<p>Besides containing many</p>
+<p>“directed spells against hostile agencies, demons, noxious animals, wizards^ foes, such diseases, many oppressors of Brahmans, it also contains spells as charms to secure harmony in such auspicious character, family and village enemies, long reconciliation life, life, and and</p>
+<p>“prayers prosperity”</p>
+<p>protection health gambling. Thus journeys and for luck has double being meant appease and bless well as to "aspect, curse.” 4</p>
+<p>As regards the different periods in which the Brdh/nanas, the Aranyakas , the Upani^ads and the various</p>
+<p>Sutras were</p>
+<p>I refer the reader for an elaborate account of them composed, to Macdonell’s History of Sanskrit Literature Chapters VIII<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">5</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">6</a></sup></p>
+<p>IX. These periods unmistakably point to different stages and of culture and were separated from one another by centuries, not be out of place to refer here not millenniums.</p>
+<p>will to an account of the eastward migration of the</p>
+<p>Aryans from</p>
+<p>Satapatha Brahmana . The</p>
+<p>Punjab, related the the geographical data of this Brahmana “ point to the land of the still the centre of Brahmanical culture, Kuru-Panchalas being is here celebrated as a king of the Kurus, and janmejaya the renowned</p>
+<p>Brahmanical most teacher the age, Aruni, expressly stated to be a</p>
+<p>Panchala.</p>
+<p>Nevertheless, clear system had by this time spread to the</p>
+<p>Brahmanical the that</p>
+<p>Madhyadesa,</p>
+<p>Kosala, with countries to the east its</p>
+<p>Ayodhya and</p>
+<p>Videha</p>
+<p>(Tirhut or Northern</p>
+<p>(Oudh), capital</p>
+<p>Satapatha with</p>
+<p>Mithila Behar), capital, its Brahmana the days when contains reminiscences the not yet Brahmanised. Thus Book was country</p>
+<p>Videha relates a legend in which three stages in the eastward migration of the Aryans can be clearly distinguished.</p>
+<p>Mathava, the King of Videgha (the older from</p>
+<p>Videha), whose family was Gotama Rahugana, was at one time on the Saraspriest vati. Agni Vaisvanara (here</p>
+<p>Brahmanical typical of culture)</p>
+<p>went thence burning along earth towards this the east, by Mathava and his priest, till he came to the river followed Sadanlra (probably the modern Gandak, a tributary running the Ganges near Patna), which flows from the northern into and mountain, which burn did not</p>
+<p>This over.</p>
+<p>river Brahmans did not cross in former times, thinking</p>
+<p>‘ it has not been burnt over by Agni</p>
+<p>Vaisvanara.’ At that time the land eastward was very uncultivated and marshy, but now the many Brahmans are there, and is highly cultivated, for the Brahmans</p>
+<p>Agni have caused it through sacrifices.</p>
+<p>taste</p>
+<p>‘ Where am Mathava, the Videgha, then said to Agni,</p>
+<p>’ he replied.</p>
+<p>east of this river be thy abode abide ?’</p>
+<p>the the # boundary Even now, the writer rivertforms adds, this between the Kosalas (Oudh) and the Videhas (Tirhut).”</p>
+<p>Macdonell, Hist, of Sansk. Lit., pp. 213*215 that the Vedic Aryans gradually appear would thus advanced towards the east, as the Gangedc began plains be reformed from the sea. At the time to which the Satapatha the sea must have Brahmana refers [more than 3.000 B.C.), was marshy the of Tirhut, latter been the vicinity land, unfit for cultivation and human habitation.</p>
+<p>This lime must have been anterior to the period when the Atharva-veda which mentions Magadha and Anga was composed.</p>
+<p>If the Vedic civilisation had grown and flourished in one and the same territory like the ancient Egyptian, the estimate culture which Prothe average duration of any period fessor Flinders Petrie has applied to the latter could also</p>
+<p>But we have to take force to the Vedic.</p>
+<p>equal with applied and expansion into our consideration the fact of the gradual of the Vedic Aryans to the east simultaneously with advance age the formation of new land in the Gangetic Sea.</p>
+<p>Yajnrveda and the Atharva-veda the</p>
+<p>Vedas, viz. the later time according the actual must, therefore, be computed to form and emerge from the depth of the plfcins taken undoubtedly</p>
+<p>If the Gangetic Sea did, existed, the sea.</p>
+<p>of the Punjab in Rgvedic times, the immediate east the formation of the alluvial plains and their emergence from the sea down to Magadha and Anga, mentioned in the Afiiarvawhich years,</p>
+<p>20,000 vtda , must have taken from</p>
+<p>15,000 places the beginning of Rgvedic civilisation in a period which years, arfd is removed from our times by</p>
+<p>30,000</p>
+<p>35,000</p>
+<p>“ when this nearly agrees with the period Itxed by Mr.</p>
+<p>Wells,</p>
+<p>Ihese</p>
+<p>Neanderthalers.</p>
+<p>the the true men were replacing “ true men ” were in the later Paleolithic stage of civilisation, regions if they drifted to Europe from outlying the and is extremely probable, we may which</p>
+<p>Sapta-Sindhu, ancient about time were this it that the early Rgvedic Aryans take</p>
+<p>Brih,na£ajzs^&amp; of the</p>
+<p>Satafiftha composition</p>
+<p>The date the E was the Krttikas assigns</p>
+<p>Mr Tilak from that the fact at 2*500 B.£.</p>
+<p>Videgha M^Ws pointed out that this calcubu t Mr. Dixit</p>
+<p>PwronT-d</p>
+<p>3,000 B.C.</p>
+<p>should be date</p>
+<p>3.000 B.C.</p>
+<p>before long long</p>
+<p>. place have taken toTirhut must probably in the fourth millennium B.C. or even earlier. in the Neolithic stage of culture, their God,</p>
+<p>India, having been represented as armed at first with a stone and then with a bone</p>
+<p>These Neolithic</p>
+<p>Aryans weapon for his vajra.</p>
+<p>were then and nomadic'</p>
+<p>of existence for a changing pastoral state settled agricultural state. Though Neolithic culture with Aryan may</p>
+<p>Europe about 10,000 or have been taken language that period does not necessarily synchronize 12,000 years ago, the Punjab or beginning</p>
+<p>Neolithic culture with the</p>
+<p>“some is stated by Mr. Wells to elsewhere, which thou-</p>
+<p>According to Montelier “the deposits sands of years earlier.”</p>
+<p>more at Susa show Neolithic remains -perhaps than</p>
+<p>20,000</p>
+<p>Evans also says that the Neolithic years old. ” -</p>
+<p>Arthur</p>
+<p>Sir in Crete more than 14,000 years ago.* age began</p>
+<p>It is thereculture began in Rgvedic possible that</p>
+<p>Neolithic fore just earlier. Though India some 30,000 even years ago, this period, does not show the map, sketched Wells’</p>
+<p>Arabian Sea continuous sea from existence of a the the</p>
+<p>Bengal over the regions now occupied by Rajputana Ray and the Gangetic plains, yet the Rajputana Sea and the Gangetir Sea have been shown be large enough to answer to</p>
+<p>Rgvedic times, and had the general conditions probably mutual communication through a narrow</p>
+<p>I have channel, as pointed out in my maps in Rgvedic India.</p>
+<p>It is also extremely the Bay</p>
+<p>Bengal doubtful whether present shape its</p>
+<p>Rgvedic times, and the Gangetic Sea was connected existed in it. Very probably it was an inland sea at the foot of with the Himalayan Range. However this may have been, we can safely infer from the internal evidences of the Rgveda and subsequent Vedic literature that Rgvedic had begun culture</p>
+<p>Saptasome first “ true men ” of Sindhu years ago, and the</p>
+<p>30,000 the later Palaeolithic age had gone to Europe from</p>
+<p>India about period, and were subsequently followed by tribes this of Neolithic Aryans at a much later period. These Palaeolithic</p>
+<p>See /n/m, Chap.</p>
+<p>Congris</p>
+<p>Internat.</p>
+<p>Anthrop.</p>
+<p>Prehistt p. 22, quoted by Mr.</p>
+<p>1906, Wells in his Outline of History in a Foot-note,</p>
+<p>Wells, Outline of History, Foot-note, and</p>
+<p>Neolithic Aryan tribes were compelled to leave, or were driven out from the land of their birth by the advanced Aryans who had constituted themselves into</p>
+<p>“ Five</p>
+<p>Tribes ”</p>
+<p>the or Pancakrstayah of the Rgveda, and had been Paricajanah determined to rid country the discordant elements* all of the Rgveda is a record of this struggle Almost whole the which must have lasted for several thousand years.</p>
+<p>As the ancient Aryans were autochthonous to the Punjab, they must have passed there through all the different stages of human culture viz.</p>
+<p>Eolithic, Palaeolithic, later Palaeolithic and Neolithic. We find</p>
+<p>Aryans the fearly the</p>
+<p>Neolithic appear from a perusal of the next stage culture, will Chapter</p>
+<p>; but this subsequently gave place to the next stage, when different uses were discovered. The and metals their savage Aryan tribes whom the Five Tribes did their best expel from the country were probably in the later Palaeolithic as andyudhdh stage, as they have been frequently described mouthless, or speechless (showing that weaponless, antisah, they had not as yet developed a tolerable language to express</p>
+<p>Raksasah or monsters subsisting on raw meat, ideas), their avratdh , riteless, and living in deep mounthe recesses and because they were a hunting people, and tains forests, those regions. As game was plentiful the Post-Glacial age there grew up an extensive belt of steppes extending in an uninterrupted line from the coniines of</p>
+<p>Mongolia, along the the Asiatic Mediterranean, right into the southern coasts heart of Europe, we can easily guess that attracted vast horses and deer from Central Asia, which the later herds Palaeolithic Aryans followed in their onward march to Europe, with whom they mixed</p>
+<p>Mongolian savages with along the</p>
+<p>“ type</p>
+<p>Mongoloid ” their blood, which developed the the early European populations. The Neolithic Aryans, with their rude wagons drawn by oxen, and their cattle, dogs and skin-tents followed them several thousand years later, and settling dov^n in the various localities of Europe, and probably mingling their blood with the Aryo- Mongolian tribes and the</p>
+<p>Iberians, became the ancestors of most of modern European races the who speak different forms of the Aryan language. The theory of the original Aryan cradle in Sapta-Sindhu, therefore, fully geological and ethnological facts discovered the explains Europe.</p>
+<p>with</p>
+<p>Professor Winternitz’s objections</p>
+<p>I will deal</p>
+<p>Lastly, of my theory about the hoary antiquity against the acceptance</p>
+<p>He says: of Rgvedic Culture.</p>
+<p>is absolutely impossible to use geological evidence as Abinas Chandra Das does</p>
+<p>‘ Rgvedic India</p>
+<p>’ (published by the University of Calcutta, book 1921), in order to prove an age of the Rgveda which not measured thousands, nay thousands but ten hundred thousands or even millions of years. He would have the Rgveda is</p>
+<p>‘ as old as the Miocene or the believe that Pliocene epoch whose age is to be computed by some hundreds</p>
+<p>Now why thousands, not, millions of years.’</p>
+<p>is this it is extremely doubtful whether man impossible?</p>
+<p>First of all,</p>
+<p>Miocene</p>
+<p>Most the</p>
+<p>Pliocene epoch. existed all and anthropologists agree archaeologists that earliest the.* existence of man on earth cannot he traced than further the Quaternary or epoch.</p>
+<p>Put apart from</p>
+<p>Glacial this, it is absolutely impossible that the language of the Rgveda should is from the Old Persian different as in the 6th little Century B. C., and from the Sanskrit of Panini and Patanjali, had been the language of a people that lived even in the the Miocene or Pliocene epochs. Quaternary, to say nothing of For change languages, very rapidly there are rule, languages</p>
+<p>(and changed these are exceptions)</p>
+<p>have that comparatively of a thousand years, but the course little never have languages been known to have remained almost unchanged for thousands or ten thousands of</p>
+<p>Merely years. from a linguistic point of view the theory of Abinas Chandra Das must be rejected.</p>
+<p>It must also be rejected from a histo-<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">7</a></sup></p>
+<p>like prejudices, die very hard, and said that errors, the truth of this remark has been best illustrated in my case.</p>
+<p>elsewhere how</p>
+<p>1 was naturally led have explained already by the wrong estimate of old Geologists as age the water in the Punjab and and land different distribution Northern India, of which unmistakable evidence found</p>
+<p>Rgveda, to infer a vast antiquity of some of the Rgvedic the hymns which, however,</p>
+<p>I candidly doubted, and attempted bring down to the Pleistocene and even the Post-Pleistocene epoch in my book or Quaternary</p>
+<p>Rgvedic India.'</p>
+<p>But the error seems to have got a firm hold on the mind of my critics, and in spite of my clearly expressing my own modified opinion, persist in mentioning the Miocene and Pliocene epochs they some as the probable age ascribed the early the object of holding up my Rgvedic hymns, evidently with</p>
+<p>I do not know whether this could be called theory to ridicule. fair criticism, compatible with a genuine spirit of research for</p>
+<p>I still do, upon the geographical data</p>
+<p>I firmly relied, as truth. as revealed</p>
+<p>Rgveda, which any</p>
+<p>Vedic the challenge</p>
+<p>; and if there was any error at scholar disprove it lay all, in my mis-reading the ancient geological epochs in the absence of more trustworthy evidence which, however, has since been certain extent.</p>
+<p>geographical available, dJtta, brought forward should have arrested the attention of my critics sufficiently strongly to induce them examine them the of fresh geological evidence, light if available, before passing them by with an indifference which really</p>
+<p>It is, therefore, a matter for deep regret to me, and amazing. to a large number of students of Ancient Indian History and of Calcutta, that Professor Win-</p>
+<p>University Culture the teinitz should have remained profoundly silent on the value of the several geographical data advanced by me, and content himself only by expressing what seems to be a mere dogmatic article on " The Antiquity of also my</p>
+<p>Read</p>
+<p>Rgvedic</p>
+<p>India,</p>
+<ol>
+<li>the Rgvedic Age ” published in the Journal of the Department of</li>
+</ol>
+<p>Letters</p>
+<p>, Vol. yin, pp. 277-295 (Calcutta University), is absolutely impossible to use geological assertion that</p>
+<p>I have done), in order to prove the ancient age evidence</p>
+<p>The reason he adduces</p>
+<p>Rgveda.</p>
+<p>is that the Miocene the or the Pliocene age was too early for the evolution civilised man or of a culture as described in the Rgveda.</p>
+<p>I admit</p>
+<p>I have admitted in</p>
+<p>JjIgvedic India) the force of this objec-</p>
+<p>But the geographical evidence of a different distribution tion. of land and water in</p>
+<p>Punjab</p>
+<p>Rgvedic times the still which cannot and must there, ignored, explained if recourse cannot be had correctly, geological evidence.</p>
+<p>must be Either the geographical evidence satisfactorily explained, or you must have recourse geological evidence.</p>
+<p>The geological age may not There third alternative. have been it is certainly not, in the light of recent proofs) the Miocene or the Pliocene;</p>
+<p>it must have been but age,</p>
+<p>Mr. Wadia them and more subsequent recent. Geology of India (P. 248) says that there was</p>
+<p>Pleistocene</p>
+<p>Gangetic trough which lasted for thousands of sea over the years, and Mr.</p>
+<p>Wells also opinion that such sea</p>
+<p>Taking the so long as 50,000 to 25,000 years ago. existed it would lower estimate as correct, not unreasonable that some of the Rgvedic hymns were as old as 25,000 guess now years. • Let hope,</p>
+<p>Professor</p>
+<p>Winternitz not will consider to be</p>
+<p>“absolutely impossible to use geological evidence ” with view explain the geographical data revealed in the Rgveda , and prove its hoary antiquity.</p>
+<p>regard language</p>
+<p>Rgveda,</p>
+<p>Next, with the the Professor Winternitz holds that from is so different little</p>
+<p>Old</p>
+<p>Century</p>
+<p>C., and from the the</p>
+<p>Persian the</p>
+<p>6th it could not have been the language Sanskrit of Patanjali that</p>
+<p>Quaternary people epoch.</p>
+<p>the</p>
+<p>For, that lived according to him, “ languages, as a rule, change very rapidly; there are languages have</p>
+<p>(and these are exceptions)</p>
+<p>that changed comparatively little in the course&gt;of a thousand years</p>
+<p>Mr. H. G. Wella’ Outline of History, pp. 39 &amp; 45.</p>
+<p>known but never have been remained languages have almost unchanged for thousands or ten thousands of years.”</p>
+<p>examine above dictum</p>
+<p>Lei the the Professor a little closely. He evidently proceeds on the assumption that the Rgvedic hymns were composed about 2,ooo B.C., or 2,500</p>
+<p>C, at most.</p>
+<p>If his surmise be correct, statement then is very little different from the Old Persian in the 6th that Century B. C., and from the Sanskrit of Panini and</p>
+<p>Patanjali militates against his theory that “ languages as a rule change</p>
+<p>For we find on his own very rapidly.”</p>
+<p>admission the that Rgvedic language remained unchanged for about</p>
+<p>2,000 years. And remained unchanged practically for 2,000 years, what it had remained unchanged is there to disprove that</p>
+<p>And the same query may 5,000, 10,000 or even 15,000 years ? be put with regard to Old Persian, and the language the language Avesta.</p>
+<p>the the Professor the latter,</p>
+<p>” The date of the Avesta is itself not quite certain.” remarks</p>
+<p>“ Languages much remarks differ very Further on, to how long old forms of speech may be kept and there is a great difference between the languages of one family to the time they want for differentiation.</p>
+<p>one</p>
+<p>Lithuanian</p>
+<p>Indo-European languages which those nearest are</p>
+<p>But yet related to the ancient Indo-Iranian.</p>
+<p>not old</p>
+<p>Jin and language, quite recent growth.”</p>
+<p>literature is of its is very closely related to the ancient Indo-Iranian, Lithuanian it is extremely difficult to understand why</p>
+<p>“ not old may language,”</p>
+<p>though be of recent growth.</p>
+<p>literature its The very fact that Lithuanian still retains its old forms, being ” nearest to the ancient Indo-Iranian ” goes related clearly to show that language can remain unchanged thousands of years.</p>
+<p>It is a pity that, for reasons best known to them, Western Vedic scholars seem generally unwilling to attach much importance to cte&amp;r astronomical evidence, found in the Vedic Literature, which would have helped them in fixing the date of some of</p>
+<p>For example, in his Orion Mr. the old compositions. Tilak has proved from astronomical statements found the Vedic Scriptures that “ the Vernal Equinox was the con-</p>
+<p>Mrga</p>
+<p>C.” when, he</p>
+<p>Orion about</p>
+<p>4,500 stellation believes some of the hymns of</p>
+<p>Rgveda were composed.</p>
+<p>the And indirectly supported by been opinion has this</p>
+<p>B. Ketkar, who has proved another</p>
+<p>Vedic scholar, the Taittiriya Brdhmana from statement was</p>
+<p>Brhaspati, the planet first discovered that</p>
+<p>Jupiter, when confronting, or nearly occulting the star</p>
+<p>Ti§ya ”</p>
+<p>about</p>
+<p>Mr Dhirendranath Mukhopadhyaya also proves 4650 B. C.</p>
+<p>“ when from the Vrsakapi hymn (Rv.</p>
+<p>x. 68)</p>
+<p>that the vernal equinoctial colure passed through the group Orion (this was an</p>
+<p>B. C. 30,000), sacrifices were extremely ancient date offered</p>
+<p>(this was allowed by Indra because of the to Vrsakapi vernal equinoctial colure passing through</p>
+<p>But later on the vernal equinox having retreated a long way,</p>
+<p>Vrsakapi rose the Equator (about B. C. 23,000), and people were still sacrificing to Vr§5kapi ....</p>
+<p>Later on Vf?3kapi was again going slowly if by the and was to the south, as orders</p>
+<p>Indra, almost invisible with the exception of the head about to,000.</p>
+<p>it was slowly rising (at present Later on it has coincided still, and the hymns again with the</p>
+<p>Equator), time this Vr?akgpi were sung. Here the description of the penomenon exquisite</p>
+<p>( O Vrsakapi, go to the house, the celestial sphere which some (unknown) yojanas or and which contains cut off</p>
+<p>From your nether house come to our house.</p>
+<p>Indra stages. is in the upper (portion) of the Universe.</p>
+<p>Vrsakapi, you, the destroyer of sleep, who are going to the house, come back</p>
+<p>We would perform again, again by your way.</p>
+<p>the sacrifices.</p>
+<p>O Mighty Vr?dkapi, when you rising upwards (Indra come would</p>
+<p>(our) house, where northwards)</p>
+<p>rather</p>
+<p>Where would that great sinner Mrga be ?</p>
+<p>he, who misleads people, would go ?</p>
+<p>Tlje explanation of the</p>
+<p>(Indra phenomenon—when his upward march returns</p>
+<p>Vjrsakapi</p>
+<p>Tick’s Arctic Home in the Vedas.</p>
+<p>Preface, to the house of Indra, the impertiment (sinner)</p>
+<p>Mrga not seen— is the vernal equinox passing through the that group at the time, Mrga (Orion)</p>
+<p>is not to seen night company being in</p>
+<p>This Vrsakapi hymn takes</p>
+<p>Sun.</p>
+<p>the us back even beyond the period</p>
+<p>16,000 Tiiak</p>
+<p>“the says attempt that latest the kind is that of Pischel and Geldner in their Vedic</p>
+<p>Studies, Vol.</p>
+<p>Part These scholars hold that the hymn narrated a legend current old times.</p>
+<p>other words, they and take</p>
+<p>1 think* rightly, to be a historic hymn.. ..Pischel and</p>
+<p>Geldner underhymn mean went down to the stand the</p>
+<p>Vrsakapi that south and again returned to the house of Indra.”</p>
+<p>Mukhop&amp;dhyaya another further refers astronomical evidence</p>
+<p>Rgveda in a verse the</p>
+<p>(x. 85,</p>
+<p>The verse which about indicates period</p>
+<p>15,000 B. C. as follows</p>
+<p>Surydyd valiatuh prdgdt &#36;avita yam avdsrjat Aghdsu hanyante gdvah Arjunyoh paryuhyatc.</p>
+<p>‘ Agha</p>
+<p>’ means the group</p>
+<p>’ and</p>
+<p>‘ Maghfi</p>
+<p>' ArjunI</p>
+<p>“ Here, the two</p>
+<p>Astronomi-</p>
+<p>Phalgunls interpreted</p>
+<p>S§yana.</p>
+<p>it means, when the Sun enters Magha, the rays</p>
+<p>{gdvah cally of the Sun are almost powerless,</p>
+<p>Winter indicating</p>
+<p>S,plstice</p>
+<p>1 5,000), and entrance into PhalgunI they are representing SQrya being carried again revived, symbolically to her husband’s house</p>
+<p>Palanquin formed in a of the seventh case-ending PhalgunI naksatras, here instrumental.” place of the</p>
+<p>The Hindu Naksatras, in the “ Journal of the Department of</p>
+<p>Science" (Calcutta University), Vol. vi, pp. 19-20.<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">8</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">9</a></sup></p>
+<p>multiply more need not prove that instances to there in the Rgveda to such ancient times as would are allusions who</p>
+<p>European and</p>
+<p>American stagger those scholars are to take hack</p>
+<p>Rgvedic and unwilling culture civilisation</p>
+<p>On the mere more than 2,000 B. C. or 2,500 fact that there are some real vestiges of Aryan and language culture in many they have parts</p>
+<p>Europe, built a theory of the</p>
+<p>Aryan cradle in</p>
+<p>Europe, consistently with the state original continent and have</p>
+<p>Neolithic people in that of culture of the made</p>
+<p>Indo-Aryans</p>
+<p>Iranians mere and the immigrants the and</p>
+<p>Punjab from that country</p>
+<p>Iran respectively to the comparatively very recent shutting times, resolutely their against the many and geographical, astronomical eyes cul-</p>
+<p>Rgveda, that directly evidences in the militate against tural</p>
+<p>It may be a convenient their theory.</p>
+<p>theory for explaining</p>
+<p>Aryan language and some existence the the culture certainly not undent history forms in Europe, and but structure based on it can any stand length of time. is bound to topple and the over sooner original later,</p>
+<p>Aryans will hae cradle of the ultimately to be sought, not elsewhere—very probin any parts of Europe, certainly but</p>
+<p>Land</p>
+<p>Seven ably in the sacred revealed the</p>
+<p>Rivers, as by various evidences in the Rgveda antiquity itself.</p>
+<p>culture must also taken back about .Rgvedic</p>
+<p>25,000 in spite of hazy and not very convincing argu-</p>
+<p>C., or more, ments regarding the rapid changeability of language.</p>
+<p>Turning again</p>
+<p>Professor</p>
+<p>Winternitz’s objections acceptance of my theory regarding the vast anti-against the on the ground of the rapid changequity of Rgvedic culture, to my must point out readers language, that ability dialects may be though spoken frequent changes, liable whether recorded the language of any literary composition, matters* gnd holy or not, especially it relates to religious changed.</p>
+<p>is seldom or only very sacrificial formulas, slowly sacred to be such language is regarded as too frefact, and the polished or modernized, changed, quently handled, very its wording and seems to add quaintness of structure and mystic peculiar force sanctity, fascination ages,—the Ancient, There were three distinct the</p>
+<p>Mediaeval</p>
+<p>Later,—during and the which</p>
+<p>Rgvedic mantras were the composed and these ages three</p>
+<p>32, 13;</p>
+<p>iii, covered so vast a period of time extreme that in spite of the make any change in the reluctance the part</p>
+<p>Rsis wording and sacred formulas, the texts there clear</p>
+<p>Rgveda itself of some such change evidence in the having been</p>
+<p>Later age, view actually effected the with make mantras more the intelligible to the learned of that</p>
+<p>This indicated in a verse (Rv. period.</p>
+<p>clearly iii. 39. 2)</p>
+<p>came down to the which says that the</p>
+<p>?nantra from white and graceful robes.</p>
+<p>ancestors, clothed in</p>
+<p>This ancient means means, anything, language had to be that the make holy men order polished the intelligible very doing period.</p>
+<p>necessity that later this of the mantra</p>
+<p>It has been implied the vast antiquity itself. held by Dr. Martin Haug and others</p>
+<p>Rgvethat the present hymns are not the oldest, but there were mantras dic that will let Dr. Haug speak on the subject: were older still.</p>
+<p>“ Now the question arises, are the finished and polished hymns of the</p>
+<p>Rgveda with metres the most their artificial relics of the whole of the</p>
+<p>Brahancient religious literature still more mans, or are ancient pieces the other</p>
+<p>Vedic to be found ?</p>
+<p>hardly credible that the</p>
+<p>Brahwritings employed at manieal priests their sacrifices in the earliest times hymns similar to those which were used when the ritual became settled.</p>
+<p>“ Now if we compare the sacrificial formulas as contained in the Yajurveda, and principally the</p>
+<p>Nigadas and so-called preserved</p>
+<p>Brshmanas and Sotras Nivids, in the with the</p>
+<p>Rgveda^ hymns, we come to the bulk of thd conclusion that the former are more ancient , and served the Rsis as a kind passages suggest of sacred text, just as of the</p>
+<p>Bible ideas among</p>
+<p>That poets</p>
+<p>Vedic</p>
+<p>Christians.</p>
+<p>poets religious wore acquainted with several of such formulas and perfectly which addresses are can proved beyond extant, still any doubt.</p>
+<p>must</p>
+<p>Nivids which particular stress the lay believe to be more ancient than all the hymns almost contained in the Rgvcda.</p>
+<p>“The word</p>
+<p>Nivid frequently occurs in the hymns, and even with the epithet purva or purvya , old. (Rv.</p>
+<p>3; 96,</p>
+<p>The Mamtvafiya Nivid is, it appears, even ii. 36, 6).</p>
+<p>to by Vamadeva the referred repetition</p>
+<p>Nivids is juxtaposed with the performance of the chantthe and of the</p>
+<p>Sastrus (Rv.</p>
+<p>the recital ers,</p>
+<p>Br&amp;hmanam (Ailareya)</p>
+<p>regards the Nivids, particularly that one addressed to Agni, as those words of Prajspati, by means</p>
+<p>{Ait. Brdh.</p>
+<p>which he all beings created</p>
+<p>2, 33-34).</p>
+<p>who is already in many Vedic songs looked old R?i,</p>
+<p>Kutsa, upon as remote past, a sage of the says i. 96, 2} that Agni created by means</p>
+<p>'first Nivid of the the creatures of the Manus.</p>
+<p>3-4, nn old Nivid appears to be quoted.</p>
+<p>i. 89.</p>
+<p>“ Many Nivids , even the majority of them, are certainly</p>
+<p>But the few pieces of the kind of religious literature lost.</p>
+<p>to show which £re still that they must extant, are sufficient be very ancient, and are not regarded to be fabrications when the</p>
+<p>Brahmanas of the the times sacrificial priests were composed.</p>
+<p>same</p>
+<p>Their style in the main, just the in which the hymns are composed, and far more ancient than</p>
+<p>They</p>
+<p>Brahmanas.</p>
+<p>contain sentences that of the short the principal names, epithets and feats of the deity invoked. They have no regular metre but a kind of rhythmus, or even a parallelismus membrorum as the ancient Hebrew poetry.</p>
+<p>“The Nivids along with many so-called</p>
+<p>Yajus formulas</p>
+<p>Yajurveda, the Nigadas, which are preserved in the such as</p>
+<p>Subrahmanya and the so-called</p>
+<p>J#apa formats as the</p>
+<p>( Aita - reya Brdhmana 2, 38) which are muttered with a low voice</p>
+<p>Vedic only, are doubtless the most ancient pieces poetry The Rsis tried their composition poetical in the talent first the Ydjyds, an offeror verses recited at the occasion</p>
+<p>Thence being thrown meet ing the into fire. many verses requesting the deity accept the offering,</p>
+<p>These</p>
+<p>Ydjyds and were extended taste into little which on forms, were account of their finished songs, called Silktam spoken.</p>
+<p>i.c.y well, beautifully principal ideas</p>
+<p>Ydjyds were furnished the the sacrificial abounds, and mulas which the Yajurveda those the hymns suggested by the Nigadas and Nh&gt;ids.</p>
+<p>There can the oldest hymns which we possess hardly any doubt that are made and only purposes. purely sacrificial sacrificial, more Those which express general philosophical ideas, many thoughts, confessions such those sins, addressed to Varuna, are comparatively late.”</p>
+<p>From would above appear the discussion that the Rgvedic hymns are not the oldest, but there were older still and verses called</p>
+<p>Nivids</p>
+<p>Nigadas, the proto-types the Rgvedic hymns, whose language was moie archaic than that</p>
+<p>Th &gt;ugh most of the h) runs themselves.</p>
+<p>the</p>
+<p>Nivids are now having been or absorbed in the either amplified lost, Rgvedic hymns, even those that remain a id are found the Brahmanas and Sutras bear in them the unmistakable impress may been</p>
+<p>There have vast antiquity.</p>
+<p>still older verses than the Nivids themselves, but no relics of them have so far</p>
+<p>Though the hern discovered.</p>
+<p>changeability language changes language of religious and proved, the thus the were verses not rapid as Professor certainly sacrificial Winternitz would make them out to be.</p>
+<p>changes were necessarily extremely slow, partially suited needs the changing time, so as to make the language intelligible, at any</p>
+<p>Aitarqya Brdhmanam</p>
+<p>; Introduction</p>
+<p>Martin</p>
+<p>Haug,</p>
+<p>Vol.<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">10</a></sup> rale, lo the hereditary custodians of the ancient sacred verses</p>
+<p>The majority of the common people the in later times.</p>
+<p>who spoke different dialect, did not understand lay folk, mantras any the language of the better than illiterate Hindu would understand Sanskrit, or an ordinary Englishman</p>
+<p>Anglo-Saxon at the present would understand old day. fact the language, with its complicated rules for recitation and accentuation, was regarded by the lay folk as too and sacred mysterious to be uttered, especially when the efficacy the mantras was believed to depend upon when how, and whom they were pronounced.</p>
+<p>This ultimately must have led who to the formation of a distinct class, that the priests, were the custodians of the mantras and were carefully versed in the art of coriectly pronouncing them and them applying</p>
+<p>And no one to the various rites and sacrifices.</p>
+<p>was entitled to be called a Rsi or Seer, who could not clothe his thoughts, or the truths discovered by him, in the conventional antique the ancient mantras</p>
+<p>, and in the recognised language of style and metres of is extremely probable that old.</p>
+<p>the art in some form or other writing existed</p>
+<p>Rgvedic times,</p>
+<p>Rgveda to Speech (Vac) having there reference the been seen, yet not understood, and heard yet not comprehended by ^he uninitiated thereby showing x. 71, that the spoken dialect of Rgvedic times was from the different</p>
+<p>And old literary language of the mantras.</p>
+<p>this old literary was language imitated not only</p>
+<p>Rsis, but even by the some of the commentators and expositors in later ages, with view give their compositions a sacred character.</p>
+<p>This will explain why the literal*} language of the hymns</p>
+<p>Rgvedic and Lhe Nivids was adopted with more variations less later Yedie Sumhitas, the Brahmanas, the Upanisads and the the SQtras,and why even Pacini, who wrote his Vedic grammar, closely resembled that of the mantras. adopted style that But</p>
+<p>Wintchiitz has is a mistake to suppose,</p>
+<p>Profeasor</p>
+<p>Vide my article on the u Art</p>
+<p>Writing in Ancient</p>
+<p>India ”</p>
+<p>(|uur. the Department ui Letters, Calcutta Uuivujity, Vol. X).</p>
+<p>was done, that the language</p>
+<p>Vedic the literature later same</p>
+<p>There is exactly of the Rgvedic hymns.</p>
+<p>the that noticed a general family likeness between doubt them, is also a marked difference in style, but there metre, diction, and even vocabulary among the various what sections ordinarily known as Vedic Literature, thus showing that they were composed in different removed from periods time, one several centuries, and hence they could not another help bearing in them the impress the particular periods. Panini and Lord Buddha were born with comparatively a small interval between them, but the language in which the Buddha preached his doctrines to the people was not the language which Panini wrote his Grammar.</p>
+<p>The latter was the sacred old literary language of the Vedas which had become unintelligible even to the learned who had, therefore, begun to reform is known as Sanskrit and polish it into what</p>
+<p>Polished).</p>
+<p>(Lit. This afterwards became the language</p>
+<p>Epics the literary and</p>
+<p>Pur&amp;nas, though the dialects spoken by the people the were different.</p>
+<p>is, therefore, quite clear that the use of an ancient literary language and style in age does not later necessarily prove that it was a spoken living language in that age, and is not at all safe to base any chronology or history on such loose and slender ground.</p>
+<p>is useless further to deal with the objections raised Professor Winternitz against the</p>
+<p>Rgvedic vast antiquity culture, which on examination appear close not</p>
+<p>As regards the history either strong or sound.</p>
+<p>vast this period, the materials are necessarily too meagre to construct</p>
+<p>Bui, nevertheless, the Rgveda contains sufficient internal prove stages through which evidence the various early ancient Aryan cult ure which had passed, reference will made</p>
+<p>Whatever ne xt and subsequent Chapters.</p>
+<p>the may be th^ date of this culture, absolutely certain that it is older than that of any the world has other culture that ever known or possessed any records about.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0026.jpg" alt="Page 26 of the scan: a picture, a plate or a page with little text." loading="lazy" width="558" height="893">
+<figcaption><strong>Scan page 26.</strong> Page 26 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0027.jpg" alt="Page 27 of the scan: a picture, a plate or a page with little text." loading="lazy" width="558" height="893">
+<figcaption><strong>Scan page 27.</strong> Page 27 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="558" height="893">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="558" height="893">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0034.jpg" alt="Page 34 of the scan: a picture, a plate or a page with little text." loading="lazy" width="558" height="893">
+<figcaption><strong>Scan page 34.</strong> Page 34 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0035.jpg" alt="Page 35 of the scan: a picture, a plate or a page with little text." loading="lazy" width="558" height="893">
+<figcaption><strong>Scan page 35.</strong> Page 35 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="558" height="893">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="558" height="893">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 24–73 of the <a href="https://archive.org/details/in.ernet.dli.2015.100625">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p24-1">
+<p>marine into the sea, there was</p>
+<p>one</p>
+<p>probably</p>
+<p>such</p>
+<p>transgression n</p>
+<p>or encroachment made</p>
+<p>the</p>
+<p>deserts</p>
+<p>sea.</p>
+<p>Macmillan &amp; Co.</p>
+<p>Wadia, Geology of India. London</p>
+<p>(1919).</p>
+<p>cit.</p>
+<p>248.</p>
+<p>Rgvedic India, pp. 114 &amp; 567 (1st Edn).</p>
+<p>Wadia</p>
+<p>‘Such</p>
+<p>Geology of India , P.</p>
+<p>where</p>
+<p>invasions</p>
+<p>says:</p>
+<p>108, of the sea on land known&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>marine</p>
+<p>comparatively</p>
+<p>transgressions</p>
+<p>are</p>
+<p>them s for</p>
+<p>time abort duration and invade only low level areas, converting</p>
+<p>the</p>
+<p>The duration</p>
+<p>these encroachments</p>
+<p>was being into epicontinental seas.” u short, ”</p>
+<p>must</p>
+<p>computed</p>
+<p>least</p>
+<p>only</p>
+<p>geologically</p>
+<p>speaking. thousands of years.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>possible</p>
+<p>his outline of Europe and Western Asia at the</p>
+<p>maximum</p>
+<p>the</p>
+<p>Memoirs of the Geological Survey of India xlv</p>
+<p>Part</p>
+<p>P. 103.</p>
+<p>H. G. Wells</p>
+<p>Cassel and Co., Ltd.,</p>
+<p>Outline of</p>
+<p>History,</p>
+<p>1920.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>hundreds</p>
+<p>wrong</p>
+<p>millenniums</p>
+<p>the</p>
+<p>geological Modern Review, Calcutta, July 1921, (Vol. xXx, No.</p>
+<p>p. 69'.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>81.</p>
+<p>Ibid., p.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>85.</p>
+<p>Ibid.,</p>
+<p>Ibid., p.</p>
+<p>Ibid., p. 185.</p>
+<p>196.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>rical point of view.”</p>
+<p>Readership</p>
+<p>Lecture</p>
+<p>Winternitz</p>
+<p>the</p>
+<p>Calcutta</p>
+<p>delivered</p>
+<p>Prof,</p>
+<p>Published in the Calcutta Review, Nov. 1923. University in August 1923.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>the Sun</p>
+<p>Vrsakapi,</p>
+<p>according to</p>
+<p>Mr. Tiiak</p>
+<p>Tilka’s Orion [Skt.] P.</p>
+<ol>
+<li>as represented by the constellation of Orion."</li>
+</ol>
+<p>(P. 178)&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>The (Vrsakapi) hymn gives us not only a description of</p>
+<p>the constellation</p>
+<p>and Cams</p>
+<p>and</p>
+<p>expressly</p>
+<p>but</p>
+<p>clearly</p>
+<p>defines the of Orion</p>
+<p>(verges</p>
+<p>tlfcecSun when he passed to the north of</p>
+<p>Equator</p>
+<p>the</p>
+<p>old times, position of (verse 22)."</p>
+<p>in the “ journal of the Department of Science ”</p>
+<p>The Hindu Naksatras (Calcutta University), Vol.</p>
+<p>vi, P. 22.&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>am indebted for the above extracts to my esteemed PP 3°‘39 (Bombay 1863 ) friend and colleague Mr. Narayanchandra</p>
+<p>Bannerjea</p>
+<p>M.A., Lecturer, Calcutta University.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
