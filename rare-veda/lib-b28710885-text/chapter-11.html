@@ -1,0 +1,1362 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-b28710885-text/chapter-11.html">
+<link rel="prev" href="notes.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. CHAPTER (11) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-chapter-11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. CHAPTER (11)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu mythology : Vedic and Purānic (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU MYTHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-mythology-the-vedic-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. HINDU MYTHOLOGY. THE VEDIC DEITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. CHAPTER (11)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. CHAPTER (11)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-chapter-11" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 CHAPTER (11)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-inferior-deities.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE INFERIOR DEITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER (16)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER (21)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER (22)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER (23)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-chapter-11" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 CHAPTER (11)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-chapter-11">Chapter 12: CHAPTER (11)<a class="headerlink" href="#chapter-12-chapter-11" title="Permanent link">&para;</a></h1>
+<h2 id="121-chapter-11">12.1 CHAPTER (11)<a class="headerlink" href="#121-chapter-11" title="Permanent link">&para;</a></h2>
+<p>the name by which the consort of Siva is first in many known.</p>
+<p>books she appears the sacred forms, and is known by many names; but as there are connected with legends giving the circumstances the names and forms more generally known, these will be given as far as possible in chronological order.</p>
+<p>When Devi (the goddess) appears as Uma, she is said</p>
+<p>Her to be the daughter of Daksha, a son of Brahma.</p>
+<p>was daughter father first very unwilling that his should marry a mendicant, but his scruples were overcome by the persuasion of Brahma.</p>
+<p>As Siva is styled Mahadeva, Uma is frequently called simply Devi. this period of her existence she also called</p>
+<p>Sati, in fact that when her father allusion to the slighted her husband by not inviting him sacrifice he to the great made, fire and she voluntarily entered the sacrificial was burned in the presence of the gods and to death Brahmans or, according to another account, was, under her own same circumstances, consumed by the glory. The name Sati means “ the true, or virtuous woman, and is given to those widows who ascend the funeral pile of their husbands, and undergo a voluntary death by being</p>
+<p>Ambika, another name of Uma, burned with his corpse.</p>
+<p>said to be the one of the earliest books, is sister</p>
+<p>; and yet in the later ones she is declared Riidra to be his wife.</p>
+<p>I am aware, in which</p>
+<p>“The earliest work, so far the name of Uma appears, is the Talavakara, or Kena Upanishad.</p>
+<p>In the third section of that treatise mentioned that on one occasion Brahma gained a victory</p>
+<p>As, however, they were disposed to ascribe for the gods.</p>
+<p>Brahma the their success themselves, credit disabusing them appeared the purpose of their for</p>
+<p>The gods did not know him, and commissioned mistake. first Agni and then Vayu, to ascertain what this appari-</p>
+<p>When, in answer to Brahma’s inquiry, these tion was. two one gods represented themselves, the havingother to blow away anything power to burn, and the desired them to bm-n and whatever, respectively blow away a blade of grass; but they were unable to do ascertaining who he this, and returned without was.</p>
+<p>ascertain who was Indra then commissioned this</p>
+<p>‘ So be it,’ he replied, and approached apparition was. that being, who vanished from him.</p>
+<p>In the sky he came to a woman, who was very resplendent, Uma Haimavati.</p>
+<p>‘ What To her he</p>
+<p>She apparition ?</p>
+<p>said this said,</p>
+<p>By this ‘ It is Brahma</p>
+<p>; in this victory of Brahma exult.’ he knew it was Brahma.</p>
+<p>The commentatoi’s on that declare that Uma means</p>
+<p>' knowledge,’ and this passage of Uma</p>
+<p>‘divine knowspeak as the impersonation ledge.’ ” *</p>
+<p>Professor Weber f says: "As all two in Siva, first of gods, Agni and Rudra are combined, so too his wife is to be regarded as a compound of several divine forms</p>
+<p>; and evident as we this becomes look over the mass quite</p>
+<p>Wliile one set of these as Uma, Ambika, of her epithets. Parvati, Haimavati, belong to the</p>
+<p>Avife of Rudra, othei-s</p>
+<p>Mail-, 0.</p>
+<p>iv. 420.</p>
+<p>42.5. as Kali carry us back to the wife of Agni</p>
+<p>; while Gauri the goddess of others perhaps</p>
+<p>Nirriti refer aucl all</p>
+<p>“ The most remarkable instance</p>
+<p>And he adds evil.”</p>
+<p>to be found in the Mahabharata in the hymn of this where</p>
+<p>Durga, her</p>
+<p>Yasoda Yudhishthira calls Krishna, ‘born in the cowherd family of Nanda,’</p>
+<p>‘sister</p>
+<p>‘ enemy</p>
+<p>‘ having</p>
+<p>Kansa,’ and of Vasudeva,’</p>
+<p>the</p>
+<p>Some such explanation same features as Sankarshana.’ is certainly necessary when we see that Kali is said</p>
+<p>‘ heavenly be the same with Uma, the embodiment of wisdom.’ ”</p>
+<p>In the following passage from the Ramayana,* Uma said to be the daughter of Himavat and Mena; the two forms of Uma and Parvati being confounded in the</p>
+<p>“To Himavat, the chief of mountains, writer’s mind. the great mine of metal, two daughters were born beauty unequalled upon</p>
+<p>The daughter of Meru, earth. Mena and name, the pleasing beloved wife was Himavat, slender-waisted mother.</p>
+<p>her their was born Ganga, the eldest daughter of Himavat, and daughter was Uma, who, second his rich austere observances, having undertaken an arduous rite, fulfilled</p>
+<p>Uma,</p>
+<p>This daughter course severe austerity. distinguished by severe austerity, adored by the worlds, the chief of the mountains gave to the matchless Rudra.</p>
+<p>King were two These daughters the the the</p>
+<p>; Ganga, the most eminent of rivers, and Uma Mountains the most excellent of goddesses.”<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">1</a></sup><sup id="fnref:p313-2"><a class="footnote-ref" href="#fn:p313-2">2</a></sup></p>
+<p>and Mena,</p>
+<p>Ekaparna,</p>
+<p>These</p>
+<p>Aparna,</p>
+<p>Ekapatala.</p>
+<p>viz. three performing very such great could austerity, not be performed by gods or Danavas, distressed [with and moving alarm]</p>
+<p>both the the stationary worlds. Ekaparna (one leaf) fed upon one</p>
+<p>Ekapatala took leaf.</p>
+<p>One (Aparna) only one patala (Bignonia) for her food. took no sustenance</p>
+<p>; but her mother, distressed through her, dissuading her with her maternal affection, forbade words u md</p>
+<p>The beautiful goddess, perdon’t). forming arduous austerity, having been thus addressed by her mother, became known three worlds the UmA</p>
+<p>In this manner the contemplative goddess became renowned had under name.</p>
+<p>that</p>
+<p>All these three were the mortified distinguished bodies, force chaste, and expounders contemplation, and were all</p>
+<p>Uma was and most knowledge. divine the eldest</p>
+<p>Distinguished the excellent the force three. derived from deep contemplation, she obtained Mahadeva [for her husband].”</p>
+<p>which Uma is now names under</p>
+<p>Several the known and worshipped to be found the are older writings of the Hindus, though at that time they did as we</p>
+<p>Uma, not have refer already wife, seen, was “Wisdom;” Ambika was sister of Rudra; Durga “in a hymn</p>
+<p>Taittiriya Aranyaka of the</p>
+<p>; and Kali, a word which epithet of the sacrificial flame occurs in the Mandaka Upanishad, is the name of one seven tongues god of the flickering</p>
+<p>Agni, the fire.” *</p>
+<p>Uma mother of Kartikeya, and the called of Ganesa too; but is not at certain sense clear all whether it was really as Uma or in her succeeding birth as Parvati that she had these children.</p>
+<p>Goldstiicker, Chambers’s Cyclopffidia, s.v. “Um.i.”</p>
+<p>The</p>
+<p>Puiaua”* has account</p>
+<p>Uina’s creation which back, a to her takes stage anterior</p>
+<p>“ When Brahma was of Daksha. birth dauofhter angry with for adopting an</p>
+<p>[and sons ascetic his life refusing to perpetuate the human race], a form half male and half female was produced from that anger, to whom Brahma and then</p>
+<p>‘Divide disappeared.</p>
+<p>said, thyself,’ The male half became</p>
+<p>Rudra, and the at the female, command the daughter of Daksha of Brahma, became under the name of Sati, and was given in marriage to Rudra, and when she subsequently gave up her life on disrespect by her she was being treated with father,</p>
+<p>Himavat and born second time the daughter Mena, and named Parvati.”</p>
+<p>It should be noticed that although Uma called the understood that she represents the wife</p>
+<p>Siva, active power energy</p>
+<p>; she assumed a of that deity body in order that she might be united to him in due in like manner Vishnu’s energy became incarnate form in Lakshmi, Sita, etc.</p>
+<p>Pakvati.</p>
+<p>The goddess in this form is the constant companion of but few independent actions are ascribed her husband,</p>
+<p>In the Puranas, Siva and Parvati are generally to her. represented as engaged in making love to each other, or as seated on Mount Kailasa singular change) (rather a discussing the most abstruse questions of Hindu philosobetween phy.</p>
+<p>however,</p>
+<p>Occasionally, quarrels arose them, and on one occasion Siva reproached her for the blackness of her skin.</p>
+<p>This ta.unt so grieved her that left him for a time, and, repairing to a deep forest, she<sup id="fnref:p315-1"><a class="footnote-ref" href="#fn:p315-1">3</a></sup> performed most course severe until austerities, Brahma as a boon granted her her complexion that and from should circumstance she golden, this known as Gauri.*<sup id="fnref:p316-1"><a class="footnote-ref" href="#fn:p316-1">4</a></sup><sup id="fnref:p316-2"><a class="footnote-ref" href="#fn:p316-2">5</a></sup></p>
+<p>“ Say by him</p>
+<p>Mount addressed</p>
+<p>Kailasa thus quickly, 0</p>
+<p>Brahma, what has induced you to come</p>
+<p>Brahma replies, “ There is a mighty asura named Andhaka (Darkness), by whom all the gods, having been distressed, came for protection, and I have hastened to</p>
+<p>Brahma then looked inform you their complaints.” intently at Siva, who by thought summoned Vishnu into looked the three each their presence.</p>
+<p>deities other, “from refulgent glances sprang into three their being a virgin of celestial loveliness, of hue cerulean, like the petals of a blue lotus, and adorned with gems, who bashfully bowed before Brahma, Vishnu, and</p>
+<p>Siva. their asking her who was, and why she was she distinguished by the black, white, and three colours red,</p>
+<p>“ From your glances was</p>
+<p>; do you</p>
+<p>I produced she said, not know your own omnipotent</p>
+<p>Brahma energies</p>
+<p>“ Thou be named then the praising shalt her, said, present and goddess of three times future), the</p>
+<p>(past, preserver of the universe, and under various appellations shalt thou be worshipped, as thou shalt be the cause of thy accomplishing the</p>
+<p>But, desires votaries. goddess, divide thyself three according into forms, the colours by which thou art distinguished.”</p>
+<p>She then, as Brahma had requested, divided three herself into red, and one</p>
+<p>The white</p>
+<p>; one white, parts one black. was</p>
+<p>“ Sarasvati, of a lovely, felicitous form, and the co-operator with Brahma in creation</p>
+<p>; the red was Lakshmi, of Vishnu, who with him beloved the preserves the with many</p>
+<p>; the black was</p>
+<p>Parvati, endowed universe qualities and the energy the preceding</p>
+<p>Siva.”</p>
+<p>it was narrated how legend</p>
+<p>Parvati, originally black, became golden-coloured.<sup id="fnref:p317-1"><a class="footnote-ref" href="#fn:p317-1">6</a></sup> which led to the re-appearance on earth of Uma, who had sacrificed herself and became a</p>
+<p>Sati, under the form of</p>
+<p>Siva, hearing of the death of his wife, fainted Parvati.</p>
+<p>to the banks from on his recovery he hastened grief of heaven, where he beheld “the body of the river his beloved Sati arrayed in white garments, holding a rosary in her hand, and glowing with splendour bright as</p>
+<p>No sooner did he see the burnished gold.</p>
+<p>lifeless form of his spouse, than, through grief for her loss, his senses</p>
+<p>When he revived, gazing on her beautiful forsook him.” countenance, with his eyes and sorrow in tears his</p>
+<p>“ Arise, arise, 0 my beloved voice, he thus addressed her</p>
+<p>I am Sankara, thy lord look therefore on me, Sati</p>
+<p>With thee I am almighty, who have approached thee.</p>
+<p>things, and the giver of every the framer of all bliss;</p>
+<p>thee, my</p>
+<p>I am without energy but like corpse,</p>
+<p>\: how then, my beloved, powerless and incapable of action forsake me ?</p>
+<p>With smiles and thou canst glances thine eyes, say something sweet as amrita, and with the of thy gentle words sprinkle my heart, which rain</p>
+<p>Formerly, when thou didst see me scorched with grief. from a distance, thou wouldst greet me with the fondest</p>
+<p>; why then to-day art thou angry, and wilt not accents</p>
+<p>O lord of ray soul, speak to me, thus sadly lamenting ?</p>
+<p>0 mother</p>
+<p>Dost the thou universe, arise arise see me weeping ?</p>
+<p>beauteous thou not here one</p>
+<p>Then, 0 my canst not have faithful spouse expired. why dost honour me</p>
+<p>And why thou not usual ?</p>
+<p>to my dost thou infringe thy thus, disobedient voice, marriage vow ? ”</p>
+<p>“ Siva, having thus spoken, raised the lifeless body, and in the anguish of separation pressed it to his bosom, and kissed it again and again.</p>
+<p>Lip to lip, and breast to breast, Sankara clasped the corpse of his beloved</p>
+<p>; and, after frequent faintings, arose, and, pressing Sati closely maddened forward with bosom, rushed grief his Like a man deprived of his senses, the preceptor of the universe wandered over the seven diuipas, until, hausted by fatigue and anguish, he fell down in a swoon</p>
+<p>The gods, seeing Siva in at the foot of a banyan tree.</p>
+<p>state, were greatly astonished, and, accompanied by this Brahma and Vishnu, hastened to the spot where he lay. Vishnu placed the head of the fainting Siva on his bosom and wept aloud little time he encouraged after a his</p>
+<p>' 0 Siva friend by saying,</p>
+<p>! recover thy senses, and listen to what</p>
+<p>Thou wilt certainly regain</p>
+<p>Sati, since say. Siva and cold from inseparable</p>
+<p>Sati are water, from from from heat smell radiance earth, fire, the sun</p>
+<p>“ Hearing these words, Siva faintly opened his eyes,</p>
+<p>‘ 0 form of splendour bedewed with tears, and said</p>
+<p>Who are these who thou ?</p>
+<p>that accompany thee ?</p>
+<p>art Who am</p>
+<p>I, and where are my attendants ?</p>
+<p>Where art</p>
+<p>Where am thou and</p>
+<p>I, and where prothese going ?</p>
+<p>As Vishnu heard these words he wept, and ceeding ? his tears, uniting with those of Siva, formed a lake, which hence became a famous place of pilgrimage.</p>
+<p>Vishnu at calmed length who, with</p>
+<p>Siva, delighted words, his before him beheld a gem-adorned seated</p>
+<p>Sati, car, accompanied by numerous attendants, arrayed in costly garments, resplendent with ornaments, her placid face</p>
+<p>The anguish of being with irradiated a gentle smile. separation ceased, and joy</p>
+<p>Sati thus his soul filled of my firm, O addressed him</p>
+<p>Mahfideva lord</p>
+<p>In whatever state of my being I may exist, I shall soul never be separated from my lord</p>
+<p>; and now have</p>
+<p>I been born the daughter of Himavat in order to become again therefore no wife;</p>
+<p>longer grieve account thy</p>
+<p>Having thus our separation.’</p>
+<p>consoled</p>
+<p>Siva,</p>
+<p>Sati disappeared.”</p>
+<p>In another chapter of the same Parana we have an</p>
+<p>“ Sati soon obtained another account of their reunion.* the womb and</p>
+<p>Himavat’s birth wife;</p>
+<p>Siva, bones and ashes from her funeral the collecting pile, made a necklace of the bones and covered his bod^^ with the ashes, and thus preserved them as memorials of his</p>
+<p>P.YRV.XTI WORSHIPPING THIi LINGA.</p>
+<p>Not was long born beloved.</p>
+<p>after</p>
+<p>Sati the this, daughter of Mena, in beauty and excelling virtue all beings, and she grew up in her mountain home created the young moon increasing full splendour. like its Whilst still a girl, she heard a voice from heaven saying, ‘ Perform a severe course of austerity, in order to obtain Siva for a husband, as he cannot otherwise be obtained.’ Parvati, proud of her youth, smiling disdainfully at this<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">7</a></sup></p>
+<p>' Will he who, on instruction, thought within herself, for my having formerly grief he account the felt accept me spouse when consumed not his myself,</p>
+<p>And how can disjunction exist between redolent of life ? those who have been predestined from their first being and husband wife ?</p>
+<p>Confident in her youth, loveliness, and numerous attractions, and persuaded that on the first mention of her name Siva would be anxious to espouse her, Parvati did not seek to gain him by the performance of austerity, but night and day gave herself</p>
+<p>Her to joyous with her companions.”</p>
+<p>hopes, sports</p>
+<p>She had to perform most however, were disappointed. severe penance before she was reunited to her husband it was only by the assistance of Kamadeva, who, and gods, wounded him with of the the instigation his as he was engaged in meditation, whilst Parvati arrows was seated in front of him, that her wish was gratified.</p>
+<p>first was anything but grateful Siva for this interbefore narrated he rewarded Kama by</p>
+<p>; and as ference destroying him with a flame of glory that issued from his third eye.</p>
+<p>In a Bengali account of Durga, a legend is given from later work than the Purana from which the above extract was taken.</p>
+<p>the following effect: When</p>
+<p>Siva raised the dead body of Sati in his arms he</p>
+<p>The earth trembled began to dance in a frantic manner. beneath the weight of such a load</p>
+<p>; and Vishnu, fearing there would be an utter destruction of the universe this were allowed to continue, let fly his wonder-working cut the body discus, and</p>
+<p>These into fifty-one pieces.</p>
+<p>here, a hand there places, a but different leg fell became wherever part touched the earth, the spot sacred, an image of the goddess was set up, and a temple rose—in some places it is said they</p>
+<p>(jveiv to her honour</p>
+<p>The renowned still visit as shrines. temple at Kali</p>
+<p>Ghat, near</p>
+<p>Calcutta, is said to possess and the big of her the other toe principal left foot shrines of Parvati profess to contain a relic of her body.</p>
+<p>and</p>
+<p>Parvati represented pictures fair</p>
+<p>Few beautiful woman, with no superfluity of limbs.</p>
+<p>It is when she miraculous deeds are claimed for her. appears as Durga, Kali, etc., that she manifests divine powers, and spirit from exhibits a very that different which appears in her as Parvati.</p>
+<p>Hence the supposition deities, though now that these were originally distinct believed to be one and the same.</p>
+<p>Durga.</p>
+<p>Siva now assumes</p>
+<p>The a very consort different which from been character that she has far</p>
+<p>In those incarnations, though the wife of represented. Siva, she acted as an ordinary woman, and manifested womanly as Durga she was a most powerful virtues warrior, and appeared on earth, under many names, for the destruction of demons who were obnoxious to ojods and men.</p>
+<p>the name Durga because</p>
+<p>She obtained slew an she asura named Durga, the name of the goddess being the</p>
+<p>“ Skanda form name.</p>
+<p>The feminine the demon’s Purana ” * gives the following account of this occurrence.</p>
+<p>sage, why Kartikeya, being asked by Agastya, the his</p>
+<p>“ A giant named Durga, mother was called Durga, says the son of Ruru, having performed penance in favour of Brahma, obtained his blessing, and grew so mighty that he conquered the three worlds, and dethroned Indra and</p>
+<p>He compelled the wives of the Rishis the other gods.</p>
+<p>* Ward, the gods from heaven to praise, and sing sent his dwell in the forests, and by a mere nod summoned them to reverence him.</p>
+<p>religious ceremonies abolished of him gave up the reading of Brahmans through fear the Vedas changed course rivers their fire lost its energy, and terrified stars retired from the sight. assumed the shape of the clouds, and gave rain whenever</p>
+<p>; the earth, through fear, yielded an abundant he pleased harvest, and the trees flowered and gave fruit out of the proper season.”</p>
+<p>The gods in distress appealed to their</p>
+<p>Siva.</p>
+<p>Indra, their king, said, “ He has dethroned me</p>
+<p>Surya said, has taken my kingdom pitying them,</p>
+<p>Siva, and destroy desired</p>
+<p>Parvati this giant.</p>
+<p>She, the commission calmed the accepting willingly, fears gods, and</p>
+<p>(Dark Night), of the sent</p>
+<p>Kalaratri first female whose beauty bewitched the inhabitants of the order the demon three worlds, things restore</p>
+<p>He, however, full of fury, sent his their ancient order.</p>
+<p>; but by the breath to lay hold of Kalaratri soldiers her mouth she reduced them to ashes.</p>
+<p>Durga then sent 30,000 other giants, who were such monsters in size that</p>
+<p>At the they covered the surface of the earth.</p>
+<p>sight of</p>
+<p>Parvati, followed by the these giants, Kalaratri fled</p>
+<p>Durga, with 100,000,000 chariots, 120,000,000,000 giants.</p>
+<p>horses, and innumerelephants,</p>
+<p>10,000,000 swift-footed soldiers, went</p>
+<p>Vindhya</p>
+<p>Parvati, on able fight the</p>
+<p>As soon as he drew mountain.</p>
+<p>near, Parvati assumed 1000 arms, called to her assistance different beings, and produced a number of weapons from her body (a long</p>
+<p>The troops of the list of these is given in the Purana). giant poured their arrows on Parvati as she sat on the mountain Vindhya, thick as the drops of rain in a storm they even tore u[) trees, mountains, etc., and hurled them she threw a weapon which her;</p>
+<p>return carried of many away the arms</p>
+<p>Durga himself of the giants.</p>
+<p>at the goddess, which she then hurled a flaming dart another being it by a turned sent, she stopped aside;</p>
+<p>He next aimed an arrow at Parvati’s hundred arrows.</p>
+<p>repelled, and two she other weapons, breast;</p>
+<p>this too last coming club and a pike.</p>
+<p>close quarters, seized Durga and set her left foot on his Parvati breast, but he, managing to disengage himself, renewed the fight. Parvati then caused a number of helpers to issue from her body, which destroyed the soldiers of the giants. return, Durga sent a dreadful shower of hail, the effect of which Parvati counteracted by an instrument called</p>
+<p>The demon now assumed Sosuna.</p>
+<p>the shape a mountain, and approached the elephant large</p>
+<p>; but she tied his legs, and, with her nails, which goddess were like scimitars, tore him rose again pieces.</p>
+<p>buffalo, and with his horns cast stones, in the form of a trees, and mountains, tearing up the trees by the breath</p>
+<p>Parvati then pierced him with her triof bis nostrils.</p>
+<p>; he reeled to and fro, and, renouncing the form of dent a buffalo, assumed his original body as a giant, with thousand arms, having a weapon in each.</p>
+<p>Approaching seized him by his arms, and carried him she Parvati, air, whence she threw him to the ground with into the</p>
+<p>Seeing that the fall had not destroyed him, fearful force.</p>
+<p>pierced him breast with an arrow, wherethe she his mouth in streams, and he issued from upon blood</p>
+<p>The gods were delighted result, and soon at the died. regained their former splendour.</p>
+<p>is found</p>
+<p>Still another account of the origin of Durgii</p>
+<p>“ Markandeya Parana.” * part of the</p>
+<p>Chandi, a in the one time overcame the Mahisha, king of the giants, at</p>
+<p>AVar&lt;l, gods in war, and reduced them to such a state of want wandered through the earth they beggars. that Indra first conducted them to Brahma^ and then to Siva but as these gods could render no assistance, they turned to Vishnu, who was so grieved at the sight their wretchedness, that streams of glory issued from his face, whence came a female figure named Mahamaya (another</p>
+<p>Streams of glory issued from the faces name of Durga).</p>
+<p>like manner also, which other gods entered of the Mahamaya in consequence of which she became a body</p>
+<p>The gods then handed of glory, like a mountain of fire. their weapons to this dreadful being, who with a frightful giant, and gave scream ascended air, slew the into the redress to the gods.</p>
+<p>“ Vamana</p>
+<p>Purana,” *</p>
+<p>The found in the account,</p>
+<p>When some gods had sought the differs details. Vishnu in their distress, he, and at his command Sankara (Siva), Brahma, and the other gods, emitted such ffames eyes and a mountain from countenances that their was from which became formed, effulgence manifest suns, having three Katyayini, as a thousand refulgent hair, and eyes, black eighteen</p>
+<p>Siva gave arms.</p>
+<p>her his trident, Vishnu a discus, Varuna a conch-shell, Agni a dart, Vayu a bow, Surya a quiver full of arrows, Indra a mace, Brahma thunderbolt, Kuvera rosary and water-pot, Kala a shield and sword, Visvakarma a battle-</p>
+<p>Thus armed, and adored by axe and other weapons.</p>
+<p>Vindhya</p>
+<p>Katyayini proceeded the the gods, hills.</p>
+<p>asuras Chanda and Manda saw Whilst the there, hei', and being captivated by her beauty they so described her to Mahisha, their king, that he was anxious to obtain</p>
+<p>On asking for her hand, she told him she must be her.</p>
+<p>He came, and won length Durga fought; at fight.<sup id="fnref:p325-1"><a class="footnote-ref" href="#fn:p325-1">8</a></sup></p>
+<p>lion, and sprang upon the back of dismounted from her Mahisha, who was in the form of a buffalo, and with her tender feet so smote him on the head that he to the fell senseless, when she ground his head with her cut off sword.</p>
+<p>Durga pictures and images represented golden-coloured woman, with gentle and beautifid</p>
+<p>She has ten arms in one hand she holds countenance.</p>
+<p>spear, with which is piercing the giant Mahisha she with one of her left hands she holds the tail of a serpent, giant whose with another the hair the breast the is biting; her other hands are filled with various snake</p>
+<p>Her lion leans against her right leg, and the weapons.</p>
+<p>The images of Lakshmi, Sarasvati, giant against her left.</p>
+<p>frequently made and wor- Kartikeya, and</p>
+<p>Ganesa are</p>
+<p>The with</p>
+<p>Durga. shipped that frontispiece of Durga and and representation the other goddesses gods, as they are made in Bengal at the time of the great autumnal festival.</p>
+<p>In Bengal the worship of this goddess forms the most popular of all the Hindu festivals it continues for three and the great holiday of the days, year.</p>
+<p>this members</p>
+<p>Christmas</p>
+<p>England, the season, family whom detains from home during the business and with of Durga worship year return the the is bright and associated all that</p>
+<p>Sacrifices of cheerful. buffaloes and goats are made to her;</p>
+<p>singing, feasting, and dancing are continued through the greater part</p>
+<p>Though her chief is in the autumn, the night.</p>
+<p>festival worshipped, though not so generally, in the she also</p>
+<p>The reason of this as taught in a Bengali account spring.</p>
+<p>;—Ravana was devout worshipper follows Durga, and had the Chandi (an extract fi’om one of the therefore, Rama attacked Puranas) read</p>
+<p>AVhen, daily.</p>
+<p>It was him, the goddess assisted her servant.</p>
+<p>the spring that Ravana observed her</p>
+<p>Rama, seeing festival.</p>
+<p>his enemy received from the help this goddess, began was autumn, himself worship</p>
+<p>This the hei% Durga was devotion of Rama, and with delighted the at once transferred her aid to him.</p>
+<p>Durga assumed forms have ten the said for giants, Sumbha and Nisumbha of two destruction</p>
+<p>; the “ Markandeya Purana”</p>
+<p>incarnations describes these order:— (1)</p>
+<p>As Durga received the the following she</p>
+<p>(2) As Dasabhuja (the ten-armed) message of the giants she slew part of their army</p>
+<p>(3) As Singhavahini (seated</p>
+<p>(4) As Mahishaon a lion) she fought with Raktavija mardini (destroyer of a buffalo) she slew Sumbha in the</p>
+<p>; (o) As Jagaddhatri (the mother of the form of a buffalo world) she overcame the army of the giants</p>
+<p>(G) As Kali (the black woman) she slew Raktavija</p>
+<p>; (7) As Muktakesi (with flowing hair) she overcame another of the armies</p>
+<p>; (8) As Tiira (the saviour) she slew Sumbha of the giants in his own</p>
+<p>(9) As Chinnamustaka proper shape</p>
+<p>(the headless) she killed Nisumbha;</p>
+<p>(10) As Jagadgauri (the golden-coloured lady renowned through the world)</p>
+<p>she received the praises and thanks of the gods.*</p>
+<p>The great conflict for success in which Durga assumed so many forms is described as follows in the “ Markandeya of the Treta Age, two giants, Purana.” f the close named Sumbha and</p>
+<p>Nisumbha, performed religious austerities for 10,000 years, the merit of which brought heaven, who that by this extra- Siva from discovered ordinary devotion, they sought to obtain the blessing of</p>
+<p>He reasoned long with them, and vainly immortality.</p>
+<p>persuade them any endeavoured ask other for</p>
+<p>Being denied what they wanted, they specially gift. entered upon still more another severe austerities, for years, when Siva thousand but again appeared, still</p>
+<p>They now suspended refused to grant what they asked. themselves with their heads downwards over a slow Are, till the blood streamed from their necks</p>
+<p>\: they continued</p>
+<p>The gods began to thus for 800 years.</p>
+<p>tremble, lest, by performing such demons rigid acts these holiness, should supplant them on their thrones.</p>
+<p>The king of the council, and imparted to them gods thereupon called a</p>
+<p>They was ground admitted that there his for fears. anxiety, but asked what was the remedy.</p>
+<p>“ Acting upon the advice of Indra, Kandarpa (the god of love), with Rambhfi and Tilatama, the most beautiful celestial nymphs, were the minds the sent to All</p>
+<p>* Ward,</p>
+<p>Rid., p. 98.</p>
+<p>Kandarpa with with the giants sensual desires.</p>
+<p>his arrow wounded both; upon which, awaking from their beautiful women, they were seeing two absorption, and and abandoned taken the their devotions.</p>
+<p>snare, these women With they</p>
+<p>5000 years lived for after which they saw the folly of renouncing their hopes</p>
+<p>They immortality for the sake of sensual gratifications.</p>
+<p>this snare must have been a contrivance suspected the nymphs driving back to heaven, they Iiidra; renewed their devotions, cutting the flesh off their bones,</p>
+<p>They and making burnt offerings</p>
+<p>Siva.</p>
+<p>in this way for 1000 last they continued years, till at became mere and</p>
+<p>Siva appeared skeletons again blessing—that bestowed upon them his and in riches strength they should excel the gods.</p>
+<p>to make</p>
+<p>“Being exalted above the gods, they began war upon them.</p>
+<p>After various successes on both sides, the giants became everywhere victorious; when Indra and a most reduced the gods, deplorable state wretchedness, solicited the interference of Brahma and</p>
+<p>They referred them to Siva, who declared that Vishnu.</p>
+<p>could do nothing</p>
+<p>When, however, they for them. reminded him that it was through his blessing they had been them perform ruined, advised religious</p>
+<p>They did so austerities to Durga.</p>
+<p>; and after some time the goddess appeared, and gave them her blessing</p>
+<p>; then disguising herself as a common female carrying a pitcher</p>
+<p>'water, she passed through the assembly of the gods.</p>
+<p>‘ They are She then assumed her proper form, and said, celebrating my praise.’</p>
+<p>“This new goddess now ascended Mount</p>
+<p>Himalaya,</p>
+<p>Sumbha where</p>
+<p>Chanda and</p>
+<p>Manda, two and Nisumbha’s demons messengers, these resided. wandered they saw mountain, over the the goddess and being exceedingly struck with her charms, which they described to their masters, advised them to engage her affections, even if they gave the glorious lier all which had things they obtained plundering the heavens of the gods.</p>
+<p>“ Sumbha sent Sugriva as messenger to the goddess, to inform her that the i-iches of the three worlds were in his</p>
+<p>; that all the offerings which used to be presented palace to the gods were now offered to him, and that all these riches, etc., would be hers, if she would come offerings,</p>
+<p>The goddess offer was very to him.</p>
+<p>replied that the liberal, but that she had resolved that the person she married must first conquer her in war, and destroy her</p>
+<p>Sugriva, unwilling to return unsuccessful, pressed pride.</p>
+<p>would favourable answer, promising that for conquer her in war, and subdue her pride; and asked</p>
+<p>‘ Did she know his master, in an authoritative strain before whom none of the inhabitants of the worlds had or men ? been whether demons, able stand, gods, How then could a female, think resisting his she,</p>
+<p>If his master had ordered him, he would have offers ? compelled her into presence immediately.’</p>
+<p>his She agreed that this was very correct, but that she had taken resolution, and her exhorted him, therefore, his master to come and try his strength with persuade her.</p>
+<p>“ The messenger went and related what he had heard. On hearing his account, Sumbha was filled with rage, and, without making any reply, called for Dhumlochana his commander-in-chief, and gave him orders to go Himalaya and seize the goddess and bring her to him, and, if any attempted a rescue, utterly to destroy them.</p>
+<p>“ The commander went to Himalaya, and acquainted with smiling, the goddess</p>
+<p>She, his master’s orders. invited him to execute them.</p>
+<p>On the approach of this set up roar, by hero, she dreadful which was reduced</p>
+<p>After which she destroyed the army to ashes. of the giant, leaving only a few fugitives to communicate</p>
+<p>Sumbha the and</p>
+<p>Nisumbha, tidings.</p>
+<p>infuriated, sent Chanda and Manda, who, on ascending the mountain, perceived female sitting laughing.</p>
+<p>ass, seeing them she became enraged, and drew to her ten, twenty, or thirty of their army at a time, devouring them seized Manda by the hair, cut</p>
+<p>She next like fruit.</p>
+<p>off his head, and holding it over her mouth, drank the blood. Chanda, on the other commander seeing slain this manner, himself came to close quarters with the goddess. But mounted sprang she, him, lion, and, despatching him as she had done Manda, devoured part of his army, and drank the blood of the slain.</p>
+<p>“ The giants no sooner heard this alarming news than they resolved and themselves, collecting their forces, an infinite number of giants, marched to Hima-</p>
+<p>The gods looked down with astonishment on laya.</p>
+<p>this vast army, and the goddesses descended help Mahamaya (Durga), who, however, soon destroyed her</p>
+<p>Raktavija, the principal commander under Sumbha, foes. and</p>
+<p>Nisumbha, men seeing his all destroyed, countered the goddess</p>
+<p>But person.</p>
+<p>though she covered him with wounds, from every drop of blood which the ground a thousand giants arose equal fell in strength to Raktavija himself.</p>
+<p>Hence innumerable enemies surrounded Durga, and the gods Avere filled with alarm amazing the sight.</p>
+<p>length</p>
+<p>Chandi, goddess who had assisted Kali (Durga)</p>
+<p>in the engagement, promised that if she would drink the giant’s blood it fell to the ground, she (Chandi) would engage before him and destroy whole the his strangely-formed</p>
+<p>Kali consented^ and the commander and offspring.</p>
+<p>his army were soon despatched.</p>
+<p>“Sumbha and Nisumbha, in a state desperation, combat, Sumbha next engaged goddess the single making the</p>
+<p>The battle was inconceivably onset.</p>
+<p>first dreadful on both at last both the giants were sides, till slain, and Kali sat down to feed on the carnao:e she had</p>
+<p>The gods and goddesses chanted the made.</p>
+<p>praises celestial heroine, who in return bestowed a the blessinof on each.”</p>
+<p>It seems scarcely correct to speak of these forms of Durga they incarnations;</p>
+<p>are rather epithets method of her aj)pearance of fighting scriptive during</p>
+<p>There times the great different conflict.</p>
+<p>and however, appearance great difference character between Parvati and Kali that it is not easy to regard them as the same being;</p>
+<p>yet Durga, whilst calm represented warrior armed, has the fully features and golden colour of the goddess in her earlier</p>
+<p>It appears a reasonable hypothesis that manifestation.</p>
+<p>distinct from Uma Kali was originally altogether Parvati.</p>
+<p>folloMung hymn to Durga of Arjuna</p>
+<p>In the the many names mentioned Mahabharata,* her are “ Reverence be to thee, Siddha-Senani (generaless of the noble, the dweller on Mandara, Kumari Siddhas), the</p>
+<p>Reve-</p>
+<p>Kali, Kapali, Kapila, Krishnapingala. (Princess), rence to thee, Bhadrakali; reverence to thee, Maha Kali, Chandi, Chanda, Tarini (deliveress),Varavarini (beautiful-</p>
+<p>0 fortunate Kalyayani, 0 Karali, 0 Vijaya, coloured). 0 Jaya (victory), younger sister of the chief of cowherds delighting always</p>
+<p>Mahisha’s blood (Krishna), Uma, white thou</p>
+<p>Sakambhari, thou black one one,</p>
+<p>Muir, 0.</p>
+<p>destroyer</p>
+<p>Kaitabha!</p>
+<p>thou sciences, art the science of Brahma</p>
+<p>(or of the Vedas), the great sleep embodied</p>
+<p>Skanda mother beings.</p>
+<p>(Kartikeya),</p>
+<p>Durga, divine dweller</p>
+<p>Thou, great wildernesses</p>
+<p>By thy favour goddess, art praised with a pure heart. let me ever be victorious in</p>
+<p>In another verse battle.” of this same book she is said to dwell perpetually in the Vindhya hills, and delight spirituous liquors, flesh, and sacrificial victims.”</p>
+<p>The statement that Durga was the younger sister of Krishna she who took it was the fact that refers in Devaki’s womb Krishna’s place after Vasudeva had carried the infant Krishna to Nanda, and whom Kansa attempted destroy by dashing her against stone immediately after her</p>
+<p>Krishna promised, if she birth. would</p>
+<p>“ becoming take his place</p>
+<p>Devaki’s child, assimilated to him in glory, she would obtain an eternal place in the sky, be installed by Indra amongst the gods, obtain a abode on the Vindhya perpetual mountains, where meditating upon him (Vishnu) she would kill two demoms, Sumbha and Nisumbha, and would be worshipped with animal sacrifices.” *</p>
+<p>The Chief Forms of Durga.</p>
+<p>1. Durga received Chanda and Manda, the messengers of the giants struck with her beauty, spoke so</p>
+<p>; they, rapturously of her to their lords that Sumbha sent her an offer of marriage by Sugriva.</p>
+<p>2. Dasabhuja,! the ten-handed, destroyed Sumbha’s army under the commander-in-chief Dhumlochana.</p>
+<p>only a few fugitives escaped to carry the these troops news of their defeat to their master.</p>
+<p>Muir, 0.</p>
+<p>8. T., iv. 34.</p>
+<p>See illustration, p. 301.</p>
+<p>3. SinghavaHINI fought with</p>
+<p>(riding lion) Chanda</p>
+<p>Manda, and arms and has</p>
+<p>She four only. drank the blood of the leaders, and devoured a large part of their troops.</p>
+<p>4. Mahishamaedini</p>
+<p>Mahisha)</p>
+<p>slew</p>
+<p>(the slayer Sumbha her in the form as he attacked of a buffalo. She had eight or, according to other accounts, ten arms. There distinguish the account of this form little from that of Durga.</p>
+<p>5. Jagaddhatri (the mother of the world) destroyed another army of the giants is dressed in red garments, and</p>
+<p>She, too, has four arms is seated on only, lion. and very</p>
+<p>Singhavahini the similar difference being in the weapons she wields.</p>
+<p>As Singhavahini, she sword and and carries with two spear, hands encouraging her worshippers</p>
+<p>; as Jagaddhatri, she carries a conch-shell, discus, bow and arrow.</p>
+<p>all the above forms she as a repi’esented beautiful, fair, gentlelooking lady.</p>
+<p>6. Kali (the black woman), or, as she is more commonly called. Kali Ma, the black mother, with the aid of Chandi, slew Raktavija, the principal leader of the his men army.</p>
+<p>Seeing giant’s fall, he attacked the</p>
+<p>; when from every drop of blood that goddess in person fell from his body a thousand giants equal in power to</p>
+<p>At this -crisis another form himself arose.</p>
+<p>of the sfoddess, named Chandi, came to the I’escue.</p>
+<p>As Kali drank giant’s blood and prevented the formation of new the giants, Chandi slew the monster herself.</p>
+<p>Kali is represented as a black woman with four arms in one hand she has a sword, in another the head of the giant she has slain, with the other two she is encouraging her worshippers.</p>
+<p>For earrings she has two dead bodies wears a necklace of skulls</p>
+<p>; her only clothing is a girdle made of dead men’s hands, and her tongue protrudes from</p>
+<p>Her her mouth.</p>
+<p>eyes are red those drunkard, and her face and breasts are besmeared with</p>
+<p>She blood.</p>
+<p>stands with one thigh, and the foot another on the breast of her husband.</p>
+<p>This position of Kiili is accounted for by the that, when her victory fact over the giants was won, .she danced for joy so furiously that the earth trembled beneath</p>
+<p>At the her weight. request of the gods Siva asked desist, but her owing to her excitement, she did not notice him, he lay down amongst the</p>
+<p>She continued dancing until slain. she caught sight of her husband under her</p>
+<p>; immefeet diately she out her tongue with shame at the thrust disrespect she had shown him.</p>
+<p>In the “ Aclhyatina * Ramayana,” t is a legend giving</p>
+<p>; the object of the writer quite a different origin of Kali evidently being to enhance the glory of Sita, by showing that Kali was but a form that she had assumed.</p>
+<p>of Ravana, he was Rama’s return from the destruction prowess, when and boasting</p>
+<p>Sita smiled his said, “You slain Ravana with ten rejoice because you have heads, but what would you a Ravana with a say to</p>
+<p>“ Destroy him</p>
+<p>Rama. thousand ?</p>
+<p>Sita too,”</p>
+<p>said advised him at home; but he to remain his collected army of monkeys, and with his wife and brothers set off this new Ravana.</p>
+<p>Hanuman</p>
+<p>Satadwipa meet for<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">9</a></sup> was despatched to discover the residence of the monster, and to gather could about all the information he him, and on his return Rama went to the attack.</p>
+<p>The giant regarded the army of his assailant as so many children. He shot three arrows.</p>
+<p>One of these sent all the monkeys to their home at Kiskindha</p>
+<p>; a second drove the giants and demons to Lanka</p>
+<p>; whilst the third despatched the</p>
+<p>Rama was thundersoldiers to Ayodha, Rama’s capital.</p>
+<p>as he found himself alone, and, imagining that struck were destroyed, began weep.</p>
+<p>his forces all</p>
+<p>Sita, laughing at her husband, assumed the terrific form of Kali, and furiously attacked the thousand-headed Ra-</p>
+<p>The lasted ten years, but at length she vana.</p>
+<p>conflict slew the giant, drank his blood, and began to dance and</p>
+<p>Her dancing toss about the limbs of his lifeless body. shook the earth to its centre</p>
+<p>; but not until Siva lay on the ground, and her attention was called to the disrespect she was showing him, could prevailed upon she be</p>
+<p>Thus and</p>
+<p>Siva saved the universe desist.</p>
+<p>Sita, assuming her proper form, went home with Rama and his brothers.</p>
+<p>The “ Skanda Purana ” * that Chandi, who explains came to the rescue and assisted Kali in the destruction of Raktavija, was a form of Devi, assumed on another occasion for the destruction of Chanda.</p>
+<p>It is interesting of Sumbha’s armj^ reappear, that these see leaders although they were slain, and their blood was drunk by</p>
+<p>Two asuras, named Chanda and Manda, Singhavahini. through a boon received from the divine mothers, became</p>
+<p>The gods to subdue so powerful as the three worlds. besought Devi, who appeared to them under the form of</p>
+<p>; she replied, “ that she could do Chandi, to deliver them nothing for them until she had propitiated</p>
+<p>Siva.”</p>
+<p>whilst accomplish she and, retired this forest, first appeared, under the form engaged in worship, Siva of a vast Linga, and then, in answer to Chandi’s prayer, himself, and answer her thus praises revealed</p>
+<p>“ 0 goddess</p>
+<p>Thou art celebrated in the addressed her the supreme</p>
+<p>(the energy three worlds as Parasakti art, there am I</p>
+<p>; and wherever</p>
+<p>Wherever thou being).</p>
+<p>There is no difference between I am, there is Chandikfi.</p>
+<p>What you ? ”</p>
+<p>Chandi replies shall for<sup id="fnref:p338-1"><a class="footnote-ref" href="#fn:p338-1">10</a></sup></p>
+<p>slew Chanda and Manda but “Fol’merly battle;</p>
+<p>as mighty asuras, and have they have been born again</p>
+<p>It is therefore to be enabled oppressed the three worlds.</p>
+<p>them thy</p>
+<p>Siva seek destroy that protection.”</p>
+<p>help, and her of a promises sends the guise his messenger to challenge them</p>
+<p>They accept the fight. challenge, and are slain by Siva.</p>
+<p>Purana ” *</p>
+<p>“ Linga</p>
+<p>The seems teach that</p>
+<p>Kali, though produced by Durga, was yet distinct from her.</p>
+<p>asura named Daruka had through Formerly a female devotion obtained such power that she consumed like</p>
+<p>But the gods and Brahmans.</p>
+<p>as she was attended fire by a host of female asuras, Vishnu and the gods feared to attack her, lest they should be guilty of the great sin of slaying a woman.</p>
+<p>is then to, who,</p>
+<p>Siva appealed</p>
+<p>“ Let me request, 0 addressing Devi, lovely one said, that thou wouldst effect the destruction of this Daruka.” Piirvati, having heard these words, created from her own substance a maiden of black colour, with matted locks, having an eye in her forehead, bearing in her hand a trident and a skull; she was of aspect terrible to behold, was garments, and adorned with ai’rayed celestial kinds ornaments.</p>
+<p>beholding all this terrific form of darkness, the gods retreated alarm.</p>
+<p>Parvati then created innumerable ghosts, goblins, and demons attended obedience her</p>
+<p>Kali, order, these, attacked and destroyed Daruka.</p>
+<p>“ The origin</p>
+<p>Maurice t gives another account of Kali of this singular deity is perfectly in union with her life and</p>
+<p>Arrayed in complete armour, she sprang history. from the eye of the dreadful war-bred goddess Durga, the vanquisher of demons and giants, at the very instant<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">11</a></sup> that she was sinkinof under their united assaults.</p>
+<p>Kiili joining her extraordinary powers to those of her parent, they renew the combat and rout their foes with great slaughter.”</p>
+<p>The “ Markandeya Purana ” * makes Kali a production</p>
+<p>The origin of all things is Maha Lakshmi, of Lakshmi. who visibly or invisibly pervades and dwells in all that is. Separating from herself the quality of darkness, she gave origin to a form black as night, with dreadful tusks and large eyes, and holding a sword, a goblet, a head and a shield, and adorned with a necklace of skulls.</p>
+<p>She is distinguished by the names of Mahakali, Ekavira, Kalaratri, and other similar appellations.</p>
+<p>Then from the quality</p>
+<p>As soon as they were of purity she produced Sarasvati. formed, Maha Lakshmi addressed Mahakali and thus</p>
+<p>“ Let us from our own forms produce Win Sarasvati</p>
+<p>She then generated a male and female, named deities.” Brahma and Lakshmi;</p>
+<p>the same manner Mahakali</p>
+<p>Siva and</p>
+<p>Sarasvati, and produced produced</p>
+<p>Sarasvati</p>
+<p>Maha Lakshmi then gave in marriage Gauri and Vishnu.</p>
+<p>Siva, and Lakshmi to Brahma,</p>
+<p>Gauri Sarasvati Vishnu.</p>
+<p>of Durga, and</p>
+<p>In the accounts of the forms also of the book those of the other deities, if the writer commending Lakshmi, as in the last quotation, she book declared the source if the all praise of Durga, she is equally declared to be the source.</p>
+<p>this is borne in mind the varying origins of the Unless</p>
+<p>But when deities become somewhat confusing. ascertained on whose special behalf a book was written, it may be expected that he or she will be described the source, the greatest of all.</p>
+<p>that human sacrifices were There can be no doubt<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">12</a></sup> fonuerly offered to Kali, tlioiigli now they are forbidden</p>
+<p>Hindu law and both the the scriptures;</p>
+<p>British a more</p>
+<p>Hindu however, prohibition books, in which they were of books than those recent class the “Kalika Purana,” * from which the ordained.</p>
+<p>are made, nothing following could be extracts clearer than the instruction regarding this cruel practice.</p>
+<p>Siva is addressing his sons the Bhairavas, initiating them in these terrible mysteries.</p>
+<p>“ The of the antelope and rhinoceros give the flesh my beloved (Kali) delight for five hundred years. a human sacrifice, attended by the forms laid down, Devi is pleased for a thousand years ; and by the sacrifice of</p>
+<p>By human flesh three men, a hundred thousand years.</p>
+<p>Bhairava, who assume my Kamakhya, Chandika, and thousand shape, are pleased oblation of years. blood which has been rendered pure by texts, hoi}'’</p>
+<p>; the head and flesh also afford much equal to ambrosia</p>
+<p>Blood drawn from to Chandika. delight the offerer’s own body is looked upon as a proper oblation to the goddess Chandika.</p>
+<p>“Let sacrifice!’ repeat the word Kali the twice, and</p>
+<p>‘ Hail, Devi</p>
+<p>! goddess of thunder say, hail, iron-sceptred</p>
+<p>Let him then take the axe in his hand, and goddess again invoke the same by the Kalaratri text, as follows ‘ Let</p>
+<p>Hrang</p>
+<p>Hrang, the</p>
+<p>Kali sacrifice!'</p>
+<p>say,</p>
+<p>Kali, horrid-toothed goddess destroy the</p>
+<p>Eat, cut, all malignant ; cut with this axe bind, bind seize, seize drink blood</p>
+<p>Spheng, spheng</p>
+<p>Salutasecure, secure.</p>
+<p>The axe tion being invoked</p>
+<p>Kali.’</p>
+<p>this text,</p>
+<p>Kalaratri Mantra, called the</p>
+<p>Kalaratri herself presides over the axe, uplifted for the destruction of the sacrificer’s enemies.<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">13</a></sup> “ Different mantras (or forms) are used in reference to the description the victim to be immolated. lion, this</p>
+<p>‘ 0 Hari</p>
+<p>! who in the shape of a lion bearest Chandika, bear my evils and avert my</p>
+<p>Thy misfortunes. shape, 0 lion</p>
+<p>! was assumed by Hari [in the Nrisingha incarnation of Vishnu] to punish the wicked part of the human race</p>
+<p>; and under that form, by truth, the tyrant Hiranyakasipu was slain</p>
+<p>“Females not be immolated, except on very are the human female never. particular occasions and</p>
+<p>“Let ministers princes,</p>
+<p>State, councillors, liquors make human vendors spirituous sacrifices, for the purpose of attaining prosperity and wealth.</p>
+<p>Let the victim to Devi, buffalo, be four years offered and if human, twenty-five.</p>
+<p>these old;</p>
+<p>occasions</p>
+<p>‘ Hail mantra used the three-eyed this of most around whose appearance, goddess, terrifying neck a string of human</p>
+<p>; who art the is pendent skulls spirits; who art armed with an destroyer evil axe. and a spear, salutation to thee with this blood.’</p>
+<p>“ An enemy may be immolated by proxy, substituting a buffalo or a goat, and calling the victim by the name the enemy whole through the ceremony, thereby of the enemy into the infusing, by holy texts, the soul</p>
+<p>; which will when immolated deprive body of the victim occasion, let the the foe of life this also.</p>
+<p>sacrifice!’</p>
+<p>‘ O goddess of horrid forms</p>
+<p>O Chandika say</p>
+<p>Eat, devour such an one my enemy.</p>
+<p>Consort salufire done me the enemy who has</p>
+<p>This tation fire. mischief, now personated by an animal— desti’oy him, O Mahamari</p>
+<p>A great vai’iety of regulations and invocations, rites, laid down for the performance of sanguinary are etc., offerings, whether the immolation of a or an victim, sacrificer’s own burning blood, offering the his</p>
+<p>Until very recent times commonly, and in some flesh.</p>
+<p>even now, the worcertain quiet festivals, places shippers cut their flesh and burn their bodies in order</p>
+<p>Before the Thugs set out on to please this cruel deity. their murderous projects they first sacrificed to Kali to</p>
+<p>; and, on their return, paid a portion obtain her blessing of the spoils as an offering for her help.</p>
+<p>7. Muktakesi *</p>
+<p>(having flowing destroyed hair)</p>
+<p>appearance another the part giant’s forces.</p>
+<p>her from</p>
+<p>Kali there to distinguish she has little four arms a sword and helmet holds her left hands, and with her right she is bestowing blessing and upon standing</p>
+<p>She, the dispelling too, feai', body of her husband.</p>
+<p>8. Taea slew Sumbha, and</p>
+<p>(the saviour)</p>
+<p>holds his head in one hand and a sword in another.</p>
+<p>Her appear-</p>
+<p>She must not be to that ance, too, is similar of Kali. confounded with Tara, the wife of Yrihaspati</p>
+<p>; or Tara, the wife of Bali, the asura king.</p>
+<p>9. Chinnamustaka</p>
+<p>Nisumbha, beheaded) slew</p>
+<p>(the</p>
+<p>It is evident from her appearance that the other giant. she found her task rather difficult, for her head is half-severed from her body.</p>
+<p>She is painted as a fair woman, naked, and wearing a garland of skulls, standing upon the body of her husband.</p>
+<p>woman</p>
+<p>Jagadgauri yellow</p>
+<p>[renowned]</p>
+<p>(the through thanks and the world)</p>
+<p>the received praises of the gods and men for the deliverance she wrought in her four hands she holds a conch-shell, a discus, club, and a lotus.</p>
+<p>Images are made of Durga at different seasons of the</p>
+<p>* Ward, ii. 101-117.</p>
+<p>blessings are sought from her by her worshippers.</p>
+<p>In addition to these she is worshipped under other names</p>
+<p>; some of the more generally knov/n will now be given.</p>
+<p>It should be the Hindus who worship Durga in any that noticed deities, when they of her forms, and the other female or energy their husbands, represent the</p>
+<p>Sakti, are called Saktas, and form a class distinct from the Hindus exception, however, must be made generally. respect to Sai’asvati, Lakshmi, and the autumnal worship this particular form of worship being common of Durga to almost all Hindus.i</p>
+<p>11. Pkatyangira (the well-proportioned one).</p>
+<p>Of this form of Durga no images are made, but at night the officiating priest, wearing red clothes, offers red flowers,</p>
+<p>The flesh of animals dipped liquors, and bloody sacrifices. in some intoxicating drink is burned the worshipper of the enemy for whose injury believing that the flesh the ceremony is performed will swell, as the flesh of the sacrifice swells in the fire.</p>
+<p>12, Annapurna (she who with food)</p>
+<p>reprefills sented as a fair woman, standing on a lotus, or as sitting</p>
+<p>In one hand she holds a rice bowl, and on a throne.</p>
+<p>rice when in the other a spoon used for stirring being as a mendicant, is receiving alms</p>
+<p>Siva, boiled.</p>
+<p>is the guardian deity of many Hindus, from</p>
+<p>She her. who have a proverb to the effect that a sincere disciple this deity will never want is in connection rice.</p>
+<p>“ Linga Purana ” * of Durga this form with that the a legend explaining an image called Ardhanarigives represents Siva and Durga aTTogether shwara, which</p>
+<p>Siva as a mendicant supported forming one body.</p>
+<p>his children by and begging;</p>
+<p>but one occasion, wife</p>
+<p>* Ward,</p>
+<p>187.</p>
+<p>lieihs, he was unable owing to his use of intoxicating</p>
+<p>Durga told him there was nothing in to go his rounds. the house to eat half the previous day’s contributions they had eaten rat and</p>
+<p>Kartikeya’s peacock</p>
+<p>; Ganesa’s</p>
+<p>Siva then went out having finished the beg, rest.</p>
+<p>Durga and her house with for the stai'ted father’s children, but was met by Narada, who advised her, as Annapurna, to lay an embargo on the food of the houses</p>
+<p>The where result was</p>
+<p>Siva asked no one alms.</p>
+<p>for him to go home</p>
+<p>; Annapurnti met him at the door, and so pleased him by giving him food, that he pressed her breast with they became such that one force his body.</p>
+<p>13. Ganesajanani</p>
+<p>(the mother of Ganesa)</p>
+<p>worshipped with her infant in her arms.</p>
+<p>14. Krishnakrora</p>
+<p>(she who holds Krishna on her</p>
+<p>When Krishna fought with the serpent Kaliya breast). in the river Yamuna, he was bitten, and in pain called upon Durga for help.</p>
+<p>She heard his cry, and, by suckling him from her breast, restored him to health.</p>
+<p>From</p>
+<p>This list might be almost indefinitely enlarged. the number of her names, is evident she is largely worshipped in North</p>
+<p>India; and from the number Hindus bearing one or other of her names, it is certain a common custom is most popular. she for the Hindus children names give their indicating the god whose goddess through favour they are to have been given, and Durga to have seems lieved had a part in the bestowal of a very large proportion</p>
+<p>“ By the favour of Kali, or of the children in Bengal. Durga, or Tara,” is expressed in the names of multitudes, and every day witnesses the payment of vows made goddess when some good this desired granted, threatened evil averted.</p>
+<p>The Saktis. Although a full account of the three chief goddesses, Sarasvati, Lakshmi, and Parvati, has already been given, remains something to be there said order still indicate the position they occupy in the Pantheon. T By of the Hindus</p>
+<p>Bengal, and far the greater part considerable number in other provinces, devote their chief, almost exclusive worship their the wives the gods rather than their husbands</p>
+<p>; and by these people they are declared to be the source and support</p>
+<p>Of the three, Parvati, chiefly in her more all things. dreadful forms, is by far the most popular.</p>
+<p>Comparatively few assign to the other two a similarly exalted position.</p>
+<p>All the Hindus acknowledge the consorts of the gods in a general way, and on the days commonly devoted their worship are careful to present the customary sects now under consideration are</p>
+<p>But the offerings.</p>
+<p>I As the goddesses not content with this.</p>
+<p>their field fill vision, their husbands are almost entirely neglected. Originally the tei’m Sakti sonified the energy, or power of a deity.</p>
+<p>In process of time this energy was supposed Jto dwell in the wife, and as a result the devotion of the » worshippers was</p>
+<p>And for many transferred her. centuries a special name has been given to those who pay their supreme worship to the energy of the gods that are, so to speak, incarnated in their wives.</p>
+<p>These as ^aktas. just are known those who make Siva their chief object of adoration are</p>
+<p>Saivites or those who regard Vishnu as the supreme are Vaishnavas.</p>
+<p>of Sakti ^ There is a respectable and recognized cult worship, known as the right-handed; and there is one opposite, known that is quite the as the left-handed. The rites and ceremonies the one are openly case and performed, not greatly from differ those common with</p>
+<p>Hindu other</p>
+<p>But amongst sects.</p>
+<p>the left-handed sects the greatest taken care keep secret, from the uninitiated, the doctrines and practices that regulate and form their worship.</p>
+<p>- But enough known to make the members generally ashamed of their strictly prohibited</p>
+<p>Meat, connection with the system. by ordinary Hinduism, intoxicating drinks, also strictly authority, and forbidden by the same grossly obscene acts are performed as part of the worship that is offered old, without doubt, human sacrifices to the deity.</p>
+<p>But as this forms part were offered at such festivals. of Hindu worship, rather than of mythology, it does not</p>
+<p>The goddesses, and especially call for further notice here. Devi, or I)urga, the wife of Siva, are the supreme objects</p>
+<p>; and they are worshipped of worship amongst the Saktas as the incarnation of the energy or force of their divine</p>
+<p>The authority for this form of Hinduism are husbands.</p>
+<p>in the of the the Puranas.</p>
+<p>case the Tantras, not is made more modern attempt identify deities them with the older', so expressions in the more ancient and explained in such a way books are caught up to make it appear that the Tantric teaching in harmony with, or a legitimate development of them.</p>
+<p><em>Scan pages 311–348 of the <a href="https://archive.org/details/b28710885">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p313-1">
+<p>The</p>
+<p>Harivansa f</p>
+<p>mentions</p>
+<p>three</p>
+<p>daughters</p>
+<p>and Mena, but Ganga</p>
+<p>Himavat</p>
+<p>not amongst</p>
+<p>them.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-2">
+<p>Their</p>
+<p>was</p>
+<p>mental</p>
+<p>daughter</p>
+<p>Mena,</p>
+<p>the</p>
+<p>(the</p>
+<p>Pitris)</p>
+<p>mountain</p>
+<p>Himavat.</p>
+<p>The</p>
+<p>eminent</p>
+<p>wife</p>
+<p>great</p>
+<p>the</p>
+<p>King</p>
+<p>Mountains</p>
+<p>begat</p>
+<p>upon</p>
+<p>the</p>
+<p>three</p>
+<p>daughters</p>
+<p>S. T., iv. 430.</p>
+<p>Muir, 0.</p>
+<p>Ibkl., iv. 432.&#160;<a class="footnote-backref" href="#fnref:p313-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-1">
+<p>Kennedy, “Hindu Mythology,” p. .820.&#160;<a class="footnote-backref" href="#fnref:p315-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-1">
+<p>Varaha</p>
+<p>Purana ” f The</p>
+<p>following legend from</p>
+<p>the</p>
+<p>Brahma when on a</p>
+<p>visit to Siva</p>
+<p>her describes</p>
+<p>origin.&#160;<a class="footnote-backref" href="#fnref:p316-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-2">
+<p>Kennedy, “ Hindu Mythology,” p. 334.</p>
+<p>Ibid., p. 209.&#160;<a class="footnote-backref" href="#fnref:p316-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p317-1">
+<p>Vaivarta</p>
+<p>Purana ” * The</p>
+<p>the</p>
+<p>circumstance</p>
+<p>relates Kenned}", “ Hindu Mythology,” p. 331.&#160;<a class="footnote-backref" href="#fnref:p317-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>Kennedy, “ Hindu Mythology,” p. 334.&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p325-1">
+<p>Kennedy, “ Hindu Mythology,” p.</p>
+<p>3.35.&#160;<a class="footnote-backref" href="#fnref:p325-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>There are</p>
+<p>of the Rilmayana</p>
+<p>Valiniki’s, Yyasa-</p>
+<p>four recensions deva's, the Adhuta, and the Adhyatma. f Ward,</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-1">
+<p>Kennedy, “ Hindu Mytliology,” p. 338.&#160;<a class="footnote-backref" href="#fnref:p338-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>Kennedy, “ Hindu Mythology,” p. 337. t “Indian Antiquities,"</p>
+<p>ii. 184.&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>Kennedy, “Hindu Mythology,” p. 210.&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>Hindu I’antlieon,” 144</p>
+<p>floor’s&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="notes.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: NOTES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+NOTES
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. CHAPTER (12)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. CHAPTER (12)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

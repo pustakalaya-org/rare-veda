@@ -1,0 +1,746 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-arctichm-text/contents.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>CONTENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Arctic Home in the Vedas (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="contents.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX TO CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="contents">CONTENTS<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h1>
+<h2 id="contents_1">CONTENTS<a class="headerlink" href="#contents_1" title="Permanent link">&para;</a></h2>
+<p>Th© Historic Period—Preceded by myths and traditionsof Mythology—Fresh impulse given to it by Comparative Philo-</p>
+<p>The Science logy—Unity of Aryan races and languages—The system of interpreting myths, and the* theory of Asiatic Homecoveries in Geology and Archajology—Requiring revision of old</p>
+<p>Recent distheories—The Vedas still partially unintelligible—New key to their interpretation‘supplied by recent discoveries— Iron, Bronze and Stone—Represent different stages of civilization</p>
+<p>The Ages of in Prehistoric times—The Ages not necessarily *ynchronous in different countries—Distinction between Neolithic and Palaeolithic</p>
+<p>Age—The Geological eras and periods or New and Old Stone Palaeolithic Age probably inter-glacial—Man in Quartenary and Their correlation with the three Ages of Iron, Bronzeand Stone Tertiary eras—Date of the Neolithic Age—5000 B. C. from lake-dwellings—Peat-mosses of Denmark —Ages of Beach, Oak and Pir—Date of the Palaeolithic or the commencement of the Post- Glacial period—Different estimates of European and American geologists—Freshness of fossil deposits in Siberiarican estimate of 8000 years—Neolithic races—Dolicho-oephfflic,</p>
+<p>Ihvours Ameand Brachy-cepjialic—Modern European ¿bam— Aryans in Europeraces descended from</p>
+<p>Controversy as to wfiich of these represent the Primitive Dr. Schrader's view—</p>
+<p>Different view^ of German and French writers<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">1</a></sup></p>
+<p>PAGE</p>
+<p>CHAPTER II.</p>
+<p>TH» GLACIAL PERIOD. Geological climate—Uniform and gentle in early ages—Due to different distribution of land and water—Climatic changes in the proved—Extent of glaciation—At least two Glacial periods — Quarternary era—The Glacial epoch— It« existence undoubtedly Accompanied by elevation and depression of land — genial inter-glacial climate even in the Arctic regions—Various</p>
+<p>Mild and theories regarding the cause of the Ice Age stated—LyelTs theory of geographical changes —Showing long duration of the Glacial period—Croll’s theory—Effect of the precession of the equinoxes on the duration and intensity of seasons —The cycle of 21,000 years—The effect enhanced by the eccentricity of the earth’s orbit —Maximum difference of 33 days between the duration of summer and winter—Sir Robert Ball’s calculations regarding tne —Short and warm summers and long and cold winters, giving average heat received by each hemisphere in summer and winter rise to a Glacial epoch—Dr. Croll’s extraordinary estimate re-</p>
+<p>^duration of the glacial epoch—Based on the maxigarding the mum value of the eccentricity of the earth’s orbit—Questioned by astronomers and geologists —Sir view —Croll’s estimates inconsistent with geological evidence</p>
+<p>Robert-Ball's and Newcomb's Opinions of Prof. Geikie and Mr. Hudleston—Long duration of the Glacial period—Summary of results.</p>
+<p>CHAPTER III. Existence of a Circura-polar continent in early times—Probable also in the Inter-glacial period—Milder climate at the time— £ity of examining Vedic Myths—</p>
+<p>?Neceecircumpolar characteristics—The precession of ijxe equinoxes used</p>
+<p>Difference between Polar and Pole—</p>
+<p>The horizontal motion of the celestial hemisphere—-Spinas chronometer in Vedic chronolog</p>
+<p>1Characteristics of the North ning round of the stars without Asing or stating—The Sun rising Borealis — in ¿he #South—A day and a night of six months each—Aurora</p>
+<p>Continuous fortnightly moonlight, and long morning and evening twilights—Dawn lasting from 45 to 60 days—The</p>
+<p>TAGS Polar year—The darkness of the Polar night reduced only to two, or two and a half, months—Dr. Warren’s description of the Polar dawn with its revolving splendours—Characteristics of regions to the South of the North Pole—Stars rfloving obliquely and a few rising andsetting as in the tropical zone—Thesouthernly direction of the Sun—A long day and a long night, but of less than six months* duration—Supplemented by the alterations of ordinary days and nights for some time during the year—Long dawn, btft of shorter duration than at the Pole—Comparison with the features of the year in the tropics—Summary of Polar and Circum-polar characteristics.</p>
+<p>CHAPTER IV. Vedic sacrifices, regulated by the luni-solar calendar—A year.of six</p>
+<p>THE NIGHT OF THE GODS. tiriya Samhita —The same in the pig-Veda—Present result of seasons and twelve months, with an intercalary month in the Taitthe Vedic mythology—All presuppose a home in the temperate or the tropical zone—But further research still necessary—The special character of the pig-Veda explained —Polar fests found in the pig-Veda—Indra supporting the heavens with a pole, and moving them like a wheel —A day and a night of six months, in the form of the half-yearly day and night of the Gods—Pound in the Sftrya Siddhånta and older astronomical Samhitås—Bhåskaråchárya’s error explained—Gods* coy and night mentioned by Manu and referred to by Yáska —The description of Meru or the North Pole in the Mahábhárata —In the Taittirlya Aranyaka of the Gods —Improbability of explaining it except as founded The passage in the Taittirlya Bráhmana about the year-long day on the observation of nature—Parallel passage in the Vendidad*— Its Polar character clearly established by the context —The Vara of Yima in the Airyana Vaejo—The sun rising and setting there only once a year —The Devayåna jnd the Pitriyåna in the pig-* Veda —Probably rejfresent thtr oldest division of the year, like the day and the ñight of the Gods —The path of Manfla in the* Bádaráyana’s view—Probable explanation suggested —DeathP Parsi scriptures—Death during Pitriyåna regarded inauspicious during Winter or Pitriyåna in the Parsi scriptures—Probably in-</p>
+<p>Norse Twilight of the Gods —The idea of halfTyearly day and</p>
+<p>PAG* dicates a period of Indo-Germanic — night of the Gojjs thus proved to be not only Indo-Iranian, but</p>
+<p>A sure indication of an original Polar home.</p>
+<p>CHAPTER V-</p>
+<p>THE VEDIC DAWNS. Dawn-hymns the most beautiful in the Rig-Veda—The Deity fully described, unobscured by personificationlong duration of dawn —</p>
+<p>First hints about the the whole Rig-Veda, while the dawn lasts—Three or five-fold</p>
+<p>Recitation of a thousand verses, or even * divison of the dawn—Both imply a long dawn—Tho same inferred from the two words Ushag and Vyushti—Three Rig-Vedic passages about long dawns, hitherto misunderstood, discussedlight and sunrise—Expressly mentioned in the Rig-Veda, VII,76f Long interval of several days between the first appearance of 3—Sáyana’s explanation artificial and unsatisfactoryof many dawns4&gt;efore sunrise—Reason why dawn is addressed in</p>
+<p>Existence the plural in the Rig-Veda—The plural address not honorific— Nor denotes dawns of consecutive days—Proves a team of conti* nuous dawns—The last view confirmed by the Taittirtya Samhitá, IV, 3, 11—Dawns as 30 sisters—</p>
+<p>Direct authority from the Taittiriya Bráhmana for holding that they were continuous or unseparated—Sáyana's explanation of 30 dawns examined—Thirty described as thirty steps of a single dawn—Rotatory dawns Rig-Veda—Their reaching the same appointed place day by# day motion of the dawn, like a wheel, directly mentioned in the —All indicatea team of thirty closely-gathered dawns—Results summed up—Establish the Polar character of the Vedic dawns —Possible variation in the duration of the ^Arctic dawn—^ of Indra shattering the Dawn’s car explained—Direct legend Of a former agepassages showing that the dawns se descried were the events</p>
+<p>Hie Vedic Dawns Polar in,character.</p>
+<p>t APPENDIX TO CHAPTER V. The Thirty Dawns.</p>
+<p>113</p>
+<p>PAGE</p>
+<p>CHAPTER VL Independent evidence about the long night—</p>
+<p>LG)NG DAY AND LONG NIGHT. darkness —</p>
+<p>Expressions denoting long Arkness or long night—</p>
+<p>Vjitra Jiving in long Anxiety to reach the end of darkness—Prayers to reach safely the other end of night — A night, the other boundary of which was not known according to the Atharva Veda —The Taittirlya by theancient priests that the night would not dawn —Not caused by long winter nights as supposed by Såyafia — Samhitá explains that these prayers were due to fears entertained days and nights in the pig-Veda —Divided into two typical pairs</p>
+<p>Description of —One described as bright, dark and virúpe—Virúpe means 1 of</p>
+<p>* —Second pair, Akani, different from the first — varying lengths* and not 1 of the globe examined — various colours tic day and night —Described as forming the right and left, or the</p>
+<p>Durations of days and nights on</p>
+<p>Aharfl can only be a couple of the long Arcopposite sides of the Year in the Taittiriya Aranyakasky —And thereby retaliating Dåsa18 mischief —Represents the</p>
+<p>The sun is described in the pig-Veda as unyoking his car in the midst of the long day and the long night —Summary of evidence regarding long day and long night —Ushas and Sftrya as Dakshind and Dakshinay8 son —Probably imply the southerly course of both. .US</p>
+<p>CHAPTER VII. conservative priests—Varying number of the months of sunshine in thp Arctic region —Its effect on sacrificial sessions considered Evidence of rejected calendar generally preserved in sacrificial rites by Seven-fold character of the sun in the Vedas — Aditi—</p>
+<p>The legend of eighth-and the Taittiriya Aranyaka —</p>
+<p>She presents her seven sons to the gods and casts away</p>
+<p>VaPious explanations of the legend in the Bråhma&amp;as n later 9literature —By analogy seven suns must have once .indicated seven months of sunshine—Different twelve month-gods ^</p>
+<p>Twelve suns understood to be the «uns were believed to be necessary to produce different reasons— Aditi’s legend belongs to the former age, or púrvyam yugan* —Evidence from sacrificial literature —The families of</p>
+<p>PAQIt</p>
+<p>* sacrifices —Atharvan and Angiras traced to Indo-European period —Nava-</p>
+<p>5 in the Pig-Veda gvas and Dnshagvas, the principal species of the AÖgirases—Helped- Indra in his fight wfth Vala-—They finished.their sacrificial session in ten months —The sun dwelling in darkness —Ten by the long night —Etymology of Navagva and Dashagva —Acmonths’ sacrifices indicate only ten months of sunshine, followed ten months —Prof. Lignana’s explanation improbable —The adcording to Såyana the words denote persons sacrificing for nine or jective Virdpaa applied to the Ailgirases—Indicates other varieties of these sacrifices —Saptagu, or seven Hotris or Vipras—Legend of XWrghatamas —As narrated in the Mahábhárata—A protege of Ashvins in the pig-Veda—Growing old in the tenth yuga —Meaning oi.yuga discussed—Mánushá yugd means * human ages,’ and</p>
+<p>4 human tribes ’ in the Rig»-Veda —Two passages in proof thereof—Interpretations of Western scholars examined and not always rejected—Mánushá yugd denoted months after the long dawn and before the long night—Dirghatamas represents the sun setting in the tenth month — Mdnushd yugd and continuous nights—The five seasons in «ancient times— A pig-Veda passage bearing on it discussed —The year of five seasons described as residing in waters —Indicates darkness of the long night —Not made up by combining any two consecutive seasons out of six —The explanation in the Bråhmanas improbable—Summary.</p>
+<p>CHAPTER VIII.</p>
+<p>THE COWS' WALK. fice — The Pravargya ceremony—Symbolises the revival of the yearly sacri. Maijtras used on the occasion of pouring milk into it —The two</p>
+<p>Milk representing seed heated in Gharma or Mahdvtr* ~ creating the five, and the ten of Vivasvat—Indicate the death of sun falling beyond the sky — the year after five seasons or ten months—The tradition about tjiG</p>
+<p>Annual SaUras —Their type, the- Gavdm-ayanam or the Cows’&#36;alk—»Lasted f &lt;? 10 or 12 months according to the Aitareya Bráhmana —Two passages from the Taittirlya #Samhitå describing the Gavdm-ayanam —Mention 10 mpnths’ duration of the SaUrat but give no reason except that it was an ancient practice—Plainly indicates an ancient sacrificial</p>
+<p>PAGET year of ten months—Comparison with the old Boman year of ten months or 304 days— How the rest of 360 days were disposed of by the Bomans not yet known—They represented a Jpng period of darkness according to the legend of ttie Dashagvas—Thus leading to the Arctic theory —Prof. Max Muller on the threefold nature of cows in the Vedas —Cows as animals, rain and dawns or days in the Jtig-Veda—Ten months* Cows* walk thus means the ten months* duration of ordinary days and nightsof Hélios—Implies a night of ten days—The stealing of Apollon’s</p>
+<p>350 oxe«i oxen by Hermes—Cows stolen by Vritra in the Vedas—Bepresent the stealing of day-cows thereby causing the long night—Further sacrificial evidence from the Vedas—Classification of the Soma-sacrifices—Difference between Ekdha and Ahina—A hundred nightly sacrifices—Annual Sattras like the Gavdm-ayanam—Model out-line or scheme of #cerr.monies therein—Othor modifications of the same—All at present based upon a civil year—But lasted for ten months in ancient t.'mes—Night-sacrifices now included amongst day-sacrifices—The reason why the former extend only over 100 nights is yet unexplained—Appropriately accounted for on the Arctic theory—Soma juice extracted at night in the Ati-rdtra, or the trans-nocturnal sacrifice even now—The analogy applied to other night-sacrifices—Jidlri Sattraa were the sacrifices of the long night iif ancient times—Their object—Soma against Vala—-Shata-rdtra represented the maximum duration of libations exclusively offered to Trocirá to help him in his fight the long night—Corroborated by Aditi*s legend of seven months’ sunshine—Explains why Indra was called Shata-kra&amp;u in the Purånas—</p>
+<p>The epithet misunderstood by Western scholars—Similar-</p>
+<p>Ashvamedha sacrifices— The epithet dasbetween Soma and ity Shata-kratu, unlike other epithets, nevfcr paraphrased in the Ve-</p>
+<p>Implies that it was peculiar or proper to Indra—Dr. Haul’s view that kfatut means sacrifice in the Vedaspurah (cities) o§ Vritra—</p>
+<p>Hundred forts or or nights—Legend of Tishtrya’s fight with Apaosha in the Avesta —Only a reproduction of Indra’s fight with Vritra—</p>
+<p>PJyplained as hundred seats of darkness Avesta—</p>
+<p>Tishtrya’s Soma sacrifices — fight described as listing frflm one to a hundred nights in thfr The meaning and nature of Ati-rdtra discussed—</p>
+<p>Forms aft independent corroboration of hundred nightly<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">2</a></sup> troduction to the annual Satt fa»—Marked the close of the long</p>
+<p>PAO night and the beginning of the period of sunshine—Sattra, Atiround of sacrificas in ancient times—Clearly indicate the existence rátra, night-sacrifices and Aturdirá again thus formed the yearly of a long darkness of 100 nights in the ancient yearsacrificial system thus corresponded with theancient year—Adap-</p>
+<p>Ancient Numa’s reform in the old Homan Calendartation of both to the new home effected by the Bråhmanas, like</p>
+<p>The importance of<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">3</a></sup> —Express passages from the Avesta to that effect—The sun stopr*OB ping for a long time in waters—Avestic passages in support thereof—Its effect on the disposal of corpses—Darkness synchronous with the cessation of the flow of waters in^wintertion—Cosmic circulation of waters in other mythologies—Express</p>
+<p>Ife long durain winter—Inexplicable except on the Arctic theory —The exact texts showing that the fight with Vritra was annual and fought date of Indra’s fight with Vritra preserved in the pig-Veda—The real meaning of chatvdrimskyám sharadi explained—Shambara* of the long night —</p>
+<p>4Oth day of shatad —Denotes the commencement found on the season of sunshine—Paleographical evidence for reckoning time by seasons—Similar reckoning in the Avesta — 100 autumnal</p>
+<p>Vedic passages shewing aharad to be the last forts of Vritra and the killing of the.watery demon with ice explained—The seven rivers released by tndra—Cannot be terrestrial, nor the rivers of the Panjaub—The interpretation of Western scholars examined and rejected—The connection between the seven rivers and the seven suns pointed out —The origin of the phrase Hapta-hindu in the Avesta—Probably a transference of an old mythological name to a place in the new home —Vritra’s legend Arctic in origin —Captive waters represent the yearly struggle between light and the darkness in the ancient Arctic home.</p>
+<p>CHAPTER X.</p>
+<p>THE MATUTINAL DEITIES. Vernal theory and the legends of the Ashvins—The part played by the</p>
+<p>VBDXC MYTHS Ashvins in the struggle for waters and lightthe Arctic theory—Their exploits and legends—Saving or rejuve-</p>
+<p>Intelligible only on light, to Chyavána, Rebha, Bhujyu, Atri, Vandana &amp;c.—All exnating, rescuing from the ocean, or «restoring the eye-sight or the vernal restoration of the powers of the winter sun—But the plained at present as referring to the rescue of the daily dawn*or veral legends—Nor does it account fjpr the duration of the distress theory fails to explain references to blindness or darkness in seof the Ashvins* proteges—N&amp; for the character of distress from which the proteges were saved—Bottomless and the place of dark ocean really means the nether world—A bowl with bottom Up and igouth downwards indicates the inverted hemisphere cf the</p>
+<p>PAGE;</p>
+<p>of a hundred sheep —The story of Saptavadhri or the seven-eunuch, praying for safe represents the conversion of a hundred days into so many nights delivery after ten months of gestation—Remains unexplained up to the present—The interior of heaven and earth is conceived in the Veda as the womb in which the sun moves when above the horizon— Ton mouths’ gestation thus represents the ten months when the Sun is above the horizon—Prayer for safe delivery indicates the perils of the long night—Riddle or paradox of a child becoming invisible as soon as born—The story of the hidden Agni refers to the same phenomenon—Probable origin of the Pcuánic story of Kumåra or Kárttikoya —Superiority of the Arctic over the Vernal theory in explaining the legends of the Ashvins— The legend of Indra’s stealing Surya’s wheel —The meaning of dasha-practive discussed—Indicates darkness on the completion of ten months—Vishnu’s three stridesnature quoted—Vishnu’s strides represent the yearly course of the</p>
+<p>.Different opinions about their sun —and his third invisible step represents the nether world— Vishnu’s opprobrious name, Shipivißthanight—</p>
+<p>Represents the dark or the diseased during the long Arctic</p>
+<p>The three sun legend of Trita Aptya—Trita, or the part of the year—</p>
+<p>Ashvins compared to Vishnu’s third step—The jtri, Agni and the abodes of Sa^</p>
+<p>The Indo-Germanic origin of the legend—The A pas—Their character and nature dethird, represents the third scribed—Seven-fold and ten-fold^ division of things in the Vedic literature—Various instances of seven-fold and ten-fold division collected—This twc-fold division probably due to the seven and ten months’ period of sunshine in the Arctic region—The DásharájBa fight—Represents struggle with the ten-fold tig-Vedadarkness—Rrihaspati and h¿s lost wife in the ^ division of non-sacrificing kings and Råvana comparedten the* Rámáyana probably derived from the Vedic mythology—</p>
+<p>Mythical element in numån and Vrishákapi—Was Rárqpyana copieft from Homej— Roth may have a common source—</p>
+<p>Conclusion.</p>
+<p>29T</p>
+<p>CHAPTER XI</p>
+<p>THE AVESTIC EVIDENCE. Nature of Avestic« evidence stated—Different views of {scholars re* garding its character—Necessity of *re-examining the Äxbiect— An abstract of the first Fargard of the Vendidad—Sixteen lands</p>
+<p>PAGE created by Ahura Mazda with their modern equivalents Airyana Vaejo, thefirst created land represents the Paradise of the Iranians—Different views regarding its position^-Darmesteter, far north—Darmesteter’s argument examined—Airyana Vaejo can- Spiegel and-others locate it in the east;#Haug and Bunsen in the not be determined from the position of Vanguhi—Identification</p>
+<p>Rangha with the Caspian Sea or the westernmost river doubtful—Rangha is probably the same as Rasá in the Rig-Veda, X, 7§, 6—Unsoundnoss of Darmesteter’s reasoning—The position of the found in the Avesta—The passage where ten months’ winter is Airyana Vaejo must be determined from its special characteristics said to be such a characteristic cited—Tenmonths’ winter first introduced into the happy land by Angra Mainyu—Indicates that beand two months winter in tfte land—Sudden change in the Polar fore the fiend’s invasion there must have been ten months* summer latest geological researches—Two climate fully confirmed by —The tradition about seven months summer and five months winsynchronous with long Arctic night months winter necessarily ter also refers to the original climate in the Airyana Vaejotioned in the Bundahish—Not inconsistent with the tradition of</p>
+<p>Menten months summer recorded in the original passage—Both possible in the Arctic regions—Similar statements in the Rig-Veda —Coincidence between seven months summer, the legend of Adi- —Summary of the second Fargard—Yima’s Vara in the Airyana ti, and the date of</p>
+<p>Indra’s fight with Shombara, pointed out Vaejo—Annual sunrise and a year long-day therein—Shows that the east of Iran—The account too graphic to be imaginary or mythe Airyana Vaejo must be located near the North Pole and not to thical—Represents theadvent of the Glacial epoch in the land—It is the oldest human testimony to tfie advent of the Ice-age, destroying the Arctic home—Special importance of the Avestic evidence pointed out—Fully corroborated by scientific evidence—Mi- —Sixteen lands in the first Fargard therefore represent successive stages of migration to Central Asiaption from Airyana Vaejo rendered necessary by glaciation character of the first Fargard—The legend of deluge in the Shatapatha Brähmana'—</p>
+<p>Establishes the historical tic legends—</p>
+<p>Probably refers to the same event as,th¿ Avesof Indian Aryas—Conclusion to be drawn from" the Vedic and</p>
+<p>Other Vedic passages indicating the northern origin Aveetii?evidence combined.</p>
+<p>335</p>
+<p>PAOS</p>
+<p>CHAPTER XII. The value of Comparative Mythology as corroborative evidence—Its use in the present case—The ancient calendars of the European Aryan raeosand the Celtic mythology—The ancient</p>
+<p>The plurality of Dawns in the Lettish, the Greek months and Numa’s reform thereof—Plutarch’s view—Improba-</p>
+<p>Roman year of ten bility of Lignaná’s theory pointed out—The ancient Celtic year ment of winter and darkness—The winter feast celebrated on Closed with the last day of October and riiarked the commencethe day—The mid-summer feast of August—</p>
+<p>Lugnassad on the first of The date of the battle of Moytura—Similar duration of the old</p>
+<p>The commencement of summer on the first of May Norse year—Comparison with the ancient Greek calendar—All indicate six months* light and six months* darkness—Corroboration derived from comparative philology—Two divisions of the year in primeval times—The Maid of Nine Forms in the Celtic mythology—The Nine paces of Thor in the Norse legend—Compared with the Vedic Navagvas and Vifra Navaza in the Avesta Balder’s home in the heavens—Indicates the long Arctic day The Slavonic story of Ivan and his two brothers—Continuous night in Ivan’s home—Comparison with the Vedic legend of Trita —The Slavonic winter demon—Thp story of Dawn and Gloaming in the Finnish mythology—Indicates a long day of four weeks —Celtic and Teutonic legends representing the Sun-god’s annual struggle with darkness—Baldur and Hodur, Cuchulainn and Fomori—Temporary sickness and indisposition of gods and heroes views thereon— —Prof. Rhys' darkness—Celtic and Teutonic myths indicating long continuous</p>
+<p>The affliction indicates winter day and night—All point to a primeval home in the Arctic Region ferred to—Indicate northern Germany or Scandinavia—The ne- Recent ethnological researches in favour of European home re-cessity of going still farther North—Prof. Rhys suggests Finland or White Sea—Not inconsistent with the theory which seeks to make the North Pole the home Si the tvitóle human race—Prof.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">4</a></sup></p>
+<p>*AQK</p>
+<p>CHAPTER XIII. THE BEARING or</p>
+<p>OUR RESULTS</p>
+<p>HISTORY Proofs of the theory of the Arctic heme summed qp—They clearly that is, north of Europe or Asia, still undeterminable —An Arctic indicate a Polar home, bat the exact %pot in the ‘Arctic regions, —Ancient Vedic chronology and calendar examined—The interhome possible only in inter-Glacial times according to geology val between the commencement of the Post-Glacial era and the —Supported by the moderate estimate of the American geologists Orion period cannot, according to it, be so great as 8,000 years —Puránio chronology of yugas, manvantaras and kalpa*—BangáchArya’s and Aiyer’s views thereon—Later Puránic system evolved the last deluge —The theory of 'divine years of 10,000 years, since out of an original cycle of four yugas and Vyåsa—Adopted by tkter writers who could not believe that<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">5</a></sup></p>
+<p>PACK guage still untraceableor the differentiation of human races according to colour or lanlost in geological antiquity—</p>
+<p>The origin of Aryan man and religion</p>
+<p>Theological views regarding the origin and character of the Vedas summarised—Differently supported by writers onthe different schools of philosophy —Patafijali’sand Vyása’s view that the Vedas were lost in the last deluge and repronew age—The four periods into which the Post-Glacial era may be mulgated in substance^ if not in formi at the beginning of the divided on astronomical grounds—</p>
+<p>Compared with the characteristics of the four yugas given in the Aitareya Bráhmana—Theolostated in parallel columns and comparedgical and historical views regarding the origin &amp;c., of the Vedas</p>
+<p>Vedic texts, showing that the subject matter of the hymns is ancient though the languto beancient — age may be new, citedtion —</p>
+<p>Vedic deities and their exploits all said</p>
+<p>Improbability of Dr. Muir’s suggested reconcilia» in substance though post-Glacial in form—Concluding remarks. 414</p>
+<p>Vedas, or rather Vedic religan, shown to be inter-Glacial G E N E R A L I N D E X.</p>
+<p>46T I N D E X O F VEDIC AND AVESTIC PASSAGES.</p>
+<p>CHAPTER L The Historic Period—Preceded by myths and traditions— Science of Mythology—Fresh impulse given to it by Compara,</p>
+<p>The five Philology-^Unity of Aryan races and languages—The —Recent discoveries in Geology and Archaeologysystem of interpreting myths, and the theory of Asiatic Home giblerevision of old theories—The Vedas still partially unintelli-</p>
+<p>Requiring discoveries—The Ages of Iron, Bronze and Stone—Represent</p>
+<p>New key to their interpretation supplied by recent different stages of civilization in Prehistoric times—The Ages not necessarily synchronous in different countries—Distincperiods— Age—The Geological eras and tion between Neolithic and Palaeolithic or new and old Stone</p>
+<p>Their correlation with the three Ages of Iron, Bronze and Stone-rPalaeolithic Age probably inter-glacial—Man in Quaternary and Tertiary eras—Date of the Neolithic Age—5000 B. C.f/bm lake-dwellings—Peat-mosses of Denmark— —Date of the Palaeolithic.or the commencement of the1 Post-</p>
+<p>Ages of Beach, Oak and Fir Glacial periodgeologists—</p>
+<p>Freshness of fossil *deposits in Siberia—Favours</p>
+<p>^Different estimates of European and American American estimate of 8000 years—Neolithic races—rDolichocephalic and Brachy-cephalic—Modern European races descended from them—Controversy as to which of these repre-</p>
+<p>Aryans in Europe— German and French writers—Social condition of the Neólithic races and the primitive Aryanssent the Primitive</p>
+<p>Different views of</p>
+<p>Dr. Schrader's view tborfbus—</p>
+<p>Palaeolithic man—The Neolithic Aryanjrace in Europe cannot be regarded as aotochdescended from the</p>
+<p>Nor ^question of the original Aryan honje still unsettled.</p>
+<p>If we trace the* history of any nation backwards rintp the,past, we come at last to a period of myths andtraditions which eventually fade away into impenetrable 'darkness. In some cases,as in that of Greece, the historic period goes back to looo B. C., while in the case of Egypt the contemporaneous records, recently unearthed from ancient tombs and monuments, carry back ¡tfr history upto about 5000 B. C.</p>
+<p>But in either case the historic period, the oldest limit of which may be taken to be 5000 or 6000 B. C., is preceded by a period of myths and traditions ; and as these were the only materials available for of prehistoric man up to &lt; the thfe study middle of the nineteenth century, various attempts were made to systematise these myths, to explain them rationally and see if they shed</p>
+<p>But, as observed by Prof. any light on the early history’ of man. Max Muller, u it was felt by all unprejudiced scholars that none the least satissystems interpretation was of these</p>
+<p>“ The first impulse to ra new consideration of the factory mythological problem ” observes the same learned author “came covery of the ancient language and sacred books of India—a from the study of comparative philology.”</p>
+<p>Through the disdiscovery, which the Professor compares with the discovery of the new world, and through the discovery of the intimate re-lationship between Sanskrit and Zend on the one hand and the languages of the principal races of Europe on the other, a complete revolution took place in the views commonly entertained of the ancient history of the world.1 languages of the principal European nations—ancient and mo-</p>
+<p>It was perceived that the dem—bore a close resemblance to the languages spoken by the Brahmans of India knd the followers of Zoroacter; and frem this affinity of the Indo-Germanic languages it followed inevitably that all these languages must &gt;e the off-shoots or dialects of a single primitive tongue, and the assumption of such a primitive language further imp)ied the existence of a primitive Aryan people.</p>
+<p>Vedic literature and</p>
+<p>The study of classical* Sanskrit by Westem scholars thus gradually effected</p>
+<p>Bee Lectures on the Science of language, Vol. II, pp.445-0. * revolution in' their ideasregarding the history andculture of man in ancient times. Dr. Schrader in his work on the Prehistoric Antiquities of tiu Aryan Peoples gives an exhaustive summary of the at by the fliethods of comparative conclusions arrived philology regarding the primitive culture of the Aryan people, and those that desire to have further information bn the subject must refer to that interesting book. For our present purpose it is sufficient to státe that comparative mythologists and philologists were in the sole possession of this field, until the researches of the latterhalf of the nineteenth century placedwithin our reach new materials for the study of man not only in prehistoric times but in such remote ages that compared with them the prehistQQc period appeared to be quité rgcent.</p>
+<p>The mythologists carried on their researches at a time when man was believed to be post-glacial, and when the physical and geographical surroundings of the ancient man were assumed not to have been materially different from those of tljp present day. All ancient myths were, therefore, interpreted on the assumption that they were formed and developed in countries, the climatic or other conditions of which varied very little, if at all, from those by which we are*now surrounded. Thus every Vedic myth or legend was explained either on the Storm or theory, though in some cases it was felt that the the Dawn</p>
+<p>Indra was only a Stormexplanation was not at all satisfactory, God and Vritra the demon of drought or darkness brought on by the daily setting of the sun. This system of interpretation was first put forward by the</p>
+<p>^Indian Etymologists; and though it hasSeen improved upon by Westem Vedic scholars, yet upto now it has remained practically^unchanged in character. It was again believed that we must look for the original home jofthe Aryan racesdtnewhere inCentral Asia,and that the,Vedic hymns, which were sbpposed to be composed after the separation of the Indian Aryans from the common stock, contained the ideas only of that branch of the Aryan race which lived in the Temperate zone. The scientific researches of the latter half of the nineteenth centtfiy have, however, given a rude shock to these theories. From hundreds of stone and bronze implements found buried in the various places in Europe the archaeologists have now established the chronological sequence of the Iron, the Bronze and the Stone age in times preceding the historic period.</p>
+<p>But the most important event of the latter half of the last century, so far as it concerns our subject, was the discovery of the evidence proving the existence of the Glacial period at the close of Quaternary era, and the high antiquity of man, who was shown to have lived not pnly throughout the Quaternary but also in the Tertiary era, when the climatic conditions of the globe were quite different from those in the present or the Post-Glacial period.</p>
+<p>The remains of animals and men found in the Neolithic or Palaeolithic strata also threw new light on the ancient races inhabiting the countries where these remains were found ; and it soon became evident that the time-telescope set up by the mythologists must be adjusted to a wider range, and the results previously arrived at by the study of myths and legends must be checked in the light of the facts disclosed by these scientific discoveries. The philologists had now to be more cautious in formulating their views, and some of them soon arguments advanced on the strength realised the force of of these scientific discoveries. The works of German scholars, like Posche and Penka, freely challenged the Asiatic theory regarding the original home of the Aiyan race, and it•is now generally recognised thaUwe must give up that theory and seek for tjie original home of the Aiyans somewhere else in the further north. Canon Taylor in his Origin of the</p>
+<p>Aryans has Summed up the work done during the last few years in this direction. “ It was M he says “ mainly a destructive work,” and concludes his book with the observation that</p>
+<p>“ the whilom tyranny of the Sanskritists is happily overpast, and it is seen that hasty philological deductions require to lie systematically checked by the conclusions of prehistoric archaiology, craniology, anthropology, geology and common sense.”</p>
+<p>Had the remark not been used as a peroration at the end of the book, it would certainly be open to the objection that it unnecessarily deprecates the labours of the comparative mythologists and philologists. In every department of human knowledge old conclusions have always to be revised in the light of new discoveries, but for that reason it would never be just to find fault with those whose lot it was to woik earlierJn the same field with scanty and insufficient materials.</p>
+<p>But whilst the conclusions of the philologists and mythologists are thus being revised in the light of new scientific discoveries, an equally important work yet remains Jo be done. has been stated ^bove that the discovery of the Vedic literature imparted a fresh impulse to the stud&gt; of myths and legends. But the Vedas themselves, which admittedly form the oldest records of the Aryan race, are as yet imperfectly understood. They had already grown unintelligible to a certain extent even in the days of the Brdhmanas several centuries before Christ, and had it not been for the labours of Indian Etymologists and Grammarians, they would havtf remained a sealed book upto the present time. The Western Scholars have indeed developed, to a certainextent, these Native methods of interpretation with the aid of facts brought to light by comparative philology and mythology. JJut noetymological or philological analysts can help us in thoroughly understanding a passage which contains ideasandsentiments foreign or unfamiliar tous. This is*oneof the principal difficultiesof Vcdic interpretation.TheStormor theDafyn understanding some of the theoiy may help us in legends in this ancient book.</p>
+<p>But there are passages, which, in spite of their simple diction, are quite unintelligible on any of these such‘cases Native scholars, like Såyana, and * in theories, are either content with simply paraphrasing the words, or have recourse to distortion of words and phrases in order to make the passages yield a sense intelligible to them ;while some of*the Western scholars are apt to regard such texts as corrupt or imperfect.</p>
+<p>In either case, however, it is an undoubted fact unintelligible, and, therefore, that some Vedic texts are yet</p>
+<p>Prof. Max Muller was fully alive to these diffiuntranslatable. culties.</p>
+<p>“ A translation of the Rig-Veda,’’ he observes in his introduction to the translation of the</p>
+<p>Vedic hymns in the Sacred Books of the East series, “ is a task for the next century,"* and the only duty of the present scholars is to “ reduce the untranslatable portion to a narrower and narrower limit,” as has been done by Yåska and other Native scholars.</p>
+<p>But if the scientific discoveries of the last century have thrown a new light on the history and culture of man in primitive times, we may as well expect to find in them a new key to the interpretation of the Vedic myths and passages, which admittedly preserve for us the oldest beliefs of the Aryan race.</p>
+<p>If man existed before the last Glacial period and witnessed the gigantic changes which brought on the Ice Age, it is not unnatural to expect that a reference, howsoever conceded and distant, to these events would be found in the oldest traditionary beliefs and memories mankind. Dr. Warren in his interesting and highly suggestive work the Paraditc Found or the Cradle of thi Human Raqp at the North Pole has attempted to interpret ancient mythsand legends in the light of modem sciehtific «discoveries, and has come to the conclusion that the original home of the whole human face must be iught for in regions near the North Pole.</p>
+<p>* See STB.% Series, YolTXXXII, p.s.</p>
+<p>My object is not so comprehensive. I intend to confine myself only to the Vedic literature and show that if we read some of the passages in the Vedas, which have hitherto considered been incomprehensible, in the light of the jjew scientific discoveries, we are forced to the conclusion that the home of the ancestors of the Vedic people was somewhere near the North Pole before the last Glacial epoch. The task is not an easy one, considering the fact that the Vedic passages, on which I rely, had •to be, and have been, hitherto either ignored or explained away somehow, or misinterpreted one way or another by Native and European scholars alike. But I hope to show that these interpretations, though they have been provisionally accepted, are not satisfactory, and that new discoveries in archaeology and geology provide us with a* better key for the interpretation of</p>
+<p>Thus if some of the conclusions of the mythese passages. thologist and the philologist are overthrown by these discoveries, they have rendered a still greater service by furnishing us with a better key for the interpretation of the most #ancient Aryan legends, and the results obtained by using the new key cannot, in their turn, fail to throw#further light on the primitive history of the Aryan race, and thus supplement or modify the conclusion now arrived at by the archaeologist and the geologist.</p>
+<p>But before proceeding to discuss the Vedic texts which pdint out to a Polar home, it is necessary to briefly state the results • of recent discoveries in archaeology, geology and palaeontology. My summary must necessarily be very short, for I propose the pfobato note down only such facts as will establish bilitjfc of my th*ry from the geological and palaeontological for this purpose I have freely point of view; and drawn upon the works of auch well-knotfn writers as Lyell, Geikie, Evans, Lubbock, Croll, Taylor and others. I have also, utilised popular summary of the latest resulfe of these the excellent</p>
+<p>Laing’s ¿fuman Oriyim researcbef in Samuel and otbeg</p>
+<p>The belief, that man is post-glacial and that the Polar works. regions were never suited for human habitation, still lingers lit who still hold this view any some quarters, and to those</p>
+<p>Polar home of the regarding the</p>
+<p>Aryan race may theory naturally seem to be a priori impossible. It is better, therefore, to begin with a short statement of the latest scientific conclusions on these points.</p>
+<p>Human races of earlier times have left ample evidence of their existence on the surface of this globe; but like the records of the historic period this evidence does not consist of stately tombs and pyramids, or inscriptions and documents. It is of a humbler kind, and consists of hundreds and thousands of rude or polished instruments of stone and</p>
+<p>^metal recently dug out from old camps, fortifications, burial grounds (tumuli), temples, lake-dwellings, &amp;c. of early times spread over the whole of Europe; and in the hands of the archaeologist these have been found to give the same results as the hieroglyphics in the hands of the Egyptologist. fThcse early implements of stone and metals were not previously unknown, but they had not attracted the notice of scientific experts till recently ; and the peasants in Asia and Europe, when they found then in their fields, could hardly make any better use of them than that of worshipping the implements so found as htunderbolts or fairy arrows shot down from the sky. But now after a careful study of these remains, archaeologists have come to the conclusion that these implements,* whose human origin is now unddubtedly established, can be classified into «those of Stone (including horn, wood - or bone), those of Bronze, and those of Iron, representing three different stages of civilization in the progress of man in prehistoric times. *Thus as chisels, implements of stone, wood# or boqe, the such arrow-heads, hatches, daggers, etc.,were used when scrapers the use ofvnetal was yet unknown, and they were gradually supplanted first ‘by the implements of bronee and then of iron* when the ancient man discovered the use of these metals. It is not to be supposed, however, that these three different periods of ' early human civilization were divided by any bard and fast line of division. They represent only a rough classification, the passage from one period into another being slow and gradual. Thus the implementsof stone must have continued to be used for a long time after the use of bronze became known to the ancient man, and the same thing must haveoccurred as he passed from the Bronze to the Iron age. The age of bronze, which is a compound of copper and tin in a definite proportion, requires an antecedent age of copper; but sufficient evidence is not yet found to prove the separate existence of copper and tin ages, and hence it is considered probable that the an of making bronze was not invented in Europe, but was introduced there fit&gt;m other countries either by commerce or by the Indo-European race going there from outside.* Another fact which requires to be noted in connection with these ages is that the Stone not necessarily synchronous with the same age in another country.</p>
+<p>or the Bronze age in one country was Thus wc find a high state of civilization in Egypt at about 6000 B. CM when the inhabitants of Europe were in the early stages of the Stone age.</p>
+<p>Similarly Greece had advanced to the Iron age, while Italy was still in the Bronze period, and the West of Europe in the age of Stone.</p>
+<p>This shows that the progressOf civilization was slow in some and rapid in other places, the rate of progress vaiying according to the local circumstances of each place.</p>
+<p>Broadly speaking, however, the three periods of Stone, Bronze and Iron may be taken to represent the three stagdfe of civilization anterios to the historic period.</p>
+<p>Of these three different age% the oldest or the Stone age is further divided* into the Palaeolithic and the Neolithic period, or the old and the new Stone age. The distinction is</p>
+<p>* Lubbock's PrehistoricTimes, 1890 Ed., PP</p>
+<p>*4 and 64, based upon the fact that the stone implements of the Palaeolirudely fashioned, being merely thic age are found to be very chipped into shape and never ground or polished as is the case with th&lt;j implements of the new Stone age.</p>
+<p>Another characteristic of the Pafaeolithic period is that the implements show a in places which plainly of the period are found much greater antiquity than can be assigned to the remains of #the Neolithic age, the relics of the two ages being hardly, if ever, found together.</p>
+<p>The third distinction between the Palaeolithic and the Neolithic age is that the remains of the Palaeolithic man are found associated with those of many great mammals, such as the cave bear, the mammoth and woolyhaired rhinoceros, that became either locally or wholly extinct * before the appearance of the Neolithic man on the stage, 'fh short, there is a kind of hiatus or break between the Palaeolithic and Neolithic man requiring a separate classification and treatment for each.</p>
+<p>It may also be noted that the climatic conditions and the distribution of land and water in the Palaeolithic period were different from those in the Neolithic period ; while from the beginning of the Neolithic period the modem conditions, both geographical and climatic, hatfe prevailed almost unaltered upto the present time.</p>
+<p>relation of these three ages with the</p>
+<p>To understand the geological periods into which the history of the earth is divided we must briefly consider the geological classification.</p>
+<p>The geologist takes up the history of the earth at the point where the#archaeology leaves it, and carries it further back into remote antiquity. His classification is based upon an examination of the whole system of stratified rocks, and nof on mere relics found %i the surface strata.</p>
+<p>These stratified rocks have been divided into five principal classes according to the character of the fossils fpund in themi ahd they represent five different periods in the history of</p>
+<p>These geological eras, like the three ages of Stone, pgr planet Bronze and Iron, connot be separated very sharply from each other.</p>
+<p>But taken as a whole we can clearly distinguish one era from another by its characteristic fossil remains.</p>
+<p>Each of these geological ages or eras is again subdivided inte? a number of</p>
+<p>The order of these Eras and Periods, begindifferent periods. ning with the newest, is as follows:—</p>
+<p>Periods.</p>
+<p>Eras.</p>
+<p>Recent (Post-Glacial). Post-Tertiary or Quaternary</p>
+<p>Pleistocene (Glacial).</p>
+<p>f Pliocene.</p>
+<p>! Miocene. Tertiary or Cainozoic</p>
+<p>Oligocene.</p>
+<p>[ Eocene.</p>
+<p>f Cretaceon.</p>
+<p>Jurassic. Secondary or Mesozoic •«•</p>
+<p>[ Triassic.</p>
+<p>9 9 9</p>
+<p>Permian.</p>
+<p>Carboniferous.</p>
+<p>Devonian, and Old Primary or Palaeozoic</p>
+<p>Red Sandstone.</p>
+<p>Silurian.</p>
+<p>Cambrian.</p>
+<p>Fundamental Gneiss. Archaean or Eozoic</p>
+<p>Thus the oldest of the stratified rocks at present known is the Archaean or Eozoic.</p>
+<p>Next in chronological order come the Primary or the Palaeozoic, the Secondary or the Mesozoic,</p>
+<p>Tertiary or Cainozoic, and last the Quartemary. the</p>
+<p>The Quaternary era, with which alone fe are here concerned, is subdivided into the Pleistocene or the Glacial, and the Recent</p>
+<p>Post-Glacial period;</p>
+<p>the close the first the and being marked by the last Glathe beginning of the second cial epoch, or the Ic^</p>
+<p>Age, coring* which the greater portit»! of northern Europe and America was covered with an.ice-c&amp;p several thousand feet in thickness. The Iron age, the Bronze age and the Neolithic age come under the* Recent or the Post-Glacial period, while the Palaeolithic age is supposed to fall in the Pleistocene period, though some of the palaeolithic remains are post-glacial, showing that the palaeolithic man must have survived the Ice Agfe for some time. Latest discoveries and researches enable us to carry the antiquity of man still further by establishing the fact that man existed even in the Tertiary era.</p>
+<p>But apart from it, there is, now, at any rate, overwhelming evidence to conclusively prove the wide-spread existence of man the Quaternary era, even before the last Glacial throughout period.</p>
+<p>Various estimates have been made regarding the time of the commencement of the Neolithic age, but the oldest date assigned does not exceed 5000 B. C., a time when flourishing empires existed in Egypt and Chaldea.</p>
+<p>These estimates are based on the amount of silt which has been found accumulated in some of the smaller lakes in Switzerland since the lake-dwellers of the Neolithic periodbuilt their piled villages therein. The peat-mosses of Denmark afford means for another estimate of the early Neolithic period in that country.</p>
+<p>These mosses are formed in the hollows of the glacial drift into which trees have fallen and become gradually converted info peat in course of time.</p>
+<p>There are three successive periods of vegetation in these peat-beds, the upper one of beech, the middle one of oak, and the lowest of all, one of fir.</p>
+<p>These changesin the vegetation are attributed toslow Changes in the climate andlt is ascertained from implements and remainsfound in these beds, that theStone age corresponds mainly with that of Fir and partly with that of Oak,wlyle the Bronze age agrees mainly with the period of Oak, and the Iron with tfiat of bout 16,500 years will be requ- Beech. It hasbeen calculateddhat^ ired for%the formation of these peat-mosses, and according to this estimateWb9hall havetoplace thecommencementoftheNeolithic age in‘Denmark* at the lowest, not later than io,ooo^ ears ago* But these estimates are not better than mere approximations, and generally speaking we may take the Neolithic age in Europe as commencing not later than 5000 B. C.</p>
+<p>But when we pass from the Neolithic to the Palaeolithic period the difficulty of ascertaining the commencement of the latter becomes still greater.</p>
+<p>In fact we have here to ascertain commenced.</p>
+<p>the Post-Glacial period the time when</p>
+<p>The PaUeölithic man must have occupied parts of Western Europe shortly after the disappearance of the Ice Age and Prof.</p>
+<p>Geikie considers that there are reasonsfor supposing that he was interglacial,</p>
+<p>The Glacial period was characterised by geographical</p>
+<p>These changes-and and climatic changes on an extensive scale. the theories regarding the cause or the causes of the Ice Age will be briefly stated in the next chapter.</p>
+<p>We are here concerned with the date of the commencement of the Post-Glacial period, and there are two different views entertained by geologists cn the subject.</p>
+<p>European geologists think that as the beginning of the Post-Glacial period was marked with great moverheats of elevation and depression of land, and as these movements take place very slowly, the commencement of the Post-Glacial period cannot be placed later than 50 or 60 thousand years ago. Many American geologists, on the other hand, arc of opinion that the close of the last Glacial period must have taken place at a much more recent date. They draw this inference from the various estimates of time, required for the erosion of valleys aqd accumulation of alluvial deposits since the last Glacial period. Thus according to Gilbert, the post-glacial gore of Niagara at the present rate of erosion mustjiave been excavated within 7000 years *. Other American geologists from similar observations at various other placeshave arrived at theconclusion that flot more than about 8000yearshave<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">6</a></sup> elapsed since the close of the last Glacial period.</p>
+<p>This estimate well with the approximate date of the Neolithic agrees very period ascertained from the amount of silt in some of the</p>
+<p>Swifzerland. ,But it differs materially from the lakes in estimate of the European geologists.</p>
+<p>It is difficult to decide, our knowledge, in the present state of which these</p>
+<p>Probably the Glacial and the Post-Glacial estimates is correct. period may not, owing to local causes, have commenced or ended at one and the same time in different places, just as the ages of Stone and Bronze were not synchronous in different countries. Prof.</p>
+<p>Geikie does not accept the American estimate on the ground that it is inconsistent with the high antiquity of the Egyptian civilisation, as ascertained by recent researches.</p>
+<p>But if no traces of glaciation are yet found in Africa this objection loses its force, while the arguments by which the American view is supported remain uncontradicted.</p>
+<p>There are other reasons which go to support the same view. All the evidente regarding the existence of the Glacial period comes form the North of Europe and America; but no traces of glaciation have been yet discovered ip the Northern Asia or North Alaska.</p>
+<p>It is not to be supposed, however, that the northern part of Asia did not enjoy a genial climate in early times. observed by Prof.</p>
+<p>Geikie “everywhere throughout this vast region alluvial deposits are found packed up with the remains of mammoth, woolly rhinoceros, bison, and horse;” and “the fossils are usually so well preserved that on one occasion the? actual cardass of a mammoth was exposed in so fresh a state that dogs</p>
+<p>These and other equally indisputable ate the flesh thereof. facts clearly indicate the existence in Siberia of a mild and genial climate at a time, which, from the freshnessof thefossil remains, cannot*be supposed to be removed from the pTesent by several *, See Oeikie’s Great Ice Age,1st Ed, p. 495; Dr.Croll’s Climate</p>
+<p>¡md Cosmology, p. 179. thousands of years'.</p>
+<p>Again in North Africa and Syria toe find in dry regions wide-spread fluviatile accumulations which are believved to be indications of rainy seasons, contemporaneous with the Glacial period of Europe.'*</p>
+<p>If this Contemporaneity can be established, the high estimate of time for the commencement of the Post-Glacial period in Europe will have to be given up, or at any rate much curtailed.</p>
+<p>As regards the races which inhabited Europe in these early ages, the evidence furnished by human remains or skulls shows that they were the direct ancestors of the.races now living in the different parts of Europe. The current classification of the human races into Aryan, Semetic, Mongolian, &amp;c. is based upon the linguistic principle; but it is«evident that in dealing with ancient races the archaeologist and the geologist cannot adopt this principle of division, inasmuch as their evidence consists of relics from which no inference can be drawn as to the language used by the ancient man. The shape and thesize of the skull have, therefore, been taken as the chief distinguishing marks to classify the different races of prehistoric times.</p>
+<p>Thus if the extreme breadth of a skull is three-fourths, or 75 per cent-,of its length or lower, it is classed as long-headed or dolichb-cephalic, while if the breadth is higher than 83 per cent, of the length, the skull is said to be brachy-cephalic or broad-headed; the intermediate class being styled ortho-cephalic, or sub-dolicho-cephalic, or sub-brachy-cephalic according as it approaches one or the other of these types.</p>
+<p>Now from the examination of the different skulls found in the Neolithic bedj it has been ascertained that Europe in those earlySayswasinhabitedbyfourdifferentraces,and that the existing European types are directly descended from them. Of these four races two were dolicho-cephalic, one tall and one short;and two brachy-cephalic similarly divided. But the Aryan languages are,</p>
+<p>See Geikie’s Fragments of Earth Lore, j). 252* at present, spoken in Europe by races exhibiting the charac* teristicsof all these types. It is, however, evident that one alone of these four ancient races can be the real representative of the Aryan race, though there is a strong difference of opinion as to which of them represented the primitive Aryans. German writers, like Poschc and Fenka, claim that the tall dolicho-cephalic race, the ancestors of the present Germans, were the true representative Aryans;while French writers,likeChavee and M.de Mortillet, maintain that the primitive Aryans were brachy-cephalicand the true Aryan typeisrepresentedby theGauls. Canon Taylor in Yús'Origiv of tibe Aryanssums up the controversy by observing that when two racescome in contact, the probability is that the speech of the most cultured will prevail, and therefore uit is" he says “an easier hypothesis to suppose that the dolicho-cephalic savages of the Baltic coast acquired Aryan speech from their brachy-cephalic neighbours, the Lithuanians, than to suppose, with Penka, that they suci ceded in some remote age in Aryanising the Hindus, the Romans and the Greeks."*</p>
+<p>Another method of determining which of these four races represented the primitive Aryans id Europe is to compare the the undivided Aryans, as grades of civilisation attained by ascertained from linguistic palajontology, with those attained by the Neolithic races as disclosed by the remains found in their dwellings. As for the Palaeolithic man hissocial condition appears to have beat far below that of the undivided Aryans; ,and Dr. Scjirader considers it as indubitably either non-Indo-European or pre-Indo-European in character. The Palaeolithic man used stone hatchets and bone needles, and haS attained some proficiency in the art of sculptureand drawing,asexhibited by outlinesof various animals carved on bones &amp;c.; buthe was clearly unacquainted</p>
+<p>See Taylor’s Origin of the Aryans, p. 243. with the potter’s art and the use of metals. It is only in the Neolithic period that wc meet with pottery in the piled villages of lake-dwellers in Switzerland. But even the oldest lake-dwellers seem to have been unacquainted with the use of metals and waggons, both of which were familiar to the undivided Aryans. No trace of woollen cloth is again found in these lake-dwellings, even when sheephad becomenumerousin the Bronzeage. But with these exceptions the culture of theSwiss lake-dwellings isconsidered by Dr. Schrader to be practically of the same character as the culture common to the European members of the Indo« Germanic family, and ho, therefore, ventures to suggest, though cautiously, that “from this joint of view there is nothing to prevent our assuming that the most ancient inhabitants of Switzerland were a branch of the European division” of the Aryan race.*</p>
+<p>But though recent discoveries have brought to light these facts about the human races inhabiting Europe in prehistoric times, and though we may, in accordance with them, assume that oneof the four early Neolithic races represented the primitive Aryans in Europe, the question whether thelatter were autochthonous, or went there from some other place and then succeeded in Aryanising the European races by their superior culture and civilisation, cannot be regarded as settled by these discoveries, The date assigned to the Neolithic period as represented by Swiss lake-dwellers is not later than 5000 B. C., a time when Asiatic Aryans w^rc probably settled on the Janartes; and it is admitted that the primitive Aryans in Europe could not have been the descendants of the Palaeolithic man. It follows, therefore, that from .some other part of the if we di8cover them in Europe in the early Neolithic times<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">7</a></sup> globe.</p>
+<p>The only other alternative is to assume that one of the four Neolithic races in Europe developed a civilisation quite of their neighbours, an assumption, which is improindependent^ bable on its face.</p>
+<p>Although, therefore, we may, in the light of recent scientific discoveries, give up the theory of successive migrations into Europe from a common home of the Aryan race in Central Asia in early times, yet the question of the primeval home of the Aryan race, a question with which we are mainly concerned in this book, still remains unsolved. When and where the primitive Aryan tongue was developed is again another difficult question which is not satisfactorily answered. Canon Taylor, after comparing the Aryan and Ural-Altaic languages, hazards a conjecture that at the close of the reindeer, or the last period of the Paleolithic age, a Finnic people appeared in Western Europe, whose speech remaining stationary is represented by the agglutinative Basque, and that much later, at the beginning of the pastoral age, when the ox had been tamed, a taller and more powerful Finno-Ugric people developed in Central Europe the inflexive Aryan speech.*</p>
+<p>But this is merely a conjecture, and it does not answer</p>
+<p>¿he question how the Indo* Iranians with their civilisation are found settled in Asia at a time when Europe was in the Neolithic age.</p>
+<p>The Finnic language again discloses a number of culture words borrowed from the Aryans, and it is unlikely that the language of the latter could have got itsinflection front the Finnic language. A meresimilarity of#inflectional structure is no evidence whatsoever for deciding who borrowed from whom, and it is surprising that the above suggestion should come from schblars, who*have assailed the theory of successive Aryan /nigrations from a common Asiatic home, a theory which, amongst Äthers, wås based on linguistic ‘grounds* Why did the Finns twice migratefrom their home isalso</p>
+<p>T ~ I I -Mri-L<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">8</a></sup> leit unexplained.</p>
+<p>For reasons like these it seems to me more provable that the Finns might have borrowed the culture words from the Aryans when they carnean contact with thftm, and that the Aryans were autochthonous neither in Europe nor in Central Asia, but had their original home somewhere near the North Pole in the Palaeolithic times, and that they migrated from this place southwards in Asia and Europe, not by any ‘irresistible* impulse,* but by unwelcome changes in the climatic conditions of their original home.</p>
+<p>The Avesta preserves traditions which fully support this view.</p>
+<p>But tírese have been treated as valueless by scholars, who worked up their theories at a time when man was regarded as post-glacial, and the Avestic traditions were, it was believed, not supported by any Vedic authority.</p>
+<p>But with the time-telescope of a wider range supplied to us by recent scientific discoveries it has become possible to demonstrate that the Avestic traditions represent a real historical fact and that they are fully supported by the testimony of the Vedas.</p>
+<p>The North Pole is already considered by several eminent scientific men as the most likely place where plant and animal life first originated; and I believe it can be satisfactorily shown that there is enough positive evidence in the most ancient books of*the Aryan race, the Vedas and the Avesta, to prove that theoldest home of the Aryan people was somewhere in regions round about the North Pole. I shall take up this evidence after examining the climatic conditions of the Pleistocene or the Glacial period *and the astronomical characteristics of the Arctic regions in the next two chapters«</p>
+<p><em>Scan pages 18–50 of the <a href="https://archive.org/details/arctichm">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p18-1">
+<p>regarded as autochthonous—-Nor descended from the Palaeolithic Serial condition df the Nedlithic races and the primitive Aryans man—</p>
+<p>Neolithic Aryan race in Europqcannot lie</p>
+<p>The question of the original Aryan home still unsettled. *&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>The phrase sato-katrak* found in tile Avesta nocturnak Soma sacrifice,at either end of the long night—-Produc-</p>
+<p>»Means a tranejtion of the cycle of day and night therefrom—Hence a fitting inthe results of sacrificial evidence. 188 CHAPTER IX, THE CAPTIVE WATERS. Direct evidence for the Arctic theory summed up—Different nature of [Skt.] MYTHS the Mythological evidence—Schools of Mythological interpretation—The naturalistic or the Nairukta school—Its theories—The Dawn theory and the myths explainecMoy it— Indra and Vritrn—The Vernal theory, the Ashvins’exploits—Vji- The Storm theory, tra’s legend usually explained by the Storm theory—Simultaneous effects of Indra’s conquest over Vritra—The release of waterB, the the sun—Vedi* authorities in support of their simultaneous charrelease of cows, the recovery of the dawn and the production of acter— —The simultaneous nature left unexplained by the Dawn or the Passages relating to the place and time of the conflict Storm theory—Battle not fought in £he atmosphere above, as implied by the Storm theory—Nor in the rainy season— Misinterpretation of words like parvata, piri, adri, &amp;c.—The Storm theory inadequate in every respect—New explanation necessaryreal nature of waters explained—They are aerial or celestial The waters, and not the waters of rain—Vedic bards knew of a region&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>below the three earths'—The contrary view of Wallis refuted —The real meaning of rayos, [Skt.] and samitdrarh explained—Cosmic circulation of aerial waters—Nether world, the home of aerial waters—Avestic passages describing the circula- ‘tion of waters cited and explained*—Sarasvati —The real nature of Vjitnf's figjjt —Simultaneous release of AnAhita are celestial rivers—The source of all plants and rain</p>
+<p>#and Atdvi Sfyra waters and light is intelligible, if both have the sapiesourcestopped by Vritra’s encompassing the waters in the lower world—</p>
+<p>Both horizon— The closing of the apertures iu the mountains ( parvatas) on the</p>
+<p>The movement of the waters and the sun co-rtlAted&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Rhyfc’ lyethod and conclusionalike by the traditions of the eastern and western Aryas—Its rela-</p>
+<p>Primeval Arctic home established 1tion with the general theory about the cradle of the htjmau race</p>
+<p>. 391 at the North Pole explained.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>unknown to Manu they lived in the Krita age —The original tradition of 10,000 years since the last deluge fully in accord with —And also with the American estimate of 8,000 B. C. for the be-</p>
+<p>"Vedic chronology ginning of the Post-Glacial period —All prove the existence of a Polar Aryan home before 8,000 B. C. —Trustworthiness of the ancient traditions and the method of preserving them—The theory the theory of the Arctic Aryan home —Current views regarding of the Polar origin of the whole human race not inconsistent with primitive Aryan culture and religion examined—Primitive Aryan —Certain destruction of the primeval civilization and culture by man and his civilisation cannot now be treated as post-Glacial the Ice Age —Shortcomings or defects in the civilisation of the post-diluvian relapse into barbarism«—Life and calendar in the in- Neolithic Aryan races in Europe must, therefore, be ascribed to a</p>
+<p>during the period — ter-Glacial Arctic home—Devaydna and Püriydna and the deities Aryan race—íhe degree ofr civilisation reached by the undivided worshipped</p>
+<p>The ancient sacrifices of the Aryans in their Arctic home—The results of Comparative Philology stated—The civilisation disclosed by them must be taken to be the minimum or the lowest, that can l&gt;e predicated of the undivided Aryans—The culture of the undivided Aryanshigher than the culture of the Stone or the Metal age—Use of metal cojns among9them highly probable—Beginnings of the Aryan language&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Geikie’s Fragments of Earth Lore, p. 286; also Or. feonneyV</p>
+<p>Story, of our Planet, p. 560,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>they must</p>
+<p>have gone</p>
+<p>^there Mutilated by [Skt.] Part IV. Cli. si. p* 368. **’**'*'&amp;, Schrader’s Prehistoric Antiquities of the Aryan People^&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>The Origin of the Aryans, p, 290« pßersw</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
