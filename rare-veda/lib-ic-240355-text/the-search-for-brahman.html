@@ -1,0 +1,1009 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-240355-text/the-search-for-brahman.html">
+<link rel="prev" href="knowledge-in-relation-to-brahman.html">
+<link rel="next" href="definitions-of-atman-vaisvanara.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. THE SEARCH FOR BRAHMAN - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-the-search-for-brahman" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. THE SEARCH FOR BRAHMAN
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophy of the Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE PHILOSOPHY OF THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-by-the-author.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE BY THE AUTHOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upanishads-of-the-atharvaveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. UPANISHADS OF THE ATHARVAVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meaning-of-the-word-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MEANING OF THE WORD UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="earliest-origin-of-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. EARLIEST ORIGIN OF THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-extant-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE EXTANT UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishads-and-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UPANISHADS AND PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishads-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE UPANISHADS AND RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-as-ramas.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE FOUR AS'RAMAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asceticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ASCETICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ignorance-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. IGNORANCE AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-in-relation-to-brahman.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. KNOWLEDGE IN RELATION TO BRAHMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. THE SEARCH FOR BRAHMAN
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-search-for-brahman.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. THE SEARCH FOR BRAHMAN
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-the-search-for-brahman" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 THE SEARCH FOR BRAHMAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="definitions-of-atman-vaisvanara.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. DEFINITIONS OF ATMAN VAISVANARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-different-atmans.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THREE DIFFERENT ATMANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="four-representations-of-brahman.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. FOUR REPRESENTATIONS OF BRAHMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-prana-and-vayu.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BRAHMAN AS PRANA AND VAYU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-symbols-of-brahman.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. OTHER SYMBOLS OF BRAHMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="interpretation-of-symbols.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. INTERPRETATION OF SYMBOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="interpretations-of-ritual.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. INTERPRETATIONS OF RITUAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-essential-brahman.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE ESSENTIAL BRAHMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-consciousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. BRAHMAN AS CONSCIOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-consciousness-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. BRAHMAN AS CONSCIOUSNESS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unknowableness-of-brahman.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. UNKNOWABLENESS OF BRAHMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-dependent-of-space.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. BRAHMAN AS DEPENDENT OF SPACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atman-as-independent-of-time.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. ATMAN AS INDEPENDENT OF TIME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atman-as-independent-of-causality.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ATMAN AS INDEPENDENT OF CAUSALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-the-cosmical-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. BRAHMAN AS THE COSMICAL PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="as-the-psychical-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. AS THE PSYCHICAL PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-the-psychical-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. BRAHMAN AS THE PSYCHICAL PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-a-personal-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. BRAHMAN AS A PERSONAL GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="creation-of-inorganic-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CREATION OF INORGANIC NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-soul-of-the-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE SOUL OF THE UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-preserver.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. BRAHMAN AS PRESERVER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-of-the-will.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. FREEDOM OF THE WILL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-providence.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. BRAHMAN AS PROVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cosmography.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. COSMOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahman-as-destroyer.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. BRAHMAN AS DESTROYER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="return-of-individuals-into-brahman.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. RETURN OF INDIVIDUALS INTO BRAHMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctrine-of-maya.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. DOCTRINE OF MAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="origin-of-the-sankhya-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. ORIGIN OF THE SANKHYA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctrine-of-the-sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. DOCTRINE OF THE SANKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="evolutionary-series.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. EVOLUTIONARY SERIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="emancipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. EMANCIPATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="supreme-and-individual-souls.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. SUPREME AND INDIVIDUAL SOULS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="supreme-and-individual-souls-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. SUPREME AND INDIVIDUAL SOULS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="organs-of-the-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. ORGANS OF THE SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atman-and-the-organs.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. THE ATMAN AND THE ORGANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manas-and-the-indriyas.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. MANAS AND THE INDRIYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="physiology.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. PHYSIOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="states-of-the-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. STATES OF THE SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-waking-state.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. THE WAKING STATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dream-sleep.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. DREAM-SLEEP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dream-sleep-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. DREAM-SLEEP (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-turiya.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. THE TURIYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-turiya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. THE TURIYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctrine-of-transmigration.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. DOCTRINE OF TRANSMIGRATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-eschatology.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. VEDIC ESCHATOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-eschatology-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. VEDIC ESCHATOLOGY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-eschatology-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. VEDIC ESCHATOLOGY (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-eschatology-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. VEDIC ESCHATOLOGY (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctrine-of-transmigration-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. DOCTRINE OF TRANSMIGRATION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctrine-of-transmigration-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. DOCTRINE OF TRANSMIGRATION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctrine-of-transmigration-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. DOCTRINE OF TRANSMIGRATION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctrine-of-transmigration-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. DOCTRINE OF TRANSMIGRATION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="emancipation-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. EMANCIPATION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="emancipation-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. EMANCIPATION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="emancipation-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. EMANCIPATION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="practical-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. PRACTICAL PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. ETHICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-as-ramas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. THE FOUR AS'RAMAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grhastha.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. THE GRHASTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanaprasta-and-sannyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. VANAPRASTA AND SANNYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sannyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. THE SANNYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sannyasa-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. THE SANNYASA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sannyasa-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+74. THE SANNYASA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+75. THE YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yoga-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+76. THE YOGA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yoga-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+77. THE YOGA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fundamental-conceptions.html" class="md-nav__link">
+<span class="md-ellipsis">
+78. THE FUNDAMENTAL CONCEPTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theology.html" class="md-nav__link">
+<span class="md-ellipsis">
+79. THEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eschatology.html" class="md-nav__link">
+<span class="md-ellipsis">
+80. ESCHATOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-the-search-for-brahman" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 THE SEARCH FOR BRAHMAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-the-search-for-brahman">Chapter 11: THE SEARCH FOR BRAHMAN<a class="headerlink" href="#chapter-11-the-search-for-brahman" title="Permanent link">&para;</a></h1>
+<h2 id="111-the-search-for-brahman">11.1 THE SEARCH FOR BRAHMAN<a class="headerlink" href="#111-the-search-for-brahman" title="Permanent link">&para;</a></h2>
+<p>fal^c knowledge.</p>
+<p>As early as Brill. 1. 5. 23 the injunction is given</p>
+<p>“ Therefore must one vow only be observed; suppressing the activities of the other organs of sense, a man must inspire and exspire.” (Jhand. 8. 15 demands that a man ‘‘ reduce all his organs to inactivity in the fitman.” Mundaka 3. 1. 8 craves for jfldnaprasdda, “ cessation of knowledge,” and in 3. 2. 7 together with works repre­ sents the vijndnamaya dtman1 also as becoming one with the supreme eternal.</p>
+<p>And Maitr. 6. 19 directs that the consciousness, together with the subtle body (lingum.) that sustains it, should be immersed in the unknown :—</p>
+<p>That which abides in consciousness</p>
+<p>Unknown, beyond conception, wrapped in mystery,</p>
+<p>In that do thou immerse consciousness</p>
+<p>And the lihgam, bereft of its foundation. All these requirements are part of the Yoga system, of which we shall learn to know more later as a Praxis, by which it is hoped to effect that metaphy sical union with the atman by artificial means.</p>
+<p>II. T he S ea r c h fo e B r a h m a n</p>
+<p>1. The Atman (Brahman) as the Unity</p>
+<p>As early as the times of the Rigveda a perception of unity had been reached, to which expression was given in hymns like Rigv. I. 164, X. 129.</p>
+<p>After this, however, there remained the-further task of defining more closely the eternal unity which underlies all the phenomena of nature.</p>
+<p>Of such inquiry the hymn Rigv. X. 121 is the chief example, which, to the nine times repeated question, “ Who is the god to whom we are to offer sacrifice ? ” in the tenth verse gives the answer : “ Prajdpati! It is thou and no other, who boldest in thy embrace all that has i Taitt. a. 4. ''&lt;^&#36;t^r0kto be.”</p>
+<p>We have already traced in detail '• how (diia search was prosecuted through the period of the Br&amp;hmanas, how Prajapati. was gradually displaced by Brahman, and how finally the most definite expression for the object of man’s search was found in the conception of the &amp;tman.</p>
+<p>Atman is the Indian expression for that which we are accustomed to call “ first principle,” and is distinguished from the latter only by its defining in a clearer and more striking manner than, any Western equivalent the one eternal problem of all philosophical research ; for it invites us to lay hold of the individual self of man, the self of the universe, and to strip off from mar and from nature everything which does not approve itself as this self, as the peculiar, most profound, and ultimate essence of things.</p>
+<p>A t the same time, the less definite Brahman is often enough employed to express the first principle.</p>
+<p>This is the case in the passages to be discussed immediately, Brill. 2. 1. 1 (Kaush. 4. 1), Brih. 4. 1. 2-7, Cliand. 5. 11. 1.</p>
+<p>Similarly S'vet. 1. 1 opens with the question,— “ What is the first beginning, what is Brahman?”— and according to Pras'na 1. 1 and in the Arsheya Upanishad, wise men come together in order to search for “ Brahman.”</p>
+<p>The terms Brahman and &amp;tman both denote, there­ fore, the first principle of the universe, and in this sense are ordinarily employed in the Upanishads as synonymous, and are interchanged with one another in the same text or stand side by side, as in the question proposed in Chand. 5. 11. 1 :— ko no! dtrnd, him brahmaf where Sankara remarks that Brahman denotes the term to be defined, vis’eshyam, and atman that which defines it, vis'eshanam, (which is true in general, if not precisely so here), that by Brahman the limitation implied in htman is removed, and by &amp;tman the conception of Brahman as a<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">1</a></sup> divinity to be worshipped is condemned.</p>
+<p>Both expressions however are, as this remark already shows, of indefinite con­ notation.</p>
+<p>The conception of Brahman i very complex, and the conception of the a‘man is a negative and relative idea, which declares to us rather wherein the essence of man and of the universe is not to be sought, than affords us any positive information a3 to its real nature.</p>
+<p>Pre­ cisely in this its philosophical value consists.</p>
+<p>For the essence of things remains, as far as its nature is concerned, eternally unknown; and every attempt to make it an object of knowledge compels ns to impose upon it defini­ tions which are borrowed from that sphere of experimental knowledge that alone is accessible to our intelligence, and these again do not penetrate to the essential reality of things.</p>
+<p>From this realistic tendency the many false or imperfect attempts to explain Brahman and the atman arise, which are rejected by the teachers of the Upanishads themselves, and which we have now to discuss.</p>
+<p>2. B d ld li’s Attempts at Explanation</p>
+<p>According to a narrative preserved in a twofold recension, in Brill. 2. 1 and Kaush. 4, the learned, famous, and proud Brahman Bidaki. Ghrgya approached the king Ajatas'atru with the offer:— “ Allow me to explain to you the Brahman.”</p>
+<p>He then endeavours twelve times in suc­ cession (in Kaush. sixteen times) to define the Brahman as the soul (purusha) in the sun, moon, lightning, ether, wind, fire, water, etc. ; and in each case the king confutes his definition by pointing to the subordinate position which the corresponding purusha occupies in the whole of nature.</p>
+<p>The Brahman is silenced, and the king pro­ ceeds to instruct him, using the illustration of a deep sleeper.</p>
+<p>That in which his vital breaths ( pninah) lie dormant, and from which they issue on his walking, and with them all worlds, gods, and living creatures, is the ^ v ig iff7 to explain.</p>
+<p>The reader’s expectation of a more precise account of the relation of Brahman to the purushas of Giirgya is not fulfilled in either recension.</p>
+<p>They both are satisfied to show how on waking the pranas (speech, eye, ear, rnanas) proceed from the ittman, and as being dependent on them all worlds, gods, and living creatures.</p>
+<p>3. S'dkalya’s Attempts at Explanation</p>
+<p>In a similar way, in Brih. 3. 9. 10-17, 26, Vidagdha S'iikalya attempts to define Brahman as forming the climax of all that the word ittman denotes (sarvasya dtmanah pardyavjtam).</p>
+<p>After, however, having eight times in succession, propounded a one-sided view that represents the earth, love, forms, ether etc., as its basis, he is corrected by Yajfiavaikhya, who points out to him that that which he explains as the climax of all the word ittman denotes (sarvasya dtmanah pardyanam yam dttha) ip, on the contrary, only a subordinate purusha that rules in the bodily forms, in love, the sun, sound, etc, “ He however,” Y&amp;jnavalkhya proceeds in Brih. 3. 9. 26, “ who oversteps these purushas (is superior to them), separating them one from another and turning them back (i.e. inciting them to activity and recalling them), this is the purusha of the TJpanishad doctrine concerning which I ask thee.”</p>
+<p>Sakalya is unable to name it, and. for tiie error of having passed off a subordinate purusha as sarvasya dtmanah pardyanam must atone by his death.1<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">2</a></sup></p>
+<p>Sia- Inadequate Definitions</p>
+<p>Precisely as in Brih 2. 1 twelve defective (eJcapdd) definitions of Brahman are criticised, in Kaush. 4 sixteen, and in Brill. 3. 9. 10-17 eight, so in Brih. 4. 1 there are s ix ; and here Janaka approaches Y&amp;jnavalkhya after .having fortified his soul with mystic doctrines, upanishads, as the traveller provisions his ship or waggon.1 These “ upanishads ” consist in six definitions of Brahman enunciated by other teachers, as speech, breath, eye, ear, mi,urns, and heart.</p>
+<p>All these definitions may still be found in the extant texts, if not always exactly under the names assigned.</p>
+<p>For instance, for vdg vai brahma see Pafic av. Br. 20. 14. 2,</p>
+<p>CMnd. 7. 2. 2; for prdiio vai brahma, Brih. 1. 5. 23, 3.</p>
+<p>7. 1-2, CMnd. 4. 3. 3, 7. 15, Taitt. 3. 3, Kaush. 2. 1,2 , 2, 13, Pras'na 2. 13 ; c'ahshur vai brahma, CMnd. L 7. 4, 4. 15. 1, 8. 7. 4, Kaush. 4. 17, 18, Brill. 2. 3. 5, 5. 5. 4; s'rotram vai brahma, Taitt. 3. 1, Kaush. 4. 14; memo vai brahma, Cham! 3. 18. 1, Ait. 3. 2; hridayam vai brahma, CMnd. 3. 3 2. 4, 8. 3. 3, Brih. 5. 3; cp.</p>
+<p>also in general CMnd.</p>
+<p>3. 18, where vdc, 'prana, c'akshuh, s'rotram form the four feet of Brahman, and Chand. 4. 8. 3, where prana, c'akshuh, s'rotram, manas are one of his four feet.</p>
+<p>These and all similar definitions, whether they are historical or only in­ vented to give colour to historical tendencies, arise from the endeavour to know that which is essentially unknowable; for which purpose no resource is open but to conceive it with conscious or unconscious symbolism under the form of some one of its phenomenal appearances.</p>
+<p>The criticism to which Y&amp;jnavalkhya subjects these six definitions of Brahman-as vdc, prana, cakshus, s'rotram, manas, and hridayam consists in explaining them as mere “ supports” (dyatana), by means of which six corresponding attributes i Brill. 4. -2. 1. rflbat are assumed to belong to the divine Being as prajna, priyam, satyarn, ananta, dnanda, sthiti, manifest them­ selves in the space which is common to all six as basis (pratishtha),</p>
+<p>If, however, we seek to ascertain further the nature of these six attributes, we are referred back again to their six manifestations in space as vac, prana, c'dkshns, s rotram, mamas, hridayam.</p>
+<p>And so, thrown backwards and forwards between the phenomenal forms of experience, and the empirical attributes of the divine Being which find expression in them, we learn that phenomena can only be explained by phenomena, and that it is not in this way that we can arrive at a know­ ledge of the nature of the Godhead.</p>
+<p>Y&amp;jtiavalkhya accordingly himself adopts another way,1 and, starting from the question what becomes of the soul after death, first of all sketches a picture of the individual soul as it dwells in the heart encompassed and nourished by the veins, and extends its feelers, as it were, in the two eyes; then suddenly draws aside, like a veil that hides it, this entire individual soul, so that before and around and in us we see only the one omnipresent supreme soul.</p>
+<p>And thus the question concerning the future existence of the individual receives its answer in that it is deprived of all justification, and falls to the ground meaningless. Nor have we even to-day any better reply to give.</p>
+<p>Definitions o f the Atman Vais'vdnara</p>
+<p>Owing to the ambiguity of the word the conception of the fitman, like that of Brahman, gives rise to several misunderstandings.</p>
+<p>One of these was due to the fact that beyond the cosmical meaning of the fitman as first principle of the universe there was discerned its psychical meaning, the embodiment of this principle in the self.</p>
+<p>It is thus with the five Brahmans, who in</p>
+<p>1 Brik 4. 2.</p>
+<p><em>Scan pages 99–104 of the <a href="https://www.indianculture.gov.in/rare-books/title=Philosophy_of_the_Upanishads/nid=240355">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p100-1">
+<p>JSinleitung and Philosophic des Veda, p. 132 f.&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>This is the meaning of the passage as I propose to assign the dialogue. The traditional view, which is less satisfactory, represents Y&amp;jnavalkliya as raising the question with regard to sarvasya dtmanah pardyanam, aedindicating as its basis, earth, loot, forms, ether, etc.; and the error of S'akalya would then consist in his naming in answer not the at,man that Yajfiavaikhya expects in answer, hut only a subordinate purusha that rules in the bodily forms, in love, the sun, sound, etc.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="knowledge-in-relation-to-brahman.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. KNOWLEDGE IN RELATION TO BRAHMAN">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. KNOWLEDGE IN RELATION TO BRAHMAN
+</div>
+</div>
+</a>
+<a href="definitions-of-atman-vaisvanara.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. DEFINITIONS OF ATMAN VAISVANARA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. DEFINITIONS OF ATMAN VAISVANARA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
