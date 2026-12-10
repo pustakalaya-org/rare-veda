@@ -1,0 +1,521 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-lecturesonscien06mlgoog-text/first-lecture.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="second-lecture.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. FIRST LECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-first-lecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. FIRST LECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lectures on the science of religion (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lectures-on-the-science-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+LECTURES ON THE SCIENCE OF RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. FIRST LECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="first-lecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. FIRST LECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-first-lecture" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 FIRST LECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="second-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-lecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH LECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-nihilism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BUDDHIST NIHILISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha-s-dhammapada-or-path-of-virtue.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHA'S DHAMMAPADA, OR "PATH OF VIRTUE."
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-first-lecture" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 FIRST LECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-first-lecture">Chapter 1: FIRST LECTURE<a class="headerlink" href="#chapter-1-first-lecture" title="Permanent link">&para;</a></h1>
+<h2 id="11-first-lecture">1.1 FIRST LECTURE<a class="headerlink" href="#11-first-lecture" title="Permanent link">&para;</a></h2>
+<p>course of lectures in this Institution, I chose for my subject the Science of Language.</p>
+<p>What I then had at heart was to show to you, and to the world at large, that the comparative study of the principal languages of mankind was based on principles sound and scientific, and that it had brought to light results which deserved a larger share of public interest than they had as yet received.</p>
+<p>I tried to convince, not only scholars by profession, but historians, theologians, and philosophers, nay everybody who had once felt the charm of gazing inwardly upon the secret workings of his own mind, veiled and revealed'as they are in the flowing forms of language, that the discoveries made by comparative philologists could no longer be ignored with impunity; and I submitted that after the progress achieved in a scientific study of the principal branches of the vast realm of human speech, our new science, the Science of Language, might claim by right its seat at the round-table of the intellectual chivalry of our Such was the goodness of the cause I had then to defend, that, however imperfect my own pleading, the verdict of the public has been immediate and almost unanimous.</p>
+<p>During the years that have elapsed since the delivery of my first course of lectures, the Science of Language has had its full share of public recognition. Whether we look at the number of books that have been published for the advancement and elucidation of our science, or at the excellent articles in the daily, weekly, fortnightly, monthly, or quarterly reviews, or at the frequent notices of its results scattered about in works on philosophy, theology, and ancient history, we may well rest satisfied.</p>
+<p>The example set by France and Germany, in founding chairs of Sanskrit and Comparative Philologv, has been followed of late in nearly all the universities of England, Ireland, and ‘Scotland.</p>
+<p>We need not fear for the future of the Science of Language.</p>
+<p>A career so auspiciously begun, in spite of strong prejudices that had to be encountered, will lead on from year to year to greater triumphs. Our best public schools, if they have not done so al-. ready, will soon have to follow the example set by the universities.</p>
+<p>It is but fair that school-boys who are made to devote so many hours every day to the laborious acquisition of languages, should now and then be taken by a safe guide to enjoy from a higher point of view that living panorama of human speech which has been surveyed and carefully mapped out by patient explorers and bold discoverers: nor is there any longer an excuse why, even in the most elementary lessons, nay I should say, why more particularly in these elementary lessons, the dark and dreary passages of Greek and Latin, of French and German grammar, should not be lighted up by the electric light of Comparative Philology.</p>
+<p>When last year I travelled'in Germany I found that lectures on Comparative Philology are now attended in the universities by all who study Greek and Latin.</p>
+<p>At Leipzig alone the lectures of the professor of Sanskrit were attended by more than fifty under-graduates, who first acquire that amount of knowledge of Sanskrit which is absolutely necessary before entering upon a study of Comparative Grammar.</p>
+<p>The introduction of Greek into the universities of Europe in the fifteenth century could hardly have caused a greater revolution than the discovery of Sanskrit and the study of Comparative Philology in the nineteenth century.</p>
+<p>Very few indeed now take their - degree of Master of Arts in Germany, or would be allowed to teach at a public school, without having been examined in the principles of Comparative Philology, nay in the elements of Sanskrit Grammar.</p>
+<p>Why should it be different in England?</p>
+<p>The intellectual fibre, I know, is not different in the youth of England ‘and in the youth of Germany, and if there is but a fair field and no favor, Comparative Philology, I feel convinced, will soon hold in England, too, that place which it ought to hold at every public school, in every university, and in every classical’ examination. In beginning to-day a course of lectures on the Seience of Religion, —or I should rather say on some preliminary points that have to be settled before we can enter upon a truly scientific study of the religions of the world,</p>
+<p>—I feel as I felt when first pleading in this very place for the Science of Language. I know that I shall have to meet determined antagonists who will deny the possibility of a scientific treatment of religions as they denied the possibility of a scientific treatment of languages.</p>
+<p>I foresee even a far more serious conflict with familiar prejudices and deeprooted convictions ; but I feel at the same time that I am prepared to meet my antagonists; and I have such faith in their honesty of purpose, that I doubt not of a patient and impartial hearing on their part, and of a verdict influenced by nothing but by the evidence that I shall have to place before them. In these our days it is almost impossible to speak of religion without giving offense either on the right or on the left.</p>
+<p>With some, religion seems too sacred a subject for scientific treatment: with others it stands on a level with alchemy and astrology, a mere tissue of errors or hallucinations, far beneath the notice of the man of science. In a certain sense, I accept both these views.</p>
+<p>Religion is a sacred subject, and whether in its most perfect or in its most imperfect form, it has a right to our highest reverence.</p>
+<p>No one— this I can promise — who attends these lectures, be he Christian or Jew, Hindu or Mohammedan, shall hear his own way of serving God spoken of irreverently.</p>
+<p>But true reverence dves not consist in declaring a subject, because it is dear to us, to be unfit for free and honest inquiry; far from it! True reverence is shown in treating every subject, however sacred, however dear to us, with perfect confidence ; without fear and without favor; with tenderness and love, by all means, but, before all, with an unflinching and uncompromising loyalty to truth. I also admit that religion has stood in former ages, and stands even in our own age, if we look abroad, aye, even if we look into some dark places at home, on a level with alchemy and astrology;</p>
+<p>but for the discovery of truth there is nothing so useful as the study of errors, and we know that in alchemy there lay the seed of chemistry, and that astrology was more or less a yearning and groping after the true science of astronomy. But although I shall be most careful to avoid giving offense, I know perfectly well that many a statement I shall have to make, and many an opinion I shall have to express, will sound strange and startling to some of my hearers.</p>
+<p>The very title of the Science of Religion jars on the ears of many persons, and a comparison of all the religions of the world, in which none can claim a privileged position, must seem to many reprehensible in itself, because ignoring that peculiar reverence which everybody, down to the mere fetich worshipper, feels for his own religion and for his own God.</p>
+<p>Let me say then at once that I myself have shared these misgivings, but that I have tried to overcome them, because T would not and could not allow myself to surrender either what I hold to be the truth, or what I hold still dearer than the truth, the right tests of truth.</p>
+<p>Nor do I regret it.</p>
+<p>I do not say that the Science of Religion is all gain.</p>
+<p>No; it entails losses, and losses of many things which we hold dear.</p>
+<p>But this I will say, that, as far as my humble judgment goes, it does not entail the loss of anything that is essential to true religion, and that if we strike the balance honestly, the gain is immeasurably greater than the loss. One of the first questions that was asked by classical scholars when invited to consider the value of the Science of Language, was, “ What shall we gain by a comparative study of languages?” Languages, it was said, are wanted for practical purposes, for speaking and reading ; and by studying too many languages at once, we run the risk of losing the firm grasp which we ought to have on the few that are really important. Our knowledge, by becoming wider, must needs, it was thought, become shallower, and the gain, if there is any, in knowing the structure of dialects which have never produced any literature at all, would certainly be outweighed by the loss in accurate and practical scholarship. If this could be said of a comparative study of languages, with how much greater force will it be urged against a comparative study of religions!</p>
+<p>Though I do not expect that those who study the religious books of Brahmans and Buddhists, of Confucius and Lao-tse, of Mohammed and Nanak, will be accused of cherishing in their secret heart the doctrines of those ancient masters, or of having lost the firm hold on their own religious convictions, yet I doubt whether the practical utility of wider studies in the vast field of the religions of the world will be admitted with greater readiness by professed theologians than the value of a knowledge of Sanskrit, Zend, Gothic, or Celtic for a thorough mastery of Greek and Latin, and for a real appreciation of the nature, the purpose, the laws, the growth and decay of language was admitted, or is even now ‘ admitted, by some of our most eminent professors and teachers. People ask, What is gained by comparison?</p>
+<p>Why, all higher knowledge is gained by comparison, and rests on comparison.</p>
+<p>If it is said that the character of scientific research in our age is preéminently comparative; this really means that our researches are now based on the widest evidence that can be obtained,.on the broadest inductions that can be grasped by the human mind. What can be gained by comparison?</p>
+<p>Why, look at the study of languages.</p>
+<p>If you go back but a hundred years and examine the folios of the most learned writers upon questions connected with language, and then open a book written by the merest tyro in Comparative Philology, you will see what can be gained, what has been gained, by the comparative method. A few hundred years ago, the idea that Hebrew was the original language of mankind was accepted as a matter of course, even as a matter of faith, the only problem being to find out by what process Greek, or Latin, or any other language could have been developed out of Hebrew.</p>
+<p>The idea, too, that language was revealed, in the scholastic sense of that word, was generally accepted, although, as early as the fourth century, St. Gregory, the learned Bishop of Nyssa, had strongly protested against it.</p>
+<p>The grammatical frame-work of a language was either considered as the result of a conventional agreement, or the terminations of nouns and verbs were supposed to have sprouted forth like buds from the roots and stems of language; and the vaguest similarity in the sound and meaning of words was taken to be a sufficient criterion for testing their origin and their relationship.</p>
+<p>Of all this philological somnambulism we hardly find a trace in works published since the days of Humboldt, Bopp, and Grimm.</p>
+<p>Has there been any loss here?</p>
+<p>Has it not been pure gain?</p>
+<p>Does language excite admiration less because we know that, though the faculty of speaking is the work of Him who hasso framed our nature, the invention of words for naming each object was left to man, and was achieved through the working of the human mind?</p>
+<p>Is Hebrew less carefully studied because it is no longer believed to be a revealed language sent down from heaven, but a language closely allied to Arabic, Syriac, and ancient Babylonian, and receiving light from these cognate, and in some respects more primitive languages, for the explanation of many of its grammatical forms, and for the exact interpretation of many of its obscure and difficult words? Is the grammatical articulation of Greek and Latin less instructive because, instead of seeing in the termination of nouns and verbs merely arbitrary signs to distinguish the singular from the plural, or the present from the future, we can now perceive an intelligible principle in the gradual production of formal out of the material elements of language?</p>
+<p>And are our etymologies less important because, instead of being suggested by superficial similarities, they are now based on honest historical and physiological research?</p>
+<p>Lastly, has our own language ceased to hold its own peculiar place? Is our love for our own native tongue at all impaired ? Do men speak less boldly or pray less fervently in their own mother-tongue, because they know its true origin and its unadorned history ; or because they have discovered that in all languages, even in the jargons of the lowest savages, there is order and wisdom; there is in them something that makes the world akin ? Why, then, should we hesitate to apply the comparative method, which has produced such great results in other spheres of knowledge, to a study of religion ? That it will change many of the views commonly held about the origin, the character, the growth, and decay of the religions of the world, I do not deny; but unless we hold that fearless progression in new inquiries, which is our bounden duty and our honest pride in all other branches of knowledge, is dangerous in the study of religions, unless we allow ourselves to be frightened by the once famous dictum, that whatever is new in theology is false, this ought to be the very reason why a comparative study of religions should no longer be neglected or delayed. When the students of Comparative Philology boldly adopted Goethe’s paradox, ‘* He who knows one language, knows none;”’ people were startled at first, but they soon began to feel the truth which was hidden beneath the paradox.</p>
+<p>Could Goethe have meant that Homer did not know Greek, or that Shakespeare did not know English, because neither of them knew more than his own mother-tongue ? No! what was meant was that neither Homer nor Shakespeare knew what that language really was which he handled with so much power and cunning.</p>
+<p>Unfortunately the old verb “ to can,” from which “ canny ” and * cunning,” is lost in English, otherwise we should be able in two words to express our meaning, and to keep apart the two kinds of knowledge of which we are here speaking.</p>
+<p>As we say in German kdnnen is not kennen, we might say in English to can, that is to be cunning, is not to ken, that is to know; and it would then become clear at once, that the most eloquent speaker and the most gifted poet, with all their command of words and skillful mastery of expression, would have but little to say if asked what language really is!</p>
+<p>The same applies to religion.</p>
+<p>He who knows one, knows none. There are thousands of people whose faith is such that it could move mountains, and who yet, if they were asked what religion really is, would remain silent, or would speak of outward tokens rather than of the inwar nature, or of the faculty of faith. It will easily be perceived that religion means at least two very different things.</p>
+<p>When we speak of the Jewish, or the Christian, or the Hindu religion, we mean a body of doctrines handed down by tradition, or in canonical books, and containing all that constitutes the faith of Jew, Christian, or Hindu.</p>
+<p>Using religion in that sense, we may say that a man has changed his religion, that is, that he has adopted the Christian instead of the Brahmanical body of religious doctrines, just as a man may learn to speak English instead of Hindustani.</p>
+<p>But religion is also used in a different sense.</p>
+<p>As there is a faculty of speech, independent of all the historical forms of language, so we may speak of a faculty of faith in man, independent of all historical religions.</p>
+<p>If we say that it is religion which distinguishes man from the animal, we do not mean the Christian or Jewish religions only ; we do not mean any special religion, but we mean a mental faculty, that faculty which, independent of, nay in spite of sense and reason, enables man to apprehend the Infinite under varying disguises.</p>
+<p>Without that faculty, no religion, not even the lowest worship of idols and fetiches, would be possible ; and if we will but listen attentively, we can hear in all religions a groaning of the spirit, a struggle to conceive the inconceivable, to utter the unutterable, a longing after the Infinite, a love of God.</p>
+<p>Whether the etymology which the ancients gave of the Greek word dvépwros, man, be true or not (they derived it from 6 dvw adpar, he who looks upward): certain it is that what makes man to be man, is that he. alone can turn his face to heaven ; certain it is that he alone yearns for something that neither sense nor reason can supply. If then there is a philosophical discipline which examines into the conditions of sensuous perception, and if there is another philosophical discipline which examines into the conditions of rational conception, there is clearly a place for a third philosophical discipline that has to examine into the conditions of that third faculty of man, coédrdinate with sense and reason, the feculty of perceiving the Infinite, which is at the root of all religions.</p>
+<p>In German we can distinguish that: third faculty by the name of Vernuft, as opposed to Verstand, reason, and Sinne, sense.</p>
+<p>In English I know no better name for it than the faculty of faith, though it will have to be guarded by careful definition, and to be restricted to those objects only, which cannot be supplied either by the evidence of the senses, or by the evidence of reason.</p>
+<p>No simply historical fact can ever fall under the cognizance of faith. If we look at the history of modern thought, we find that the dominant school of philosophy, previous to Kant, had reduced all intellectual activity to one faculty, that of the senses..</p>
+<p>‘ Nihil in intellectu quod non ante fuerit in sensu,” “ Nothing exists in the intellect but what has before existed in the senses,’’ was their watch-word ; and Leibnitz answered it epigrammatically, but most profoundly, ‘ Nihil — nisi intellectus.”</p>
+<p>‘ Yes, nothing but the intellect.”</p>
+<p>Then followed Kant, who, in his great work written ninety years ago, but not yet antiquated, proved that our knowledge requires the admission of two independent faculties, the intuitions of the senses, and the categories, or, as we might call them, the necessities of reason.</p>
+<p>But satisfied with having established the independent faculty of reason, as codrdinate with the faculty of sense, or, to use his own technical language, satisfied with having proved the possibility of apodictic judgments @ priort, Kant declined to go further, and denied to the intellect the power of transcending the finite, the faculty of approaching the Divine. closed the ancient gates through which man had gazed into Infinity, but, in spite of himself, he was driven, in his</p>
+<p>Critique of Practical Reason,” to open a side-door through which to admit the sense of the Divine.</p>
+<p>This is the vulnerable point in Kant’s philosophy, and if philosophy has to explain what is, not what ought to be, there will be and can be no rest till we admit, what cannot be denied, that there is in man a third faculty, which I call simply the faculty of apprehending the Infinite, not only in religion, but in all things; a power independent of sense and reason, a power in a certain sense contradicted by sense and reason, but yet, I suppose, a very real power, if we see how it has held its own from the beginning of the world, how neither sense nor reason have been able to overcome it, while it alone is able to overcome both reason and sense. According to the two meanings of the word religion, then, the science of religion is divided into two parts; the former, which has to deal with the historical forms of religion, is called Comparative theology; the latter, which has to explain the conditions under which religion, in its highest or lowest form, is possible, is called Theoretic theology. We shall at present have to deal with the former only ; nay, it will be my object to show that the prob- Jems which chiefly occupy theoretic theology, ought not to be taken up till all the evidence that can possibly be gained from a comparative study of the religions of the world has been fully collected, classified, and analyzed. It may seem strange that while theoretical theology, or the analysis of the inward and outward conditions under which faith is possible, has occupied so many thinkers, the study of comparative theology has never as yet been seriously taken in hand.</p>
+<p>But the explanation is very simple.</p>
+<p>The materials on which alone a comparative study of the religions of mankind could have been founded were not accessible in former days, while in our own days they have come to light in such profusion as almost to challenge these more comprehensive inquiries in a voice that cannot be disobeyed. It is well known that the Emperor Akbar had a passion for the study of religions, so that he invited to his court Jews, Christians, Mohammedans, Brahmans, and Fire-worshippers, and had as many of their sacred books as he could get access to, translated for his own study.</p>
+<p>Yet, how small was the collection of sacred books that even an emperor of India could command not more than two hundred and fifty years ago, compared to what may now be found in the library of every: poor scholar!</p>
+<p>We have the original text of the Veda, which neither the bribes nor the threats of Akbar could extort from the Brahmans.’ The translation of the Veda which he is said to have obtained, was a translation of the so-called Atharva-veda, and comprised most likely the Upanishads only, mystic and philosophical treatises, very interesting, very important in themselves, but as far removed from the ancient poetry of the Veda as the Talmud is from the Old Testament, as Sufiism is from the Koran.</p>
+<p>We have the Zendavesta, the sacred writings of the so-called fire-worshippers, and we possess the translation of it, far more complete and far more correct than any that the Emperor Akbar could have obtained.</p>
+<p>The religion of Buddha, certainly in many respects more important than either Brahmanism, or Zoroastrianism, or Mohammedanism, is never mentioned in the religious discussions that took place one evening in every week at the imperial court of Delhi.</p>
+<p>Abufazl, it is said, the minister of Akbar, could find no one to assist him in his inquiries respecting Buddhism.</p>
+<p>We possess the whole sacred canon of the Buddhists in various languages, in Pali, in Sanskrit, in Burmese, Siamese, Tibetan, Mongolian, and Chinese, and it is our fault entirely, if as yet there is no complete translation in any European tongue of this important collection of sacred books. The ancient religions of China again, that of Confucius and that of Laotse, may now be studied in excellent translations of their sacred books by anybody interested in the ancient faith of mankind. But this is not all.</p>
+<p>We owe to missionaries particularly, careful accounts of the religious belief and worship among tribes far lower in the scale of civilization than the poets of the Vedic hymns, or the followers of Confucius.</p>
+<p>Though the belief of African and Mela- ‘nesian savages is more recent in point of time, it represents an earlier and far more primitive phase in point of growth, and is therefore as instructive to the student of religion as the study of uncultivated dialects has proved to the student of language. Lastly, and this, I believe, is the most important advantage which we enjoy as students of the history of religion, we have been taught the rules of critical scholarship.</p>
+<p>No one would venture nowadays, to quote from any book, whether sacred or profane, without having asked these simple and yet momentous questions: When was it written?</p>
+<p>Where? and by whom?</p>
+<p>Was the author an eye-witness, or does he only relate what he has heard from others?</p>
+<p>And if the latter, were his authorities at least contemporaneous with the events which they relate, and were they under the sway of party feeling or any other disturbing influence?</p>
+<p>Was the whole book written at once, or does it contain portions of an earlier date; and if so, is it possible for us to separate these earlier documents from the body of the book ? A study of the original documents on which the principal religions of the world profess to be founded, carried out in this spirit, has enabled some of our best living scholars to distinguish in each religion between what is really ancient and what is comparatively modern; what was the doctrine of the founders and their immediate disciples, and what were the afte: thoughts and, generally, the corruptions of later ages.</p>
+<p>A study of these later developments, of these later corruptions, or, it may be, improvements, is not without its own peculiar charms, and full of practical lessons; yet, as it is essential that we should know the most ancient forms of every language, before we proceed to any comparisons, it is indispensable that we should have a clear conception of the most primitive form of every religion before we proceed to determine its own value, and to compare it with other forms of religious faith,</p>
+<p>Many an orthodox Mohammedan, for instance, will relate miracles wrought by Mohammed; but in the Koran Mohammed says distinctly, that he is a man like other men.</p>
+<p>He disdains to work miracles, and appeals to the great works of Allah, the rising and setting of the sun, the rain that fructifies the earth, the plants that grow, and the living souls that are born into the world, — who can tell whence ? — as the real signs and wonders in the eyes of a true believer. The Buddhist legends teem with miserable miracles attributed to Buddha and his disciples — miracles which in wonderfulness certainly surpass the miracles of any other religion: yet in their own sacred canon a saying of Buddha’s is recorded, prohibiting his disciples from working miracles, though challenged by the multitudes who required a sign that they might believe. And what is the miracle that Buddha commands his disciples to perform?</p>
+<p>‘ Hide your good deeds,” he says, ‘“‘and confess before the world the sins you have committed.” Modern Hinduism rests on the system of caste as on a rock which no arguments can shake ; but in the Veda, the highest authority of the religious belief of the Hindus, no mention occurs of the complicated system of castes, such as we find it in Manu: nay, in one place, where the ordinary classes of the Indian, or any other society, are alluded to, namely, the priests, the warriors, the citizens, and the slaves, all are represented as sprung alike from Brahman, the source of all being. It would be too much to say that the critical sifting of the authorities for a study of each religion has been already fully carried out.</p>
+<p>There is work enough still to be’done.</p>
+<p>But a beginning, and a very successful beginning, has been made, and the results thus brought to light will serve as a wholesome caution to everybody who is engaged in religious researches.</p>
+<p>Thus, if we study the primitive religion of the Veda, we have to distinguish most carefully, not only between the hymns of the Rig-veda on-one side, and the hymns collected in the Sama-veda, Yagur-veda, and Atharva-veda on the other, but critical scholars would distinguish with equal care between the more ancient and the more modern hymns of the Rig-veda, as far as even the faintest indications of language, of grammar, or metre enable them to do so. In order to gain a clear insight into the motives and impulses of the founder of the worship of Ahuramazda, we must chiefly, if not entirely, depend on those portions of the: Zendavesta which are written in the Gatha dialect,a more primitive dialect than that of the rest of the sacred code of the Zoroastrians. In order to do justice to Buddha, we must not mix the practical portions of the Tripitaka, the Dharma, with the metaphysical portions, the Abhidharma. Both, it is true, belong to the sacred canon of the Buddhists; but their original sources lie in very different latitudes of religious thought. We have in the history of Buddhism an excellent opportunity for watching the process by which a canon of sacred books is called into existence.</p>
+<p>We see here, as elsewhere, that during the life-time of the teacher, no record of events, no sacred code containing the sayings of the master was wanted.</p>
+<p>His presence was enough, and thoughts of the future, and more particularly of future greatness, seldom entered the minds of those who followed him.</p>
+<p>It was only after Buddha had left the world to enter into Nirvana, that his disciples attempted to recall the sayings and doings of their departed friend and master.</p>
+<p>At that time everything that seemed to redound to the glory of Buddha, however extraordinary and incredible, was eagerly welcomed, while witnesses who would have ventured to criticise or reject unsupported statements, or to detract in any way from the holy character of Buddha, had no chance of even being listened to.</p>
+<p>And when, in spite of all this, differences of opinion arose, they were not brought to the test by a careful weighing of evidence, but the names of “ unbeliever ”’ and “ heretic ” (nastika, pashanda) were quickly invented in India as elsewhere, and bandied backwards and forwards between contending parties, till at last, when the. doctors disagreed, the help of the secular power had to be invoked, and kings and emperors convoked councils for the suppression of schism, for the settlement of an orthodox creed, and for the completion of a sacred canon. know of King Asoka, the contemporary of Seleucus, sending his royal missive to the assembled elders, and telling them what to do, and what to avoid, warning them also in his own name of the apocryphal or heretical character of certain books which, as he thinks, ought not to be admitted into the sacred canon. We here learn a lesson, which is confirmed by the study of other religions, that canonical books, though they furnish in most cases the most ancient and most authentic information within the reach of the student of religion, are not to be trusted implicitly, nay, that they must be submitted to a more searching criticism and to more stringent tests than any other historical books.</p>
+<p>For that purpose the Science of Language has proved in: many cases a most valuable auxiliary. It is not easy to imitate ancient language so as to deceive the practiced eye of the grammarian, even if it ‘were possible to imitate ancient thought that should not betray to the historian its modern origin. A forged book, like the Ezour Veda, which deceived even Voltaire, and was published by him as * the most precious gift for which the West was indebted to the East,’ could hardly impose again on any Sanskrit scholar of the present day.</p>
+<p>This most precious gift from the East to the West, is about the silliest book that can be read by the student of religion, and all one can say in its defense is that the original writer never meant it as a forgery, never intended it for the purpose for which it was used by Voltaire.</p>
+<p>I may add that a book which has lately attracted considerable attention, ** La Bible dans I’Inde,” by M. Jacolliot, belongs to the same class of books.</p>
+<p>Though the passages from the sacred books of the Brahmans are not given in the ‘original, but only in a very poetical French translation, no Sanskrit scholar would hesitate for one moment to say that they are forgeries, and that M. Jacolliot, the President of the Court of Justice at Chandernagore, has been deceived by his native teacher.</p>
+<p>We find many childish and foolish things in the Veda, but when we read the following line, as an extract from the Veda: —</p>
+<p>La femme c’est l’ame de l’humanite, — it is not difficult to see that this is the folly of the nineteenth century, and not of the childhood of the human race.</p>
+<p>M. Jacolliot’s conclusions and theories are such as might be expected from his materials. With all the genuine documents for studying the history of the religions of mankind that have lately been brought to ‘light, and with the great facilities which a more extensive study of Oriental languages has afforded to scholars at large for investigating the deepest springs of religious thought all over the world, a comparative study of religions has become a necessity. A science of religion, based on a comparison of all, or, at all events, of the most important religions of mankind, is now only a question of time.</p>
+<p>It is demanded by those whose voice cannot be disregarded. Its title, though implying as yet a promise rather than a fulfillment, has become more or less familiar in Germany, France, and America; its great problems have attracted the eyes of many inquirers, and its -results have been anticipated either with fear or delight. becomes the duty of those who have devoted their life to the study of the principal religions of the world in their original documents, and who value religion and reverence it in whatever form it may present itself, to take possession of this new territory in the name of true science, and thus to protect its sacred precincts</p>
+<p>Those who would from the inroads of mere babblers. use a comparative study of religions as a means for debasing Christianity by exalting the other religions of mankind, are to my mind as dangerous allies as those who think it necessary to debase all other religions in order to exalt Christianity.</p>
+<p>Science wants no partisans.</p>
+<p>I make no secret that true Christianity seems to me to become more and more exalted the more we appreciate the treasures of truth hidden in the despised religions of the world.</p>
+<p>But no one can honestly arrive at that conviction, unless he uses honestly the same measure for all religions.</p>
+<p>It would be fatal for any religion to claim an exceptional treatment, most of all for Christianity.</p>
+<p>Christianity enjoyed no privileges and claimed no immunities when it boldly confronted and confounded the most ancient and the most powerful religions of the world.</p>
+<p>Even at present it craves no mercy, and it receives no mercy from those whom our missionaries have to meet face to face in every part of the world; and unless our religion has ceased to be what it was, its defenders should not shrink from this new trial of strength, but should encourage rather than depreciate the study of comparative theology. And let me remark this, in the very beginning, that no other religion, with the exception, perhaps, of early Buddhism, would have favored the idea of an impartial comparison of the principal religions of the world — would have tolerated our science.</p>
+<p>Nearly every religion seems to adopt the language of the Pharisee rather’ than of the publican.</p>
+<p>It is Christianity alone which, as the religion of humanity, as the religion of no caste, of no chosen people, has taught us to respect the history of humanity, as a whole, to discover the traces of a divine wisdom and love in the government of all the races of mankind, and to recognize, if possible, even in the lowest and crudest forms of religious belief, not the work of demoniacal agencies, but something that indicates a divine guidance, something that makes us perceive, with St. Peter, “ that God is no respecter of persons, but that in every nation he that feareth Him and worketh righteousness is accepted with Him.” In no religion was there a soil so well prepared for the cultivation of Comparative Theology as in our own. The position which Christianity from the very beginning took up with regard to Judaism, served as the first lesson in comparative theology, and directed the attention, even of the unlearned, to a comparison of two religions, differing in their conception of the Deity, in their estimate of humanity, in their motives of morality, and in their hope of immortality, yet sharing so much in common that there are but few of the psalms and prayers in the Old Testament in which a Christian cannot heartily join even now, and but few rules of morality which he ought not even now to obey. we have once learned to see in the exclusive religion of the Jews a preparation of what was to be the all-embracing religion of humanity, we shall feel much less difficulty in recognizing in the mazes of other religions a hidden purpose ; a wandering in the desert, it may be, but a preparation also for the land of promise. A study of these two religions, the Jewish and the Christian, such as it has long been carried on by some of our most learned divines, simultaneously with the study of Greek and Roman mythology, has, in fact, se! ved as a most useful preparation for wider inquiries. Even the mistakes that have been committed by earlier scholars have proved useful to those who followed after ; and, once corrected, they are not likely to be committed again.</p>
+<p>The opinion, for instance, that the pagan religions were mere corruptions of the religion of the Old Testament, once supported by men of high authority and great learning, is now as completely surrendered as the attempts of explaining Greek and Latin as corruptions of Hebrew.</p>
+<p>The theory again, that there was a primeval preternatural revelation granted to the fathers of the human race, and that the grains of truth which catch our eye when exploring the temples of heathen idols, are the scattered fragments of that sacred heirloom, — the seeds that fell by the way-side or upon stony places,</p>
+<p>— would find but few supporters at present; no more, in fact, than the theory that there was in the beginning one complete and perfect primeval language, broken up in later times into the numberless languages of the world. Some other principles, too, have been established within this limited sphere by a comparison of Judaism and Christianity with the religions of Greece and Rome, which will prove extremely useful in guiding us in our own researches.</p>
+<p>It has been proved, for instance, that the language of antiquity is not like the language of our own times; that the language of the East is not like the language of the West; and that, unless we make allowance for this, we cannot but misinterpret the utterances of the most ancient teachers and poets of the human race.</p>
+<p>The same words do not mean the same thing in Anglo-Saxon and English, in Latin and French: much less can we expect that the words of any modern language should be the exact equivalents of an ancient Semitic language, such as the Hebrew of the Old Testament. Ancient words and ancient thoughts, for both go together, have not yet arrived at that stage of abstraction in which, for instance, active powers, whether natural or supernatural, can be represented in any but a personal and more or less human form.</p>
+<p>When we speak of a temptation from within or from without, it was more natural for the ancients to speak of a tempter, whether in a human or in an animal form; when we speak of the ever-present help of God, they call the Lord their rock, and their fortress, their buckler, and their high tower; what with us is a heavenly message, or a godsend, was to them a winged messenger; what we call divine guidance, they speak of as a pillar of a cloud to lead them the way, and a pillar of light to give them light; a refuge from the storm, and a shadow from the heat.</p>
+<p>What is really meant is no doubt the same, and the fault is ours, not theirs, if we willfully misinterpret the language of ancient prophets, if we persist in understanding their words in their outward and material aspect only, and forget that before language had sanctioned a-distinction between the concreve and the abstract, between the purely spiritual as opposed to the coarsely material, the intention of the speakers comprehends both the concrete and the abstract, both the material and the spiritual, in a manner which has become quite strange to us, though it lives on in the language of every true poet.</p>
+<p>Unless we make allowance for this mental parallax, all our readings in the ancient skies will be, and must be erroneous.</p>
+<p>Nay, I believe it can be proved that more than half of the difficulties in the history of religions thought owe their origin to this constant misinterpretion of ancient language by modern language, of ancient thought by modern thought. That much of what seems to us, and seemed to the best among the ancients, irrational and irreverent in the mythologies of India, Greece, and Italy, can thus be removed, and that many of their childish fables can thus be read again in their original child-like sense, has been proved by the researches of Comparative Mythologists.</p>
+<p>The phase of language which gives rise, inevitably, we may say, to these misunderstandings, is earlier than the earliest literary documents.</p>
+<p>Its work in the Aryan languages was done before the time of the Veda, before the time of Homer, though its influence continues to be felt to a much later period. Is it likely that the Semitic languages, and, more particularly, Hebrew, should, as by a miracle, have escaped the influence of a process which is inherent in the very nature and growth of language, which, in fact, may rightly be called an infantine disease, against which no precautions can be of any avail? And if it is not, are we likely to lose anything if we try to get at the most ancient, the most original intention of sacred traditions, instead of being satisfied with their later aspect, their modern misinterpretations ? Have we lost anything if, while reading the story of Hephasstos splitting open with his axe the head of Zeus, and Athene springing from it full armed, we perceive behind this savage imagery, Zeus as the bright Sky, his forehead as the East, Hephastos as the young, not yet risen Sun,and Athene as the Dawn, the daughter of the Sky, stepping forth from the fountain-head of light — TAavxams, with eyes like an owl (and beautiful they are);</p>
+<p>TlapGévos, pure as a Virgin;</p>
+<p>Xpucea, the golden;</p>
+<p>’Axpia, lighting up the tops of the mountains, and her own glorious Parthenon in her own favorite town of Athens; HadAds, whirling the shafts of light; ’Adea, the genial warmth of the morning; IIpépzaxos, the foremost champion in the battle between night and day; MdvorAos, in full armor, in her panoply of light, driving away the darkness of night, and awakening men to a bright life, to bright thoughts, to bright endeavors. Would the Greeks have had less reverence for their gods if, instead of believing that Apollo and Artemis murdered the twelve children of Niobe, they had perceived that Niobe was, in a former period of language, a name of snow and winter, and that no more was intended by the ancient poet than that Apollo and Artemis, the vernal deities, must slay every year with their darts the brilliant and beautiful but doomed children of the Snow?</p>
+<p>Is it not something worth knowing, worth knowing even to us after the lapse of four or five thousand years, that before the separation of the Aryan race, before the existence of Sanskrit, Greek, or Latin, before the gods of the Veda had been worshipped, and before there was a sanctuary of Zeus among the sacred oaks of Dodona, one supreme deity had been found, had been named, had been invoked by the ancestors of our race, and had been invoked by a name which has never been excelled by any other name ? No; if a critical examination of the ancient language of the Jews leads to no worse results than those which have followed from a careful interpretation of the petrified language of ancient India and Greece, we need not fear; we shall be gainers, not losers.</p>
+<p>Like an old precious medal, the ancient religion, after the rust of ages has been removed, will come out in all its purity and brightness ; and the image which it discloses will be the image of the Father, the Father of all the nations upon earth; and the superscription, when we can read it again, will be, not only in Judza, but in the languages of all the races of the world, the Word of God, revealed, where alone it can be revealed, —revealed in the heart of man.</p>
+<p>Comes</p>
+<p><em>Scan pages 14–39 of the <a href="https://archive.org/details/lecturesonscien06mlgoog">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="second-lecture.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. SECOND LECTURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. SECOND LECTURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
