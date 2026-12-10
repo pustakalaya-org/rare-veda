@@ -1,0 +1,678 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-243377-text/introduction-2.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="introduction-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION. (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-2_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION. (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bibliotheca Indica: A Collection of Oriental Works Published under the Superintendence of The Asiatic Society of Bengal Nos. 78 and 181: The Chhandogya Upanishad of the Sama Veda with Extracts from the Commentary of Sankara Acharya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliotheca-indica-collection-oe-omental-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOTHECA INDICA; COLLECTION OE OMENTAL WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inteodu-ction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTEODU CTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION. (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION. (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION. (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION. (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="c-h-h-a-n-d-0-g-y-a-u-p-a-n-i-s-h-a-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. C H H A N D 0 G Y A U P A N I S H A D .
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. First Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Second Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Second Chapter. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Third, Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Third Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section XVI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-chapter-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third Chapter. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Fourth Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Fourth Chapter. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Fifth Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Fifth Chapter. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section XII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Fifth Chapter. (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Fifth Chapter. (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chhandogya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Chhandogya Upanishad.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Fifth Chapter. (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Sixth Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Section VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Section XIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xvi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Section XVI. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Section VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-chapter-section-y1ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Seventh Chapter. Section Y1II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-chapter-section-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Seventh Chapter. Section XXIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Eighth Chapter.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Eighth Chapter. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Eighth Chapter. (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION. (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-2">INTRODUCTION. (2)<a class="headerlink" href="#introduction-2" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-2_1">INTRODUCTION. (2)<a class="headerlink" href="#introduction-2_1" title="Permanent link">&para;</a></h2>
+<p>siflging, the whole of that Veda is indicated by those terms. Preeminent above them is the syllable Om, and the chapter ends by declaring it to be the emblem of the universe and of the Deity. The third chapter opens .with an allegorical description of the firmament as a bee-hive, the sun as honey, and the Vedic hymns as honey-makers.</p>
+<p>The honey is declared to be the food of the Vaslius, the Rudras, the A'dityas, the Maruts and other superhuman beings.</p>
+<p>The rewards which attend its enjoyment are likewise described at length.</p>
+<p>Those rewards are, however, evanescent and of a sensuous character, and there­ fore, forsaking them, the scripturalist turns to a Snn “ that, appearing above all, neither riseth nor setteth, but remaineth alone in the centre.” With reference to it he says, “ Bear ye witness, 0 gods, that I may say nothing contradictory of that truthful Brahma.”</p>
+<p>That sun is identical with that which is indicated by the Gayatri— the Supreme Ruler of the universe.</p>
+<p>“ It is verily the space which surroundeth mankind. That which surroundeth mankind is of a truth the space which existeth within mankind. That which existeth within mankind is of a truth the space which existeth within the heart.</p>
+<p>It is omnipresent and eternal.”</p>
+<p>As the supreme object of human adoration he should bo approached “ with a quiet and con­ trolled mind,” and thus reflected upon : “ That which is no­ thing but mind, whoso body is its life, whose figure is a mere glory, whose will is truth, whose soul is like space, (Akasa) which performeth all things and willeth all things, to which belong all sweet odours and grateful juices; which envelopes the whole of this world ; which neither speaketh nor rcspectetli any body, is the Soul within m e; it is lighter than a corn or a barley, or a mustard or a canary seed, or the substance within</p>
+<p>Such a Soul is within me as is greater than the earth, and greater than the sky, and greater than the heaven, and greater than all these regions put together.”</p>
+<p>The subsequent sections of the chapter are devoted to allegorical representations of the life of man as a fire sacrifice, and the vital functions as manifestations of the Deity. The whole of the fourth chapter is narrative.</p>
+<p>It recounts, first how one Janasruti, the great grandson of Janasruti, ob­ tained instruction on the attributes of the Deity, then a dis­ course between Saunaka, Abhipratarin and a hermit, and next an anecdote of Satyakama, who, in course of tending his master’s flock, obtained instruction on the nature of Brahma from a bull, a sacrificial fire, the wind, and the sun. Although a natural born son whose father was unknown, and recognised by the con­ temptuous sobriquet of Jabala from the designation of his mother Jabala, he attained to great distinction as a teacher, and knower of Brahma, and his name and that of his son have been frequently quoted as authorities in the Upanishads.</p>
+<p>The last anecdote in the chapter is that of Upakosala (s. 10) who, while abiding as a Brahmachfiri, obtained from the sacrificial fires of • his tutor Satyakama, and subsequently from the tutor himself, instruction on divinity.</p>
+<p>The sum of the instruction is com­ prised in the assurance that “ the being who is seen in the sun,” i.’ e. the animating principle of the sun, as well as that of the moon and lightning, is the God Supreme, and that those who know it so, are blessed.</p>
+<p>The next chapter opens with a parable of life and the ergo i use, with a viesv to establish the preeminence of the former.</p>
+<p>Speech, audition, vision and mind are made suc­ cessively to forsake the body, which notwithstanding continues to thrive, as a dumb, a deaf, or a blind man or an infant. Life at last attempted “ to depart, and in the very attempt, as a mighty charger, when whipped, plucks out from their places all the pegs to which its feet may he tied, it dislodged all the organs of sense.”</p>
+<p>This obliged the senses to acknowledge its Superiority, and it is accordingly described as “ the eldest and greatest .”</p>
+<p>Tho story is repeated by Satyokfima son of Jabfila, wbo takes the opportunity to teach his pupil Gomiti, the mode of offering oblations to life with a view to aitain superior</p>
+<p>INTRODUCTION. excellence.</p>
+<p>He is followed by Pravfthana king of Pauchala, a Kshetria, who explains to Uddalaka, a Brahmin saint, “ where nun iise to from this earth,” “ how they return,” “ where the May to heaven (Deva T ana) and the upper regions (Pitri Yana)</p>
+<p>‘ why the region where men rise to after death does diides, not fill up, ’ and “ why the fluids of the fifth oblation are called I urusha. ’</p>
+<p>Uddalaka, however, seems to benefit little by the instruction, and, when questioned by certain Brahman saints great householders and knowers of the Vedas” as to “ which is our soul and which is Brahma,” evades their enquiry and takes them to a Kshetria king, Asvapati by name.</p>
+<p>The king receives his guests with becoming civility, and explains to them that the heaven, the sun, the winds, the sky, and the waters to which they severally offer their adorations, were hut the glories of the “ Universal Soul which pervadeth the heaven and the earth, and is the principal object indicated by (the pronoun) I,” i. e. that essence in man which calls itself</p>
+<p>(Section 18.) This identification of the Universal and the human soul leads him on to identify it again with the five vital airs, sell, breath, the air diffused into the body, the flatus in the lower intestines, the air essential to digestion,, and that "kick, rises upwards towards the head, or in other words the Snm total of existence. He goes on :— “ Verily of that all-per­ vading Soul, the heaven is the head, the sun is the eye, the vind is the breath, the sky is the trunk, the moon is the fun ­ dament, and the earth is the feet.</p>
+<p>Tho altar is His breast,</p>
+<p>Ibnci? it is that the knowledge of the Deity is called in the tin T&gt; 1 ^ u!maj n“na “ knowledge of self,”—a curious parallel with phic oracle “ Know thyself.”</p>
+<p>Plato has something similar</p>
+<p>-'usoiute science is the pure self-consciousness of the tkc conviction it }las 0f itself,—which assures to every</p>
+<p>I ,Sl k-‘uce its value and right import.”<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">1</a></sup> the sacrificial grass constitutes the hair of His body, the house­ hold fire forms His heart, the annaharyapacliana fire forms His mind, the Ahavaniya fire His face.”</p>
+<p>These instructions seem to suffice for the edification of Uddalaka, and he appears in the next chapter as a teacher of metaphysics in all its branches.</p>
+<p>His discourse, though short, is by far the most interesting in the whole range of the Upanishad.</p>
+<p>Ontology, cosmogony and theodicy are his subjects, and he treats them with consummate tact and talent, although not without some taint of the extravagant and fanciful analo­ gies which so disfigure the lectures of his tutors.</p>
+<p>His style resembles that of the ancient schools of Greece, and his expres­ sions often meet with their counterparts in the writings of Pla­ to and his contemporaries.</p>
+<p>His great doctrine is that, at first God alone existed and that the creation is but an evolution of His will.</p>
+<p>His language, however, is involved.</p>
+<p>Ho says, ad­ dressing his son for whose edification the discourse is deli­ vered, “ Before, 0 child, this (creation) was a mere state of being (sat), one only, without a second. Thereof verily others Bay, ‘ Before this was non-being, one alone, without a second, from that, non-being proceeds the state of being.’</p>
+<p>“ But of a truth, O child, how can that be ? How can being proceed from non-being ?</p>
+<p>Before, 0 child, this was only being, one only,</p>
+<p>The “ state of being” (not) hero is evi­ without a second.” dently intended for the Deity, a something absolutely inex•• prcssible and inconceivable, and may be compared to the ro ov of the Grecian philosophers.</p>
+<p>The style of the argu­ ment, it will be seen, is very much the same as used in the discussion between Plato and the Electee.</p>
+<p>Bitter in his sum­ mary of F’lato’s arguments against the negative portion of the Eleatie dogma “ that all is one and there is no multiplicity,” says, “ the non-being neiiluT is any thing, nor can be conceived, either us multiplicity or as unity :” “ This indeed is the great difficulty in the conception of non-being, that both he who denies and he who alfinns its reality are driven to contradict .vx&amp;s' themselves. For although it is inexpressible and inconceivable either as one or many, nevertheless, when speaking of it, it is unavoidable to attribute to it both being and multiplicitywhether we assert that the non-being is not, or that non­ existent things can neither be expressed nor conceived/5* The language of /Sankara is, in like cases, exactly similar.</p>
+<p>Talking pf those who deny the existence of the Soul he says, “ the Buddhist doctrine of nothingness is likewise false, for the maintainor of the doctrine proves his own reality.”</p>
+<p>His re­ marks on the passage above quoted are also worthy of note.f Creation is said to have proceeded from the will of this Being, or Sat, which subsequently entered the creation as its life to manifest itself in various names and forms.</p>
+<p>The order of creation is first heat, thence water, and thence aliment. This 15 not consonant with the order of the Taittiriyaka, in which air and space (akasa) are likewise included.</p>
+<p>Vyasa, in the Vedanta Sutras, maintains'that there is no contradiction in this, inasmuch as the deficient authority is not restrictive, nor does it profess to be a complete enumeration.</p>
+<p>It would be foreign to °ur purpose to enter here into an examination of the question, °r of the view taken by /Sankara as to the propriety of the divine omniscient Deity, intelligently wishing to cuter a created body, the manner in which He made such entry.</p>
+<p>Suffice it to say that the passage above quoted forms one of the chief texts for the pantheistic disquisitions of the later Yedantists, although Uddulaka, instead of supposing with the Pantheists p 239. a. (fMp.lv 8e ye 8eiv, earep 6p6S&gt;s ns eijei, pijrc o&gt;s er,</p>
+<p>7roAAtt Fn /-O/TC w. otop^civ anro (sc. TO fit] or) [xi-jOe. to T-aparrav clvto kuAhv, &lt;v</p>
+<p>/ / I 7 Kur kutu riivnyv Ju ti/v irpo^prpmv Trposiiyupevoiro.</p>
+<p>11 *'le Black Yajur Brahmana (Vol. II. p. 923) there occurs a lassa^e about Sat ami ^sat (being and non-being) which leaves no</p>
+<p>Philosophical dogma having been known to the Hindus early period of their history when “ beef eating” was held a multorioua deed.</p>
+<p>The passage runs thus:</p>
+<p>vhtn neither being nor non-heing existed,”</p>
+<p>INTRODUCTION. the absolute consubstantlality of God and nature,— of God and the whole universe being one and the same substance,*— makes the Deity create the universe first, and then shed on it as it were a ray of his light.</p>
+<p>His doctrine, in short, is not the absorption of the infinite into the finite—of God in nature,— but of the finite in the infinite—nature in God.</p>
+<p>It might be an exaggeration of theism, but not the pantheism which destroys the responsibility of man to his maker. Creation lives by its association with the reflection of the divinity.</p>
+<p>Separated from it, it dies.</p>
+<p>Hence it follows that a knowledge of that reflection, i. e. of one’s own soul is, by a figure of metonymy, equal to a knowledge of God himself. Uddiilaka exerts his.utmost to convince his son of the import­ ance of this doctrine by a series of illustrations and experi­ ments, and in the true spirit of the Delphic oracle “ know thy­ self” reiterates at the end of every section, “ That particle which is the soul of all this, is Truth ; it is the Universal Soul. 0 Swetaketu, thou art that.” Among the illustrations occurs a comparison of the human soul to rivers flowing towards the ocean, very similar to a pas­ sage in Hume,</p>
+<p>“ These rivers, my child,” says Uddalaka, “ proceed from the East towards the West, thence from the ocean (they rise in the form of vapour and dropping again,) they flow towards the South, and merge into the ocean. Here as they do not remember what they were, even so all these created beings, having proceeded from the Truth, know not that t hey have issued therefrom.”</p>
+<p>According to Hume, “ 'the Divinity is a boundless ocean of bliss and glory. Human minds are smaller streams which, arising at first from this ocean, seek, still amid all their wanderings, to re turn to it, and to lose themselves in that immensity and perfection.” In another illustration, it is shewn that relationship is due<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">2</a></sup></p>
+<p>the soul and not to the body, fbir says Uddiilaka, the very men vlio express the greatest anxiety for their relative during his</p>
+<p>'rpi Sj n°^ a^ er death, to burn him on the funeral pyre.*</p>
+<p>1(" ‘-'c ■01 dli Chapter is devoted to a dialogue between ,Uat ,l and Sanatkumdra, in which the latter explains, to the Cll) ci, the attributes of God.</p>
+<p>Sanatkumara opens the dis­ course by declaring a knowledge of the four Vedas, the Itia-as and I uraiias, grammar, rituals, physics, astronomy, the sciences cognate to the Vedas, the fine arts find the like, to bo worthless, unaided by a knowledge of Brahma or the Divine</p>
+<p>He forsakes them in the spirit in which So crates f aban­ Coul. doned physical studies, or Aristippus the CyrenaicJ gave up lathematics. Such knowledge, ho says, is nominal, a name only. &gt; pcech is greater than such name,and Mind greater than speech; Vill. is greater than mind, and Sensitivity is greater still; Reflocion is higher than sensitivity and Knowledge is above it'; Power 13 greater than knowledge, and aliment, water, heat, space, memory and hope are successively greater; and lastly above all stands Prdna or Life, the greatest of all and worthy of the highest a oration.</p>
+<p>It should bo approached with truth and zeal and</p>
+<p>‘ ai,!l reverence, and viewed as an Immensity abiding in - own gbry.</p>
+<p>“ That Immensity extends from above; it, xtends from below ; it extends from behind; it extends from beextends from the South; it extends from the North— of</p>
+<p>, * ! * " * 11 “ * • S»»&gt; of'U » Universe—&lt;t. b God</p>
+<p>" ho 18 “ Mcienl of His divinity - oonfronts ■tl i</p>
+<p>' 1101. tljfeas0, nor 'loth he meet with pain and augerim. ■»isa</p>
+<p>- “ * * beta, iiaW nV sZl” “ " 'ieht *0” 1 ‘ 0 ‘ ho inf,none., that the</p>
+<p>” 7 th i 1”100' “ “ a" tl,0r o f' ,ho Up.ni.lud, in the W caption S</p>
+<p>„ hnyoud oo„. bea. B„tM , , r : ; L : e z : , t DeLcgg.YI. p. 771.</p>
+<p>JC1, immediately proclaims that, though minute, that Deity is the envelope of the whole creation.</p>
+<p>He next compares Him with a bridge, a fire sacrifice, and truth. His place in the heart and in the Brahmaloka high above all other regions, and the rewards of knowing him are next explained.</p>
+<p>An anecdote is then related of how Indra and Vairochana sought instruc­ tion of Prajapati, and the latter explained to them the nature of the Universal Soul. Indra represents enquiring intelligence, and Vairochana self-sufficiency.</p>
+<p>When they are told that the Soul is that being which is perceived in one’s eye, or the reflection which one’s own self casts in water or a mirror, the latter goes away satisfied, and believos and acts under the impression that “ self alone is adorable; in this world self alone should be served; by adoring and serving one’s self both this and the other world may be a t t a i n e d b u t the former seeks farther information.</p>
+<p>He is next told that “ that which enjoys in a dream, the feeling of being gratified by the attainment of a coveted object, is the soul,” and subse­ quently that “ that in which retiring, the sleeper is completely at rest,” is the Soul. But they, too, fail to satisfy him, and he is at last taught that the Soul is immortal and unembodied, but that when it rests within a mortal body, it becomes “ subject to desirable and repulsive objects,” but when released from that body it becomes released from its amenities.*</p>
+<p>The work is brought to a close with a summing up of its instruction in the following words</p>
+<p>“ Having studied the Vedas in the house of a tutor, and having paid to the guru what is his due, one should dwell with his family in a healthy Country, reading the Vedas, bringing up virtuous sons and pupils, devoting himself with all hi3 senses to the Universal Soul, and destroying no created being.</p>
+<p>Having lived thus as long as life lasts he attains the Brahma-loka.”<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">3</a></sup> INTRODUCTION. .vX&amp;'ls'</p>
+<p><em>Scan pages 39–46 of the <a href="https://www.indianculture.gov.in/rare-books/title=Bibliotheca_Indica:_A_Collection_of_Oriental_Wo.../nid=243377">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p41-1">
+<p>Its object is the</p>
+<p>111 1 the unchangeable, unborn, impUrishable—of which all i an ho said, is, that it is.” The same as the sat or “ being” of</p>
+<p>II. pp. w .m&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Pai’thcistce qui contenilunt unit am .•*«&gt; suhstantiam cujus partes mint omnia entia quie cxisfunt.</p>
+<p>Lacoudre, Instil. Philosoph. tom II. p. 120.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The legend is given with some alteration in the hist chapter of the Kausliitaki Upannhad.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION.
+</div>
+</div>
+</a>
+<a href="introduction-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: INTRODUCTION. (3)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INTRODUCTION. (3)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

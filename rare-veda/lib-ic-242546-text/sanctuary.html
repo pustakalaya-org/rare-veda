@@ -1,0 +1,557 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-242546-text/sanctuary.html">
+<link rel="prev" href="infidelity.html">
+<link rel="next" href="peter.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. SANCTUARY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-sanctuary" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. SANCTUARY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental Fragments (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oriental-fragments.html" class="md-nav__link">
+<span class="md-ellipsis">
+ORIENTAL FRAGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fragments-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FRAGMENTS— SECOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papacy-and-hinduism.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PAPACY AND HINDUISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coronation.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CORONATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paganismpapacy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PAGANISM—PAPACY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papacyhinduism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PAPACY—HINDUISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="infidelity.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. INFIDELITY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. SANCTUARY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sanctuary.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. SANCTUARY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-sanctuary" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 SANCTUARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="peter.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PETER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SANSKRIT NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-greece.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. IN GREECE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-greece-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. IN GREECE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duncee1dwen-sridun.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. DUN—CEE1DWEN — SRIDUN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-ireland.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. IN IRELAND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-north-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. IN NORTH AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-south-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. IN SOUTH AMERICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-the-sandwich-islands.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IN THE SANDWICH ISLANDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-plate-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+DESCRIPTION OF PLATE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-plate-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+DESCRIPTION OF PLATE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="clefts-fissures-in-trees.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CLEFTS FISSURES— IN TREES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-mahommedans-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. AMONG MAHOMMEDANS, &C.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-sanctuary" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 SANCTUARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-sanctuary">Chapter 7: SANCTUARY<a class="headerlink" href="#chapter-7-sanctuary" title="Permanent link">&para;</a></h1>
+<h2 id="71-sanctuary">7.1 SANCTUARY<a class="headerlink" href="#71-sanctuary" title="Permanent link">&para;</a></h2>
+<p>opinion that V o l t a i r e is now more read in Spain and Portugal than in England and France.</p>
+<p>Another authority, speaking o f the almost incredi­ ble number of monks that existed in monkery's best day, asserts that in the 14th century a great plague, which spread almost over all Europe, and lasted more than three years, carried off' upwards of 120,000 of one order only ! the Franciscan,</p>
+<p>A recent historian of Spain and Portugal, speak­ ing o f the friars as a body, says that “ they have practised more knavery, and, by their example, have corrupted more morals, than all the world besides. Without principle or regularity o f conduct, consist­ ing o f the dregs o f society, assuming the habit mere­ ly to escape a life of drudgery, suffered to prowl wherever they please, using the mask of religion to extort money from the Aveak, to seduce the wives and daughters o f such as offer them hospitalitythey are, and ever have been, a curse to every na­ tion which harbours them.</p>
+<p>Let us hope that these filthy gentry will soon be expelled from every Ro­ man</p>
+<p>Catholic country.”— L a r d n e r ’s Cab. Cyc. In speaking of Papacy, 1 never give it— i. e. the Romish Church— the title of Catholic.</p>
+<p>I fancy I have good reasons for this ; and intend to give them. O f sanctuary, mentioned in p. 176,1 have recently read a passage showing how, under our Norman race of kings, the royal residence was esteemed such, and its significant and mysterious extent— “ Three miles, three furlongs, and three acres breadths; nine feet, nine palms, and three barley-corns, con­ stituted the mystical radius of the verge, wdiich was reckoned from the mansion where the king held his court; and within this ambit the protection afforded by royalty was to remain unviolated.” — P a l g r a v e’s . Commonwealth.</p>
+<p>The privilege o f sanctuary is said to have been greatly extended since Rome’s ancient day.</p>
+<p>R o m u ­ lus him self opened one asylum to fugitives of all nations.</p>
+<p>Even to the times o f the Republic, no more such places have been noticed.</p>
+<p>Now, how­ ever, saith M i d d l e t o n , there are some hundreds in the same c ity :— and whereas the one was found to give so great encouragement to licentiousness, that free access to it was restricted, now the Popish sanctuaries stand perpetually open, not, as o f old, to receive strangers, but to shelter villains.</p>
+<p>In the early days o f Christianity, there were many limita­ tions o f the privilege—-murder, adultery, theft, found no sanctuary.</p>
+<p>But now, saith the indignant bi­ shop, they scruple not to afford the privilege to the most detestable crimes.</p>
+<p>Churches are ever open and at hand to secure offenders from punishment. It is, without doubt, owing to this policy o f holy Church that murders are so common in Italy on slight provocations.</p>
+<p>His lordship had several of­ fenders pointed out to him, “ walking about at their ease, and in full security, within the bounds o f the sanctuary.”</p>
+<p>V . 157.</p>
+<p>W h at is hinted in pp. 58 and 170 preceding, o f the Pagan M enaca having given a name to the Papal M o n i c a, and o f N e p t u n e and S. A ntoon being nearly related, may have appeared extrava­ gant.</p>
+<p>I am not disposed to deny it— but any one o f</p>
+<p>PAPACY AND PAGANISM.</p>
+<p>225 moderate reading or observation may adduce many acknowledged relationships o f Pagan and Papal saints derived chiefly, if not entirely, from similarity o f name,</p>
+<p>O f this some instances may be discerned in the earlier pages— 95 to 100— and I will here ad­ duce a few more, of similar relationships, and if not similar, o f obscure and suspicious origin. The temple in Rome, now sacred to the M a ­ d o n n a o f the Sun, is the same as was dedicated to V e s t a, and described by H o r a c e as being near the Tiber.</p>
+<p>That of F o r t u n a virilis is now' devoted to M a r y of Egypt. S. A d r i a n receives honors where S a t u r n did in earlier days.</p>
+<p>It was the public treasury of the Romans. The worthy brethren, whom in p. 146 I have termed “ saints of strange repute,” C o s m u s and D a m x a n u s ,1 have succeeded to the shrine o f R o m u l u s and R e m u s in the Via Sacra. The church of S. L a u r e n c e wras a temple dedicated to A n t o n i n e the godly.</p>
+<p>A temple formerly sacred to the B o n a D ea or good goddess o f Paganism, is now happily changed to one to the Holy Virgin.</p>
+<p>The spot on which the infant R o m u l u s was ex­ posed and saved was, when he came to his mature honors, of course, covered with a temple— and he was reasonably supposed to be favorable to infants. It is now the church of S. T h e o d o r e s, because he too, in his infancy had, like R o m u l u s , been exposed and found by chance ; and mothers and nurses still<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">1</a></sup> bring their sickly children to the altar, in the hope o f the salutary interference o f the saint, exactly as they did to the fane o f his predecessor.</p>
+<p>Similarity o f name is found in the dedication o f a temple o f A p o l l o , to the glory o fS . A p o l l i n a r i s, “ that the profane name o f that false deity might be converted into the glorious name o f the martyr.” So where stood a temple of M a r s, now stands one of S. M a r t i n a— the maiden martyr.</p>
+<p>Our old legends place a temple o f D i a n a where S. P a u i /s now is— p. 98— preceding.</p>
+<p>So, on the site o f Westminster Abbey they found, or fancied, one to the honor o f A p o l l o . Both legends are o f a doubt­ ful nature, and perhaps altogether unauthorized.</p>
+<p>It was A d d i s o n who first suspected that S. O r a s t e — Italians do not write Saint or St. as we do— is neither more or less than the mountain seen from Rome, mentioned by both H o r a c e and V i r­ g i l by the name o f Soracte.</p>
+<p>S. O r a s t e has a temple on the old hill, the name softened a little to suit the musical ear o f modern Romans.</p>
+<p>Heathen monumental stones have, with altera­ tion, been made to suit modern saints and martyrs, and others o f the Papal church.</p>
+<p>But o f this I shall adduce no specimens— save this— that on an appli­ cation from Spain in behalf o f S. V i a r , his holiness U r b a n the 8th required some proof of extra desert ere he granted extra honor.</p>
+<p>Accordingly, an an­ tique stone was produced, with S V IA R plainly in­ scribed.</p>
+<p>How far this succeeded I know not— but an antiquary suspecting the proof, saw at once that , Nsy ^ 9.</p>
+<p>227</p>
+<p>PAPACY AND PAGANISM. it was part of an ancient inscription to the memory of one who had been Prarfectu&amp;VlARum, or sur­ veyor of the highways. Our good bishop and martyr and saint, A l b a n, when executed, had a rough shaggy cloak, which ecclesiastics of his day were accustomed to wear. In some obscure legends o f this saint, an equivocal term derived from the Greek is used, intended to describe the saint’s cloak.</p>
+<p>The word is amphibolus. Bishop U sher has endeavoured to show that S. A m p h i b o l u s, the supposed disciple and fellow martyr with A l b a n , and, as our monkish historians describe him, bishop of the Isle of Man, owes his honors to this whimsical mistake.</p>
+<p>Again— 1who is S. V e r o n i c a ?— the holy woman or saint to whom an altar and statue are erected in S. P e t e r’ s at Home.</p>
+<p>It is scarcely reverent to describe the fooleries connected with this lady’s le­ gends, respecting the handkerchiefs with which the R ed e e m e r wiped his face at the crucifixion. They indelibly retained the exact representation o f his features— and are still, it is believed, seasonably exhibited to the credulous.</p>
+<p>But the whole o f the legends, miracles, fine altar with its inscription, statue, and lady saint included, have been shown to be, like S. A m p h i b o l u s, a blunder.</p>
+<p>A handker­ chief was found with a human face stamped on it, under which was written vera icon— or true effigy or image.</p>
+<p>This was enough with your legend-andsaint-manufacturer.</p>
+<p>Hence arose S. V e r o n i c a , in connexion with A gbar us, prince of Edessa, dec., to whom one of the kerchiefs was given by the Sa - v i o u r him self!</p>
+<p>It is not easy to disprove such al­ leged facts.</p>
+<p>I f the reader be desirous o f seeing a detail o f these grossnesses, he may consult Bishop M i d d l e t o n ’s Misc. Works, V . 125.</p>
+<p>W e have in our day heard o f the political exhu­ mation o f unsaintly bones : a transatlantic experi­ ment or speculation, not attended, I believe, with much success in England, where it was intended to work it.</p>
+<p>In Rome they manage these matters bet­ ter.</p>
+<p>Some bones o f a supposed saint, honored with an altar and adoration, were discovered, and proved to be the bones o f a common thief. Ib. 155.</p>
+<p>But we must here pause on this immediate sub­ ject o f Papal imposition ; recollecting that a volume is not now at our disposal.</p>
+<p>One, as noticed in p. 94, might easily be so filled.</p>
+<p>Not only do the modern and ancient Romans, heathen and papal, as said and shown by M i d d l e t o n , offer worship in the same temples, at the same altars, to the same images, and with the same ceremonies— but it may be said, and shown, so do the Hindus, as far as re­ spects names, legends, and ceremonies— in coinci­ dence so extensive, as to be very striking and con­ vincing to reasonable believers. Instances o f this will, probably, occur incidentally in our future pages.</p>
+<p>Page 100 preceding— O f P e t e r.</p>
+<p>The uses to which the Church o f Rome has turned this potent person, and his name, have induced its enemies to assert that the said Church is founded on a pun— a petrific pun.</p>
+<p>f&lt; E t ego autem tibi dico, Quia tu es Petrus, et* super hac. petra sedificabo meam ecclesiam : et port®</p>
+<p><em>Scan pages 235–240 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_Fragments/nid=242546">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p237-1">
+<p>A letter is extant from Cardinal D amiano toPope N icho­ las II., written in 1060—giving a curious account of mira­ culous doings at Vesuvius, as the month of hell.&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="infidelity.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. INFIDELITY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. INFIDELITY
+</div>
+</div>
+</a>
+<a href="peter.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. PETER">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. PETER
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

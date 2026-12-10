@@ -1,0 +1,1013 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-242499-text/nyaya.html">
+<link rel="prev" href="yoga-practices.html">
+<link rel="next" href="vaiseshika.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. NYAYA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-nyaya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. NYAYA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ancient and Mediaeval India Vol. I (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-and-medieval-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANCIENT AND MEDIEVAL INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS TO VOL. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="savitri-surya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SAVITRI––SURYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-hymns-of-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CONTENTS TO VOL. I · HYMNS OF THE RIG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-hymns-of-the-rig-veda-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CONTENTS TO VOL. I · HYMNS OF THE RIG-VEDA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-hymns-of-the-rig-veda-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CONTENTS TO VOL. I · HYMNS OF THE RIG-VEDA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-hymns-of-the-rig-veda-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CONTENTS TO VOL. I · HYMNS OF THE RIG-VEDA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="das-yus.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DAS YUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-aitareya-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CONTENTS TO VOL. I · AITAREYA BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-aitareya-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CONTENTS TO VOL. I · AITAREYA BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yajur-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. YAJUR-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="satapatha-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SATAPATHA-BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="talavak-vra-tip-vmishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TALAVAK.VRA-TIP.VMISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chandogya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHANDOGYA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SANKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-practices.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. YOGA PRACTICES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. NYAYA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="nyaya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. NYAYA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-nyaya" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 NYAYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vaiseshika.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. VAISESHIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimansa.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. MIMANSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-bodha.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ATMA-BODHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CONTENTS TO VOL. I · BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-bhagavad-gita-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CONTENTS TO VOL. I · BHAGAVAD-GITA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="padma-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PADMA-PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="puranas.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. PURANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="origin-of-visnu-and-siva-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ORIGIN OF VISNU AND SIVA WORSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vallabhacharyas-or-maharajas.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. VALLABHACHARYAS OR MAHARAJAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-code-of-manu.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CONTENTS TO VOL. I · CODE OF MANU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-code-of-manu-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CONTENTS TO VOL. I · CODE OF MANU (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="woman-s-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. WOMAN'S PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-practice-in-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. MEDICAL PRACTICE IN RIG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ayur-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. AYUR-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charaka-sushruta.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. CHARAKA. / SUSHRUTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duties-of-a-physician.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. DUTIES OF A PHYSICIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. MEDICINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CONTENTS TO VOL. I · ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-astronomy-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. CONTENTS TO VOL. I · ASTRONOMY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="algebra.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. ALGEBRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grammar.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. GRAMMAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asoka-pillars.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ASOKA PILLARS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. CONTENTS TO VOL. I · ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-to-vol-i-architecture-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. CONTENTS TO VOL. I · ARCHITECTURE (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-nyaya" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 NYAYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-nyaya">Chapter 16: NYAYA<a class="headerlink" href="#chapter-16-nyaya" title="Permanent link">&para;</a></h1>
+<h2 id="161-nyaya">16.1 NYAYA<a class="headerlink" href="#161-nyaya" title="Permanent link">&para;</a></h2>
+<p>\~ system makes vise o f terms upon which a classification would be based.</p>
+<p>The one infers that “ kings are mortal,” because they belong to the class o f mortal beings.</p>
+<p>The other arrives at the same conclusion, because mortality is inherent in hum anity, and humanity is inherent in kings. This difference may not seem to he in itself o f great im portance, but not to understand it would throw unnecessary difficulty in the way o f those who desire free and confidential interchange o f thought with enlightened Hindus, on those subjects which are most deeply interesting to our com m on nature.</p>
+<p>D r. Ballantyne says: “ W h at we wish to impress in regard to this is, the neces­ sity (if both parties wish to understand each other) of acquiring readiness and dexterity in transforming the one phraseology into the oth er; for a person habituated to the one form finds the other at first both repulsive and perplexing, because the rules which be has previously been accustomed to trust to, do not apply di­ rectly to the form o f expression propounded, and are o f no use to him till he has got the matter into the shape in which it might have been advantageously presented to ldm at the outset.</p>
+<p>The European logician will have no difficulty in bringing to the test o f his own rules a statement presented to him in any intelligible shape by a pandit, or anyone else: but ho will place a needless obstacle in the way o f his own argument if he leaves to a pandit tlic tusk of doing the same tiling for himself/ ’1</p>
+<p>T h e proposition given above w ould, as we have seen, be stated by a European logician ns, “ All men arc m ortal) ” by a llimlu ft8 ‘ -Win</p>
+<p>■ there is humanity there is mortality.”</p>
+<p>The process &lt;&gt;(' reasoning is the same; but whilst the European is assisted l»v nlea cii* class, the llim lu m akes Use o f vhat lit &#36;atiskrit is termed vydpti.'</p>
+<p>This word indicates that inherent con-<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">1</a></sup> x''5S j^2^/ in d u c t io n, sy l l o g ism.</p>
+<p>175 nection of subject and predicate has been ascertained, and that mortality is inherent in humanity is an ascertained fact.</p>
+<p>The ascertainment of this pervading inherence appears to answer almost precisely to what we call induction; and this leads us to another, but less important variation, between the modes o f Hindu metaphysicians and those o f Europe.</p>
+<p>In the process o f induction the Hindu calls in the aid of his memory, as, in the exposition of the Nyaya System, Gotama says: “ Having re­ peatedly observed! in the case of culinary hearths and the like, that where there is smoke there is fire, having assumed that the concomitancy is invariable, having gone near a mountain and being doubtful whether there is fire in i t ; ........ seeing smoke on it, one recollects the invariable concomitancy of fire and smoke.'”<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">2</a></sup><sup id="fnref:p190-2"><a class="footnote-ref" href="#fn:p190-2">3</a></sup> Tlie example given of such a syllogism runs thus :— “ 1. This hill is fiery; “ 2. For it smokes; “ 3. It smokes in the same manner as a culinary hearth, and it does not smoke as a lake, from which vapour is seen to arise ; for vapour is not smoke, and a lake is invariably devoid of fire; “ 4. Accordingly, the hill is smoking; “ 5. Therefore, it is fiery.” That the Hindu syllogism consists of five instead o f three members, has been charged upon it as. deficiency in “ accuracy of definition/'</p>
+<p>This accusation is thus met by Dr. Ballantyne “ The five-membered expression, so far as the arrangement of its parts is concerned, is a summary of the Naiyayika’s views in regard to rhetoric, ' an offshoot from logic' (see Whately’s Elements of Rhetoric, p. 6), and one to which, after ‘ the ascer­ tainment of the truth by investigation,' belongs the establish­ ment of it to the satisfaction of another."1</p>
+<p>In fact, Gotama appears to have expressed bare logic in a two-membered argu­ ment, and to have added two other members when he sought to convince rhetorically.</p>
+<p>After the declaration, and the reason, he inserts an “ example," confirmatory' and also suggestive, and an “ application," that is, he shows in the fourth member o f his syllogism that his example possesses the required character ; and then lie winds up with the " conclusion," or Q. E. D., which is common to all syllogisms. Gotama himself probably used the five-membered syllogism exclusively, for the three-membered and two-membered are only referred to as promulgated in later works, in which the Vaiseshika system is combined with that of the Nyaya.</p>
+<p>W e must complete this sketch, or outline, by giving a few specimens of the manner in which the Nyaya school, or the Naiyftvikas, conduct their school debates; and these we take</p>
+<p>177</p>
+<p>SYLLOGISMS. from W ard’s “ View o f the History, Literature, and M ythology o f the Hindus.” A n opponent is introduced, who takes the teacher’s reasoning to pieces, “ putting it,” Dr. Ballantyne says, “ into the form o f the five-membered discourse, and trying to show its insuffi­ ciency.” 1 A n opponent asks whether, when a horse is seen at a dis­ tance, and cannot he distinguished from an ass, or vice versd, the doubt exists in the object or in the mind o f the person see­ ing.</p>
+<p>Gotama says in the mind, and that the mind must remain in doubt until the senses furnish fuller evidence.2 Another opponent makes the following statem ent: “ The senses were created to give knowledge of objects. “ Therefore objects must have existed before the senses, and inde­ pendently of them. “ Because the senses are the medium of knowledge; and it would have been unreasonable to create the medium, had there not been something whereon the medium should be exercised.” H e then reproaches Gotama with having affirmed that it was not until the senses were exercised on an object, that that object became known, whereas, since “ all objects necessarily existed before, the senses could not be necessary to their exist­ ence. Proof,” he continues, “ must be common to past, present, and future tim e; but according to your acknowledgment there was a time when it did not exist.”</p>
+<p>H e goes on to show that objects and proof o f their existence are not inseparable.</p>
+<p>Know­ ledge or proof comes to us gradually; first, names o f things lire given, then the names are sounded, and when the sound is heard. and its meaning understood, the knowledge o f it is obtained. Gotama appears to treat this as cavilling, for he asks the oppo­ nent how, if he maintains that nothing is capable o f proof, he<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">4</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">5</a></sup> will obtain proof o f his own proposition, that nothing can he proved.</p>
+<p>The opponent shifts his ground, says he meant to affirm that there was no such thing as substance, and that objects, and the evidence o f their existence, must be a mistake.</p>
+<p>Gotama shows this proposition to be untenable, by the example o f a drum which must have had an existence before the sound which pro­ ceeds from it reaches the ear.</p>
+<p>Sound is the proof, the object o f which is the drum.</p>
+<p>And again, in the case o f objects displayed by the sun, the sun proves the existence o f objects; wherefore “ it is manifest, that wherever the proof o f tilings can be united to that which is to be proved, such proof will be established.” In some cases it is said that the understanding is needed to confirm the testimony o f the senses; but there are cases in which the evidence o f the senses alone suffices: “ A lamp de­ pends upon the sight o f others for its manifestation; but the eyes arc possessed o f an inherent energy, so that other assist­ ance is unnecessary.” 1 W hen the opponent objects to the evidence of the senses, because their power depends upon their union with spirit, Gotama replies that this does not affect the question.</p>
+<p>The union of spirit is necessary to all ideas; but spirit merely assists in forming general conceptions, while the senses are indispen­ sable in forming notions o f individual objects.</p>
+<p>The following examples are adduced “ A man in a state o f profound sleep is awoke by the sound o f thunder; in this instance the ear alone is the means o f evidence, for the senses and spirit had no intercourse at the tim e; so also, when a person in deep thought is suddenly sur­ prised by the touch of fire, the first impression is on the sense o f feeling, and afterwards spirit is awakened to a sense of danger.”</p>
+<p>W hen the opponent objects to the proposition that the proofs o f things apply to time as past, present, and future, and says<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">6</a></sup></p>
+<p>1 7 9 X jp ?</p>
+<p>T E S T IM O N Y OF T H E SE N S E S.</p>
+<p>SO U N D. that present time is a nonentity; for that whilst we utter the words it is gone, “ Gotama contends that if present time be not admitted, neither the past nor the future can be maintained, for they belong to each other; and the very idea o f anything being present or visible necessarily belongs to present time.” 1 Allusions to the nature o f sound arc of frequent occurrence in Hindu philosophy; and the manner in which it is investigated in the Nyaya has been thought “ deserving the notice o f western speculation.” 2 The opponent says that sound is not in itself a medium of proof, it is the same as inference.</p>
+<p>Sound is a cause, and the meaning inseparable from it must be inferred.</p>
+<p>Gotama denies that any meaning is inseparably attached to sound, for lie says, barley is called by us yava, but the mleclichhas (barbarians or inferior races) call it panku.</p>
+<p>The direct or literal meaning o f sound is admitted in all that relates to visible life, and for the invisible world the Sdstras (or religious books) give efficacy to sound.</p>
+<p>“ W e are not to suppose that the sastra is uncreated, for all the words of which it is composed are of human com­ position ; to be at all understood, they are dependent upon the faculty of hearing; and they are subject to decay; the source of sound is the power of utterance placed in the throat.” 3 The conclusion is, that sound is of human invention, not, as the opponent asserts, uncreated. The opponent carries on the argument, saying that men have constantly repeated the same alphabetic sounds; to which Gotama replies that, if sounds were uncreated, we should not depend upon the reiteration of alphabetic sounds.</p>
+<p>What is un­ created has only one form, whereas sounds possess endless variety; they are the symbols of things, and their power lies in expressing kind, qualities, actions, &amp;c. W hen Gotama asserts that the destruction of the body is not<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">7</a></sup><sup id="fnref:p194-2"><a class="footnote-ref" href="#fn:p194-2">8</a></sup><sup id="fnref:p194-3"><a class="footnote-ref" href="#fn:p194-3">9</a></sup> ^ ^the destruction of spirit, but of the dwelling-place o f spirit, the opponent says in that case the word death has no meaning ; hut Gotama explains that death is “ the dissolution o f the tenacious union between the soul and the animal spirit.” The opponent thinks that the faculty of reason or mind must be identical with spirit, because we say, “ I do not remember.’ To which Gotama replies that a person so expressing liimscll means to say, “ I am endeavouring to remember that which in my mind I had lost.”</p>
+<p>And he further remarks that if mind were the same as spirit, it would happen, that when the mind wandered, the body would be without a soul.1</p>
+<p>One of Gotama’ s reasons for inferring that spirit is distinct from body is, that a child is “ subject to fears and other sensa­ tions which it could never have acquired but from the impres­ sions received in preceding forms of existence.</p>
+<p>The opponent thinks that you might as well attribute the expansion and con­ traction o f the flower of the lotus to joys and fears experienced in a former birth ; but to this Gotama observes that the motions o f the lotus are subject to the seasons, whilst the actions o f the child are not.3</p>
+<p>Further observations are made to show that there is in man an undying living spirit o f which mind is merely the organ, and of which remembrance and knowledge are qualities.</p>
+<p>Remembrance is a part of knowledge.</p>
+<p>Knowledge produces impressions, “ and when these impressions meet with some assistant, remembrance is produced.” *</p>
+<p>T he V a is e s h ik a S y s t e m.</p>
+<p>The Abstracts and Commentaries, in which the Vaiseshika system is at present taught, are, as already noticed, an inter­ mingling o f the system of Kanada with that of Gotama.</p>
+<p>For European readers this is to be regretted, for in Europe we like<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">10</a></sup><sup id="fnref:p195-2"><a class="footnote-ref" href="#fn:p195-2">11</a></sup><sup id="fnref:p195-3"><a class="footnote-ref" href="#fn:p195-3">12</a></sup></p>
+<p>TH E V AISE8H IK A CATEGORIES.</p>
+<p>1 8 1 to identify an author’s individuality with liis work.</p>
+<p>Hindus, on the other hand, consider this is a matter absolutely unimportant. Knowledge, or truth, is to them the precious power which re­ leases from the bondage of transitory existence, and ushers the emancipated soul into realms o f eternal bliss; and, whether this knowledge come through the medium o f one teacher or another, or whether such teacher lived in by-gone centuries or is a con­ temporary, is perfectly immaterial. In our country, and in our generation, the question o f author­ ship assumes a different aspect.</p>
+<p>Even when the truth, which we desire to receive, is to be received as absolute truth, we imagine it better, or accept it more readily, if we can form to ourselves a notion o f the character o f the person through whom it is conveyed to us.</p>
+<p>W ords vary in meaning from generatioiij'to generation, and, even amongst contemporaries, opinions similar in language may vary in force.</p>
+<p>Thus, it will help us to understand the ten lectures attributed to Kan&amp;da, if we keep in mind that they lean towards physical science rather than towards metaphysical analysis; that his system was later than that o f G otam a; and that it may on several points be looked upon, not as opposing, but as completing, the Nyfiya system. Kanada distributes the contents of the universe under six categories or paddrtha,1, to which later writers o f this school add a seventh. These paddrtha, are:</p>
+<p>Generality or community sdmdnya.</p>
+<p>Atomic individuality or difference visesha.</p>
+<p>Co-inherence, or intimate relation sumavdya.<sup id="fnref:p196-1"><a class="footnote-ref" href="#fn:p196-1">13</a></sup><sup id="fnref:p196-2"><a class="footnote-ref" href="#fn:p196-2">14</a></sup></p>
+<p>V A I S E S H I K A S Y S T E M. T o these the m odem Vaiseshikas add non-existence, abhdva. Substance is treated as the intimate cause o f an aggregate effect, — that in which qualities abide, and in which action takes place. Substance is not therefore analagous to our idea o f matter, but in­ cludes what we consider as aerial, im ponderable, abstract, spiritual and emotional.</p>
+<p>N ine descriptions o f matter are enumerated, as earth, water, light, air, ether, tim e, space, soul {atm ari), and m anas, the organ o f affection.</p>
+<p>W ith these species o f substance the follow ing qualities unite : colour, savour, odour, feel, num ber, dimension, severality, conjunction, disjunction, priority, posteri­ ority, gravity, fluidity, viscidity, sound, understanding, pleasure, pain, desire, aversion, volition or effort, merit, demerit, and self­ restitution. Qualities not only unite with substance, but substance, o f one kind or othei’, is the substratum necessary to the existence o f the qu ality; and this idea, that “ substances are the substrata o f qualities and actions,” appears to have originated with ICanada. Passing over action and generality, Kan&amp;da’s fifth topic is atom ic individuality or ultimate difference.</p>
+<p>This ultimate difference is called visesha, and from this term, and the doctrine which it sig­ nifies, Kanada’s system has been named.</p>
+<p>In the form o f visesh as, that is, o f atom ic individualities, substance is, it asserts, eternal, but transient, when assuming the condition o f products.</p>
+<p>A tom s arc eternal and unchangeable, and two atoms o f the same sub­ stance, though homogeneous with each other, differ merely in so far as the out: excludes the other.</p>
+<p>Kanada’ s atoms are absolute units o f space, without dimension or m otion, mere mathematical points.</p>
+<p>But whilst they are without cause themselves, they are the cause o f the material universe.</p>
+<p>T o the senses they are wholly im perceptible, and knowledge o f them can only be obtained by inference.1</p>
+<p>In the interesting Introduction which Dr. Riier has appended</p>
+<p>&gt; Chambers’ Eneyclo., article “ Vuiaeshika &gt;" Riicr’s translation of the BhflshA- PoriclicliUetlu, Intro.</p>
+<p>183</p>
+<p>V IS E SH A S.</p>
+<p>ATOM S. to las “ Translation of the Bh&amp;sM-Parichchheda,” lie compares Kanada’ s doctrine of atoms to that of Democritus, and pronoimces it vastly superior; because, in the Hindu system, “ atoms are first conceived in their real notion as units of matter without any extent; and, secondly, because the theory of atoms forms oidy a subordinate part of Hindu research. W e will now endeavour to give a few of the more significant points o f this system.</p>
+<p>When the nature of earth is investigated it is said to be of two kinds;— eternal in its character of atoms, unetemal in the shape of products.</p>
+<p>The distinguishing quality of earth is its smell. In the description of qualities, the following is the account given of self-restitution.</p>
+<p>It is threefold: 1 st. It is the impetus causing activity in earth, water, light, air, and the organ of affec­ tion.</p>
+<p>2nd. The mental process peculiar to the soul, and the cause of memory.</p>
+<p>And 3rd. It is elasticity, causing mats and similar substances, when disturbed, to reassume their former position.1 In concluding this very cursory statement, it must especially be noticed that, in this system, understanding, buddhi, is the quality of soul, dtman.</p>
+<p>And it is through the action of buddhi alone that truth or right notions can be acquired.</p>
+<p>The tools or instruments with which buddhi works for this purpose are two. In the words of au article of which we have already made much use, “ KanfLda admits of only two such instruments, or pramdnas, viz., knowledge which arises from the contact of a sense with its object, and inference.</p>
+<p>Comparison, revelation, and the other instruments of right notion, mentioned in other systems, the commentators endeavour to show arc included in these two.</p>
+<p>Fallacies and other modes of inconclusive reasoning are further dealt with in connection with ‘ inference/ though with less detail than in the Nylya, where these topics are en­ larged upon with particular predilection.” '3</p>
+<p>It has likewise been<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">15</a></sup><sup id="fnref:p198-2"><a class="footnote-ref" href="#fn:p198-2">16</a></sup> observed, that Kanada simplified the syllogism; and that a syllo­ gism o f three members; or o f two members; has been the form used since Kanfida’s additions have been made to the N yaya doctrine.</p>
+<p>It would be interesting to trace observations on phy­ sical science up to their source; so as to ascertain whether they originated previous to K anada; and; if so, whether Kanfida’ s observations added essentially to their acuteness. The follow ing statements are recorded in the Bhfisha-Parichchheda, one o f the later but renowned works o f Viswanatha Panchanaua, winch teach the doctrines o f the Vaiseshikas. The teacher contends that the seat o f vision is the pupil o f the eye, and not the iris.</p>
+<p>A n opponent objects that the pupil is too small a bod y to embrace large objects, and that the whole eye must be engaged in the work o f vision.</p>
+<p>T o this the teacher replies that the seat o f vision must be confined to that part o f the eye which is made up o f light, the Sanskrit word which he here uses for light being teja s; and he argues, that as the blaze o f a lamp is capable o f compression and expansion, so also is this light in the eye.</p>
+<p>W hen the power o f vision falls upon a transparent object, it sees through i t ; when it falls upon an opaque body, it rests upon the surface.</p>
+<p>The teacher further shows that the light o f the eye must be confined to the pupil by referring to animals who see in the dark, in which it is evident that the pupil o f the eye is full o f this light called tejas}</p>
+<p>The phenom ena o f sight are again alluded to as an illustration o f the rapidity o f thought.</p>
+<p>The teacher states that ideas arise in succession, and that one idea remains in the mind only till the next is form ed.</p>
+<p>H e admits that continually many ideas appear to have been form ed at o n ce ; but this, he says, is illus­ trated by the rapid m otion o f a shaft, which, in a state o f ex­ treme velocity, appears to the observer as a regular circle.4</p>
+<p>W e also meet with some striking remarks on sound, as: *<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">17</a></sup><sup id="fnref:p199-2"><a class="footnote-ref" href="#fn:p199-2">18</a></sup></p>
+<p>s o u n d.</p>
+<p>185 “ 104. There are two kinds of sound, inarticulate and articulate ; the first is produced by a drum, &amp;c., and the latter, as Ka and other letters, by the contact of the throat with the palate. “ 105. Every sound abides in the ether, hut it is perceived when it is produced in the ear.</p>
+<p>Some say its production takes place like a succession of waves. “ 100. According to others, like the bud of the Kadambu plant. From the knowledge that the letter Ka is produced, and that it is destroyed, non eternity of sound would follow.” And the concluding verse of ViswanfLtha says “ 167. The knowledge, that this Ka is that Ka, depends upon the perception of general knowledge.</p>
+<p>‘ This is the medicine,’ such and other sentences depend upon general knowledge. ’ l Neither the Ny&amp;ya nor the Vaiseshika must be viewed as ex­ pounding theology.</p>
+<p>Ideas of God are introduced, but inci­ dentally, as when speaking of the three evils which comprehend all the rest, the teacher says it has been asserted that the know­ ledge of God will destroy all these errors at once; but this is incorrect; knowledge of God will destroy the parent evils, and the attendant errors will vanish as a consequence.</p>
+<p>Nature, the teacher declares to be the same with God.</p>
+<p>Nature, in this sense, is separate from things, and is, as he shows, competent to the work of creation. W e conclude this outline of the Nyaya united with the Vaise­ shika doctrine by referring to a few very interesting passages, in which Dr. Roer states his estimate of the religiousness o f these philosophers.</p>
+<p>He considers their doctrine decidedly theistical.</p>
+<p>“ According to them /’ he says, “ God is personal, lie is not . . . . mere existence, mere knowledge, mere bliss, but he is a substance, of which existence, &amp;c., are attributes; for it is impossible to think o f existence, knowledge, &amp;e., with­ out referring them to a subject which exists, which has know-<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">19</a></sup> ledge.”</p>
+<p>A nd this existence D r. R oer considers to be distinct from the world and distinct from finite spirits.</p>
+<p>“ H e is o f in­ finite power, the ruler o f the universe.” 1 A nd this idea is not a mere fortuitous addition to the system, but one o f its chief springs.</p>
+<p>A tom s in themselves are uncon­ nected, have no action, produce no effects.</p>
+<p>So also with man’s higher nature, to use Dr. liber’s own w ord s: “ There may be souls, independent o f a creator, but without conscience, without enjoyment, without development, and without a final end, for they are not united with mind, the instrument by which they are connected with the world, among themselves and with the creator.</p>
+<p>Because this connection exists, because there is form, because individual souls have conscience, therefore it is neces­ sary to assume a G od who, by his infinite power and knowledge, is the author o f this connection, o f the all-pervading harmony o f the world.</p>
+<p>Tliis argument for the existence o f a Deity is essentially teleological, or based upon final causes in nature. The D city is the creator o f the world as to its form, not as to its matter.</p>
+<p>The N yaya approaches most closely o f all Hindu systems the Christian notion o f God, as its deity is an infinite spirit, and at the same time p e rso n a l,...............distinct from matter, and the creator and ruler o f the universe.” 2</p>
+<p>But little is known o f the reputed author o f the Vaiseshika system beyond his bearing the name Kan&amp;da, which native authorities derive from kan'a, minute, and dda, eating, and sometimes change into Kariabhuj or Kan'abhaksha, bhvj and bhaksha being synonyms o f (Ida.</p>
+<p>These Sutras, like the Nyfiya Sutras, have been commented by a triple set of commentaries, and popularised in several elementary treatises.</p>
+<p>The text, with the commentary o f Sankara Misra, edited in Calcutta in 1861, i)v Jayanarfiyana Tarka Bunchflnana, is the best edition for those who read Sanskrit j and even those who do not will find<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">20</a></sup><sup id="fnref:p201-2"><a class="footnote-ref" href="#fn:p201-2">21</a></sup></p>
+<p>187</p>
+<p>TARKA-SANGRAHA. some portions translated by the late D r. Ballantyne.</p>
+<p>Amongst the later works on the same subject, the most important is the Bhasha-Parichchheda,1 to which we have already referred.</p>
+<p>The author is Viswanatha Panclianana Bhatta, son to Yidvilnivesa Bhatta.</p>
+<p>This is accompanied by a commentary, entitled, “ Siddhanta-Muktfivali ”</p>
+<p>(“ The P earl-W reath o f T ruth ” ). Viswanatha is known also by a commentary on the Nyaya Sutras.</p>
+<p>Pandits believe him to have lived about two hundred years ago.</p>
+<p>His Bhasha-Parichchheda is a text-book in the present schools o f Bengal.</p>
+<p>There is no Pandit o f any repute who does not know it well, and many know the whole o f it by heart.</p>
+<p>It is written in metre, although making no attempt to possess the merits o f poetical composition.</p>
+<p>The Commentary by which he accompanies this work, called Siddhanta-Muktavali, “ The Pearl-W reath o f Truth,” is altogether different.</p>
+<p>It is written to support the views o f the author and his school in controversy, and enters into discussion, and uses “ the whole armoury o f the sometimes very abstruse technical language o f the Nyilya.” 2 The last work that need be mentioned on the united Nyfiya and Vaisestiik a systems is the Tarka-Sangraha, o f which a popular abstract was written by Annam Bhatta, and published at Allahabad in 1851, with the appended English translation from the pen o f Dr. Ballantyne.</p>
+<p>T he T a r k a -S a n g r a h a of A n n a m B h a t t a. H aving placed in my heart the Lord of the world (that is to say, having meditated on God), and having saluted my preceptor, 1 compose this treatise, named the Compendium of Logical results for the pl&lt; asant instruction of the uninstructed. Substance, Quality, Action, Genus, Difference, Co-inherence, and Non-existence,— these arc the seven categories,<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">22</a></sup><sup id="fnref:p202-2"><a class="footnote-ref" href="#fn:p202-2">23</a></sup> ^ j g R</p>
+<p>VAISESHIKA. Amongst those (that is to say, amongst the Categories), Substances (that is to say, the abodes of Qualities), are nine— Earth, Water, Light, Air, Ether, Time, Place, Soul, and Mind. Colour, Savour, Odour, Tangibility, Number, Dimension, Severalty, Conjunction, Disjunction, Priority, Posteriority, Weight, Fluidity, Vis­ cidity, Sound, Understanding, Pleasure, Pain, Desire, Aversion, Effort, Merit and Demerit, Faculty. To throw upwards, to throw downwards, to contract, to expand, to g o ; these are called the five Actions. Genus (that is to say, a common nature, as the nature common to jars, the nature common to webs, &amp;c.,) is of two kinds— higher and lower. Differences which reside in eternal substances are endless. Co-inherence is one only. Non-existence (that is to say, the fact of not existing) is of four kinds — antecedent non-existence, destruction, absolute non-existence, and mutual non-existence. They call “ Earth ” that in which there is the quality Odour.</p>
+<p>It is of two kinds— eternal and un-eternal.</p>
+<p>In its atomic character it is eternal; and when some product arises out of those atoms, then that is called un eternal. This (that is to say, Earth in the character of a product) is of three kinds, through these differences— body, organ of sense, mass.</p>
+<p>The body is that of us men.</p>
+<p>The organ is the appreheuder of odour, called the Smell, which resides in the fore part of the nose.</p>
+<p>And the masses (that is to say, what have parts) are clods, stones, &amp;c. What appears cold on touching it, they call Water. And that (namely, water) is of two kinds— eternal and un-eternal. In the form of atoms it is eternal; and when a product is produced by those atoms, then that is called un-eternal.</p>
+<p>In the form of products water is of three kinds, through the difference of body, sense, and mass. The body exists in the world of Varuna. and the sense is the percipient of savour, which they call the Taste.</p>
+<p>It resides in the fore part of the tongue.</p>
+<p>And the masses are rivers, seas, and the like. That of which the sensation by tench is warm, they call Light. This is of two kinds—eternal and un-eternal.</p>
+<p>This light in the form of products is of three kinds, through these differences— body, sense, and mass.</p>
+<p>The body exists in the solar realm— this is a familiar assertion.</p>
+<p>Tho sense, the percipient of colour, which they call the</p>
+<p>I OQ</p>
+<p>T A R K A -S A N G R A H A.</p>
+<p>AOW Light, resides in the fore part of the pupil of the eye.</p>
+<p>And the masses are of four kinds, through these differences,— produced in earth, pro­ duced in the sky, produced in the stomach, and produced in mines. Produced in earth, it is fire, Ac.</p>
+<p>Produced in the sky, it is lightning and the like, the fuel of which is water.</p>
+<p>And that is resident in the stomach which is the cause of the digestion of things eaten.</p>
+<p>That light is produced in mines which, such as gold and the like, is found in mines. That which has not colour, and has tangibility, they call Air.</p>
+<p>It is of two kinds— eternal and un-eternal.</p>
+<p>In the form of atoms it is eternal, and in tire form of products it is un-eternal.</p>
+<p>Air in the form of products is of three kinds, through the differences of body, sense, and moss.</p>
+<p>The body is in the aerial world.</p>
+<p>The sense is the Touch, the apprehender of tangibility, existing throughout the whole body. Its mass is that which is the cause of the shaking of trees and the like. Air circulating within the body is called prdna.</p>
+<p>Although it is hut one, yet from the difference of its accidents, it is called breath, flatu­ lence, cerebral pulsation, general pulsation, and digestion. They call that Ether in which there resides the quality of sound. It is one, all-pervading and eternal. The cause of the employment of “ Past,” “ Present,” and “ Future,” they call Time.</p>
+<p>It is one, all-pervading, and eternal. The cause of the employment of “ East,” “ West,” Ac., they call Space.</p>
+<p>It is one, all-pervading, and eternal. The substratum of knowledge (that is, that in which knowledge resides^ they call Soul.</p>
+<p>It is of two kinds—the animal soul and the Supreme soul.</p>
+<p>The Supreme soul is God, the Omniscient.</p>
+<p>He is One only, and devoid of joy or sorrow.</p>
+<p>And the animal soul is distributed to each body.</p>
+<p>It is all-pervading and eternal. The sense which is the cause of the perception of ploasurc or pain, Ac., they call the Mind.</p>
+<p>And it is innumerable for this reason, that it remains with each Soul.</p>
+<p>It is in the form of an atom, and is eternal. That quality which is apprehended only by the sense of Sight, they call Colour.</p>
+<p>And this quality is of seven kinds, through these differ­ ences: white, blue, yellow, red, green, brown, and variegated, this quality resides in earth, water, and light.</p>
+<p>In earth, colour of all the seven kinds resides: and in water, white colour not lustrous resides: and lustrous white colour resides in light.</p>
+<p>The quality which is known through the sense of Taste, they call "S a v ou r.</p>
+<p>And it (namely, the quality of savour) is of six kinds, through the differences of sweet, sour, saline, bitter, astringent, and pungent. This quality resides in earth and water.</p>
+<p>In earth there is savour of the six kinds, and in water there is only the sweet savour. The quality which is apprehended by the sense of Smell, they cull Odour.</p>
+<p>It is of two kinds, fragrance and stench.</p>
+<p>This quality resides in earth alone. They call that quality Tangibility which they perceive only by the sense of Touch.</p>
+<p>This quality is of three kinds, through the distinctions of cold, warm, and temperate (that is to say, neither cold nor warm). This quality resides in earth, water, light, and air.</p>
+<p>Coldness to the touch resides in water, warmth to the touch in light, and temperateuess in earth and air. The four of which Colour is the first (that is to say, Colour, Savour, Odour, Tangibility), may be produced in Earth (that is to say, in earthy things), by maturation (that is to say, by the special conjunction of heat), and they are then transient.</p>
+<p>In others (that is to say, in water, light, and air), colour and the like are not produced by the conjunction of heat.</p>
+<p>They are here eternal or transient. When they reside in eternal things they are eternal; and when they reside in things not eternal, they are said to be transient. They call the peculiar cause of the perception of Unity and the like, Number.</p>
+<p>This (that is to say, number) resides in the nine substances; and, reckoning from unity, it is as far as a “ lakh of lakhs o f karors." Unity is both eternal and un-eternal.</p>
+<p>It is eternal in an eternal thing, and un-eternal in an un-eternal thing ; but Duality and the like is every­ where un eternal.</p>
+<p>They call the peculiar cause of the conception of Bulk, Measure. This quality resides in the nine substances; and it (that is to say, measure) is of four kinds, through the distinctions of small, great, long, and short.</p>
+<p>They call the peculiar cause of the conception of things as numerically distinct, Severalty.</p>
+<p>This quality resides in all the substances.</p>
+<p>They cull the peculiar cause of the conception o f things as conjoined’ Conjunction.</p>
+<p>This quality also resides in all the substances.</p>
+<p>They &gt; ail the quality which annihilates Conjunction, Disjunction ; and this resides in all the substances.</p>
+<p>They call the peculiar cause of the conception of (things as), far and near, Remoteness and Proximity. These qualities reside in earth, water,</p>
+<p>T A R K A- SANG RAH A. light, air, and mind.</p>
+<p>The}’ are of two kinds,— made by Space and made by Time.</p>
+<p>There is remoteness, made by space, in that thing which remains in a distant place; and proximity, made by space, in that thing which remains iu a place near.</p>
+<p>In the person who is the elder, there is remoteness made by time ; and in the person who is the younger, there is proximity made by time.</p>
+<p>(Distance and proximity are determined by relation.) They call the quality which is the non-intimate cause of incipient falling, Weight.</p>
+<p>This quality resides in earth and in water. The quality which is the non-intimate cause of incipient trickling (that is to say, oozing, or melting, or flowing) is called Fluidity. affects earth, light, and water.</p>
+<p>This quality is of two kinds: natural (that is to say, established by its own nature), and adscititious (that is to say, produced by some cause).</p>
+<p>Natural fluidity resides in water; and adscititious fluidity resides in earth and light.</p>
+<p>In earthy substances (butter and the like), fluidity is produced by the conjunction of fire. They call the (quality by which particles and the like become a heap, Viscidity.</p>
+<p>This quality resides in water alone. They call the quality which is apprehended by the organ of hearing, Sound.</p>
+<p>This quality resides only in the ether.</p>
+<p>It is of two kinds,— inarticulate and articulate.</p>
+<p>Inarticulate sound is produced by the in­ strumentality of a drum and the like.</p>
+<p>Sound, which is in the shape of the Sanskrit (the Hindi), or any other language, is called articulate (that is to say, in the form of syllables). Knowledge, which is the cause of every conception (that can bo put in words), they call Understanding.</p>
+<p>It is of two kinds,— remembrance and notion. The knowledge that is produced only by its own antecedence (»•«., by itscl f as its own antecedent), they call Remembrance; and knowledge which is different from that i3 called Notion.</p>
+<p>This (that is to say, no­ tion) is of two kinds,— right and wrong O f whatever description anything is, when our idea of that thing is of the same description, it is called a right notion,— as in the case of silver, the idea of its being silver.</p>
+<p>This is called pran/A (that is to say&gt;</p>
+<p>The supposing a thing to be as the commensurate with its object). thing is not,— such a notion is called a wrong notion,— as in the cnof n (pearly) shell, the notion of its being silver.</p>
+<p>Right notion is of four kinds, according to the division of perceptions, inferences, conclusions from similarity, and authoritative assertion- understood.</p>
+<p>And the efficient causes of these (that is to say, their peculiar causes) also are of four kinds, according to the division of perception, inference, recognition of similarity, and authoritative assertion. Whatever thing, through its operating, is the cause, not common to all effects, of some given effect, that is the instrumental cause thereof. That which is invariably antecedent to some product, and is not other­ wise constituted (i.e., is not by anything else, except the result in ques­ tion, constituted a cause) is the cause (of that product). That which annuls its own antecedent, non-existence, is called an Effect. Cause is of three kinds, according to the distinction of intimate, non­ intimate, and instrumental.</p>
+<p>That in which an effect intimately relative to it takes its rise, is an intimate cause (of that effect),— as threads arc of cloth, and the cloth itself of its own colour, Ac.</p>
+<p>Where this intimate relation exists, that cause which is associated in one and the same object (as a necessarily immanent cause) with such effect or cause, is not intimate. Thus, the conjunction of the threads is the non-intimate cause of the cloth, and the colour of the threads that of the colour of the cloth- The cause, which is distinct from both of these, is the instrumental cause,— as the weaver’s brush, the loom, &amp;c., are of cloth.</p>
+<p>Among these three kinds of causes, that only is called an instrumental cause which is not a universally concurrent cause or condition (of all effects, — as God, time, place, &amp;c., are.)</p>
+<p>The cause of the knowledge (called) sensation, is an organ of sense; knowledge produced by the conjunction of an organ of sense and its object, is sensation.</p>
+<p>It is of two kinds: where it does not pay regard to an alternative, and where it does.</p>
+<p>The knowledge which does not pay regard to an alternative is that which involves no specification,— as in the simple cognition, that “ this is something which exists.”</p>
+<p>The knowledge which contemplates an alternative is that which includes a specification,—as “ this is Dittha," “ this is a Brahmana," “ this is black.”</p>
+<p>The relative proximity of a sense and its object, which is the cause of perception, is of six kinds : (1) conjunction, (2) intimate union with that which is in conjunction, (3) intimate union with what is intimately united with that which is in conjunction, (4) intimate union, (5) intimate union with that which is intimately united, and (6) the connection which arises from the relation between that which qualifies and the thing qualified, fo r example : when ajar is perceived by the eye, there is (between the sense and the object) the proximity of conjunction.</p>
+<p>In the perception i r Q</p>
+<p>TARKA-SANGRAHA. of the colour of the jar, there is the proximity of intimate union with that which is in conjunction, because the colour is intimately united with the jar, which is in conjunction with the sense of vision.</p>
+<p>In the perception of the fact that colour gcnerically is present, there is the proximity of intimate union with what is intimately united with that which is in conjunction, because the generic, property of being a colour is intimately united with the particular colour which is intimately united with the-jar, which is in conjunction with the sense of vision. In the perception of sound by the organ of hearing, there is the proxi­ mity of intimate’ union, because the organ of hearing consists of the ether which resides in the cavity of the ear, and sound is a quality of ether, and there is intimate union between a quality and that of which it is the quality.</p>
+<p>In the perception of the nature of sound (in a given sound of which we are cognizant) the proximity is that of intimate union with what is intimately united, because the nature of sound is intimately united with sound, which is intimately united with the organ of hearing. In the perception of non-existence, the proximity is dependent on the relation between a distinctive quality and that which is so distinguished, because when the ground is (perceived to be) possessed of the non-exist­ ence of a jar, the non-existence of a jar distinguishes the ground which is in conjunction with the organ of vision. Knowledge produced by these six kinds of proximity is perception. Its instrumental cause is sense.</p>
+<p>Thus it is settled that an organ of sense is what gives us the knowledge culled sensation. So much for the chapter on Sense. The instrument (in the production) of an inference is a generalised fact.</p>
+<p>An inference is the knowledge that arises from deduction. duction is the ascertaining that the subject possesses that character which is iuvariably attended (by what we then predicate of it).</p>
+<p>For example, the knowledge that • this hill is characterised by smoke, which is always attended by fire,” is a deductive application of a general prin­ ciple ; the knowledge produced from which, viz., that “ the hill is fiery,” is an inference.</p>
+<p>Invariable attendedness is the fact of being constantly accompanied, as in the example : “ Wherever there is moke there is fire (by which it is invariably attended).”</p>
+<p>By “ the subject's possessing a character, &amp;c.,” we mean that in a mountain or the like there is present that (eg., smoke) which is invariably attended (eg,, by fire) A general principle is of two kinds, in so iur as it may he useful for<sup id="fnref:p208-1"><a class="footnote-ref" href="#fn:p208-1">24</a></sup></p>
+<p>V A IS U S IIIK A. cause of ft private conclusion in one’s own mind.</p>
+<p>For example, having repeatedly and personally observed, in the rase of culinary liearths and the like, Hint where there is smoke there is fire, having assumed that the concomitancy is invariable, having gone near a mountain, and being doubtful ns to whether there is lire in it, having seen smoke on the mountain, a man recollects the invariable attendance of fire where there is smoke.</p>
+<p>Then the knowledge arises that “ this mountain is character­ ised by smoke, which is invariably attended by fire.”</p>
+<p>This is called linga-jiaramarsa, which means, the consideration of a sign.</p>
+<p>Thence is produced the knowledge that the *• mountain is fiery,” which is the conclusion (anumiti).</p>
+<p>This is the process of inference for one’s self. But after having, to the satisfaction of his own mind, inferred fire from smoke, when one makes use of the five-membered form of exposi­ tion for the instruction of another, then is the process one of inference for the sake of another.</p>
+<p>For example (1.) The mountain is fiery ; (2.) because it smokes ; (3.) whatever smokes is fiery, as a culinary hearth; (1 ) and this does so ; (5.) therefore it is fiery as aforesaid.</p>
+<p>In conse­ quence of the token here rendered, the other also admits that there is fire.</p>
+<p>The five members of this syllogism are severally named: (1.) the proposition, (2.) the reason, (3.) the example, (4.) the application, and (5.) the conclusion.<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">25</a></sup><sup id="fnref:p209-2"><a class="footnote-ref" href="#fn:p209-2">26</a></sup></p>
+<p>T A R K A -S A N G R A l l A. fis iii a great deep lake,” wo have a case of concomitant absence.</p>
+<p>The Mecond is that token which has no negative instance, as when it is said. “ the jar is nameable because it is cognisable, as cloth is,” there is no instance of nameableness or of cognizableness being present where the other is absent, because everything (that we can be conversant about) is both cognizable and nameable.</p>
+<p>The third is that token in regard to which we can reason only from its invariable absence.</p>
+<p>For example (we might argue as follows)</p>
+<p>(I.) Earth is different from those (other elements).</p>
+<p>(2.) Because it is odorous. (:).) Nothing that is not different from these (other elements) is odorous—as water (for example, is not odorous). (4.) But this (earth) is not odorous. (5.) Therefore it is different from the other elements. But if (in the third member of the argument) we had argued (affirma­ tively) that “ what possesses odour is different from the other elements," we should have had no example to cite in confirmation, seeing that, of earth alone can that property he asserted. That whose possession of what is to he established is doubtful is called the subject (paksha), as the mountain when the fact of its smoking is assigned as the reason (for inferring the presence of fire). That which certainly possesses the property in question is called an instance on the same side (sapakshn), as the culinary hearth in the same example.</p>
+<p>That which is certainly devoid of the property in question is called nn instance on the opposite side (vipahtha), as the great deep lake in the same example. The five that merely present the appearance of a reason (hcticiibhiisa) are (1 ) that which goes astray, (2 ) that which would prove the contrary, (3.) that where there is an equally strong argument on the other side, (1.) the unreal, and (5.) the futile. The alleged reason which goes astray (saryabhichdra) is that whi. h has not just the one conclusion.</p>
+<p>It is of three kinds.</p>
+<p>(1.) What would prove too much (sddhdrana): (2.) what belongs to none besides the individual (asadheirana), and (3 ) the non exclusive (unupatankdrt). The fallacy falls under the first head, when that which is alleged as tit© proof may be present, whilst' that which has to be proved is absent;— as for instance, if ono should say, “ Tho mountain is fiorv. because it is an object of right knowledge,” (the reason assigned would he liable to this objection) because the being an ohjevt that may he rightly NSC"-----v AIS ES HIKA. known is predicnble also of a lake, which is characterised by the absence of fire. That (pretended token) which belongs neither to any similar instance, nor to any one dissimilar, is one devoid of community' (asddharava); as when one says, “ Sound is eternal, for it has the nature of sound.” Now the nature of sound belongs to sound alone, and to nothing else, whether eternal or un-eternal. The pretended argument, which can bring an example neither in support nor in opposition, is non-exclusive (anupasanhdil).</p>
+<p>For example, should one say, “ Everything is un-eternal, because it is cognizable,” there would be no example to cite, because “ everything ” (leaving nothing over) is the subject of the conclusion. A reason proving the reverse (viruddha) is that which invariably attends the absence of what is to be proved</p>
+<p>For example, suppose one should say, “ Souud is eternal, because it is created,” (wo should reject his argument ut once, because the fact of having been created implies non-eternity,— the negation of being eternal). A counterbalanced reason (satpratijxiksha) is that along with which there exists another reason, which (equally well) establishes the non­ existence of what is to be proved.</p>
+<p>As if one should argue, “ Sound is eternal, because it is audible, as the nature of sound is (by both parties admitted to b e ) ( i t might be argued with equal force on the other side, that) “ Sound is non-eternal, because it is a product, as ajar is.” An unreal reason is threefold,— (1.) where there is not established the existence of any such locality as that where the property is alleged to reside (asrayusiddha) ; (2.) where the nature alleged does not really reside in the subject (Sicarttpitsiddha); and (3.) where the alleged in­ variableness of concomitancy is not real (yyupyatwusiddhn). (As an example of) the fallacy of non-existent locality (suppose that one argues), " The sky-lotus is fragrant, because the nature of a lotus resides in it, as in the lotuses of the lake ” — here the sky-lotus is (alleged as) the locality (of the nature of a lotus), and in fact it (the sky- 'otus) does not exist. As (an example of) au argument where the nature does not really exist in the subject, (suppose one were to argue), “ Sound is a quality, because it is visible”— here (every one would perceive at once that) visibility does not reside in sound, for sound is recognised bv hearing (not by vision).</p>
+<p>A reason, when there is an indispensable condition, is faulty as re­ gards coniprchensivone.se.</p>
+<p>Such nil indispensable condition (iijitidhi) is '';&lt;) wdlat always attends the property to be established, but docs not always attend what is brought forward in proof. Invariable attendance on the property to be established (sadhyavyapakabUHi) consists in the not being the counter-entity (&lt;apratiyogitwa) of the absolute non-existence (atyantdbhdra), which has the same loca­ tion as (samdnddhikarana) that which is to be proved</p>
+<p>Non-invariable attendance on what is brought forward in proof (sddhandvydpakahm) consists in the being the counter-entity ('jpratiyogitiva) of the non­ existence, which has what is brought forward in proof. (Suppose it to be argued that) “ The mountain must smoke, because it is fiery,”— in this case the contact of wet fuel is an indispensable condition.</p>
+<p>For “ wherever there is smoke, there is the conjunction of wet f u e l s o that we have here invariable attendance on what is to be proved (iddhyatyapakata).</p>
+<p>But it is not true that “ wherever there is lire, there there is conjunction of wet f u e l f o r there is no conjunction of wet fuel in the case of an (ignited) iron ball.</p>
+<p>So we have here non-invariable attendance on the proof {sddhanavyapdkat).</p>
+<p>As there is thus its invariable attendance on what is to be proved, the contact of wet fuel is an indispensable condition for the sufficiency of the reason alleged.</p>
+<p>As it would require this additional condition (in order to prove that smoke must be present), firmness (in the argument before us) is faulty as regards comprehensiveness. An argument is futile (bddliita) when the reverse of what it seeks to prove is established for certain by another proof.</p>
+<p>For example (it may be argued that), “ Fire is cold, because it is a substance.”</p>
+<p>There cold­ ness is to be proved, and its opposite, warmth, is apprehended by the very sense of touch.</p>
+<p>Hence the argument is futile. Thus has Inference been expounded. Comparison, or the recognition of likeness, ( iipamdna) is the cause of an inference from similarity ( upumiti),</p>
+<p>Such an inference consists in the knowledge of the relation between a name and the thing so named. Its instrument is the knowledge of a likeness.</p>
+<p>The recollection of the purport of a statement of resemblance is the operation of that instru­ ment.</p>
+<p>For example, a person not knowing what is meant by the word gavaya (Bos gaveeus), having heard from some inhabitant of the iorest •hat a gavaya is like a cow, goes to the forest.</p>
+<p>Remembering the pur­ port of what he has been told, he sees a body like that of a cow.</p>
+<p>then this inference from similarity arises (in his mind) that “ ibis is what is meant by the word gavaya.'1 Thus 1ms Comparison been expounded.</p>
+<p><em>Scan pages 189–212 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ancient_and_Mediaeval_India_Vol._I/nid=242499">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p189-1">
+<p>Pr.BnlUntyno, in the Boimros Mag., 1 tl.is term, “ vytjjti.”</p>
+<p>It morals, litov"! i. (IfvWt), reprinted in the “ Pandit,” rnllv. per,admit inliommo, but is only vol i'. a. 22.</p>
+<p>UMcei In tire ptmoaojihlrrll systems to lie</p>
+<p>it is 'llfficnlt,” say*Dr. Urn r, “ In j noli logical relation.) in i proposition find no adiipuiti' word in BnglUli foe I lit to form tins niojor term or mein bur&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-1">
+<p>This recollection o f a previously-established general principle” ........... answers to the “ Enthymema” o f the Greek.</p>
+<p>The Greek holds the unexpected premiss to be in the mind,— the Hindu in the memory.1 In now turning our attention to Gotam a’s nyaya or syllo­ gism, we must first observe that, according to him , it consists o f five avnyava, or com ponent parts.</p>
+<p>1st. The proposition or the declaration o f w hut is to be established, the Sanskrit word for which is pratif'nd.</p>
+<p>2nd. The reason or means for the establish* ing of what is to be established, hetu.</p>
+<p>3rd. The example or some familiar case, which either illustrates the case to be estab­ lished or shows the impossibility o f its being otherwise ; this in Sanskrit is uddharuna.</p>
+<p>4th. The application or re-statement o f that m respect of which something is to lie established, the vpanaya.</p>
+<p>A nd, 5th. The conclusion, nigamana, or tlic re-stuting o f tlici proposition because of the tHehiion of the reason. of n syllogism. And consequently, the</p>
+<p>Translation of JiMM-Parichheda, pp. words ‘vyftpa’ or ‘vyApukn’ are only made</p>
+<p>31—32, note. [Skt.] of in reference to a general propo- I</p>
+<p>v Dr. Rallantyno, on NyAyn. “ .Pan til ion. Aud ns a literal Irunslnlion of</p>
+<p>difc,“ vol. i. p. 21-. Ilium) word* might easily lend to urro-</p>
+<p>- Dr. Goklstfiuker, in Cl mm born’ Jin neons views, Dr. Roor give*1 flieir equi-&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-2">
+<p>do., art. “ NjAyn,” p. I 1. ColoUrookr,</p>
+<p>Mi-... 1. i„ vol. i. p. 2!M. ililt'll! hi [Skt.] icn.iin.iluj.) uf / 11C p ■ Dr. liallantyno, on the N&amp;ya System. w Pandit,” vol. i. p.&#160;<a class="footnote-backref" href="#fnref:p190-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>On the Nytlya System. Republished from Benares Magazine, in “ Tanclit," vol. i. p. 22.&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>Ward’s View, vol. iv. p. 24G.&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>Ward’s View, voL iv. p. 248.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>Ward, vol. iv. p. 219.&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-2">
+<p>Ward’s View, vol. iv. pp. 250, 251.&#160;<a class="footnote-backref" href="#fnref:p194-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-3">
+<p>Chambers’ Encyclo. art. “ Ify&amp;ya.”&#160;<a class="footnote-backref" href="#fnref:p194-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>Ward’s Viow, vol. iv. p. 253.&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-2">
+<p>Ibid, vol. iv. p. 254.&#160;<a class="footnote-backref" href="#fnref:p195-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-3">
+<p>Ibid, p. 258.&#160;<a class="footnote-backref" href="#fnref:p195-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-1">
+<p>Dr. Bnllantyne observes, that in</p>
+<p>the term in its etymological sense to ordinary language paddrtha means “ a</p>
+<p>signify “ that which is meant by a thing</p>
+<p>and adds that, although ho&#160;<a class="footnote-backref" href="#fnref:p196-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-2">
+<p>word.”</p>
+<p>Reprinted from the Benares doubts whether the Pandits will agree</p>
+<p>Magazine in “ Pandit,” vol. i. p. 22, with him, he believes that Kanada used&#160;<a class="footnote-backref" href="#fnref:p196-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>lbitl, 1. 1*&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-2">
+<p>Chambers' Eueyckn, art. “ Vuisosluhu. ’&#160;<a class="footnote-backref" href="#fnref:p198-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>Ward’a View, vol. iv. p. 255.&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-2">
+<p>Ibid, voL iv. p. 259,&#160;<a class="footnote-backref" href="#fnref:p199-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>Dr. Roer’s Translation of tho BliAshA-Porichclihoda, ]&gt;p. 80—81.&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>Riii r, trails, of Bh&amp;sUtt-PariohoUio- I</p>
+<p>- Translation of TSkiUha l ’arichchhetluj Intro, xv,&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-2">
+<p>du, Intro, xvi.&#160;<a class="footnote-backref" href="#fnref:p201-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-1">
+<p>Trans, of BMslia Purichclilioila, Intro, xxiv.&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-2">
+<p>Ibid, Intro, xxv.&#160;<a class="footnote-backref" href="#fnref:p202-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-1">
+<p>no’s self and another.</p>
+<p>That which is employed for one's self is the&#160;<a class="footnote-backref" href="#fnref:p208-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>The mountain is fiery,” is the proposition;&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-2">
+<p>because of its being smoky,” is the reason : “ whatever is smoky, Ac.,” is the example ; “ and so this mountain is,” is the application ; " there­ fore the mountain is fiery,’’ is the conclusion. The cause of an inference {anumiti), whether for one’s self or for another, is simply the consideration of a sign ; therefore the anutndna (which was previously stated to bo the cause of an inference) is just this consideration of n sign. A sign or token (lingo) is of three sorts: (1.) that which may be­ token by its presence or by its absence (anwaya-ryalireki); (2.) that which betokens only by its presence (kevahimvayi); and (3.) that which betokens only by its absence (kevalapyatireki).</p>
+<p>The first is that token which is possessed of pervading inherence (vydyti), both in re­ spect of its association (with the thiiig which it betokens), and its absence (when the thing it betokens is absent), as for example, smokiness when lire is to be proved.</p>
+<p>When it is said, “ where there is smoke there is fire, ns on n culinary hearth,</p>
+<p>we have a case of concomitant oic .cncc.</p>
+<p>When it is said, “ where hi'.' 18 not, tin re smoke also is not,&#160;<a class="footnote-backref" href="#fnref:p209-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="yoga-practices.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. YOGA PRACTICES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. YOGA PRACTICES
+</div>
+</div>
+</a>
+<a href="vaiseshika.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. VAISESHIKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. VAISESHIKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
