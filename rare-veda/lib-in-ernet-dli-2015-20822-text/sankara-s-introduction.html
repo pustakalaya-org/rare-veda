@@ -1,0 +1,885 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-20822-text/sankara-s-introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="brihad-aranyaka-upanishad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>SANKARA'S INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#sankaras-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+SANKARA'S INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Brihad Aranyaka Upanishad (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+SANKARA'S INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sankara-s-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+SANKARA'S INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#sankaras-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+SANKARA'S INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="brihad-aranyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BRIHAD ARANYAKA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. First Chapter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Second Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Third Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Fourth Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Fifth Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Sixth Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Second Chapter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third Chapter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Third Brahmana (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#sankaras-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+SANKARA'S INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="sankaras-introduction">SANKARA'S INTRODUCTION<a class="headerlink" href="#sankaras-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="sankaras-introduction_1">SANKARA'S INTRODUCTION<a class="headerlink" href="#sankaras-introduction_1" title="Permanent link">&para;</a></h2>
+<p>! Salutation to Brarnha (or BramhA.) and the other Rishis, per* feet in the traditional knowledge of Bramha, whose names are enumefrom rated the lineage teacher teacher.*</p>
+<p>Salutation to the religious instructors,*} commentary</p>
+<p>This</p>
+<p>Bramifa Upanishad, brief the V&amp;jasaneyi e&lt; T he dawn which commences with words:</p>
+<p>is the head of the the composed of those who wish to horse/'</p>
+<p>sake sacrificial for the they may liberate themselves from the world, in order acquire that knowledge, that *Bramha§ the and the soul are the same, a knowledge, by which the liberation from the cause of the world 4 is accom*</p>
+<p>This knowledge of Bramha plished.</p>
+<p>is called Upanishad, because completely annihilates the world, together with its cause (ignorance) such possess the ^knowledge is the meaning of the for this</p>
+<p>A work word Sad,*<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">1</a></sup><sup id="fnref:p8-2"><a class="footnote-ref" href="#fn:p8-2">2</a></sup><sup id="fnref:p8-3"><a class="footnote-ref" href="#fn:p8-3">3</a></sup></p>
+<p>which contains is called Aranvaka. Upanishtul.</p>
+<p>chapters, as beings in a desert, and Brihad spoken f"great) from its extent.*</p>
+<p>Upanishad</p>
+<p>The connection of with the ceremonial par,tf of this</p>
+<p>Vedas will now be mentioned.</p>
+<p>The whole V£da has the design to the what means desire and aversion that cannot objects explain inference, may be obtained or removed be proved by perception for every man has naturally the wish to desire, and obtain objects of</p>
+<p>The Vdda has not to remove objects of aversion.</p>
+<p>investigate objects because knowledge of what the satisfies desires, or of the senses, is produced by perception and inference. removes objects of aversion, is a knowledge of</p>
+<p>Further, unless there the existence of the soul there cannot be a wish to obtain and remove objects another life, desire or aversion in a subsequent life clear from the conthis who? duct not admit any those other desires but those, prompted by one's own nature.</p>
+<p>In consequence the Vddaic science founded on the knowledge of the existence of the soul, relative to a former life, and upon the special means by which objects desire'</p>
+<p>may</p>
+<p>The and another or removed.</p>
+<p>aversion obtained life existence of the soul as independent body, the evident froijj*<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">4</a></sup></p>
+<p>as shown by the following pas-</p>
+<p>Velas, declarations the positive</p>
+<p>“ This is the investigation whether marV death sages the after exists ; some assert the soul exists;</p>
+<p>the soul does not exist, soul the is the commencement of one</p>
+<p>Upanishad* and</p>
+<p>This assert others/' it concludes with the words it exists f</p>
+<p>“ Some souls after death are born (again)</p>
+<p>Another passage says to obtain a body like animals, others are changed into the condition a trunk, according to their works, according to their knowledge 3pf |he Vedas”**</p>
+<p>Another passage commences</p>
+<p>“ It (the soul) is itself light, its</p>
+<p>; man . nowledge and works</p>
+<p>(in another life)</p>
+<p>ceremonial follow &gt;ecomes holy by holy work/’</p>
+<p>Another passage which commences: “I will declare ”§ concludes r i th the words the soul is knowledge.</p>
+<p>The ^assertion, that.the independent existence the soul&gt; f the can proved not body.</p>
+<p>perception, correct for is a contradictory assertion of such who argue the contrary. there if from perception a knowledge of</p>
+<p>For, the existence of the soul in connexion with another body, could be derived, we should not</p>
+<p>Bauddhas,1[ who opposed and</p>
+<p>Lokayatikas|| the assert that the<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">5</a></sup><sup id="fnref:p10-2"><a class="footnote-ref" href="#fn:p10-2">6</a></sup></p>
+<p>For with regard to objects of soul does not exist.</p>
+<p>the senjes.</p>
+<p>frm Instance a pot, no contradiction lakes place, as if one would Assert the non-existence of a pot, although it is perceived by the</p>
+<p>If you senses.</p>
+<p>may referring to the well known exist by hold, such contradiction topic of the trunk and the man, the same object is taken some for a truth, by others for a man, we remind you of the that fact, all when nature of the object has been ascertained. dispute ceases, the For there is no dispute about the nature of an object of the senses, trunk when it has been ascertained' by perception. for instance, The Vainasrkas* on the other hand although, acknowledging the independent the opinion the existence the yet reject soul, of the internal body.</p>
+<p>from</p>
+<p>Accordingly, since the soul different cannot proved any object the senses, existence its perception.</p>
+<p>Nor can proved inference.</p>
+<p>you. say, that the Srutiapplies arguments in proving and the existence the soul, that arguments are based upon perception, we do not admit this on these the ground, that there perception the soul, relative</p>
+<p>When however, the existence of the soul by the Veda former birth.</p>
+<p>also by common arguments, according to the and is. acknowledged, meaning of the Veda, the followers of the Veda, the Mimansakas and that, except internal sensation</p>
+<p>(Vijny£na)</p>
+<p>intelligence else void.</p>
+<p>all</p>
+<p>They Sautranticas.</p>
+<p>the actual existence of external no less affirm objects</p>
+<p>The exterior objects to be known than of immediate internal sensation'-,</p>
+<p>4, Vaibh&amp;shikas, who perception.</p>
+<p>agree with the latter, except that they contend mediate apprehension through images, for exterior objects, resembling forms, represented to the intellect.</p>
+<p>E. Vol.</p>
+<p>I. pp, 390, 391.<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">7</a></sup> T&amp;rkikas (or^logicians) will substitute the fiction, as perception if the and arguments</p>
+<p>Vedas were accordance with of the the the produced by their own intellect and hence, say, that the soul is prdved by perception and inference.</p>
+<p>The ceremonial part of the Vedas intended the special for of him, who knows that the soul instruction with certainty exists,, subject to transmigration, and who in consequence is anxious to avail of special means to obtain and remove objects of desire and himself</p>
+<p>The however, aversion in connexion with another body.</p>
+<p>ignorance, with regard to the soul, which produces the what wish obtain and which its nature prides itself in the feelings of desired, self dominion and possession, not annihilated ceremonial ivorks;</p>
+<p>effected by the opposite knowledge of the identity can only this of Brahma with the individual soul.</p>
+<p>For as long as this ignorence not annihilated, so long the ignorant soul, owing passion, hatred and other natural faults, resulting from works, and owing to the transgression of commands and prohibitions continues the</p>
+<p>Sastra, works which accumulate words and body,</p>
+<p>[thoughts, the called unholy, and which are the causes of evil concerning events are which not within that fall within the senses as well that fall them.</p>
+<p>the greater power of</p>
+<p>All natural fault.</p>
+<p>this the result Hence in proportion ensues from transmigration faults, the to'the highest state downwards to the lowest state of inanimate matter.</p>
+<p>Sometimes by means of the Sdstra has a greater the purification</p>
+<p>Hence the soul acquires and power.</p>
+<p>mind, speech actions body which is called virtue, and which is the cause of good.</p>
+<p>state is twofold—virtue This virtue from knowledge and mere resulting</p>
+<p>The reward is the obtaining of of the latter the world of the virtue. manes</p>
+<p>The and of other worlds.</p>
+<p>reward</p>
+<p>(Pitris)</p>
+<p>like virtue, resulting from knowledge, is the obtaining of the world of the D6vas, and of other worlds, upwards to the of Brahma.</p>
+<p>Thus world sacrificial works directed to Brahmd, are prefersaid the Sh&amp;stra able to works</p>
+<p>Devas,</p>
+<p>Also directed the the</p>
+<p>( Smriti* teaches: work, according</p>
+<p>Vedas, is twofold, (such as concerns active the [ life, and such as refers to contemplation</p>
+<p>; ,the former satisfies desires, the latter abstains from them through knowledge)</p>
+<p>* Mann.</p>
+<p>12 , 88.</p>
+<p>lastly, virtue and vice are equally balanced a«person, the condition of man. obtains</p>
+<p>Tiius by the power of Ignorance and other'innate faults, a soul has to transmigrate, in accordance with virtue or vice, into worldly forms, different in name, shape and works from the state of Ithe world of Brahma downwards to the condition of inanimate matter.</p>
+<p>Thus this manifested world, subject the connexion between cause and was</p>
+<p>“ This not manifested before effect, creation.</p>
+<p>its world which, like a sprout springs from from seed, proceeds ignorwhich is placed as the result from works, for the performer and ance, effects upon the soul, is without beginning, is without end, without remove who ignorance shows the person reality.” reflections, as just described, his dissatisfaction with the world, the is commenced in order that he may obtain the following Upanishad knowledge of Brahma, which is opposite to that ignorance.</p>
+<p>The knowledge, however, ceremonies the regarding the who horse, required that those not sacrifice are fit may obtain by this knowledge the same perform the horse-sacrifice reward.* one from the Sruti as the following such passage knowledge or by holy actions the vientioned reward may be obtained!' and “He who overcomes even this world/' would conclude, that the would knowledge was only a kind work, error, first, such: “who the sacrificial horse,” and passages because offer, who knowsf him thus,”</p>
+<p>it optional, to perform leave that sacrifice reality ; secondly because it (this knowknowledge either is also mentioned in the second part of the Sruti, which ledge)</p>
+<p>treats also by other ceremonies a similar knowledge because thirdly,</p>
+<p>Hence is made.</p>
+<p>it follows, that from knowledge alone representation</p>
+<p>The the reward of the horse sacrifice derived.</p>
+<p>chief cereall at the commencement of the Upanishad a description of the Aswa-</p>
+<p>Viz., which does not properly belong to medha it, is given for the horse-sacrifice, object, that Brahmans and others majf obtain by knowledge the reward of this ifl reality only be performed by kings. sacrifice, which can say, who knows the sacrifice of the horse to be an emblem of f That Prajapati.</p>
+<p>is the Aswamedha, because its reward the includes frlotiies, however, universal and special state of Hiranya Garbha * the knowledge of Brahma,# the Further at this commencement of show is described for the purpose ceremony of the horse-sacrifice its reward is shown as the worldly tendency of the all sacrifices</p>
+<p>; for devourer, which is death.</p>
+<p>it be said that the reeularf ceremonies have no worldly effect</p>
+<p>Sruti, which enumerates the deny the authority the this</p>
+<p>For every ceremony all works.</p>
+<p>requires the assistance effect of</p>
+<p>“ May</p>
+<p>When have such wishes following, the wife. a wife/' which are based on our very connection nature, the all desire,—moreover, as the reward of the ceremonies with objects ceremonies to be performed by world the the</p>
+<p>Rishis son, the state of Hiranya Garbha will be been pointed Devas, have out, shown as reward of {he Aswamedha at the end of this chapter by the</p>
+<p>“ This world is threefold by name, form and work.” words</p>
+<p>Thus the world from</p>
+<p>These manifest the effect actions.</p>
+<p>all and</p>
+<p>(names, forms works) then were before the origin of the three</p>
+<p>Again they become manifest from world not manifested.</p>
+<p>the effect tree springs from seed.</p>
+<p>the works living creatures, all is at the same time manifes and not This world, which the manifest, which is morpheus and amorphous of ignorance, object is for the sake of the ceremony, the performer and the placed through effect, ignorance upon the soul by its semblance of</p>
+<p>Therefore the soul it is separate from the although world, although nature its without the distinction of name, form and work, although it is without duality, essentially eternal, pure, intelligent and maniblissful,"is yet distance ’of ceremony, performer, effect, and by other fested the</p>
+<p>Therefore as the erroneous conception of a rope distinctions.</p>
+<p>removed snake correct apprehension, so the knowledge of<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">8</a></sup> Brahma is commenced annihilate the ignorance, rihe</p>
+<p>Cause and and also of works, of a person who is disdesire other faults, with this world , which naturally represents the distinctions of satisfied ceremonial act, of the performer and of^the effct, andjwhich naturally applies causes and effects by [such sentences, so or this;</p>
+<p>“ The dawn part, commencing with the is the head/' etc., this</p>
+<p>The sacrifice designed the knowledge of the horse sacrifice.</p>
+<p>for emblem under is represented the horse, account the</p>
+<p>The eminence eminence of the horse.</p>
+<p>again from derived the beatmg name, and from its being the representation of sacrifice its Pr&amp;japati.<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">9</a></sup> CHAPTER First Bramhana.</p>
+<p><em>Scan pages 8–15 of the <a href="https://archive.org/details/in.ernet.dli.2015.20822">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p8-1">
+<p>* preceded</p>
+<p>by Upam.'H</p>
+<p>which</p>
+<p>treats on</p>
+<p>the same</p>
+<p>knowledge,</p>
+<p>The above-mentioned</p>
+<p>called Upanishad.</p>
+<p>also&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-2">
+<p>Brahma .Rishis are the sages, who in continuous succession from Brahma, Brahma, Paramesti, he.., taught the</p>
+<p>knowledge</p>
+<p>They</p>
+<p>the</p>
+<p>universal</p>
+<p>soul, enumerated</p>
+<p>the Vansa are</p>
+<p>Brahma,</p>
+<p>part</p>
+<p>.the</p>
+<p>present</p>
+<p>Upanishad. V. P. 803, he. ^ The</p>
+<p>plural</p>
+<p>here</p>
+<p>the</p>
+<p>majestatis, meaning the preceptor of</p>
+<p>plural Sankara A’charya, whose name was Govinda.</p>
+<p>called, in comparison with the more voluminous commentary, Brief called the Bharti Prapancha Bhashya. Brahrna, the universal soul. [} The individual soul.</p>
+<p>According to the Vendantists the soul, independent of the body,</p>
+<p>is the substance which</p>
+<p>pure</p>
+<p>existence, knowledge</p>
+<p>and</p>
+<p>bliss, and which</p>
+<p>must</p>
+<p>therefore not be confounded with its faculties, the senses, th# mind, intellect If The cause of the world</p>
+<p>is ignorance.&#160;<a class="footnote-backref" href="#fnref:p8-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-3">
+<p>Sad means to destroy, or to go. tf Upa means near, Ni expresses.&#160;<a class="footnote-backref" href="#fnref:p8-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>This</p>
+<p>names</p>
+<p>of Vajasaneyi Brahma Upanishad</p>
+<p>Upanishad,</p>
+<p>besides</p>
+<p>the</p>
+<p>Kanwa</p>
+<p>Aranyaka and</p>
+<p>Brihad</p>
+<p>Upanishad,</p>
+<p>bears</p>
+<p>also</p>
+<p>the</p>
+<p>denomination Upanishad. f The Vedas</p>
+<p>two</p>
+<p>parts, the first is the Karma-kanda, the</p>
+<p>are</p>
+<p>divided</p>
+<p>part, also Purva-kanda, and treats on ceremonies, the second ceremonial</p>
+<p>is the jnana-kanda, the part which contains knowledge, also named Uttara-kanda posterior part, and unfolds the knowledge of Brahma or the universal</p>
+<p>soul.</p>
+<p>[Skt.] The</p>
+<p>Mimansakas</p>
+<p>and</p>
+<p>Vedantis</p>
+<p>five kinds of evidence, viz</p>
+<p>assert</p>
+<p>, per-</p>
+<p>Some ception, inference, verbal communication, comparison and presumption.</p>
+<p>The Charvakas recognise but one, vis., perception.</p>
+<p>The add</p>
+<p>privation.</p>
+<p>also followers of Kanada</p>
+<p>and</p>
+<p>of Sugata</p>
+<p>f Buddha) acknowledge</p>
+<p>those</p>
+<p>two,</p>
+<p>per-</p>
+<p>The Sanchyas</p>
+<p>and</p>
+<p>reckon</p>
+<p>including ception</p>
+<p>inference.</p>
+<p>three,</p>
+<p>affirmation. The</p>
+<p>Gotama,</p>
+<p>Naiyayicas,</p>
+<p>followers</p>
+<p>count</p>
+<p>four,</p>
+<p>the</p>
+<p>foregoing</p>
+<p>viz.,</p>
+<p>The together with</p>
+<p>comparison.</p>
+<p>Prabhakaras,</p>
+<p>observed, admit five.</p>
+<p>first And the rest of the Mimansakas,</p>
+<p>prior and</p>
+<p>both</p>
+<p>Mimansa,</p>
+<p>school,</p>
+<p>later</p>
+<p>Col. M. E. Vol. enumerate</p>
+<p>our</p>
+<p>passage</p>
+<p>pp. 303, 304.</p>
+<p>perception</p>
+<p>six. and inference include the other kinds of evidence.</p>
+<p>[Skt.] The</p>
+<p>Lokayatikas</p>
+<p>meant</p>
+<p>according to A’nanda Giri.</p>
+<p>They do</p>
+<p>are</p>
+<p>here not acknowledge</p>
+<p>the</p>
+<p>existence</p>
+<p>independent</p>
+<p>of the</p>
+<p>soul,</p>
+<p>of the</p>
+<p>body,</p>
+<p>and accordingly do not perform any actions relative to a future</p>
+<p>life.&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>See Katha Upanishad,&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-2">
+<p>K. U. VI. t K. U. V. 6—7.</p>
+<p>Brihad Arariyaka U.</p>
+<p>p. 345. [Skt.] The Ciarvakas</p>
+<p>(or Suynavadis) so named from one of</p>
+<p>their teachers, the</p>
+<p>From Vrishaspati they are</p>
+<p>The Muni Charva^a.</p>
+<p>called</p>
+<p>also</p>
+<p>Varhaspatyas.</p>
+<p>implies the asserter of the unreality and emptiness of appellation</p>
+<p>Sunyavadis, the universe, and another designation,</p>
+<p>Lokayata,</p>
+<p>expresses</p>
+<p>adoption</p>
+<p>their</p>
+<p>being</p>
+<p>\: they vvere, in short, the the</p>
+<p>that</p>
+<p>this</p>
+<p>is the Be-all of existence tenet, advocates of materialism and atheism, and have</p>
+<p>existed</p>
+<p>from</p>
+<p>very</p>
+<p>remote</p>
+<p>and</p>
+<p>as we</p>
+<p>shah</p>
+<p>Wilson’s</p>
+<p>Sects period,</p>
+<p>hereafter</p>
+<p>see.</p>
+<p>the</p>
+<p>still</p>
+<p>exist, Hindus, p. 15. They (the Charvakas) restrict to</p>
+<p>means</p>
+<p>of proof and</p>
+<p>perception</p>
+<p>only</p>
+<p>the source of knowledge.</p>
+<p>Others, however, admit probability arid</p>
+<p>tradition.</p>
+<p>Col. M. E. Vol</p>
+<p>Sadananda</p>
+<p>Vedanta Sara, calls up for refutation</p>
+<p>the</p>
+<p>I. p. 403. no less Than</p>
+<p>of Charvaka</p>
+<p>one</p>
+<p>maintaining,</p>
+<p>four</p>
+<p>followers</p>
+<p>that</p>
+<p>the</p>
+<p>gross</p>
+<p>frame</p>
+<p>soul, another that the corporeal organs corporeal</p>
+<p>with</p>
+<p>the</p>
+<p>identical</p>
+<p>thatj[the vital functions do so, a fourth constitute</p>
+<p>the</p>
+<p>soul,</p>
+<p>third</p>
+<p>affirming insisting, that the mind and the soul are the same.</p>
+<p>pp. 403, 404.</p>
+<p>sects among</p>
+<p>of Buddha: Bauddhas.</p>
+<p>There</p>
+<p>are</p>
+<p>the</p>
+<p>four</p>
+<p>followers The</p>
+<p>who maintain, that all</p>
+<p>Vogacharas. who assert, Madbyamicas,</p>
+<p>is void.&#160;<a class="footnote-backref" href="#fnref:p10-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>Hence</p>
+<p>these Buddhists (the Sautr&amp;ntikas and Vaibhashikas, who believe, that objects cease to exist, when no longer perceived, they</p>
+<p>have</p>
+<p>brief</p>
+<p>dura-</p>
+<p>lasting no longer than the perception of them. tion, like the flash of lightning, Their</p>
+<p>but</p>
+<p>momentary)</p>
+<p>identity</p>
+<p>are</p>
+<p>their</p>
+<p>adversaries,</p>
+<p>the</p>
+<p>orthodox, Hindus, designated as Purna—orSarva—Vainasikas arguing</p>
+<p>total</p>
+<p>perishable-,, ness, while the followers of Kanada, who acknowledge some of</p>
+<p>their categories to be eternal and invariable, and reckon only others transitory and changeable and who</p>
+<p>ceases with any variation in the composition of</p>
+<p>insist</p>
+<p>that</p>
+<p>identity the body and</p>
+<p>and</p>
+<p>nutriment</p>
+<p>discharging</p>
+<p>that</p>
+<p>corporeal</p>
+<p>frame,</p>
+<p>receiving</p>
+<p>undergoes</p>
+<p>continual change, and consequent early loss of excretions,</p>
+<p>identity,, arc for that particular opinion, called Ardhavain&amp;kas</p>
+<p>'arguing</p>
+<p>half</p>
+<p>perishable*</p>
+<p>Col. M.</p>
+<p>E. Vol.</p>
+<p>I, pp. 393. 349. ness.'&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>The universal state is Hiranya Garbha as soul of the universe, or Iswara, who rules all</p>
+<p>; the special state is Hiranya Garbha</p>
+<p>every</p>
+<p>present</p>
+<p>indi- Here the special’state means of course the state of a special divinity. vidual. t Regular ceremonies</p>
+<p>are such, which, if</p>
+<p>not performed, are causes of</p>
+<p>sin,</p>
+<p>ceremonies wh&amp;h and if performed</p>
+<p>are no causes</p>
+<p>Brahman</p>
+<p>of merit,</p>
+<p>every is bound to perform, as for</p>
+<p>instance the fregular</p>
+<p>ceremonies,</p>
+<p>Sandbya-</p>
+<p>called bandana. V. Vedahta Sara, Calcutta Edition,&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>The Aswamedha and</p>
+<p>Purushamedha,</p>
+<p>celebrated in the manner directed by this Veda, (white Vajur Veda) are not really</p>
+<p>of horses and</p>
+<p>men.</p>
+<p>sacrifices</p>
+<p>mentioned</p>
+<p>ceremony,</p>
+<p>hundred and</p>
+<p>the</p>
+<p>nine animals of various</p>
+<p>six</p>
+<p>first prescribed kinds, domestic and wild, including</p>
+<p>birds, fish, and reptile, are made fast, the tame ones, to twenty-one posts, and the wild, in the</p>
+<p>between</p>
+<p>internals</p>
+<p>pillars j and the</p>
+<p>after</p>
+<p>certain</p>
+<p>prayers</p>
+<p>have</p>
+<p>been</p>
+<p>recited, the victims are let</p>
+<p>The mode</p>
+<p>the Aswamedha and loose</p>
+<p>without</p>
+<p>injury</p>
+<p>performing Purushamedha, as emblematic ceremonies, not as</p>
+<p>real</p>
+<p>taught</p>
+<p>sacrifices, this Veda</p>
+<p>and</p>
+<p>the</p>
+<p>the rituals, and by</p>
+<p>interpretation</p>
+<p>confirmed</p>
+<p>fully commentators</p>
+<p>the Samhita and (Brahmana</p>
+<p>The</p>
+<p>which</p>
+<p>horse,</p>
+<p>the subject</p>
+<p>the</p>
+<p>ceremony,</p>
+<p>Aswamedha,</p>
+<p>religious</p>
+<p>called</p>
+<p>also avowedly an emblem of Viraj, or the primeval and</p>
+<p>universal</p>
+<p>manifested</p>
+<p>being</p>
+<p>Col. M, Vol</p>
+<p>1, pp. 61. 62.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="brihad-aranyaka-upanishad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. BRIHAD ARANYAKA UPANISHAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. BRIHAD ARANYAKA UPANISHAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

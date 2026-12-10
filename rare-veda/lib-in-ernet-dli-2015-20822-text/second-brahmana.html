@@ -1,0 +1,934 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-20822-text/second-brahmana.html">
+<link rel="prev" href="first-chapter.html">
+<link rel="next" href="third-brahmana.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. Second Brahmana - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-second-brahmana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. Second Brahmana
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Brihad Aranyaka Upanishad (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankara-s-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANKARA'S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihad-aranyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BRIHAD ARANYAKA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. First Chapter
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. Second Brahmana
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="second-brahmana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. Second Brahmana
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-second-brahmana" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Second Brahmana
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Third Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Fourth Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Fifth Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Sixth Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Second Chapter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third Chapter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Third Brahmana (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-second-brahmana" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Second Brahmana
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-second-brahmana">Chapter 3: Second Brahmana<a class="headerlink" href="#chapter-3-second-brahmana" title="Permanent link">&para;</a></h1>
+<h2 id="31-second-brahmana">3.1 Second Brahmana<a class="headerlink" href="#31-second-brahmana" title="Permanent link">&para;</a></h2>
+<p>for we granted existence presenFtim#;</p>
+<p>he/ore inference the for be .— This which also follows which has been, effect</p>
+<p>When potters are engaged, from the the contrary.</p>
+<p>impossibility is evident by this proof that the pot in the fabrication of a pot, future existence of the pot is conany with time the for connected, then to connect with that time a not existing pot, exist, means, does not tradiction for a pot, that exist, it is</p>
+<p>This pot now before not same, as it be said exist;</p>
+<p>the us does not exist.—Further, let engaged fabricapotters the and said, the pot does not exist before tion pot, let its</p>
+<p>If then the meaning of the word production.</p>
+<p>not existing, that same potters and other does manner, as the pot not the exist artisans, who are engaged in their work, exist, then there con-</p>
+<p>Why its own</p>
+<p>Because tradiction.</p>
+<p>the pot form, notj* exists which lump, for neither the existence nor is to exist;</p>
+<p>the the nor the existence the pot;</p>
+<p>their future existence the half,</p>
+<p>Taken when future existence of the pot.</p>
+<p>view, potters are this engaged in making a pot , there is no contradiction in the idea of a pot which does not production.</p>
+<p>you, however, exist before its the condition of prohibit the idea of the pot as a future production, you there contradiction but did not prohibit for with this connected every action not only existence</p>
+<p>(but also futurity</p>
+<p>Further among mutual the past).</p>
+<p>the four privations,* the privation with regard to the pot is perceived something from different negation of the potjmav be for example cloth the the but pot, it never can become the negation of a. pot itself negation for the a pot for instance, cloth which never something negative exists, something but is the case, then all the other negapositive.</p>
+<p>this and tions, viz., antecedent negation, destruction absolute negation.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">1</a></sup></p>
+<p>may r which fake place with regard to the pot* are something positive; different from the pot itself, because they same have the connection'</p>
+<p>mutual</p>
+<p>In this manner refer all negations with the negation. to something positive.</p>
+<p>the case negation this the antecedent mean of the pot does not nagation the pot itself before its</p>
+<p>“ the if you production.</p>
+<p>Therefore antecedent of a say, negation aknow ledge pot,” you must itself, or you the</p>
+<p>(existence of the) pot could not connect it with the genitive case</p>
+<p>If you</p>
+<p>(of the pot).</p>
+<p>say, if one speaks of connected with a rhetorical figure, you pronounce the body of such a stone figure/ sentence yet, connexion as the negation of the negation a pot, the rhetorical and not with the nature of with the a pot (then the negation pot, is only artificial negation and not the negation the real pot.)</p>
+<p>* that something you negation a pot the different front say, gWen mus"</p>
+<p>you answer have pot/ then the the refer before.</p>
+<p>production a pot, theie cannot be a con-</p>
+<p>Further, before the which the pot which does not exist with cause nection of exists, its which if you would give horns to a hare, because connecis, as the is no fault in our</p>
+<p>If you</p>
+<p>‘ there always mutual.</p>
+<p>say, case, tion is only an accidental one/ we object, because because the connexion connexion cannot even take place elements, of accidental for which one for with regard to two the other not the exists, exists demerits connexion the necessary, accidental that exist, either may for elements, of which does not take place take place but of which the one exists, the other does not elements, exist, does proved, that the effect exists not therefore either exist.</p>
+<p>The Upanishad now explains the nature before its production. death, by whom this (universe) was enveloped by the words:</p>
+<p>For created this mind, desiring voracity death.</p>
+<p>He went May</p>
+<p>From</p>
+<p>I have a soul.</p>
+<p>worshipping.</p>
+<p>him forth</p>
+<p>He then re-waters were produced. when worshipping, the</p>
+<p>\: To me, when worshipping, water (Ka) was [produced. flected fire obtained the name For the same reason of Arka.</p>
+<p>Happihim, who in this manner knows produced indeed ness for the nature of Arka.</p>
+<p>voracity— this</p>
+<p>4 ‘ Who</p>
+<p>The desire devour is* voracity.”* death then death. death, for voracity is the true definition</p>
+<p>HoW whose was nature enveloped.</p>
+<p>voracity, universe this</p>
+<p>The</p>
+<p>The</p>
+<p>“ For answer is death.” voracity death voracity known the word “ for” meaning of reason well for is, that [the who devour, kills according to his voracity the living desires</p>
+<p>Voracity</p>
+<p>Consequently death voracity; creatures.</p>
+<p>is represented its modification intelligence as a desire is a quality of the soul</p>
+<p>Hiranya</p>
+<p>Garbha, modification as intelligence, therefore this ids</p>
+<p>By this death was enveloped, as a pot is called death.</p>
+<p>this effect and other productions are enveloped by earth modification its mind ahovementioned death, by a lump.</p>
+<p>created the this specified, made the desire to create die productions, afterwards to be the so-called mind, capable to reflect on his creation, viz., the internal sense, which knowledge, is possessed ascertain with the faculty</p>
+<p>For what purpose did he create the mind and with other faculties. The answer</p>
+<p>‘‘May soul,” may, have the soul, its mind</p>
+<p>I have mind. modification as mind,</p>
+<p>Prajapati, possessed with the manifestation mind, having adored himself, said</p>
+<p>I have</p>
+<p>“From fiom Prajapati, “when succeeded.</p>
+<p>him,”</p>
+<p>worshipping, the</p>
+<p>“ were produced,”</p>
+<p>element whose waters,”</p>
+<p>the quality taste, embodied the parts devotion, that say, created this the sky and the other two elements, the water after the production of accords with the another passage the authority</p>
+<p>S'ruti, and the improbability reverse order the creation.</p>
+<p>reflected, when worshipping, (Archate) water (Ka) was produced then for me.”</p>
+<p>For the same reason, the death was called</p>
+<p>Arka</p>
+<p>Arka, its connection with the sacrifice of As’wamedha, obtained the fire, the name of Arka</p>
+<p>The for the second appellation of</p>
+<p>Arka.</p>
+<p>fire name</p>
+<p>Arka, as derived from Archana, which means to worship for one's welfare, or as derived from its connection with water, denotes</p>
+<p>To him who in this manner, as has been mentioned, quality fire. knows the nature of Arka, water, or happiness (the word Ka used for both)</p>
+<p>is indeed, of a certainty, produced (1.)</p>
+<p>* Vid.</p>
+<p>Air and fire,</p>
+<p>Taittareya Upanishad,</p>
+<p>The froth of the wafers, which waters are Arka.</p>
+<p>the was there, became consistent.</p>
+<p>This became the earth.</p>
+<p>' creation of this he became fatigued.</p>
+<p>The splendour, the the exudation of him, when he was fatigued, heated, was poured out as fire.</p>
+<p>Who</p>
+<p>The again called Arka?</p>
+<p>the waters are</p>
+<p>Arka.'" waters, the embodied part produced devotion, are</p>
+<p>Arka, the</p>
+<p>And in the waters from</p>
+<p>Arka or is said in the S’ruti fire.</p>
+<p>But they are not directly placed the fire.</p>
+<p>Arka, because called this</p>
+<p>And proper but not the water.</p>
+<p>the place describe the fire,</p>
+<p>44 The froth</p>
+<p>This is Arka, afterwards said:</p>
+<p>the also fire there,” like the cream of curdled milk, “ became which was waters, consistent; ”</p>
+<p>the froth of the waters, heated from within and without by the generative splendour, became consistent, “ became the earth.” The meaning mundane egg from sprung these waters the that</p>
+<p>44 On</p>
+<p>44 he,”</p>
+<p>this,” on the production forth.</p>
+<p>the earth, death,</p>
+<p>44 became fatigued for every body, Prajapati performance after the gets {fatigued, and is the great work of Prajapati to create work,</p>
+<p>What does it mean</p>
+<p>From the earth.</p>
+<p>got fatigued that the body when</p>
+<p>Prajapati, fatigued, heated, distressed, his creative splendour as exudation, his substance was poured out</p>
+<p>Praja-</p>
+<p>(who is throughout [splendour) within the egg, the the</p>
+<p>Biraj pati whr’e organism containing profirst-born, within himself the embodied ductions.</p>
+<p>the soul, said the first Smriti</p>
+<p>He made threefold, A’ditya as the third, Vayu as himself</p>
+<p>His the third.</p>
+<p>This [life parted eastern quarter threefold.</p>
+<p>The head.</p>
+<p>arms.</p>
+<p>the quarters either side are the Then western is {the tail, the quarters on either quarter his side are the thighs, the south and sky north the the flanks, atmosphere the back, the earth the breast.</p>
+<p>belly the, this This fire is placed in the waters for whatsoever one repairs,</p>
+<p>This results from the knowledge of the there placed. - wise. This Prajapati, when born, divided his own organism self, the</p>
+<p>How threefold?</p>
+<p>besides Agni and Vayu, all productions, threefold.</p>
+<p>number he made A'ditya as the third to complete the three &#36;</p>
+<p>Agni and A dilya, Vdyu as the third, and same manner, besides the according also besides Vayu and A’ditya, Agni as the third, their fill up tne number</p>
+<p>This Prajapati, the life power equal of three.</p>
+<p>in the world, was according divided threefold of every individual</p>
+<p>A’ditya, especially according to his</p>
+<p>Va&gt;u, and</p>
+<p>Agni, the nature own nature without giving the</p>
+<p>Vir&amp;j.</p>
+<p>death, nature with the ceremony</p>
+<p>Arka connection This first-born its fire, which purified according of the As’wamedha, this</p>
+<p>Viraj, fire symbol horse;</p>
+<p>under represented the also holy rite, origin, as above mentioned, is narrated for whole the said, for,</p>
+<p>“His</p>
+<p>Thus is his sacred eastern quaiter the origin. his praise.</p>
+<p>“ The quarters on being excellence. head,”</p>
+<p>both alike their either side,” viz., the quarters of Isa and of A’gneyi, “ are the arms.’ “ Then the western quarter of the part of the fire is the tail,” viz ., the</p>
+<p>“ The quarters on and loins, as being opposite to the front part. hip</p>
+<p>V&amp;yu</p>
+<p>“are the thighs,” being and the seasons, side,”</p>
+<p>viz either back;</p>
+<p>“south and north the flanks,”</p>
+<p>corners the the like</p>
+<p>“ The connexion with the two former quarters. being like their back, the atmosphere the belly, as in the former descripheaven the being alike by their position both tion; “this earth the breast,”</p>
+<p>“ Tiiis fire,”</p>
+<p>being like Prajdpati, or the fire as the sub-downwards.</p>
+<p>and of the other created beings, “ is placed in worlds stance the passage says thus are ail another the</p>
+<p>S’ruti the waters.”</p>
+<p>" For wheresover any body repairs, worlds within the waters. these</p>
+<p>Who?</p>
+<p>He who abode.</p>
+<p>is placed” there he gains his thus there he manner which knows descrbed the the the nature fire, fruit of his knowledge.</p>
+<p>is the placed in the waters</p>
+<p>; for this of me be produced.</p>
+<p>Let a second self desired: his mind he created speech, created union, viz., the devourer,</p>
+<p>The seed which there sprang forth, became the year. death. For the year was not before him</p>
+<p>; he was conceived the for</p>
+<p>After the time, which space of such time.</p>
+<p>is contained with-</p>
+<p>When* he was in the space of a year, he created him.</p>
+<p>born, opened mouth</p>
+<p>Thus agafnst him* his cried.</p>
+<p>vvaF speech produced.</p>
+<p>who?</p>
+<p>Death.</p>
+<p>himself, according to the desired’' successive order and creation the water the other elements, created himself within the egg, as the Virdj, as</p>
+<p>Agni, containing the made organism productions.</p>
+<p>also himself threefold, as all</p>
+<p>How</p>
+<p>The answer was was his activity, while he created said. is; “He,”</p>
+<p>What?</p>
+<p>“desired,”</p>
+<p>second self of me,”</p>
+<p>death,</p>
+<p>Let</p>
+<p>I am a body, “ be produced.” body,, by which possessed with Having thus desired, he created* by his before created mind, speech three Vddas speech</p>
+<p>; he created the union of representing the speech with the mind, that mind is to say, he reflected in</p>
+<p>Ins the</p>
+<p>Who</p>
+<p>? Death, creation the three</p>
+<p>V&lt;&#36;das in their sucessive order. represented by voracity, as is represented by the desire is said death to devour. This is'here repeated, inorder that it be not connected with</p>
+<p>“ The seed both of knowledge and seed,”</p>
+<p>generative another.</p>
+<p>the</p>
+<p>Prajdpati, the first emcause productions of ceremonies, the all bodied which perceived by his contemplation of the soul</p>
+<p>(seed</p>
+<p>“ which there,” in that union, “sprung forth, became” (being Vedas, form conceived egg, had entered with this the after which he had created in accordance with generative seed water, the its (the water’s) production in a former birth) “ the his recollection means,</p>
+<p>This framer period, called a year.”</p>
+<p>Prajapati, the the</p>
+<p>“ For became the year was not before him,” before the year. year,</p>
+<p>As long as Praj&amp;pati, the framer of the annual period.</p>
+<p>duration the so long a time was Prajdpati, the framer of the annual year</p>
+<p>What period, conceived.</p>
+<p>did completion of after the this</p>
+<p>“ He created him,”—which means, he broke the egg.</p>
+<p>When time first embodied soul, was thus born, death in accordthe babe fire, the voracity, “ opened his mouth against him” to devour ance with his him, upon which the babe, according to his natural ignorance, afraid</p>
+<p>“ Thus and was speech produced’</p>
+<p>sound speech cried.</p>
+<p>the produced.</p>
+<p>He reflected</p>
+<p>1 kill him, have only</p>
+<p>I shall food.</p>
+<p>little this ^reflection he created by that word in union with that the Sama whatsoever, the</p>
+<p>Rig, the</p>
+<p>Yajur, this “soul all Vedas, the metres, the sacrifices, mankind, the animals.</p>
+<p>devour had resolved that he created ii&gt; this all manner;</p>
+<p>for he eats all, therefore he has the name of Aditi.</p>
+<p>whole this whole universe the eater universe, this</p>
+<p>He, who thus knows him in his nature is his food.</p>
+<p>Aditi, will obtain the reward of this knowledge.</p>
+<p>‘ f He reflected "</p>
+<p>When death saw the terrified babe crying in such . a manner, he reflected</p>
+<p>If I,” however desirous eatiig, kill any time this babe,</p>
+<p>“ I shall have only food/'</p>
+<p>this refleclittle for much tion he abstained from eating him food required for eating long time, not a for by eating this boy, there will be little Only little food, as by the eating of the want seed there will having thus reflected on the necessity of abundant food,</p>
+<p>After corn. he created by the union before-mentioned speech the threefold mind, the whole moveable and immoveable uniwith the the soul, verse, “ all this whatsoever, r vi£. the</p>
+<p>Yajur, Sama Vedas,</p>
+<p>Rig, the</p>
+<p>Viz. the Gavatri and others, the three kinds of Mantras seven meters, which are the body parts the the</p>
+<p>Stotra with</p>
+<p>Sastra, their and other metres, the sacrifices to be performed by Mantras, Gayatri mankind, as the performer of sacrifices, and all the wild and domestic</p>
+<p>“ How animals, necessary for the performance of the sacrifices. possible, that he created by the threefold speech union with its the Rig and the other Vedas when it was said before, that mind, the is no</p>
+<p>The he created them in this manner ?”</p>
+<p>There fault this.</p>
+<p>mind the three Vedas, does not exist as union which has with the manifested, and the creation the manifestation the existing Vedas ceremonies.</p>
+<p>Prajapati, being application their thus aware of the increase of food, “ resolved devour that all had actions, the cause of actions and tiie effects of created,”</p>
+<p>the all because</p>
+<p>Death he eats all therefore called</p>
+<p>Aditi, for actions.</p>
+<p>is derived from Atti, he eats.—Thus</p>
+<p>Mantra: Aditi, said “ Aditi the atmosphere, he is mother and father.”</p>
+<p>the sky, He is the devourer of the whole world, considered his food, being otherwise there would be a contradiction the universal soul for no individual can be the eater of</p>
+<p>Therefore the universe.</p>
+<p>“ This whole the universal soul.</p>
+<p>universe</p>
+<p>Therefore his food.’ if is consistent that all becomes his food, benause he, as the universal soul, isrthe eater,—he who in the aforesaid manner knows this state this state, according to which he</p>
+<p>Prajapati, death,</p>
+<p>Aditi, viz. eats every thing will have such a reward. (5)</p>
+<p>\: Let me perform desired again the great sacrifice.</p>
+<p>When became performed penance.</p>
+<p>fatigued.</p>
+<p>when was glory and had performed fatigued, penance, power departed.</p>
+<p>glory, power when</p>
+<p>Life therefore, life had departed from body, body assumed a swollen his his</p>
+<p>; there was yet mind within his body. appearance</p>
+<p>He desired,” this is said for the purpose to give the description</p>
+<p>“ Let me perform again the and horse the horse-sacrifice.</p>
+<p>the</p>
+<p>The word again refers to his former birth great</p>
+<p>Prajftsacrifice.” pati made the saciifice of</p>
+<p>With former horse his birth.</p>
+<p>this</p>
+<p>[commencement he came again fat the present recollection the</p>
+<p>Being impressed with the “recollection ceremonies, (valpa* the and reward horse sacrifice, he desired the performer the the “ Let me again perform the great sacrifice,”</p>
+<p>and had thus after became great work, fatigued like all other people. desired the “ He performed penance.”</p>
+<p>When when was had fatigued, in the former description ,f glory and power pe» formed penance,</p>
+<p>The explanation of the words glory and power given departed.</p>
+<p>Upanishad the organs sen^e, are glory, the itself;</p>
+<p>viz.</p>
+<p>life, means them renown as being the cause of the glory, for</p>
+<p>In the same manner body;</p>
+<p>is power gained.</p>
+<p>for this life</p>
+<p>Therefore the organs glory, no power extinguished, possible.</p>
+<p>and of sense are like glory and power in this body thus glory that</p>
+<p>When the organs of sense power from his body.</p>
+<p>departed life the cause of glory and power, had departed from the body</p>
+<p>Praja-</p>
+<p>; and was unpurified.</p>
+<p>the appearance of turgesence presented pati, “There was yet mind in his body/ although deserted by Praj&amp;pati, periods, from</p>
+<p>Kalpa, a renovation of the universe, one of the great the renovation to the destruction of the world,</p>
+<p>Vide the mind dwells on a beloved object, however same manner the it may be.</p>
+<p>When he thus remained in the body as mind, what« distant did he do this my</p>
+<p>Let me have a body be</p>
+<p>\: Let desired pure.</p>
+<p>Hence became a horse, because this body.</p>
+<p>this self</p>
+<p>And because became swollen.</p>
+<p>it became therefore the pure, name</p>
+<p>He, who ceremony gained the As’wamedha.</p>
+<p>the thus knows the As’wamedha, knows also him.</p>
+<p>He knows the As’wamedha, who knows him in this manner. Having unrestrained, considered himself the left own</p>
+<p>After a year he slaughtered horse.</p>
+<p>sake, it for his gave'up animals the the gods.</p>
+<p>Therefore they slaughter the purified animal, representing in its nature as Prajapati all</p>
+<p>As'wamedha who</p>
+<p>His body the deities.</p>
+<p>shines.</p>
+<p>These worlds are parts of the</p>
+<p>This</p>
+<p>Arka.</p>
+<p>year.</p>
+<p>his fire self. They in such a manner are Arka and As’wamedha. They</p>
+<p>He thus conquers are again one divinity, death.</p>
+<p>second the</p>
+<p>Death does not obtain him.</p>
+<p>Death becomes death.</p>
+<p>his soul. He becomes one of those deities.</p>
+<p>“ He desired,”</p>
+<p>“ Let this my body</p>
+<p>The answer</p>
+<p>What?</p>
+<p>let me</p>
+<p>** Let me have a self,”</p>
+<p>have pure,” worthy of the sacrifice.</p>
+<p>“ Because this,”</p>
+<p>Thus body he entered this body.</p>
+<p>body.”</p>
+<p>this this body by my separation and power, from glory destitute it became a horse (As’wa) became</p>
+<p>(Aswad)</p>
+<p>reason swollen for this Hence the name of horse (As’wa)</p>
+<p>is evidently intended for the praise</p>
+<p>“ because ” that which was ceremony.</p>
+<p>Further</p>
+<p>Praj&amp;pati this before impure (Amedhya) without glory and power, his entering again “ became pure ” (Medhya,)worthy of sacrifice,</p>
+<p>“ therefore ”</p>
+<p>the name</p>
+<p>As’wamedha obtained the name of ceremony bearing the As’wamedha</p>
+<p>; for the nature of the sacrifice is to have ceremonies, performer and</p>
+<p>This</p>
+<p>That the horse, by</p>
+<p>Prajapati.</p>
+<p>like effects. which the accomplished, represent</p>
+<p>Prajapati, sacrifice<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">2</a></sup></p>
+<p>44 He knows the As’wamedha/' is The present passage, however commenced, in order that the worship of horse, the sacrificial emblem and it has been described,</p>
+<p>Prajapati also of the fire, as both of which are equal as being the sacrificejfand should effect,</p>
+<p>This view obtained first, because in the former pasestablished. sage no verb, enjoining the action, is met with, and secondly because</p>
+<p>“ He knows the rite (of the As watnedha) requires such a verb.* the As’wamedlia, who knows him,’' viz. the hoFse and Arka in nature his as fire, in this manner, he knows the As’wamedha, none beside, which</p>
+<p>The means, known should manner.</p>
+<p>that therefore this Upanishad now why</p>
+<p>Prajdpati under the explains, represented</p>
+<p>4 Let me</p>
+<p>When ^symbol of an animal.</p>
+<p>Prajaoati hhd desired again and had represented himself under the perform the great sacrifice,’ emblem of a sacrificial animal, he considered horse himself the which he left unrestrained without the completion</p>
+<p>After viz.</p>
+<p>rein.</p>
+<p>his own sake,”</p>
+<p>slaughtered by his nature as year, for</p>
+<p>“ He gave up the animals,” all Prajapati representing all deities.</p>
+<p>the other animals, wild and domestic, according to the deities which they represent, “ to the gods.”</p>
+<p>Because</p>
+<p>Prajdpati considered himself</p>
+<p>44 therefore ” any other person, who, according the horse, the manner the emblem of an under forementioned represents himself</p>
+<p>Let me animal, of the sacrificial horse, will thus think the deities, being purified, slaughtered, be the divinity presentative all</p>
+<p>Let the other wild and domestic animals, according to the of myself. deities of which they are symbols, be slaughtered for the other divinities which are my parts.”</p>
+<p>In accordance with this, the priests slaughanimal which ter at present the purified nature</p>
+<p>Prajapati its</p>
+<p>44 He who</p>
+<p>As’wamedha represents the shines.”</p>
+<p>all deities. who is thus the sacrifice which is performed by the means of animals,</p>
+<p>44 He reward, in the words described the also visible is the<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">3</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">4</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">5</a></sup> who manifests the world by</p>
+<p>“ His body,”</p>
+<p>his splendour.</p>
+<p>the viz.</p>
+<p>of him who body the same time the reward and the sacrifice, “ is the year," because his revolution performed within year.* And because the sacrifice which him, represents only performed by means of fire,^the reward symbol described the the</p>
+<p>This terrestrial sacrifice.</p>
+<p>fire. Arka, cause of performing is the the il These</p>
+<p>“ are worlds/'</p>
+<p>these worlds, sacrifice, three parts his when self/' of the bod)</p>
+<p>of this Arka, which applied called</p>
+<p>Chili,</p>
+<p>Thus</p>
+<p>“ Elis it was before said the eastern quarter/’* sacrifice.</p>
+<p>“They/' the fire and A’ditya,</p>
+<p>“in such a maimer/* as are etc.</p>
+<p>they described, “are Arka and As'wam6dha," the sacrifice and the reward. Arka, the as the visible action, is therefore described terrestrial fire,</p>
+<p>And is accomplished as like the sacrifice, since the sacrifice fire. because reward the</p>
+<p>(Savitri)</p>
+<p>the effect of the sacrifice, it (the re-is described by the emblem</p>
+<p>Therefore ward)</p>
+<p>the sacrifice.</p>
+<p>“ They/' cause the effect, sacrifice is the As’wamedha.</p>
+<p>A'ditya said,</p>
+<p>“ are and reward, Agni and Adilya,</p>
+<p>Qne divinity. "f again</p>
+<p>This</p>
+<p>Being be was divided to correspond to the before one, death.</p>
+<p>also division into sacrifice, performer and was said effect,</p>
+<p>He becomes time, when again the divided himself threefold." the ceremonies are accomplished, one divinity, viz, death representing</p>
+<p>Whosoever again knows him, the As’wamedha, death as the reward.</p>
+<p>\:— I am thus death, the As'wamedha, one manner one deity this is gained by me as being the state of this and the horse like deity the fire,—“ he conquers the second death," that is to say, once having died, he is not born ag^n for the second</p>
+<p>Doubling death.</p>
+<p>whether still,not get him again, would although conquered, death, it is said</p>
+<p>Why</p>
+<p>“ Death becomes “ Death does not obtain him."</p>
+<p>his soul,"</p>
+<p>who knows death in this manner.</p>
+<p>Or death being him the soul thus the reward, “ he becomes one</p>
+<p>This those deities.</p>
+<p>his reward.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">6</a></sup></p>
+<p>Third Brahmana Udgitha* Brahmana rTwofold indeed</p>
+<p>Prajapati, the gods and is the offspring of the demons.f</p>
+<p>Therefore the gods are thus few in number, the demons many.</p>
+<p>They rivalled in these worlds.</p>
+<p>The gods of a now spoke.</p>
+<p>Let overcome truth this sacrifice the demons by the Udgitha.</p>
+<p>“ Two-fold indeed</p>
+<p>What connexion the words;</p>
+<p>the is the</p>
+<p>The highest reward ceremonial works, offspring of</p>
+<p>Prajapati accompanied knowledge, has been mentioned, viz., the state of with</p>
+<p>As’wamedha.</p>
+<p>the Udgitha death reward</p>
+<p>Therefore the the Br&amp;hmana is now commenced to expound, from whence} the origin of ceremonial works and knowledge which lead state identical with death, is derived.</p>
+<p>4 The state of death has been before declared it should be said the beforementioned knowledge and ceremonies.</p>
+<p>reward the Now knowledge it will be asserted, that the reward and the the</p>
+<p>Udgitha to overcome the condition of ceremonies the death. Therefore, since the reward is of no use to is different, explain the the former ceremonies and knowledge.’ origin of answer, there for as the reward of fault in this the is the condition of Agni or A’ditya, same Udgitha reward the has been mentioned for the former ceremonies and knowledge which</p>
+<p>* The Udgitha. a part oi the Sama</p>
+<p>Veda</p>
+<p>(se cond chapter)</p>
+<p>is a kind syll^ple Om, which the commencing of song, with the mystic priest called Udgata, sings at the Soma Ydga.</p>
+<p>The Soma Yaga the general name for seven distinct rites, viz., Agni Stoma, Atyagni Stoma,</p>
+<p>Ukthya, where the Soma, or moon</p>
+<p>Vdjapea and</p>
+<p>Aptoryaina, Shorasi,</p>
+<p>Atiratra is offered. 6th Chap, of A’swalayana’s Sutras. plant juice the commencement f T he same narrative, which here is given at to show ppwer of</p>
+<p>Udgitha life and its unity with the supreme the the soul, occurs in the Chandogya Upanishad, first Adhyaya, first Prapathaka where it fs also used as an introduction to the Udgitha.</p>
+<p>knowledge</p>
+<p>% This source of all ceremonies and the all-pervading this Brahmana. life, as described in the As’wamedha, performed reward either symbolically, in reality.</p>
+<p><em>Scan pages 26–37 of the <a href="https://archive.org/details/in.ernet.dli.2015.20822">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p26-1">
+<p>Negation or privation is of two sorts,</p>
+<p>universal and</p>
+<p>mutual.</p>
+<p>Uni-</p>
+<p>comprehends versal negation</p>
+<p>three</p>
+<p>species, antecedent, emergent and Antecedent privation</p>
+<p>which absolute.</p>
+<p>is present negation</p>
+<p>of that time</p>
+<p>Emergent future</p>
+<p>negation is destruction, or cessation of will an effect* Absolute negation extends</p>
+<p>through</p>
+<p>times,</p>
+<p>past,</p>
+<p>present,</p>
+<p>alt and</p>
+<p>Mutual future.</p>
+<p>privation</p>
+<p>is difference.</p>
+<p>is reciprocal negation of identity, essence, lor</p>
+<p>(Col. M. E, Vol,</p>
+<p>respective</p>
+<p>peculiarity.</p>
+<p>I, pp, 288, 289.)&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>The dawn evident from the words of</p>
+<p>is the head of</p>
+<p>the S’ruti</p>
+<p>the sacrificial hoise,” etc.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Who</p>
+<p>He who “ shines,” As’hwamedha.”</p>
+<p>(the</p>
+<p>sun)</p>
+<p>viz.</p>
+<p>Savitri&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>A’nanda Giri supplies here the</p>
+<p>defect</p>
+<p>the argument</p>
+<p>says</p>
+<p>for,</p>
+<p>been</p>
+<p>mentioned</p>
+<p>verb</p>
+<p>enjoining the</p>
+<p>has</p>
+<p>action,</p>
+<p>the</p>
+<p>former&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>He who</p>
+<p>knows the nature of Aditi.’</p>
+<p>The rite passage by</p>
+<p>the words</p>
+<p>established, he</p>
+<p>which is by</p>
+<p>this</p>
+<p>continues,</p>
+<p>however, or action</p>
+<p>refers ‘'only to a worship of secondary order</p>
+<p>; here on the ^contrary,</p>
+<p>the</p>
+<p>rule of the chief worship established,&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>The sacrifice is also performed in the space of a year, Life, according to A’nanda Giri. Savitri and Arka (sun and fire.)&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="first-chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. First Chapter">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. First Chapter
+</div>
+</div>
+</a>
+<a href="third-brahmana.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. Third Brahmana">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. Third Brahmana
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

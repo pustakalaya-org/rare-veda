@@ -1,0 +1,925 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-20730-text/introduction.html">
+<link rel="prev" href="rig-veda-samhita.html">
+<link rel="next" href="rig-veda-samhita-first-ashtaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rig-veda Samhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rig-veda-samhita.html" class="md-nav__link">
+<span class="md-ellipsis">
+Rig-Veda Samhita
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="rig-veda-samhita-first-ashtaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Rig-Veda Samhita. First Ashtaka
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Second Adhyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Third Adhyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Fourth Adhyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Fifth Adhyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Sixth Adhyaya
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>most important, record of the religion the</p>
+<p>Uitutions of the Aryans, is the V^da.</p>
+<p>{rom the Samskrit root Vid to know, means th6</p>
+<p>It, also, means the knowledge which t of knov. ledge.</p>
+<p>evidence its truth,—that contains, within for itself, some word means</p>
+<p>Revelation.</p>
+<p>cases the th6</p>
+<p>Vidyds the eighteen or sciences of the entire learning, it generally refers to the four sacred works Hindus.</p>
+<p>But of the Hindus, viz., the R/M, or Kig-vdda</p>
+<p>Yajushy the</p>
+<p>Sdman, or Sdma-vida and</p>
+<p>Vajur-^v^da</p>
+<p>; the the</p>
+<p>Many passages,—found in Atharv&amp;n, or Atharva-veda. the scriptural writings of the Hindus, and some, the Vidds themselves,—limit the number to three. The fourth or Atharva*vSda, which borrows from the RfcA, freely is considered as a supplement to the other three.</p>
+<p>The derived from</p>
+<p>'Kig-vida, root rich to laud, oc^cafions when encomiastic to be read on intended prayers and hymns</p>
+<p>Elemental the are pre-</p>
+<p>Deities scribed by the Law the Yajush</p>
+<p>( Yaj sacrifice) deals sacrifices, and and principally with consists oblations be performed of prayers adapted for certain rites of, the Moon, and hymns and and change the</p>
+<p>Full,</p>
+<p>The Sdmadirections regarding oblations to the Manes. vidA nothing but of the composed, recast</p>
+<p>RiVA, of the same hymns, with very few exceptions, brokerf and arranged newly for being chanted on into parts</p>
+<p>The</p>
+<p>Atharm-wida, ceremonial which occasions. decidedly of a later origin, consists of hymns and incanof which greater part the tations, inte destruction and perdition of enemies.</p>
+<p>Vidas</p>
+<p>According the tradition, had itself taken which place creation</p>
+<p>They, laws of the pre-existing</p>
+<p>According to some lege a scattered form.</p>
+<p>it was after many a and entirely lost,</p>
+<p>Sage arranged them and gave ^ishi in which they are now</p>
+<p>This arrang^Vnt knowji.</p>
+<p>nrr-</p>
+<p>Editor the name of</p>
+<p>‘ Arranger.’ cured the</p>
+<p>Vyasa, or have</p>
+<p>Second said flourished the is, he who and hence his surname Divaipdyanay that</p>
+<p>.Second Age, or VugUy of the World. belongs to the number</p>
+<p>Sages him helped of learned labour.</p>
+<p>his had divided the whole of the fragments of the After Vidas into four parts, he taught them severally four</p>
+<p>Paila learnt the</p>
+<p>\: Vais’amdifferent pupils.</p>
+<p>Kig-7&gt;ida the Sdman was taught p^yana,</p>
+<p>Yajur-vidUy the whilst</p>
+<p>Atharvdn to Sumantu and the</p>
+<p>Jaimini, time, four Sago made some however, the pupils those arrangement the the several alterations in original which had been handed down to them, and they Vidas</p>
+<p>' chools which thereby became</p>
+<p>Founders the different are called the S'dkhds,</p>
+<p>Each of these</p>
+<p>Vidas, is divided into two parts, viz.^ aggregate assemblage of the prayers, SathkitaSy the hymns and the liturgic formulae of which comthey are posed, and the Brdhrnands containing precepts which inculcate religious duties and maxims which explain these precepts and arguments relating to theology.</p>
+<p>According to the Brahmanical writers, the Vida consists of two component parts called the Mantra and the Brdhmana the hymns being the and fonnul?!</p>
+<p>collected the first Samhitd^ and the second contains rules applicafor the the Mantyds, the performance of tion directions for Vedic of hymns to be repeated and rites citations such occasions.</p>
+<p>The Upani.shadds. or gnostic porthe also comprehended tions of the</p>
+<p>Vedds^ are under the Brdhmands,</p>
+<p>Connect^^d with the Vddds are the treatises on Grammar,</p>
+<p>Astronomy,</p>
+<p>Intonation,</p>
+<p>Prosody,</p>
+<p>Ritual, and meaning the of obsolete words, designated as the Vedangds, or the Auxiliaries of the Vedas.</p>
+<p>They do not constitute portions</p>
+<p>Veda the but are suppleitself, mentary to</p>
+<p>Besides these, there</p>
+<p>Prdtis'akhvds are or treatises on the Grammar of the Veda, and the Suteas or Aphorisms inculcating and describing its practices.</p>
+<p>There are various accounts to be found in the scriptural writings of the FJindus, regarding the origin of the Vedas.</p>
+<p>the ninth verse</p>
+<p>Purusha-Sukta of the the</p>
+<p>V^i^-vida the three</p>
+<p>Vddds are to have been said produced from the mystical</p>
+<p>Purusha.</p>
+<p>victim Atharva-vcdii</p>
+<p>Texts X.</p>
+<p>7, 14 refer to that subject. here simply give the translation.</p>
+<p>“ Declare, who is that from whom they cut off the RzcA-Verses, from Skambha, whom they scraped off the Yajush, of whom the Sdman* Verses arc the hairs, and the</p>
+<p>Verses</p>
+<p>Atkarvdn of the and A nairas the mouth.</p>
+<p>The following account occurs</p>
+<p>\:—“ P'rom them in the S'atapatha Brdhmana heated produced,—the the three</p>
+<p>Vddds were</p>
+<p>Kig-vdda from Agni (Fire)</p>
+<p>the Yajur^veda, from</p>
+<p>Viyu</p>
+<p>(Wind)</p>
+<p>; and the</p>
+<p>Sdma-vSda, from</p>
+<p>S’uryya</p>
+<p>(the similar account the Chhdndogya^Upamshad.</p>
+<p>also found The same origin is, also, assigned to the Vedas the</p>
+<p>Hindu great</p>
+<p>Lawgiver Manu.</p>
+<p>a Commen-</p>
+<p>MedhAtithi, later on Manu, however, explains this passage a more rationalistic ivay by remarking that the Kig-veda openrs the yujt^r-vtda with om w a hymn</p>
+<p>Fire, and with atapatha-Br&amp;hmaua which air is mentioned/^</p>
+<p>In the</p>
+<p>The</p>
+<p>Vddds with three arc said identifiable Speech, Mind and Breath.’’</p>
+<p>The</p>
+<p>Rig-veda^ is admitted on al! hands, is the the mode and the</p>
+<p>Vedas, of worship, earliest all this Vdda inculcate, we which the SUktas of doubt not,</p>
+<p>It comprises highly to the reader. will interesting mainly and former are prayer praise the offerings, libations—^clarified butter poured on fire, and oblations and the fermented juice of the Soma-V^X);i presented in</p>
+<p>The ceremony of Vedic the Deities invoked. ladles worship takes place in the house the worshipper, in and in which a room purpose for the appropriated sacred fire b</p>
+<p>The worship perpetually maintained. purely domestic, for there is no mention, in the Rig^ved^i any any a public place of temple reference</p>
+<p>The</p>
+<p>Yajamine.</p>
+<p>does worshipper, net worship.</p>
+<p>pan the ceremony, any personal take necessarily and a number sr ja limes seven officiating engaged and sometimes performing are sijtteen, and ceremonial reciting prayers different rites from some hymns that animal hymns.</p>
+<p>appears also victims were offered on particular occasions.</p>
+<p>Each</p>
+<p>Sikta of prayer and praise, and desconsists cribes the power, the vastness, the generosity, the goodness, and even the personal beauty, of the Deity invoked. The also implores him to confer blessings on the priest person who has undertaken the celebration the cere-^ mony.</p>
+<p>These blessings generally partake of the nature temporal and personal such nature, wealth, cattle, cows, horses and protection ioodj children, lifej occasiorral references to a</p>
+<p>There are enemies. against</p>
+<p>But the and happiness.</p>
+<p>future hope immortality immortality of the Deities is always recognized as well as its attainment by human beings. the possibility of m*ral benefits, surb as hatred of they seek some cases sin, but the main objects of abhorrence and untruth the prayers being temporal and physical benefits.</p>
+<p>The Deities, to whom prayers and praises are</p>
+<p>Kig-veda, are generally different fronr the dressed</p>
+<p>The heroic poems and</p>
+<p>Pur^nis.</p>
+<p>the the those of Mah&amp;deva, of Durg&amp;, of</p>
+<p>Klli, or of names</p>
+<p>S’iva,</p>
+<p>The chief the Rig-v^da.</p>
+<p>Deities Rima, never occur in</p>
+<p>The former describes the three and are Agni</p>
+<p>Indra.</p>
+<p>exists on aspects of the Element of Fire</p>
+<p>1st., earth, not for cooking and purposes, but as the sacred life, and the vivifying heat of digestion and of principle the atmosphere in exists of vegetation</p>
+<p>; 2nd., it i^ipears ia the and jrd., of lightning shape the sun, the dawn and the planetary light, the heavens, and</p>
+<p>Sun acknowledged</p>
+<p>Although the bodies.</p>
+<p>all nrovable and imsoul of the</p>
+<p>Divinity, lauded still be does not occupy that prominent movable beings,</p>
+<p>Vaidik liturgy as he does in that of the the position regarded a£&gt; the principally</p>
+<p>Persians. ancient and his manifestations of Fire representative celestial are known as the A'dityas.</p>
+<p>various functions and offices</p>
+<p>Agni attributed</p>
+<p>As the Fire of Sacrifice he conveys by the Vedic Rishis.</p>
+<p>of men to the the offerings and invocations celestials the Hetn, or priest, who invites the Deities to the be is</p>
+<p>; he is the Purohita, or the family priest, who ccfemony</p>
+<p>Yajamdna.</p>
+<p>behalf performs the rite is^immortal, gifted with infinite povrer Divinity</p>
+<p>He has the perpetual youth.</p>
+<p>and cnjoyin^^ splendour, cattle, health and power grantinc;</p>
+<p>riches, food, life is, sometimes, mentioned under various appellations^ beint^ identified with Yama, Varuna,</p>
+<p>Mitra, and the Sun. He. is, again, mentioned as the first x^figirds, who, in the and the Purdnds is a patriarch well ViddSy</p>
+<p>The myth of Augiras however,</p>
+<p>Vedic has, Rtski.</p>
+<p>It appears that this priestly family special significance. dr school either introduced Fire-Worship or organized in various forms.</p>
+<p>Vedds as a personification regarded</p>
+<p>Indra the of the phenomenon of the Firmament capable of sending was down</p>
+<p>Rain necessary particularly rain* agricultural people like the Vedic Hindus, and, therefore^</p>
+<p>The Clouds are Indra was deified.</p>
+<p>described being part with watery stores and unwilling their</p>
+<p>Indra</p>
+<p>The Cloud is perthem with attacks his thunderbolt.</p>
+<p>or Vritra, and as Ahi described sonified fighting</p>
+<p>This merely with</p>
+<p>Indra, allegory describing sending down power</p>
+<p>Indra the the lalu for</p>
+<p>The allegorical behoof of humanity.</p>
+<p>char^^efer this Vedic myth is lost sight of in the</p>
+<p>Pufdrtd:, anb</p>
+<p>Vrifra a real personage, the King of becomes the wiio combats with the King of the Celestials.</p>
+<p>For his combat, ing with the</p>
+<p>Clouds, Indra is specially described, in the Silktasj as the Martial Deity, the giver victory to his of the enemies of religious and destroyer the votaries</p>
+<p>Like Agni he also confers riches and temrites.</p>
+<p>other poral blessings on his worshippers.</p>
+<p>The Sun, Suryya, or a much occupies</p>
+<p>Savitri, less prominent place the</p>
+<p>Vaidik the liturgy.</p>
+<p>first ‘book the have</p>
+<p>Ri^^-veda only</p>
+<p>Siiktas three addressed to him individually, but they do not describe</p>
+<p>Agni and Indra more</p>
+<p>Like supremacy.</p>
+<p>strikingly his blessings on his worshippers. he, too, bestows temporal quickly is described as the source coursing light between heaven and earth, in a car drawn by the seven days of the week.</p>
+<p>A number of is, also, mentioned lesser Divinities subordinate to Indra and Agni. The Maruts or Winds are or Wind associated with the Firmament.</p>
+<p>Vfiyu is, also, mentioned as a Divinity but always association with</p>
+<p>The Maruts are frequently addressed Indra.</p>
+<p>the</p>
+<p>They are called the tendants of sons</p>
+<p>Indra.</p>
+<p>Pris'ni and also Rudras, or sons of Rudra.</p>
+<p>This the</p>
+<p>Earth, and simple metaphor expressing, as Professor is a pure wind upon the action holds, fire.</p>
+<p>vMa that they were furthermore, described the but became immortal by worshipping originally mortal, Agni.</p>
+<p>The A 'dityas, or the lesser Suns, are described as the sons of Aditi, who is known as the Mother of the Celestiab and idetitified with the Earth. There is no separate hymn mentioned taking to Vishnu, but he</p>
+<p>Trivikrama,</p>
+<p>Mitra is never addressed alone three steps or paces. appears amongst the Vis'wad^vas, is associated with Varuna and Aryyamdn.</p>
+<p>He presides day, and over the in combination with</p>
+<p>Varuna</p>
+<p>Varuna, dispenses water.</p>
+<p>very commonly called presides over night, and the is another name Raja^ or King.</p>
+<p>Pushdn</p>
+<p>A^ditya of the</p>
+<p>Sun, presiding over the or the</p>
+<p>His protection is earth. solicited on a journey, particularly against robbers.</p>
+<p>The two A'swins are described</p>
+<p>They demigods. are mentioned in the later mythology as the sons of thp Sun, legend but such occurs the</p>
+<p>^ig-vida. They arc, however, in one described, having place,</p>
+<p>This merely shows their Mother.</p>
+<p>sea {Sindhu)</p>
+<p>for thf* their identity with the Sun and Moon which apparently</p>
+<p>They ocean.</p>
+<p>are described the out the rise</p>
+<p>They are known as destroyers of enemies and diseases. the physicians of the celestials.</p>
+<p>the hymns the '^ig-vida are thus that find three Deities,*—Agni or Fire, Indra or addressed the it may be the Firmament, and the Sun.</p>
+<p>that said only two</p>
+<p>Deities, for the Sun is only a manithere are the Daivata-Kdndam</p>
+<p>Ydksha, festation of</p>
+<p>Fire. flis Nirukta^ asserts that there are three the</p>
+<p>Vi^da</p>
+<p>Agni on the earth;</p>
+<p>VA.yu, or Indra in the sky, divinities:</p>
+<p>of each of whom there are many and Suryya in heaven appellations expressive of his greatness and of the variety</p>
+<p>Y^ksha further asserts the that his functions.</p>
+<p>^‘all but parts of one dtmatiy or soul, subservient Deities are through the praises the his diversification</p>
+<p>The Anukraand variety his attributes.’’ frtensity and goes there but 9nanikd affirms that further, One</p>
+<p>Great</p>
+<p>Souly quoting support</p>
+<p>Deity^ the doctrine, a passage which applies only to the Sun, this who is there called</p>
+<p>“ the Soul moves that immovable.”</p>
+<p>Thus we see that in invoking the different phenomena &lt;s{ nature^ the Vedk Aryans had evidently view the Supreme</p>
+<p>Energy them underlying not the all. rain or the lightning that is worshipped, but the Deity or</p>
+<p>Fdwer them the</p>
+<p>Divine and that</p>
+<p>Divine rules this Power is designated by the Vedic Rishis as Parjanya.</p>
+<p>The fire, that we see before us and which useful to the people, is not the Deity who is invoked by the Rishis—but the</p>
+<p>Power which</p>
+<p>Divine is designated by them as Agni, bursU forth wood when the</p>
+<p>(root churned ts thus clear that the with a stick/'</p>
+<p>fire the Vedic Aryans not merely</p>
+<p>W(^rship the natural did</p>
+<p>Lnergy underlyirig- them alh which ph(*nomena, but the they denominated by such</p>
+<p>Suryya, various name'-,</p>
+<p>'I'o them eithi r</p>
+<p>Agni,</p>
+<p>Tndra Agni, Indra, only, vie. or wSuryya. or all of them, together with the other Flowers complete the</p>
+<p>God.</p>
+<p>Nature, not did co’^'ception Nor was any of them regarded by them as the Supreme Ruler</p>
+<p>Universe,</p>
+<p>Omniscient and the</p>
+<p>Omnipotent.</p>
+<p>represented merely the 7'hey various</p>
+<p>Energies of the All-Powerful Providence manifested to humanity through diverse natural phenomena.</p>
+<p>The</p>
+<p>Kig-v^da throws a considerable upon the light</p>
+<p>The social and political condition of the then</p>
+<p>FFindus. following observations, made by that eminent and erudite scholar F^rofessor H.</p>
+<p>Ff. Wilson, will give a sufficient idea to the reader.</p>
+<p>a favourite notion with some eminent been has scholars, that the Flindus, at the period composithe hymns, were a nomadic and pastoral people.</p>
+<p>of the tion seems upon This opinion rest solely the frequent and for horses and cattle which solicitations for food, hymns, and are found unsupported by any the more positive statements.</p>
+<p>That the</p>
+<p>Hindus were not 'Aonads, s eVvdent ttonx tW repeated au?dons to tTs.ed</p>
+<p>; and we can scarcely dwellings, and villages, and towns suppose them to have been in this behind respect their of whose numerous ovei throw barbarian enemies, the spoken pastoral people they often cities some might have been extent</p>
+<p>; but they w'ere, also, still greater degree, an agricultural perhaps, and, is evidenced by their supplications for abundpeople, as ant rain and for the and the earth, the fertility mention agricultural* products, particularly barley. They were manufacturing people the for art the carpenter, and the fabricalabours weaving, the and of golden iron mail, are alluded to and, tion more what remarkable, they wer« a maritime and mercantile people.</p>
+<p>Not only are the SUktas familar with the ocean and but we phenomena, have merchants described its pressing earnestly on board ship, for sake of gain the and we have a naval expedition against a foreign island,</p>
+<p>They</p>
+<p>(dwipaj, frustrated by a shipwreck.</p>
+<p>continent have made some advance must, also, astronomical of an intercalary month, computation, adoption the for the purpose of adjusting the solar and lunar years is made each mention</p>
+<p>Civilization must other, therefore made have and considerable progress the Hindus must have spread the seacoast, possibly along</p>
+<p>Sindhu the and Guzerat,</p>
+<p>Indus,</p>
+<p>Cutch into before they have engaged could and navigation commerce.</p>
+<p>That they had extended themselves from more northern that they were a northern race, site, rendered probable from the peculiar expression used, life—when on more than one occasion, in soliciting long the worshipper asks hundred ivinters {himas)^ a for boon not likely to have been desired by the natives of a warm climate.</p>
+<p>They appear, also, to have been faircomplexioned people, and comparatively, least foreign invaders</p>
+<p>Indra</p>
+<p>India, said that divided the fields among his Te^/Ve-complexioned friends, after destroying the indigenous barbarian for races, such little doubt we are to understand by there can the expression Dasyii^ which so often recurs, and which signify one who not only dees not often defined them, perform religious but disturb attempt:i rites, the latter are the AWyyas^ and harass their performers</p>
+<p>Arian</p>
+<p>Hindu, the respectable, race.</p>
+<p>in later language, signifies a thief, a robber, and Dasyti^ but the two terms A^ryya a wealthy or respectable raan</p>
+<p>Text of used</p>
+<p>Vdda are constantly the the as conother, and as expressions of with each trasted religious and antagonists, political requiring, therefore, the Dasyus with the violence of conjecture identify indigenous of India refusing to adopt the ceretribes more monial of the but civilized, intrusive, and availing themselves of every opportunity to race, them, carry assail their cattle, disturb their rites off and impede their progress purpose, should little</p>
+<p>A^ryyas commanded seem, the the aid</p>
+<p>Indra, before whose thunderbolt the numerous cities, or hamlets of the Dasyus were sw^ept away.</p>
+<p>have particular intimation of the political</p>
+<p>Hindus, except specification of a condition of the the number of names of princes, many of which are pecuand from those of the heroic the differ liar poems and</p>
+<p>Purdnds few but are the identical, nomenclature, evidently, belongs to a period anterior to the construction of the dynasties of the Sun and</p>
+<p>Moon,</p>
+<p>The which princes allusion thus occurs.</p>
+<p>far named are sometimes described as in hostility with each and the condition the provinces</p>
+<p>India other, by the</p>
+<p>Hindus was, no doubt, the same, which occupied to be until the Mahommedan conquest,— continued parcelled out amongst insignificient principalities, under petty and contending princes.</p>
+<p>Upon primary subject importance the society,—the of Hindu history distinctions caste, xii</p>
+<p>Ashtukct</p>
+<p>Suktus^ the language the the first</p>
+<p>Whenever collectively no means explicit. least, mankind to be distinguished intoare said alluded men, beings five five sorts, or classes, literally,</p>
+<p>The</p>
+<p>Commentator explains this (pancha kskitayah)</p>
+<p>four castes, Brahman^ KshatriyUy denote term the or Nishada and and</p>
+<p>Sudra^ the barbarian, Vais'ya expresses the received impres-</p>
+<p>Sdyana, but course,</p>
+<p>We do not meet with life own age.</p>
+<p>denothe sions of mination Kshatriya or Sudra in any</p>
+<p>Text of the First</p>
+<p>F'/s', which does- Book, nor with</p>
+<p>Vais*ya that for</p>
+<p>Brdhman is there a synonym of man in general. occur, is met in what sense is questionable.</p>
+<p>but</p>
+<p>In the with, neuter form Brahma^ it usually implies prayer or praise, food, or, in one place, preservation in its sacrificial</p>
+<p>Brahma^ form masculine occurs the praiser or reciter of the hymn, or, as the particular priest, so denominated, who presides over ceremonial the sacriand case does necessarily imply a neither fice Brdhmana caste that the for priests officiating</p>
+<p>Brdhmands might not appears from the part taken</p>
+<p>Vis’wamitra the sacrifice</p>
+<p>S’unafis'epas, wdio, according tradition, by birth a Kshatriya, although, exercises the functions of the priesthood.</p>
+<p>There is one is in favour of considering the Brdhmana phrase which member the caste, as distinguished from that</p>
+<p>' If you of the military caste indra and</p>
+<p>Agni, have</p>
+<p>Brahman then come ever delighted a Rdjd, even hither but this can scarcely be regarded as decihymn sive.</p>
+<p>in a subsequent part of the that occurs Veda has, however, been tnanslated by</p>
+<p>Mr. Colebrooke, the</p>
+<p>(our castes are specified by name, and the wffiich from Brahma, alluded to ” usual fable of their origin this hymn and</p>
+<p>Even from a careful perusal</p>
+<p>Vedic people the observation the practices were hymns they recorded the that findi respective their callings. divided into four classes after evidently, in view The of the system promulgator had, of people with of the various classes the organization reference to their trades and</p>
+<p>But we have professions. no such proof, in the whole range of the Vedic literature, class from as prohibits one taking food with another.</p>
+<p>against inter-marriages—but, Besides we have no proof hand, we have overwhelming evidence of the other</p>
+<p>The '^ishis marrying the daughters of the kings.</p>
+<p>claspeople, however, did not at all depend the sification, on their birth but upon their character and attainments. We have allusions of Kskatriyds attaining to the dignity of a Brdktnanak on account of their spiritual attainments and many of them were authors of several Upanishadds. The system, as was appears, evidently instituted divide the functions of the respective classes so that the great work, of conquering the country and establishing a good and just government which the Aryans took up, might go on without any interruption.</p>
+<p>The of women condition in India, during the Vedic Age, was immensely superior to what we find now. They were not required remain behind a curtain, a loathe some which practice, evidently outcome of the Mahommedan Rule, for it finds only</p>
+<p>Bengal,</p>
+<p>North- Western</p>
+<p>Provinces and</p>
+<p>Punjab where the Mahothe medan rule was most dominant, whereas their sisters of and Bombay Madras enjoy, even now, the sweet air of</p>
+<p>Vedic Hymns freedom.</p>
+<p>clearly prove that women, to come that Age, used</p>
+<p>The out before the public. daughter and mother were her present the public 3tiv sacrifice made</p>
+<p>“Opulent the</p>
+<p>Rathdvat!.’’</p>
+<p>TTie of women was recognised presence public the Vedic Age.</p>
+<p>Vedic Age was marriage early the</p>
+<p>I'here and maidens, when of proper age and used education, husbands the take after their hearts. accomplishments and character of a husband that they, always, looked, and the son of a Kiski was, always, conmatch the daughter of a Rdjd* sidered desirable for Monogamy was practised in the Vedic Period and women</p>
+<p>Husbands and had a recognized position of their own.</p>
+<p>a married pair, used to perform sacrifices conwives,</p>
+<p>The wife was a necessary housejointly.</p>
+<p>factor, carrying sacrifices, preserving sacred hold, fire</p>
+<p>Women and performing other used duties life. receive education and such was the extent of this educaof Hymns, tion that some of them were the authoresses One of them is Viswavar^</p>
+<p>; she was the authoress of the 2nd Song</p>
+<p>Chapter which of the</p>
+<p>Fifth the contains twenty-eight most beautiful stanzas.</p>
+<p>Another is Vak, the authoress of the i75lh Song in the</p>
+<p>The hymn contains the Tenth Chapter of the Kig-veda.</p>
+<p>The great Comhighest ideal of the conception of God. mentators on these Songs have they are the said that root of the Vedanta Philosophy.</p>
+<p>She lived the life of an ascetic and passed her days in prayers and meditation.</p>
+<p>is Lop^mudrd</p>
+<p>; she was</p>
+<p>Another the authoress of the 79th Song of the Rig-vdda, containing two most excellent</p>
+<p>She was the daughter of a king and stanzas.</p>
+<p>the wife great Kishi Agastya</p>
+<p>; though she was a princess. of the Born and bred in luxury, she lived, with her husband, an ascetic and followed him like a shadow.</p>
+<p>more,—these</p>
+<p>We need not mention three give will</p>
+<p>Vedic women of some our reader an idea of the ideal and of the extent of their educationthe Age easy determine accurately</p>
+<p>It is not</p>
+<p>Many European Scholars have ex- Vedic Composition. hausted, with no ingenuity their this useful result,</p>
+<p>Professor Max-MiiUer maintains that Saihskritquestion.</p>
+<p>Aryans lived in India about at least 3.000 B.C, speaking This he proves from the mention of Sindhu^ a vegetable list of the vegatable-clothing made for the the fibre, library of Assur-bam-pal in</p>
+<p>Babylonia.</p>
+<p>This vegetable which mentioned not in the Vedic cotton, fibre, Hymns, or the Brahmanas^ but in the Sutras,</p>
+<p>According however, there are three literary him, periods of the Vedic Age, vie.y that of the Hymns, that of the Brahmanas^ and that of the Sutras, He then attempts to fix dates for these Periods. The only historical date, on which we can rely is that of the rise of Buddhism.</p>
+<p>This, according to the information contained</p>
+<p>Buddhist the</p>
+<p>Buddhism Cannon, is about 500 B.C.</p>
+<p>is really the Protestantism of India, and is, decidedly, a movement against</p>
+<p>The word</p>
+<p>Brahmanas,</p>
+<p>Upanishad the rise of the also, mentioned in the Cannon of the Southern Buddhists. This fact goes to prove that Buddhism pre-supposes the of the Brahmanas,</p>
+<p>Thus the learned Professor Period attempts to build up the Vedic Age beginning with the is, in his own words,</p>
+<p>Buddhism.</p>
+<p>His conclusion rise summed then, we thus place the rise Buddhism between 500 and 600 and assign, provisionally, 200 years</p>
+<p>Sutra-P^rioA^ the another</p>
+<p>200 years to the Brahmam-P^r'lod, we should arrrive at about 1,000 B.C., as the date when the collection of the ten books of the ancient hymns must have taken place.’’ But he gives no reason which justifies him to give 200 years duration of several Periods be a to «ach Period.</p>
+<p>If this child of imagination, we may, as well, extend it to 500 or 1,000 years.</p>
+<p>views, of other Western Scholars, tally more or</p>
+<p>The</p>
+<p>We can, very of Professor MaxMuIler.</p>
+<p>with that less understand the diflScultics under which they labour well in ascertaining the date of the composition of the Vedic Hymns.</p>
+<p>Attempts have also been made to the date ascertain of Vedic Hymns from Astronomical Calculations.</p>
+<p>Profes* sor 'I'ilak, of Bombay, has written a learned treatise the Antiquity of the VM&amp;s in which he has made use</p>
+<p>Vedic astronomical observations ascertaining the for</p>
+<p>According to him, the marking of the changes, in Age. the position of heavenly bodies, measureis the best ment determining the periods of antiquity, of time for only if we have reliable about records the position heavenly bodies in early days fortunately, such records of the time, when and the</p>
+<p>Hellenic, the</p>
+<p>Iranian, the</p>
+<p>Aryans together, have been preserved for Indian, lived us in the Kig-veda^ and, with the help cf Greek and Parsi traditions, we can now decipher these records.^^</p>
+<p>By various internal evidence and other researches he</p>
+<p>“ the</p>
+<p>Vedic proved</p>
+<p>Calendar, like the has that oldest oldest Hymn, was sacrificial</p>
+<p>; and the that sacrifice the year commenced with Aditi at the vernal equinox in or near Puuarvasu, The phase of the Moon, the seasons and the Ayanas further guided ancient Aryyas the</p>
+<p>The asterism of measuring time for sacrificial purposes. Abhijit marked the approach of</p>
+<p>Vishuvau or the central after came to be while</p>
+<p>Punavvasu, which soon day, called Jamakau^ indicated beginning of the year.</p>
+<p>the Sometime after this and before the vernal had equinox and tif/iis or days</p>
+<p>Orio months, the lunar a&gt;ppear to have come whole use and, the fact, Calendar seems have been year re-arranged, the being made to commence from the winter solistice in the</p>
+<p>But this did nut Chitrd</p>
+<p>Full-Moon.</p>
+<p>alter the sacrificial procedure is concerned, system, which, so far as the still continues to be what it was in the oldest day.”</p>
+<p>oldest Period, therefore, according to him, in the</p>
+<p>Tile Aryan Civilization, “ may be called the Aditi^ or the pre- Orion- Period, and we may, roughly, assign</p>
+<p>6,000-4,000</p>
+<p>It was a period when the finished limits.</p>
+<p>its hymns do not seem to have been known, and half-prose and</p>
+<p>Nivids, were half-poetical formulae, sacrificial probably in use.”</p>
+<p>The next is the Orion-Period, ” which, roughly speaking, extended from from the time</p>
+<p>4,000</p>
+<p>5,000 B.C., when the vernal equinox was of A'drd the asterism to the time when it receded to the asterism of Krittikds, most important period in the ^history of the This the</p>
+<p>A good many Aryan Civilization.</p>
+<p>SuktaSy the R/^- were sung the time, and several legends were veda, either formed anew or developed from the older ones. This was pre-eminently the Period of Hymns.”</p>
+<p>” The Third, or the Knt^ikd-Period commences with equinox</p>
+<p>Krittikds vernal the asterism the die and extends up to the recorded</p>
+<p>Veddnga period the</p>
+<p>It was from 2500 B.C., to 1400 B.C. Jyofisha, that</p>
+<p>Samhitd and</p>
+<p>Period</p>
+<p>Taittiriya the several the</p>
+<p>The hymns Brdhmands.</p>
+<p>Kig-veda had, already, of the and unintelligible by become antique and this time,</p>
+<p>Brakmavddins indulged speculations, the often too free, about the real meaning of those hymns and legends.</p>
+<p>the Samhitds was lime were probably that this made books and compiled systematic attempts into hymns and meanings the oldest ascertain the formuhe/'</p>
+<p>The Fourth, and the Last, Period, of the old Samsfrom to 500 B.C., or extends</p>
+<p>1400 krit literature,</p>
+<p>It was the Period of and</p>
+<p>Buddhism. the birth rise Sutras and philosophical systems.</p>
+<p>Age</p>
+<p>Thus terminus</p>
+<p>Vedic see that the the birth and rise of Buddhism. is placed about 500 B.C., the From above the evident the results that</p>
+<p>Teiiic Hymns composed were</p>
+<p>Period extending from the</p>
+<p>From 4000</p>
+<p>2300 internal evidence, the ancient Hindu Civili/.ation is seen ^i^-veda, that the reached during must zenith have this</p>
+<p>F^eriod.</p>
+<p>its taken a considerable than one thousand, time, not less or two thousand, }’ears, for a civilization to attain to such a maturity as is seen in the ^ig-veda.</p>
+<p>Besides, a literature cannot grow so very antique as attempts require learned of the writers explain within short period of two hundred years.</p>
+<p>The</p>
+<p>BraLn.ands and the Upanis/iadds are, undoubtedly, attempts to decipher the rituals and the theosophy of the</p>
+<p>Vcdti</p>
+<p>Although, therefore, the Xhaiic Age</p>
+<p>. more a matter of the birth, of the Hymns of the Rig-veda speculation, yet must have been very early, decidedly c'ariier than</p>
+<p>10,000</p>
+<p>And j&gt;roved by is not improbable, as</p>
+<p>Professor must have been composed about 4,000 Tilak, they that</p>
+<p>Two hundred years too short a period for a literature to pass through such stages.</p>
+<p>The Samhitd, of contains Mantras the First</p>
+<p>Veda^ or prayers, which most part for the are encomiastic, name the the</p>
+<p>Rn^-vrda</p>
+<p>This implies.</p>
+<p>collection is divided i,into eight purts [Astifakii), each of which is sub-</p>
+<p>Another mode dhrided into as many lectures (Adhyayo)- the volume, distinguishruns through division, also, which sub-divided ing ten books iMandala)</p>
+<p>again, are, and cominto more than a hundred chapters iAnuvaka)</p>
+<p>) A further prise a thousand hymns or ijivocatiu is ^Siiida sub-division, of more than two thousand sections</p>
+<p>{ Varga), is common methods and the whole contains both above ten thousand verses, or rather various stanzas, measures.</p>
+<p>examining voluminous compilation, a systhis tematic arrangement</p>
+<p>Successive readily perceived. chapters, even entire books, comprise hymns a single to the same Deities, invocations, too, addressed author hymns and prayers intended relating subjects, like for similar occasions, are, frequently, classed together.</p>
+<p>The a Mantra, d(dined both in</p>
+<p>Rishi, or saint the index of the V^ig-veda and by the Commentators, by whom is spok(‘n T as, the Dh'ata, or Deity, “that which is therein mentioned.”</p>
+<p>In the Index to the</p>
+<p>“the Vdjasancyi Yajiir~veda, the Rishi is interpreted as Seer, or th(‘ Rememberer,” of the Text the Devatd and</p>
+<p>“ contained in the prayer ” is said to be</p>
+<p>The names, ^ of re.^pective Authors bl each pasthe sage, are preserved in the Anukramani,</p>
+<p>Explanatory Table of Contents, which has been handed down with the VSda itself, and of which the unquestioned.</p>
+<p>authority is the Author of According to this Index, Vis’wamitra all</p>
+<p>Hymns</p>
+<p>Third Book of the contained the the is, with rare exceptions, the Comas Bharadwaja veda in the Sixth Book poser of those</p>
+<p>; Vasishtha collected</p>
+<p>; Vamadeva the Seventh</p>
+<p>; Gritsamada in the Second</p>
+<p>Buddha and</p>
+<p>; and in the</p>
+<p>Fourth other descendants of</p>
+<p>But</p>
+<p>Books in the remaining Alri, in the Fifth.</p>
+<p>this more among</p>
+<p>Authors are V6da, various thesr^ the</p>
+<p>Kas'yapa</p>
+<p>Agastya, son</p>
+<p>Marichi,</p>
+<p>Angiras, besides</p>
+<p>Bhrigu,</p>
+<p>Parasara Jamadagni son</p>
+<p>Vydsa^ father Gotama and son</p>
+<p>Nodhas,</p>
+<p>Narada and</p>
+<p>Vrihaspati, his other celebrated Indian Saints, the most conspicuous whom are Kanwa and numerous descendants, his</p>
+<p>; Madhuchhandas and others among the Medhatithi, etc.</p>
+<p>; Sunahsepha son of Ajigarta of Vishwamitra posterity</p>
+<p>Savya and other descendants Kutsa,</p>
+<p>Hiranyastup, Ahgiras, besides many other saints among the posterity of the personages above-mentioned.</p>
+<p>mentioned among</p>
+<p>Several persons of royal birth are the Authors of the Hymns which constitute this VMa.</p>
+<p>The Deities, invoked, appear, on a cursory inspection</p>
+<p>Veda^ to be as various as the Authors prayers the</p>
+<p>; but according to most ancient annoaddressed to them tations on the Indian Scriptures, those numerous names, and of persons things, are resolvable into different all titles of three Deities, and, ultimately, of One God.</p>
+<p>The places of these [three Deities are the earth, the and heaven—they a^e intermediate region the</p>
+<p>Fire, Air and the Sun.</p>
+<p>They are pronounced to be t!ie Deities names the mysterious and severally</p>
+<p>[I^rajapati]</p>
+<p>is the Deity of them collectively, lord of creatures</p>
+<p>Tlie syllable Om intends every</p>
+<p>Deity belongs to (Para^ who mhhthi)</p>
+<p>Him, supreme abode dwells the appertains to {Brahma)</p>
+<p>to (Deva) God one the vast</p>
+<p>{Adhydtrnd) the superintending soul.</p>
+<p>Other Deities, belonging to those several portions regions, arc the three Divinities they are, variously, named and des-</p>
+<p>; for cribed, on account of their different operations hut, fart, there is only One Deity, the Great Soul. He is called for He h the Sun, tlu: Soul of all beings</p>
+<p>(and)</p>
+<p>that</p>
+<p>XXI the Sun</p>
+<p>Sage, is the Soul of (Ja^at) declared the what moves and of</p>
+<p>Other that which fxed/^</p>
+<p>Deities of Him</p>
+<p>; and that is expreSvsIy declared by are portions</p>
+<p>Text,—“the</p>
+<p>* and wise the</p>
+<p>Mitra, call</p>
+<p>Fire,</p>
+<p>Indra, Varuna;^</p>
+<p>The subject and uses of the prayers contained in the more by which they are than the</p>
+<p>Deities differ to my-</p>
+<p>Every line is replete with addressed.</p>
+<p>allusions thology and</p>
+<p>Indian notion of the Divine Nature and of Celestial Spirits.</p>
+<p>For the innumerable ceremonies performed by a householder, and, more, for still enjoined for hermits and ascetics, a those endless rites choice of prayer every stage of the celeoffered</p>
+<p>It may be sufllicient here to observe</p>
+<p>Indra bration.</p>
+<p>that or the Firmament, Fir«, the Sun, the Moon, Water,</p>
+<p>Air, the Spirits, the Atmosphere, and the Earth, are the objects, most frequently, addressed</p>
+<p>; and the various and repeated sacrifices with Pfire and the drinking of the milky-juice</p>
+<p>Moon-Flant, abundant the occasion for furnish numerous to the many stages of those prayers adapted religious rites»</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0027.jpg" alt="Page 27 of the scan: a picture, a plate or a page with little text." loading="lazy" width="518" height="830">
+<figcaption><strong>Scan page 27.</strong> Page 27 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 6–27 of the <a href="https://archive.org/details/in.ernet.dli.2015.20730">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="rig-veda-samhita.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Rig-Veda Samhita">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Rig-Veda Samhita
+</div>
+</div>
+</a>
+<a href="rig-veda-samhita-first-ashtaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Rig-Veda Samhita. First Ashtaka">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Rig-Veda Samhita. First Ashtaka
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
