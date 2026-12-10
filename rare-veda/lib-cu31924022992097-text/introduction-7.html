@@ -1,0 +1,651 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-cu31924022992097-text/introduction-7.html">
+<link rel="prev" href="the-aitareta-upanishad.html">
+<link rel="next" href="the-swetaswataha-upanishad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION (7) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-7_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Taittaríya, Aitaréya, Śvétáśvatara, Kéna, Íśá, Kaṭha, Praśna, Muṇḍaka and Máṇḍakya Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KATHA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pras-na-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE PRAS'NA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-muoaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE MUOAKA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maoukya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MAOUKYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="taittamya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TAITTAMYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aitareta-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE AITARETA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-7_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-swetaswataha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE SWETASWATAHA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishad-vaia-ant-m-santita.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE UPANISHAD Vaia^ant'm Santita
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-talavaka-ra-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE TALAVAKA'RA UPANISHAD
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-7_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-7">INTRODUCTION (7)<a class="headerlink" href="#introduction-7" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-7_1">INTRODUCTION (7)<a class="headerlink" href="#introduction-7_1" title="Permanent link">&para;</a></h2>
+<p>The S'w^tas'watara, no doubt, does not belong to the series of the more ancient Upanishads, or of those which preceded the foundation in many it shows philosophical systems passages an for quaintance with them, introduces the Vedanta, Sankhya, and Yoga, by their very names, mentions the reputed founder of the Sankhya, Kapila, and appears even to refer (in the second verse of the first chapter,) to doctrines which have been always considered as heterodox. must have been composed at a time when the whole social and political system of the BrSmhans was completed, when fiction of the the great Kalpas had been adopted, and when the belief of the heroic times in the coequal power of the three great gods, Bramha, Vish-</p>
+<p>S'iva, had already been abandoned nu, and for sectarian doctrines, which are characterized by assigning to one of these gods the all</p>
+<p>Here, it is S'iva, or Rudra, who not only is attributes of the others. declared the creator, preserver, and destroyer of religious belief, but is even identified with the Bramha or supreme spirit of philosophy. As the mythological views of the S'wetas'watara are those of a later time, when the worship of S'iva and of the divine S'aktis, or enerancient Upagies, had gained ground, to the contradistinction nishads, where only the gods of the Vedas are introduced, so also refers its philosophical doctrine to a more modern period.</p>
+<p>It presents a mixture of Vedanta, Sankhya, and Yoga tenets.</p>
+<p>From these antecedents, however, it is impossible to make an inference as to any de-</p>
+<p>There similar passages in the finite time of its composition.</p>
+<p>are and but whether the one took Bhagavad the S'wetas'watara,</p>
+<p>Gita other, or both derived them from a common source, them from the</p>
+<p>Both compositions borrowed equally I venture not to determine. from various sources ; the S'wetas'watara has many passages from the Vedas and other Upanishads, so also the Bhagavad</p>
+<p>Gitd, and hence</p>
+<p>At any the form of their composition leads to no conclusion.</p>
+<p>rate. the S'w^tas'watara preceded S'ankara, who lived in the eighth century A. C, and from the peculiarity of its tenets it is probable that the in-</p>
+<p>To understand the pre-terval between them was not considerable.* cise nature and object of its doctrine, it is necessary to indicate the relation which the Sinkhya and Vedanta have to the V6das. The Vedanta, although in many important points deviating from the Vedas, and although in its ov?n doctrine quite independent of them, was yet believed to be in perfect accordance with them, and being adopted by the it was never attacked on account of its majority of the Bramhans,</p>
+<p>The same cannot be said of the Sankhya for it was not orthodoxy. only frequently in opposition to the doctrine of the Vedas, but some-</p>
+<p>Indeed, the Vedanta also maintained, that times openly declared so. the acquisition of truth is independent of caste or any other distinction, and that the highest knowledge, which is the chief end of man, cannot be imparted by the Vedas (vid. Kath. 2. V. 23)</p>
+<p>; yet itin sisted, that a knowledge of the V^das was necessary to prepare the mind the Sdnkhya denied the highest knowledge.</p>
+<p>This altogether, for and although it referred to the Vddas, and especially to the Upanistill it did so only when they accorded with its own doctrines, shads, and rejected authority case their discrepancy. Sankhya iu fact was a reform, not only in theory, but also in life, as is evident from the relation of Buddhism to it, which is nothing else but a practical application of the tenets of the Sankhya. At the time of the composition of the S'wetas'watara, the S&amp;nkhya a new system, which had to overcome the resistance of old was not received opinions, and the prejudices of men in power, whose interest might be opposed to the introduction of a doctrine, by which their</p>
+<p>It had found many adherents authority could be questioned.</p>
+<p>; it was the doctrine of Manu, of some parts of the Mahabharata, and to its divine honours had been assigned by general consent. founder<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">1</a></sup> was a doctrine whose argumentative portion demanded respect, and by many it was admitted</p>
+<p>BrSmhans, distinguished for their knowledge the</p>
+<p>Vedas, could not be treated heresy. The most learned and eminent of the Bramhans were evidently divided among themselves with reference to the truth of the Sankhya and V^danta, and this must have afforded to the opponents of the Vedaic system, a most powerful weapon for attacking the Vedas them-</p>
+<p>If both, the Sankhya and V^danta, are divine selves.</p>
+<p>revelations, both must be true</p>
+<p>; but if the doctrine of the one is true, the doctrine of the other is wrong for they are contradictory among them-</p>
+<p>Further, if both are derived from the V^das, evident, selves. that also the latter cannot reveal the truth, because they would teach opposite opinions about one and the same point.</p>
+<p>Such objections to the V6das had been made already in ancient times, as is clear from several passages of Manu, from Yaska, &amp;c. the Upanishads, from and under these circumstances it cannot be wondered at, if early tempts were made reconcile the tenets of the V^danta and Sankhya to save the uniformity of the doctrine, and thereby the sacredness of the Vedas as the scriptures derived from the immediate revelation of god.</p>
+<p>it is recorded, that Vyasa, the repufor instance, ted author of the Bramha-Sutras, wrote also a commentary to Patanjali's Yoga-S'astra, which is still extant under his name.</p>
+<p>In the same manner composed GaudapSda,</p>
+<p>Vedantist, and teacher the eminent</p>
+<p>Govinda, a commentary to I's'wara Krishna's of S'ankara's teacher</p>
+<p>Bhagavad and</p>
+<p>Gita same Sankhya</p>
+<p>Karika, the has the also object. The S'wetas'watara is one of the most ancient attempts of this kind extant, and its author, in giving to his composition the name of yet Upanishad, tried thereby to clothe it in divine authority. To show in what way the S'wetas'watara endeavoured to reconcile the Vedanta and Sankhya, we have to recall to mind the distinguishing doctrines of either. The last principle of creation, according to the V^ddnta, is Bramha, the supreme spirit, beside whom there is nothing else.</p>
+<p>is the last cause, as well as regards the substance as the form of the world.</p>
+<p>his own independent nature, he is mere existence, Considered</p>
+<p>He is not the object of thinking, or its subject thinking, and bliss.</p>
+<p>in which with or the both every difference are united for act, regard to him must be denied, nor is he individual existence in anyinfinite, absolute, and conceivable form for he every respect is in perfect. The same is the case as to his blessedness, and the three predicates of existence, thinking, and bliss, are, in fact, not attributes of his nature which could be separated from each other, but, in reality, only different expressions of the same thing.*</p>
+<p>Compared with him, are not existing, and bear predicates opposite to his all other things</p>
+<p>They are hence without consciousness and existence in themown.</p>
+<p>which the existence they selves, possess only derived one, and their</p>
+<p>The world then, or the first and absolute cause is god. thing which does not really exist, and which is without consciousness, is pervaded by him, and hence ensues the creation, or manifestation, which which the the universe, differences, exist already, although in an unmanifested state, become manifest. The Sankhya and essentially dualistic;</p>
+<p>soul, spirit, matter, from which the creation proceeds.</p>
+<p>substantial its the depends upon cause, creation whose nature principle,</p>
+<p>This matactivity.</p>
+<p>Mulaprakriti, the productive nature, first ter without any distinction of form qnaUties.f is one, infinite, active, and beyond the perception of the senses.</p>
+<p>It is the macause from which are produced.</p>
+<p>soul, on terial effects all the merely contrary, perceiving, witnessing, thinking, without any object that perceived.</p>
+<p>does not nor act, acted upon</p>
+<p>- it is not self-conscious and has no other attribute than that<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">2</a></sup><sup id="fnref:p132-2"><a class="footnote-ref" href="#fn:p132-2">3</a></sup> of a mere the Vedanta spectator.</p>
+<p>not, one, but teaches, there are innumerable souls spirits.</p>
+<p>creation takes place by the union of the two principles.</p>
+<p>Soul itself, as mere spectator without activity, cannot create</p>
+<p>; nature as active, but blind, could but would be no arrangement, there create, order, final end the productions.</p>
+<p>ends for various everywhere final are is by the perceived in those productions, reflection of the soul, principle, upon nature, the of the inteUigent active principle, that the creation of the world</p>
+<p>Here, in effected.</p>
+<p>this point, viz. as the Slnkhya in the the share of the soul creation, divided. According to some, there is a supreme soul, an alwise and almighty ruler,* who creates the universe by his decree according to others, and more appears, the a god ancient school, the idea that there are many both, however, agree involves a contradiction souls independent of each other in their existence, that nature self-existent principle, and the that material cause of the world is nature alone, and in all these notions both differ from the doctrine of the V^dinta, many There however, about which points</p>
+<p>V6danta and are, SSnkhya hold the same principal of them opinion.</p>
+<p>are</p>
+<p>First, the order of creation, or of the productions, is in both follow. systems almost the same.</p>
+<p>gross material elements, the which are perceived by the senses, proceed from elements subtle elements which are imperceptible to the</p>
+<p>These senses.</p>
+<p>elements,</p>
+<p>Sankhya, from the are derived nature according their last the two intermediate here causes of the Sankhya cause</p>
+<p>(omitting and "self-consciousness"</p>
+<p>"intellect");</p>
+<p>according to the V6ddnta,</p>
+<p>Secondly, the nature of the last cause of the producfrom ignorance. tions is, with both, in almost all its attributes, essentially the same, for both, "productive nature" and "ignorance," cannot be defined ; they have absolutely no differences of form, time, or space, and are possessed of the same qualities, viz. of goodness, activity, and darkness. Thirdly, the nature of the soul is by either described as the same.</p>
+<p>Ballantyne's "Aphorisms of the Yoga," p. 29. S. 24.—"The lord * Vid. ( I's'wara,) is a particular spirit (purusha,) untouched by troubles, works, fruits, p. 31. S. 25 ;—" For him does the germ of the omniscient or deserts;" and become infinite."</p>
+<p>different from any thing material it is pure knowledge without to the S4nkhya, any as the according distinctions diasoul, metrically opposed the one being but nature, non-intelligent, the other non-active, but intelligent, so it is according to the active, Vedanta to ignorance.</p>
+<p>so many points of agreement in both systems, the</p>
+<p>If there are thought is not far, that the differences are only apparent, and that there may be found a standing-point, where those differences altogether disappear.</p>
+<p>This view, from which starts, and is the the</p>
+<p>S'w^tas'watara undertakes a reconciliation of the two systems by admitting all the minor points of the Sankhya on the foundation of the Vedanta.</p>
+<p>Sankhya the order of its grants the creation, the production from and the elements nature, self-consciousness intellect, its terminology, and goes so it admits far as to concede, that the not proceed from Bramha alone, but from Bramha does creation in his connexion with M4ya, delusion, or ignorance.f But then there it, no difference between this and the productive according for Mdya principle of the Sdnkhya same with essentially the Prakriti, the first productive nature of the Sdnkhya.J The soul (atma). * Ch. 4. 11. A person who comprehends the one, who superintends the first producer and the other producers, in whom this all is dissolved, and (from it proceeds,—who comprehends him, the god who grants the wish whom) (of liberation), the praiseworthy god, obtains everlasting peace.—Ch. 5. 2. He who, one alone, superintends every source of production, every form and all the sources of production, who endowed the first-bom Kapila with every kind of knowledge, and who looked at him, when he was born.—Ch. 6. 3. Having created this work (the world), and preserving it, he causes the one principle (the soul) to be joined with the (other) principle (the principle of nature), and joins it (the soul) with one, or two, or three, or eight (principles).</p>
+<p>3. They wto followed f Ch.</p>
+<p>and abstract meditation concentration, beheld (as the cause of the creation) the power (S'akti) of the divine soulj concealed by its own qualities,—of the divine soul which alone superintends all those causes, of which time was the first, and soul (the individual soul) the last.</p>
+<p>10. Know as nature (Prakriti), bim who t Ch.</p>
+<p>delusion</p>
+<p>(Miij;!) united with her as the great ruler (Mahds'wara)</p>
+<p>this whole world, in truth, is pervaded by (powers which are) his parts. of the VedSnta does also not differ from the soul (Purusha) of the S^nkhya;</p>
+<p>it is the principle which is merely thinking and therefore non-active in itself.* The soul, however, must be one and the same for the creation of the world could not take place, if it depended upon a multitude of souls.</p>
+<p>That the creation proceeds from the soul, is clear, because in all productions of nature unity of purpose is visible, which would be impossible, if nature alone, a blind principle, were the cause.</p>
+<p>it must be also that one almighty and</p>
+<p>It is evident, alwise spirit, from which it proceeds ; for individual souls are troubled by their partaking of worldly misery, and want therefore the consummate wisdom to accomplish the creation (1,2.)</p>
+<p>It is therefore that such an necessary, universal soul, the absolute of the cause exists, which world, independent of the world, and on entirely which, on the other hand, the world wholly depends.</p>
+<p>This</p>
+<p>He is the first cause, from which Bramha, the supreme spirit.</p>
+<p>all proceeds, and the last, to which all returns.f Upon the supreme or Maya, the first are founded nature spirit cause of material production, and also the individual souls and the</p>
+<p>Nature and unmanifest universal twofold, manifest.</p>
+<p>ruler.</p>
+<p>its unmanifested state, nature (Prakriti, Pradhana, Aja) is undesit depends upon Bramha troyable, although in its manifested state</p>
+<p>They (the individual and the universal soul) are, alwise the one, and ignorant the other, both unborn, omnipotent the one, and without power the other ; (nature) is even unborn and united with the enjoyer and objects of enjoyment ; the soul is infinite, the universe its nature, and there-</p>
+<p>Whoever knows this Bramha as the threefold (unifore without agency. verse),—(becomes liberated).</p>
+<p>is the fundamental view of the Upanishad, evident from f That this the tenour of the whole, and may be confirmed by a number of passages, of which we shall quote a few :—</p>
+<p>In him the three (the " This is verily declared as the supreme Bramha. finite soul, the supreme ruler, and nature,) are founded." (1, 7.) " For beside</p>
+<p>Knowing the enjoyer, the objects of enhim there is nothing to be known.</p>
+<p>all the three kinds even as Bramha." (1, 12.) joyment, and the dispenser,<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">4</a></sup></p>
+<p>its productions commence and not cease, until eternal all cause from which it emanated absorbed again into the its parts by the power of god, and pervaded in all is ttiade for the enjoyment like the supreme the individual souls.</p>
+<p>latter, are bound by nature;</p>
+<p>; but they supreme are eternal the ruler, mere hand, and is by him the other witness, ruler, that the creation is effected. This is in general the view of the S'w^tas'watara Upanishad, and we find already prominently brought forward at the commencement in the two similes of a wheel and a river, in which the author to embody</p>
+<p>Here the chief points of his doctrine.</p>
+<p>the tries of the Vidanta of the foundation formed by the notion one, all-pervading Brahma, while all the other points of resempreme, blance are determined by Sankhya notions.</p>
+<p>stated, what part of the Yoga is admitted by It remains to be doctine, by which this Upanishad.</p>
+<p>is of course not the the Yoga distinguished from</p>
+<p>Sankhya;</p>
+<p>for although the teaches alwise and almighty god, yet, it that the cause of the world is an at the same assumes time, in accordance with the</p>
+<p>Sankhya, the existence of numberless independent other</p>
+<p>This is denied spirits.</p>
+<p>the S'w^tds'watara, to which god all in all, and it takes from appliances, by which man the Yoga only part of the to be prepared for the reception of the highest knowledge. The chief end of man is to be liberated from the bonds of the world, to become free from the miseries of life and of the uninterrupted succession of births and deaths, and this can be only accomplished by that sdence, which teaches, that Bramha is different from the world, that the world is created by him in his connexion with Mfiyd or the ruling powers (S'aktis), and that man is essentially the same with the ruler</p>
+<p>To attain and the supreme this knowledge, spirit.</p>
+<p>a previous and of the mind subjugation of the senses required, for which several artificial means are advised, as keeping the body erect, taking and exhaling breath according to certain rules, selection of a quiet place</p>
+<p>This is borrowed from the Yoga philosophy, although it must be acknowledged, certain kind of this Yoga is found in that a a great number of rules the V^danta, where laid down are the same effect. Whether the author of the S'w^tas'watara has succeeded his attempt of reconciUng the Vedanta and SSnkhya, is a question which shall not discuss at length, and only observe that he has argued well for the supposition of an alwise cause</p>
+<p>; but for the supposition, that the supreme Brahma is the only absolute cause, and that Maya is the same with Prakriti, he assigns no reasons, and this was yet established. On the whole the chief point which ought to have been we may admit, that the reconcialition is not undertaken by a more in the two systems, but by acute thinking of the contrary notions passing over the differences without having weighed their true bearing. In the form of its exposition this Upanishad is very loose. great number of passages, taken from the V^das and other Upanishads, shows that is more a compilation than an original work, and that the author looks rather to authorities for support than to</p>
+<p>The work has little of arrangement the justness of his ideas.</p>
+<p>for are many repetitions without any apparent reason(unless it be, there as S'ankara suggests, to enforce a view which it is difficult to understand),—and not only of the same thought, but even of the same not words, and a distribution of the various parts of the subject</p>
+<p>On the whole, it is more poetical than philosophical for it visible. is not an exposition of the principal notions, and their relations, but an illustration of the principal points of the doctrine by a number of</p>
+<p>This, however, is more or less a pecularity of unconnected images.</p>
+<p>in which the thought has not yet found all Upanishads, its proper form.</p>
+<p>his commentary of this</p>
+<p>Upanishad, S'ankara* generally spirit of the Vedanta.</p>
+<p>its fundamental views in the plains evidently vrrong in identifying the views of some of the sometimes tenets of Vedanta, but he other Upanishads with the perfectly right to do so in the explanation of an Upanishad, which appears to * S'ankara, against his custom, quotes several writings by name, the titles of which we shall here give on account of their historical interest. They are (besides Manu and part of the V^das) Vishnudharma uttara, the Lingaputfna, S'ivadharma uttara, Sutrak^ra Vyisa, BramhaPur&amp;»,Vishiju Purina, Vasishta, Yogavasishta, Yajnavalkya, Par^s'ara, Kavashdygiti. have been composed for the express purpose of making the principle of the V^danta agreeable to the followers of the S^nkhya. The S'w6tds'watara Upanishad is translated by Anquetil (Oupn.</p>
+<p>An English version of it has been Vol.</p>
+<p>II. Sataster. pp. 94-127). published</p>
+<p>Tattwabodhini</p>
+<p>Pattrika</p>
+<p>39.5-397 the</p>
+<p>(Vol. and 475-479) and Weber has rendered nearly the whole of it in his "Indische Studien" (Vol.</p>
+<p>I. pp. 421-439). SWETASWATAHA</p>
+<p>UPANISHAD</p>
+<p>OF THE BLACK YAJUR VEDA.</p>
+<p>First</p>
+<p>Chapter.</p>
+<p>Bramha</p>
+<p>(among enquirers converse after each other)</p>
+<p><em>Scan pages 129–138 of the <a href="https://archive.org/details/cu31924022992097">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p130-1">
+<p>In the Braraha-Sutras no</p>
+<p>is made to</p>
+<p>this Upanishad.</p>
+<p>In the</p>
+<p>allusion passage, referred to by Colebrooke (M. E. vol. I. p. 348.), it is only generally</p>
+<p>passages of the Upanishads, which, by the followers of stated, that</p>
+<p>several the Sankhya, are interpreted in favour of their tenets, have, in</p>
+<p>reality, a different meaning, but no passages are quoted by the Sutras themselves.</p>
+<p>It is</p>
+<p>text, gives examples of such passages, S'ankara, who, in explanation of the and quotes, among others, a passage of the S'wetas'watara.&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>Spinoza's Etli. I. Prop.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-2">
+<p>Substantia oogitans ct substantia ex-</p>
+<p>7. Schol. tensa una eademque est substantia, quje jam sub hoc, jam sub illo attribute comprehenditur."</p>
+<p>It is true, it is maintained that nature consists of the three qualities of goodness, activity, and darkness, but they cannot be defined except by their eiFects, which again cannot be defined but by their relation to the</p>
+<p>soul, and further, they cannot be separated</p>
+<p>; for where the one is, are also the others. The Sfothya, as well as the V^dinta, maintain that nature or ignorance cannot be distinguished, a view to which they were inevitably compelled but again, in contradiction to this, they attempt to endow it with those distinctions, which</p>
+<p>is evidently the</p>
+<p>result of</p>
+<p>despairing to derive from one principle, in which there is no distinction whatever, the countless differences of existence.&#160;<a class="footnote-backref" href="#fnref:p132-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>oil in mustard seed, so is concealed in wood, butter in curds, as fire</p>
+<p>all beings."—" He</p>
+<p>is the eye of all, the face of all, the arm is concealed in</p>
+<p>joins man</p>
+<p>with arms,</p>
+<p>bird with</p>
+<p>the</p>
+<p>the nay,</p>
+<p>foot</p>
+<p>all. all, wings, the one god, when creating the heavens and earth." (3, 3.)&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-aitareta-upanishad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. THE AITARETA UPANISHAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. THE AITARETA UPANISHAD
+</div>
+</div>
+</a>
+<a href="the-swetaswataha-upanishad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. THE SWETASWATAHA UPANISHAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. THE SWETASWATAHA UPANISHAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
