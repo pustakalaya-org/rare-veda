@@ -1,0 +1,515 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-2650675-text/anticipations-of-vedantic-ideas-in-the-upanishads.html">
+<link rel="prev" href="introductory.html">
+<link rel="next" href="sankara-and-ramanuja-their-lives-their-life-and-teaching.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-anticipations-of-vedantic-ideas-in-the-upanishads" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vedanta and Modern Thought (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-books-by-dr-w-s-urquhart.html" class="md-nav__link">
+<span class="md-ellipsis">
+OTHER BOOKS BY DR. W. S. URQUHART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="author-s-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHOR'S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="anticipations-of-vedantic-ideas-in-the-upanishads.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-anticipations-of-vedantic-ideas-in-the-upanishads" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sankara-and-ramanuja-their-lives-their-life-and-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SANKARA AND RAMANUJA: THEIR LIVES, THEIR LIFE AND TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-approach-to-sankara-s-central-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE APPROACH TO SANKARA'S CENTRAL TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ultimate-unity-the-two-orders-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE ULTIMATE UNITY THE TWO ORDERS OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-maya-and-avidya-relative.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE DOCTRINE OF MAYA AND AVIDYA. RELATIVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-destiny-of-the-individual-soul-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE DESTINY OF THE INDIVIDUAL SOUL. THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-comparisons-between-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SOME COMPARISONS BETWEEN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-value-of-the-vedanta-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE RELIGIOUS VALUE OF THE VEDANTA, AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-anticipations-of-vedantic-ideas-in-the-upanishads" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-anticipations-of-vedantic-ideas-in-the-upanishads">Chapter 2: ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS<a class="headerlink" href="#chapter-2-anticipations-of-vedantic-ideas-in-the-upanishads" title="Permanent link">&para;</a></h1>
+<h2 id="21-anticipations-of-vedantic-ideas-in-the-upanishads">2.1 ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS<a class="headerlink" href="#21-anticipations-of-vedantic-ideas-in-the-upanishads" title="Permanent link">&para;</a></h2>
+<p>(especially those of :l consciousness of ultimate unity and an apparent necessity for negation in the search after it) becomes much fuller and more impreSSIve. 1t is difficult, jf not impossible. to treat of the Upanishads in separation from the SGttas, in which they were summarized-and some would say trans· formed-and also the Commentaries in which they were amplified and interpreted. They have been described as the kernel of the whole of Post-Vedic Indian philosophy, and it is proverbially difficult to Stparate the kernel from the remainder of the fruit. Further, the Upanishads have not self-subsistency in the sense that they present us with a clear~cut and definite system of thought which may stand separate examination. From the philosophical point of view they contain anticipations rather than completions of doctrine; they are inspirational rather than ·dogmatic. (Their aim, as Prof. Radhakrishnan says, is &lt;notl so much to reach philosophic truth as to bring peace and freedom to the anxious human spirit'.') They make no claim to.. independence or definiteness or coherence, and therefore sur-· render themselves easily and unresistingly to later summarizing. or expositional treatment. Yet we must not on this account presume to undervalue their importance. They occupy a central position in the history of Indian philosophy. Notonly do they, as we have seen, provide materials for future development, but they link themselves closely with the past and gather up its wisdom. They carry forward the tendenctes and expound the implicit doctrines discoverable in the Vedic Hymns, and by no means break continuity altogether with the Brihma.g.as, although they adopt a remarkably free attitude to the authority of theancientscriprures ill general,and undeniaoly break fresh ground. They marks ~ran­<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">1</a></sup> categories. As Prof. Das Gupta says: 'The passage of the Indian mind from the Brahmanic to the Upanishad thought is probably the most remarbble event in the history of philosophic thought.' 1 On the whole it may be said that their significance is more prospective than retrospective, and it is important for our present purpose to note that, while they are not without influence upon all phases of Indian philosophical thOllght, and also supply intellectual inspiration to popular religion and to sects both high and low,Lthey have a closer relation to the Vedanta than to any other sc.h~of of thought) Indeed they are frequently regarded as contammg the essence of the Vedanta" although frequently, as we have seen, the term Vedanta has both a narrower and a wider interpretation. And in connexic.n with the claim of the later Commentaries to constitute the special .basis of the Vedanta, we may notke that the occupation of the commentators would be largely gone, had not the Upanishads supplied them with material for their discussions and a point of departure for their speculations. lit may be added also that in the Upanishads themselves the name Vedanta is used as indicpe of the philosophy contained in them.~J fundamental meaning of the name Qpanishad seems to be derived from the coot sad, 'to sit,' and upa, 'near,' with the prefix, ni, having advtrhial and intensive significance; the whole combination thus yielding the idea of 'sitting very near' to the teacher and listening intently and respectfully to him. From this it is easy to pass to the idea of the doctrine conveyed by the teacher; and when we take account also of the generally esoteric tendency of the teaching and the exclusive character of the audi~nce, we arrive at the resultant meaning of 'secret doctrine'. Sankara, however, in his introduction to thl! Iaittirlya Upmtilhad, gives an interpretation which has special signific.ance in relation to the character of his philosophy. He favours a derivlfion from the root sad, 'to destroy,' although he does not altogether abandon the idea of 'nearness' or 'approach', His meaning apparently is that the doctrine would destroy ignorance and thus open the way of approach to God. In general, however, the conception of 'secret doctrine' would seem to correspond to the most commbn use of the term.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">2</a></sup></p>
+<p>According to tradition, an enormous number of Upanishads was at one time or other in existence. Weber suggests as many as ~o, but Prof. Radhak.rishnan is content with the more mOOest number of .lS§. For our purpo~es we may confine our attention mainly to the el~n which were commented on by Sailkara. These were the Aitweya, TaiJtirlya, ChhiindQgyo, BrihadliralJyaka. Kena, Kiithaka, /sa, Mu!'{iaka, Svetaivataru, PTa/no, and Mii1)f/ukya. Butin addition to these, account should also be taken of thf" Kaillhitaki, the Mahiit;fiiriiyG1;o. and the Maitriiyo1}o. The oldest and most authoritative Upanishads are in prose, and are pre-Buddhistic and non-sectarian) The earliest glOUp. composed of the Aitareya, the KausluiUhi. the ChhiindQgya, the Keno, the Taittiriya, and the Brihadiiro!'yaka, were probably in existence by 500 B.C. They are linked very dose!:y to the Bdlhmal).as, but arrive definitely at a philosophical point of view and are indeed more purely speculative than some of the later treatise:.. Within this group Deussen is inclined to assign temporal priority to the Brihadiirtl!lyaka and the Chhilndogya. The second group consists of the Kiithaka, the liii, the Svctiii~'(ltara, the MU!lrjaka, and the ilfohiIniiriiya!'o; and the period covered by them is from 500 B.C. to the middle of the third century B.C. (There are tendencit:5 in a theistic direction, and emphasis is laid upon the importance of Vi{ll).ll and Siva, Brahmans appear to have a supremacy to which they had not attained at the period of the earlier works; and, in general, caste distinctions are more rigidly drawn. Greater stress also is laid. upon the practice of Yoga, asceticism, and self-discipline. The Svettlivatara, in particular. contains references to the emergence of philosophical schools, and makes use of the technical terms and characteristic doctrines of these schools. To the third group may be assigned the Praina. the MaitriiYafJa, and the MiJ!lq,Okya. The MaitriiyatJa ;Sf'ems to be contemporary with the earlier form of the GUil, and may be placed to the second century A.D. It cont~jns references to the Slink.hya anti Yoga philO8Ophies, and its tone is profoundly pessimistic. The PraiM is slightly earlier and the Mii!l¢okya slightly later than the Maitriiyarw.1 As we consider the transition fron the Vedas to. the Upanishads, we may refer again to the tendency referred to in the last chapter which indicates a background of growingJy !:jombre character. A full sense of the gravity of the problems which have to be dealt with has been developed, although it is only with difficulty and very gradually that these problems come to be treated from a purely philosophical point of view. The heart is still not sufficiently at leisure from itself to p'ermit of the calmness and detachment necessary for pure speculation. Deliverance rather than salvation is the end aimed at, and the remedy for the ills of life is sought in religion rather than 'in philosophy. The religion of the Vedas was predominantly joyous, but by the time we reach the Upanishads, the sky has become overshadowed. We have already indicated in the las:t chapter some reasons for the change. We have seen that the tendency away from polytheism in the direction of pantheistic unity may have deepened the shadows which lay upon life. The kindly and familiar deities had witlnlrawn themselves from the world. and their erstwhile worshippers felt lonely in the midst of the physical immensities which had served to develop and strengthen the sense of unity.</p>
+<p>On tile other cause to which we referred in passing, a little more may he said. The transmigration theory was gradually introduced into India during this period, probably. though not certainly, from alien sources. At first the doctrine would seem to satisfy the desire for persistence and would have a comforting effect as a relief from the fear that death might be the final end. But, as the negative tendency grew stronger, and other causes still to be mentioned contributed to this strengthening, and consequently the ideas of ~ape and deliverance came more and more to occupy the c~ of consciousness, these ideas in the thought of a succession would again find r~nt of lives. Continuance I;)f~:rii8tence under such conditions would simply be an additional SO¥rce of misery. Escape becomes a more difficult and more h6peles8 problem when a practically unending series of lives has to be reck0l1cd with; and the pessimism which has attached itself to the experiences of a single life btglllPles infinitely increased. Various otJter causes, not of course peculiar to India, may have contributed to the darkening of the background. The deadening effect of despoti"m, with Its accompanying depres~ sing contrasts between wealth and poverty, came to be obvious causes at a later period, and there molY have been anticipations of such conditions even in the centuries under review. The effect of the climate of the plains of India may also be noted. As the number of centuries increased which separated the Aryan settlers from the period of their immigration, the lassitude engendered by sub-tropical conditions may have diminished their zest for life, may hav(' induced a mood of passive acquiescence rather than of struggle, and disposed them in genpral to seek for deliverance rather than victory. Throughout the Upanishads we find indications of this sombre background, and indicatiOus of a perplexed, almost pathetic, yearning after deliverance. In the Ka/hal..a Upam'shad I we are told that 'the wise man ceases to grieve when he knoWil the distinction of the Self from the senses'. Human experience is found to be of a fleeting and unsatisfactory character, predominantly painful. It is repeatedly suggested that the state we are to flee from il:I one of misery, and the object of our striving is to free ourselves from old age or death or grief. 'There is no bliss in anything finite.' In drawing attention to this pessimistic background we are not, of course, forgetful of dIP .... ral consideration that it is in a 'divine discontent' and a disdtisfaction with the actual that all phi.losophy originates. If, however, the preliminary view of the problp to be solved is excessively gloomy, this frequently exercises a demoralizing influence upon the solutions arrived at. Philosophy comes to be regarded as providit1g a means of release rather than a system of constructive thought. Instead</p>
+<p>I 11.6.7.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">3</a></sup> of being occupied with a patient investigation of the world which has presented the problems, attention is diverted from this world, and the rapidity with which a solution can be arrived at becomes all-important. The mind is thus left with insufficient freedom for pure and independent speculation, and, under the ur~t influence of religious motives and practical needs, arguments are accepted which are admitflib' not cogent from an intellectual point of view. Under the _cnee of the idea of escape, recourse may be had, e.g., to the doctrine of two orders of knowledge, so related that instead of the lower order gradually yielding up its problems and contradictions for solution on the higher plane, a quick transition is permitted from the one to the other, with consequences that are dis&amp;.strous to philosophical consistency. Dr. Hauer definitely finds in causes of this sort one explanation of the negative character of Upanishad philosophy. He holds that, if the identification of the human Strut with the world-principle had been purely metaphysical, this would have led to an affirmatory spiritualizmg of the world</p>
+<p>But this, however, has been expressf'rl only occasionally in the Upanishads, lind for the most part the religio-mystical attitude has led tu that denial of the wo.-Jd which was an anticipation or accompaniment of Duddhistic negation. If the sense of need had not been so clamant and urgent, the character of the solution would probably have been different.' On the other hand, while it seems necessary to stress in some degree the pessimistic character of the primary attitude, we must not overlook an actual and vigorous speculative interest. The Upanishads are dominated by a sense of a my~tery which is attractive. ~ well as terrifying, and by an intt'ru;e desire to penetrate t&amp;is mystery. Intellectual curiosity is a strong motive alongside of the desire for deliverance. 'Tell us what there i::. in the great hereafter ,:~ Nachicetas in the Kiithaka Upmtishad,1 and one of the ~archers after truthin the Chkiindogya Upanishad is asked whether he has 'sought for the i08truction by which the \~Unheard becomes heard, the Unintelligible intelligible, and the Unkno"n known') In the same Upanishad o.~ of the teachers , cr. Hauer, in Do.&#36; Licht wm Ostnl, 91.</p>
+<p>J VI. I. ,. is said to have shown his pupil 'the back of the other side of darkness',l and the oft-repeated refrain of the BriAadiirartyaka Upam·shad, indicative of the spirit of the Upanishads as a whole, is 'Lead me from darkness into light. from the unreal to the Real'. The very name 'Upanishad', if we adopt ~ prevailing interpretatio~cates a tendency to speculative construction. Further, the'lite from which deliverance is sought is described!, in an intellectual manlier, not merely as a state of misery but· as a state of error. The i .. quiries of which the results are set forth are, moreover, undertaken &lt;It a period of life when the active duties of the householder are '&gt;lIpposed to be completed, and the seeker after truth is no longer disturbed by the cares of the world and is free to enter upon a period of quiet contemplation and study uf the ultimate mysteries. Also it has to be remembered that, at the period uf the great Upanishads, there W3S, perhaps, greater freedom from the honds of traditional authority than at any other period in the history of Indian thought. The authority of the Vedas was still stroIlg, but it was not so excessive as to necessitate a purely scholastic procedure and an incessant repetition of traditional ideas. The Upanish&lt;lds link themselves to previous thought through their great interest in the mysteries and power of the sacrifice, in the consideration of which we have found one of the earliest hints of a sense of underlying unity. In the sacrifice the worshipper feels himself to be in contact with the hidden forces of the world, with the power which is even mo",* fundamental. than the power of the gods. The Upanishads lay increased emphasis upon the monistic suggestions which are here involved, but make a more ~finite and more sustain" transitionl from the external to the intemai, and from the objective to the subjective. They lay hold upon such suggestions as we find in l&#36;igveJa...l. 164. 4, 'Where was the ;ital breath, the blood, the Self (Atman) of the todd?' They place fuM stress upon the double implication, both physical and spiritual, contained in thej notions of Brahman and Almon, and upon the internalizing of the sacrifice thrqugh the help of the conception of tapas. Indeed</p>
+<p>VII. 36. 3. the possible identification of Brahman and Atman becomes almost a central principle of investigation and the tendency in the direction of a negation of anything that hinders this identification is discovered to be greatly strengthened. The two main aspects of Upanishad thought may indeed be stated as,xt) a negative movement towards a denial of the partIcularity of the world of our ordinary experience, and_oW) a mor.itive movement towards the identification of the human"'lfririt and the divine, governed by the hope of reaching an absolute unity. It is impossible, however, to separate these two movements, save for the temporary purposes of exposition. We have found the germ of a negative movement in the Vedas, perhaps especially in the hardly more than physical idea of a participation in a semi-magical flUid. When transferred to the subjective side of the relationship, and plunged in a psychical atmosphere of ecstasy, this same tendency reappears in the depression of faculties usually regarded as higher, so tha~ the emotional aspiration which remains may obtain contact with the physical hidden energy. But, as we have seen, the denial of the higher activities, which is thus suggested and encouraged, may very easily extend to a depreciation of our powers of ordinary experience in general, and it is by no means easy to eradicate this negati .... e tendency when once it has manifested itself. We have already hinted at some of the probable causes of the transition from the outer to the inner. We have noted the growing importance even in the Vedas of a k1WWledge of the sacrifice. It was thought to be exceedingly dangerous to make an) mistake in the performance of the elaborate ritMl, and, consequently, meticulously exact knowledge "'as regarded as placing enormous power in the hands of those who had acquired it. Emphasis Wail transferred from the action performed in the sacrifice to knowledge of how to perfctm it. Further, there was a tendency in the direction of identifying the knower with that which he knew. The SUbjective consciousness of the priest would thus be conceived of as having effective contact with the mysterious power of the sacrifice with which he had to deal; and the question would naturally arise as to whether the fundamental power or essence of things might not be found in consciousness jllst as well as in the objects with which it was 80 intimately connectl;d, I But when attention is thus directed internally to consciousness, it is important-that this should be left as simple and untrammelled as possible. If it is felt as a power, its effectiveness must not be allowed to be unduly distributed. The immediate data of the s~es, with their resulting disturbing intrusions of objects in space and time, must not be allowed to distract ua. If we are to reach the fontal unity, we must attempt to crush together the details of the world, so that, coalescing, they may fit into this unity. Differences of vallie must be disregarded, and things of both higher and lower importance must be negated. He who thinks is one, and therefore the victory must remain with unity.: All change and all associated plurality must be regarded as a matter of 'names and forms'. By the medieval nominalists of Europe names were held to give fictitious reality to general notions; but in the Upanishads it is to individual objects that they give this fictitious support. We need not at this stage stop tu inquirf' into the degree of fictitiousness thus involved. t It is sufficient to say that naming is the other side of an individualizing tendency the effect of which is unr",al if the individuals thus constituted are taken as separate from the wholt:, but which may have a certain amount of justification if the unity of the whole is at the same time firmly grasped.) The attainment of the conception of the merely nominal character of particulars ought, however, at least to have the result of diminishing our interest in these particulars, decreasing our centrifugal desires, and thus contributing to our peace of mind and subjective sense of unity, It comes to this, that if we are to deny the world we must have some metaphysical justification for so doing. 'fhe world as a whole cannot properly be denied unless it is found to be of an illusory cbam~ter. AB we shall see later, tit is not easy to decide how far the Upanishads themselves can be taken to support a doctrine of illusoriness, but there arc at least anticipations of the conception vf mcJycJ:&gt;ln the 8vetiiivatara Upanishad,J e.g., we read, 'The one God regulates nature and the Self, By meditating on Him the world-jIlusion is completely removed.' I Cf. fbuec, 0/1. cit., 86.<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">4</a></sup> Our deliverance is wrought through the destruction of our ignorance, by rising from apara vidylJ. (low,~r knowledge) to para vidya(higher knowledge), and we can reach the best undcrstimding: of the position if we formulate the I.:onception that the term tl'IJidya (ignorance) may be applied not only to the mistaken mental attitude of the knower, but also to what is known. It involves not only the negative idea usually associated with ignorance, but also the more positive idea of 'false knowledge'; in other words, it includes not only empirical ignorance but empirical knowledge. From this the transition is easy to regarding avidyii as a cosmical principle. It becomes the source not only of our belief in an ordinary world but of the ordinary world in which we believe. The world of ordinary experience is explained by a principle which suggests a negative way I)f dealing with this world, and, consequently, a depreciatory valuation of it. And this cosmic principle gains metaphysical importance by being more or less vaguely related to God. The &#36;vetiiJvatara Upanishad d~cribel&gt; it as 'th(' own power of God concealed by its emanation' I The exact relation of this cosmic power to God and the metaphysical standing of its products give rise to some of the moM important problems of later Vedantic philosophy... The central problem is just whether the things of the ordinary world are altogether to be deprived of reality, or whether only their particularity is to be denied. ;But whatever conclusion may later be arrived at, we may agree that there is in any case sufficient opportunity for such denial or depreciation as will afford a discipline preparatory for the second phase of the Upanishad philosophical movement, viz. the identification of the Self of the individual and the Self of the Universe; and to this we must now turn. The principle of procedure is that in discovering the deepest nature of our own selves, we shall also discover the fundamental nature of the universe. 'The light which shines above the heaven, higher than all, higher than everything, beyond which there are no other worlds, that is the same light which is within man.'Z All our difficulties, both theoretical and practical, come from our failure to reach this identification, and the attainment of it ought to be the object of all our searching. Here is the<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">5</a></sup> secret of the universe, and here is the foundation of our peace. 'He who knows Brahman is Drahman: 'That which is that subtle essence (the root of all) jll it all that exists has its self. It is the True. It is the Self, and thou, 0 Svetaketu, art it.' I The fundamental formula is tat roam asi-'That Thou aet'- a formula which expresses succinctly the equation of the individual self with the Universe, and of the Universe with the Self in the highest sense, the result being a pure undifferenced unity, or, at least, a unity in regard to which all differences acc on the point of being transct:nded. Another formula ",ith much the same meAning is ({ham Brahma asmi, 'I am Brahman.' Sometimes the formula has been IIlistakenly compared to that' Greek YIWOl UfuvrOI1, but we must cart-fully notice that while the Greek formula may inculcate a thorough study of the nature of the individual self, the Upanishad formula is concerned with the conception that the true self of each individu .. l, when thoroughly known, is discovered to he not at all individual. As soon as we reach the essence of the individual self, the equation of it to the universal Self, and the identification of .~tman and Brahman, is found to be inevitabl~. The two terms. are recognized as recipror.al. Probably the interpretation of their relation afterwards adopted by ~ankara may he accepted also as giving a true account of the UpallisltJ.d pO':lition. 'Brahman', he says, 'denotes the term to b~ defined (vUeshyQ1/I) and Atman that which defines it (viinhat;lQn), that by Brahman the limitation implied in Atman is removed, and by Atman the conception of Brahman as an (ex.ternal) divinity to he worshipped is condemned' l Dr. Hauer of Tiihingen takes much the same view. 'Thus came about the mingling ofth(' two ideas, to the advantage of both.lDrahman becomes wholly dissociated from the realm of the magical, and the Atman attains infinitp' 3 We reach this identificatiop by passing through various \~tages, and we may first of all trace the process as it takes place in the experience of the individual who is striving to reach the inner essence of his soul. The exposition may be based on ChhiJ7Idogya Upanishad VIlI. We are first asked to consider<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">6</a></sup> the stage of ordinary waking life, and Prajiipati, in conversation with Indra, explains that the Self is 'the persen who is seen in the eye', Le. the ordinary bodily or material self (Vaisvanara) dwelling in a cosmical environment to which the name Vir at is given. Indra, however, is not satisfied with this explanation, and his attention is next turned to the dreaming state, in which only the mind is active, in more or less complete independence of the body. To this corresponds the cosmical worldpower, Hirar,ayagarbha, or soul of the world, We should notice here the complete reversal of our usual experience; a .. a rule we put the waking state above the dreaming state, but in this scheme the latter occupies the place of greater honour. Yet, even at this stage of dreaming, the soul has not got rid of the limiting conditions of individuality. Although it 'moves about happy in dreams, immortal, fearless ',' it is yet dept;ndent on bodily experiences for the materials presented to its consciousness. Hence we must risf' to the third stage of d,-eamless sleep, at which we attain to independence of the environment and even of our own individuality, and become enful_ in the prajna Atman-the true self, the universal subject omought. In Kaushttaki Upanishad Ill. 3 we are helped to under3tand this by a comparison with a dying man and the gradual infoldmg of his faculties. All the distractions which have disturbed us are merged in an absolute unity, and no wishes except the wish for the self are left. The cosmical parallel of this stage is said to be Isvara, but here we must conceive of Isvara in his most indefinite phase, almost before the cosmical ignorance has begun to operate. Yet, especially in the later Upanishads, thert: are hints that even this state of dreamless sleep is not the highest stage. It is too negative and is al!&gt;o transient and liable to interruptions breaking in from waking experience. The highest stage cannot therefore be left dependent on what might be called the accident of deep sleep, but must be assigned a mOTe positive basis in profound contemplation which we may voluntarily induce and can secure against disturbance. We desire to reach a state of being which shall be 'coincident with absolute wakefulness', and shall in a measure approach the seJf-luminoueness</p>
+<p>, cr. ChM/'Idogya U. VIII. So. of Brahman, This highest state, or turfya, cannot, of course, be described, because of the nearness of its approach to Brahman. and because Brahman is indesctibable. In any case the highest experience of identity is self-sufficing with a satisfaction that we could only lessen by any attempt to put it into words. Sometimes even a fifth state, unmanl, is hinted at, which has been described as the fourth state 'arrived at maturity'. In a slightly more detailed way the soul's ascent to God is described under the figure of the five sheaths (kosa), and in this connexion also we have the 8alM mingling of psychological and cosmical conception. There is (I) the annamaya sheath, or sheath of food, at which stage the self is identified with the material body. Then comes (2) the priit;lamaya sheath, or sheath of breath, in which we reach fullness of physical life, and the organism is regarded in its dynamical rather than in its statical aspect. This life fills the outer sheath, and is to be regarded as akin to the universal life or world-force. In penetrating to (3) the manomaya sheath, we enter the psychicaWgion.</p>
+<p>But we remain at the level of the purely empiJ ica! self, and are more concerned with the contents of consciousness than wIth the activity of underlying them. We are still entirely dependent on external irnpres!';jons; religiously we are under the control of authority, and ethically WI' aim mt:rely at private and personal ends. So, (4) we must transcend this purely empiricallcvel and reach, through the vijiilinamaya sheath, to the self that is above particular impressions and desires. We must lay hold of the Reason that underlies all our mental activity antJ attain the understanding that this Reason is not merely individual, but universal. Yet, though this is the highest point which the intellect or reason can reach, it is not the central reality itself. Weare still under the conditions of duality; we still distinguish ours~lves from the objects of our thought. We cannot be satisfied until we penetrate the (5) ilnandamaya koia, or shp.ath of bliss, where subject and object are one, where individuality is destroyed and absorption is complete, where we close with aU we flow from, soul with soul. Now nothing remains but Brahman, grasped by us through pure intuition, and Brahman is fullness of joy. We have u.ced the stages of this intense and earnest search after unity. The process seems to have been very largely negative, and what degree of reality may still attach to the experiences of the various stages will have to be further discussed in connexion with the final interpretations of the Vedanta. The question immediately presents itself whether even at the end we have reached reality or only blank nothingness? We may say at once that we have 1Wt reached an Absolute which can be described through the forms of sense-experience or even through the categories of the unden,tandiI1g. Brahman stands too near to us for characterization; we cannot stand apart from Him and view Him as an object. Nor should we attempt to do so, for Sankara's later warning against ascribing subjective qualities to the object seems but an echo of Brihadiiratlyaka Upanishad III. 4. z, 'Thou couh.lst not sec' the true seer of sight, thou couldst not hear the true hearer of hearing, nor perceive the perceiver of perception, nor know the knower of knowledge. This is thy Sf'lf who is within all.' To impose predicaks upon Brahman is only a temporary expedient similar to the operation of the goldsmith who mixes alloy with the gold 50 that he may work upon it; and the confusion which results when we attempt to apply finite predicates will open our eyes to their inadequacy. Contradictory predicates, though both true in a limited sense, should finally be regarded as cancelling each other, and so setting us free for higher operations of speculation. We may, c.g., apply the predicate of Being, but we shall find that this is not Being in the empirical sense. 'Thought' in Brahman is not the mental activity to which we ordinarily apply the term. The consciousness ascribable to Brahman cannot include the relation of duality of subje.::t and objec.t. . Brahman is neither internally nor externally cognitive, neither conscious nor uncuJlscious.'</p>
+<p>All that we can &amp;ay from the ordinary point of view about the mental character of Brahman is that Brahman is at least not lower than thought. The predicate of 'bliss' also is largely negative.~, It means complete deliverance from what is not bliss, complete freedom from the distractions, confusions, and miseries arising from our connexion with the empirical world.! Thus, in the failure of attempts to describe the Absolute of<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">7</a></sup> the Upanishads, we seem to be compelled to lay our hands upon our mouths and take refuge altogether in negation, in the fonnula netf, neti-'it is not so, it is not so.' But it must not be thought that we have'reached the negation of Brahman himself. In theory, at least, we have reached ultimate Reality and not ultimate nothingness. It is true, of course, that some will say that it is only in theory that we have escaped negation, and that, in passing from the knowable to the Unknowablf', we have entered the realm of blank darkness and silence from which there is no return. We are not yet in a position to decide whether or not this criticism is Justified, but surely all would agH':C that even if the intellect may fail in the adequate expression of religious truth, this does not mean utter failure. hut that above the workings of the intellect we must postulate the flashing insigllt of intuition. What int11ition can give us it may not be possible to put into words, but yet, notwithstanding our silence, we may be in contact with the deepest reality. Most competent scholars refuse to admit that th&lt;: Upanishads reach only negation. Prof. Radhak.lishnan, e.g., says, 'It was not the intention of the Upanishads to ITl!l.ke of the deeper ,,,elf an abstract nothingness. It is the fullest reality, the completest consLiousness, and not a mere negative calm, untroubled by any unrest and unpollutE"d by any blot or blemish. The logic of thought has in it a negative movement, where it rises by repudiation of the finite, but this is only a stage in the om~ard march. By the negative process the self has to rerognize that its essence is not in its finitude or self-sufficiency. By the positive method it finds its true self, in the life and being of all. All things exist within this true self.' I It is possible that this interpretation is correct, but the question of its validity is just the main problem of the later developments of the Vedanta philosophy. Meanwhile, it is sufficient to note that in the Upanishads themselves there are, Flaced alongside of the negative movement, (.ertain tendencieo;; in the direction of a more positive rehabilitation of the wodd of ordinary experience. Those who were most persistent in denying the reality of the world, found, nevertheless, that they had to make some efforts to live within</p>
+<p>I RadhakrishnllD, 16). h. or at least to adjust their thought to it. Further, as Prof. Radhakrishnan puts it, 'The spiritual sense of the masSe!&gt; could not be satisfied by these ahstrnctions of the Upanishads,', They, and some of the philosophers along with them, were dissatisfied by a conclusion so remote from ordinary fulfilments of human aspiration, and by the somewhat artificial methods by which it was indicated that 8uch a conclusion could be practically reached. The avidyii theory also contained within it certain disconcerting inconsistencies. Thus it came about that by means of symbols and metaphors they sought to re.establish the orJinary world, whilst yet, by emphasis upon the fact that they were only symbols, something of the essential character of the idealistic position could be retained. When. however. symbols were once admitted, it wa~ very difficult to select any which did not implicitly suggest the reality of the external world. Even the metaphor of the Self as that into which all things pass 'as the ocean is the one thing into which all waters flow' 1 implies the reality of the rivers both before and after they enter. Brahman is said to penetrate the world as the tollt per~ vades the water, but surely the water has also a reality, otherwise the salt could not pervade it. In fact, the symbols are in general found to he expressive of a doctrine of emanatio~. and much of the cosmology of the Upanishads is devoted to setting forth the various stages of emanation. Thus, in regard both to the characterization of the ultimate unity anditsexpression in the world of concrete existences, we maysay that the Upanishads at least leave it an open question whether they insist on a negatively idealistic position or permit a positive affirmation of the world. ~.There can be no doubt, however, that the fundamental concept of the IJpanishads is that of unity, and the prevailing motive is a search after this unity, discoverable as akin to the soul of man.) As Dr. Barnett puts it, 'The principle of the Upanishads i!t monism, spirituality, and human likeness.' 3 A short note may be added as to the conditions under which, from the point of view of the Upanishads, this relentless search after unity was undertaken. It is said in the Kii/haka Upanishad<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">8</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">9</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">10</a></sup> a razor', Tile conditions may be divided into external and internal. As regard", the former, we may note that the aspirant must belong to the proper class Those who venture to teach the Vedas to Siidras are threatened with terrible penalties. Women are, as a rule, excluded from the privileges of the teaching. Even Yiijiiavalkya, after subjecting his wife to long discussions on the subject of immortality, leaves her behind when he goes into the forest, evidently nut considering that she is worthy to accompany him. The meaning of Upanishad which is generally accepted, viz. 'secret doctrine', suggests a body of truth which is to be communicated only to a very few. Sometimes the circle is still further narrowed through the idea that the teacher has a monopoly in certain doctrines, and his rights seem to be handed on from one generation to anothel by a kind of apostolical succession. In any case, instruction by a teacher was considered absolutely necessary, and this instruction was spread over a long peri()d. The conditions no doubt ministered to the development of many estimable qualities, but can hardly have been altogether favourable to intellectual freedom and h€:a1thy ('1·itiClSlll. Besides the authority of thE" teacher, we have to take account also of the authority of the Vedas and, in general, of the closefi(;SS of the relations by which the Upanishads were linked with the past. Opinion on this point seems to have been by no means ur.iform amongst the authors of the Upanishads. The Chhiindogya Upanishad I suggests that the Vedas need be studied only in the odd moments left over from other tasks; and the older Upanishads generally seem to regard them merely as means to an end, which means might be discarded when the end had been attained. In the later Upanishads. however, as the inRuence of the Bdi.hmans incr .. ..ased, the study of the Vedas acquired greater importance, am! the attitude taken up towards them came to resemble very much that of the medieval European scholastics ii, relation to the stereotyped doctrines of the Church. Another condition which mig"'t be described as extemalinasmuch as it was not under the control of the aspirant-is connected with a vague doctrine of election. The searcher after</p>
+<p>VIII. IS. truth has to take up a more or less passive attitude in reference to the Self. He not only searches for the Self, but;t might also be said to search for him and to choose him, The .svetiiJvatara Uparn'shad,e,g.,says that knowledge is 'by grace of the Creator',' and the Kiithaka Upanishad teaches that the Self 'is attainable by him alone whom it chooses',l It should be noted, however, that, although Deussen, Max Miiller, and Pandit Tattvabhushan approve of this translation, Gough favours a translation which indicates a more active attitude-'If he choosei'! the Self, it is attainable by him.' As regards internal conditions, it may be said gener&amp;.lly that SUCCf"fIfI in the quest is dependent on moral conditions. The soul must be purified from vagrant desires, and works m'lst be relegated to their proper place. The short Iia Upll7lishad contains the prayer, 'Keep us free from crooked evil, and we ~;ball offer thee praise', and the BrihadarG7Jyako Upanishad describes the ideal student a!l one who bas become 'quiet, subdu~d, satisfied, patient, collected', Cf. al~o the Kiithaka Upanishad II. 24, 'He who has not first turned away from frivolity, who IS restless and uncollected, in whose heart there is not peace, cannot through searching reach him.' There is great diversity of opinion as to the place of works in the religious and philosopl1k quest, but on the whole the view seems to be that works, though necessary as a preparatory discipline, car.not have permanent value. They lead only to a lower and transitory felicity; they do not 'cling to a man', Yet there is apparent not infrequently a fear Jest men may be tempted to conclude prematurely that the preparatory stage has been passed, and it is indicated that those who fall into this danger enter into greater darkness of soul than those whQ trust to works alone) We should also remember that when we are exhorted to 'cease from works' and betake ourselves entirely to contemplation, the contemplation whi..:h is enjoined is not entirely passive, but is frf'quently strongly contrasted with mental inactivity and sluggishness of mind, l Cf. ita u. nand BrihadOra1Jyaka U. IV. 4. 10.</p>
+<p>Vediinta Sfltras</p>
+<p>The Vedanta SOtTas, otherwise known as the Brahma SOtTos, or the Siirfraka SiltT,!s (which latter term signifies that they are concerned with the 'embodied soul' of Drahma), lite regarded as constituting, along with the Upanishads and thf', GUo, the Prasthiinatraya, or 'Canon' of the Vedanta. We are at once faced with the problem as to whether the SOtTas Can be considered, as it were, in their own right. As has been pointed out above,' they had a place in the development of Indian philosophy which is strikingly suggestive of the character of that development. They were intended to be a collection of short sayings in which the essence of the Vedanta was to be preserved; or, as Sank.ara puts it-in a phrase which is non-committal as regards their determinative value--'they string together the flowers of the Vedanta passages'. Above all they aim at brevity. Their compilers are twitted with 'delighting as much in the saving of a short vowel as in the birth of a son', and. Dr. Mac- .tonnel! says further, 'The prose in which these works are composed is so compressed that the wording of the most laconic telegram would appear diffuse compared with it.'l The SDlras, as we have seen, served the purp0'le of a compressed material suitable for memorizing, and were the foundation for notes of discussions continued through the centuries in the different schools. As we have also seen, they would be difficult of understanding even for those who took part in the discussions and almost completely unintelligible for others. Various opinions are held on the question as to whether the unintelligibility was intentional or not. It may have been due to deliberate esotericism,a determination to keep the precious truths sacrosanct from the so-called unworthy. Deussen holds that the obscurity cannot 'be sufficiently explained either by striving after brevity or a predilection for cbaracteriatk ways of expression. IRather must we admit that the composer or composers intenionally sought after obscurity, in order to make their work of treating the secret doctrine of the Veda inaccessible to all those to whom it was not opened up by the explanations of a teacher.'j3 But it<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">11</a></sup> is possible also that {the obscurity may have been the result merely of that spirit of academic aloofness which steals over all close corporations of s.::holars and renders them almost unaware even of the existence of those who are outside the privileged groups and unaccustomed to its peculiar terminology J But whatever the motive may be, there is no doubt about the obscurity. Words are omitted without the slightest compunction, and even those that are left are not key-words to the cryptic sentences, but merely mnemonics, serving the purpose of assisting the memory of a, well-drilled pupil rather than of illuminating the understanding of an investigator coming freshly to his task. Thus the SfJ.tras served mainly as lines of communication between the old and the new, securing by thfOir traditional prestige and their compact servIceableness that the old should, to a large extent, dominate the new, but yet, becausl' oi their merely schematic character, permitting, within certab limits, considerable variety and development in interpretation From this it comes about that although, taking atlvant~~e of the opportunities affordetl by mere outlines, the SDtrns may se-Iectively omit certain aspects of doctrine and emphasize others, and thus acquire a distinctive character of their own, yet for the most part their vagueness and unintelligibility willleaJ to their surrentler into the hands of commentators. If the Satras cannot be understood without the help of these later expositions, it follows that the work of the commentator;'; who explain will gradually acquire greater importance than that which they are explaining. For this reason it might seem hardly worth while to attempt at this stage any detailed discussion of the Satras themselves, and advisable to pass on at on('e to the dominating commentaries and viE'W the Satras merely in the light of the ostensible expositions. Yet it would be a mistake to go too far in this direction. We have spoken of the SOtras as lines of communication, and we might be satisfied with a barren metaphor of this kind if we could establish a definite starting-point of the lines, and also a definite ending. We could then indicate the main purport of the Satras by giving as fuji an account as possible of the data from which they PI •• ed..and of the pnal interpretations in</p>
+<p>IN THE VEDANTA SUTRAS which their doctrines are consummated. But this is just what we cannot do, al1d the problem is much more complex. The Upanishads, which the Satra! set out to interpret, are very far from presenting a definite system, of doctrine allowing of only one possible summary. As a matter of fact the Upanishads supply material for many different systems of philosophy and for very varying interpretations, and it cannot be decided a priori which system or which interpretation the SIJtTaJ are likely to favour. Morf'over, when we look to the other end of the line of communications, we find that the SiUras are susceptible of, and have actually been given, many different interpretations, and that, therefore, it is impo:.sible to select anyone commentary, as, e.g., Sailkara's, and say dogmatically that it may be accepted without question as the only continuation of the real meaning of the Sattas. Deussen, indeed, says without hesitation that Sankara is throughout in agreement with the Siltras, but other scholars, possessing equal if not greater authority, declare that Sankara and the ,-",atras contradict each other on many important points, and that other commentators, as, e.g., Ramanuja, give more trustworthy expositions of th¢" essential meaning of the SilJras. In view of such difference of opinion, therefore, it would seem necessary to attempt a slight and purely provisional characterization of the SOtms in order tnat we may be able at a later stage to place Sankara and Ramiinuja in a proper relation to them. Deussen describes the relatIOn of the Salras to the Upanishads as similar to that of Christian dogmatics to the New Testament. l This comparison is perhaps rather misleading in view of the conciseness of the SfJtras and the tendency to expansion manifested by at least some systems of Christian dogmatics. The comparison suggested by Dr. Carpenter would seem to be more serviceable. Hf' says, 'The Siitras have a distinct resemblance to the books of "Sentences" which served as the foundation of theological teaching in the medieval schools of Europe. They were ~ased on Scripture and the Fathers, and ran a parallel course in time with Indian production, leading a. Deusaen. 11. v. off with those of Isodore of Seville &lt;560-636). Most famous was the collection of Peter the Lombard, Magister SentenHarum, whose work was completed between 1145 and lISa, in four books dealing with G8d, the creation, the virtues, the seven sacraments, and the "last things". It guined immense popularity and became the accredited text-book in almost every theological school. Numberless commentaries were devoted to its elucidation, no fewer than 180 being written in England.'1 The dates of the SiUTO&#36; have been very variously estimated. Deussen Z puts the date very late. He lays great stress on the connexion between Badarayal)3 (the reputed author of the SOITOS) and Jaimini, the author of the most important book on the Karma Mimamsa. Biidariiyal).3 and Jaimini repeatedly quute each other by name, and this suggests to Deussen that what we now have is a composit(&gt; work edited by Vyasa, who might possibly be connected by a kind of apostolical anticipation with Sailkara. and be only some two hundred years earlier than his commentator (who flourished about the ninth century). Thus the date which Deussen favours would be about A.D. 600. Deussen also lays stress on the priority of the Guo to the Satras, on which point, however, he is definitely contradkted by Max Mulier,&gt; who argues that the apparent quotations from the GUa may well be from other sources, and holds as his general opinion that BiidarayaI).a is not dependent on any autho.~ities which can be assigned to a period later than the Christian era. Jacobi :Jates the SOtras between A.D. 200 and A.D. 450'~ Prof. S. N. Das Gupta pushes the date back to the second century B.C. He holds that an earlier date is impossible because of the references to many other systems contained in the S/itTas. Bu~ he would fain go farther. and it is almost with reluctance that he consents to so late a date. Some Indian schoIan; would go as far back as 500 B.C. It seems necessary, however, to leave room for a considerable amount of development between the date of the early Upanishads and the composition of the SQuas. Thibaut holds that the 'collection of Siltcas was preceded by a long series of preparatory literary efforts of which they merely represent the highly condensed outcome'.5 Dr. Farquhar is in agreement with Thibaut, and also takes the view that a long succession of scholars is behind the author, the names of.seven<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">12</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">13</a></sup></p>
+<p>IN THE VEDANTA SUTRAS of thef:lc appearing in the work itself. I He also offers .the more particular view that a compendium wd'in existence about the beginning of our era, and that this was the precursor of the SQtrUJ as we now haole them. In this way he would e"plain the reference in the Gftii to 'welt thought out verses of BraJrma SatTas? and incidentally dispose of Prof. Das Gupta'S contention that the Braltma SiJtras (as we have them) were already regarded as an authoritative work by the dualists and therefore might quite naturally be referred to in the GUll, On the whole, the evidence points to D. comparatively late date, certainly not earlier than the Christian era. But, whatever the exact date may be, there arc traces of the existence already of many diverse views.</p>
+<p>References are found, e.g., to three different views of the relation of the soul to God: one, associateu with the name of Asmarathya, that the soul is neither absolutely different from God nor absolutely the same; a seconu, associated with Au~u· lomi, that the soul, while temporarily different, is by release altogether merged in Brahman; and a third, associ!1ted with KaSakritsna. that the soul i5 absolutely non-different from llr:lhman. ' In regard to the s~cial teaching of the StUras it milY be said that they treat the Upanishads with great reVerence, and, like them, emphasize the religious and moral conditioning of philosophical inquiry;l On the whole their tendency i9 towards a dualistic and theistic modification of the strictly monistic position which may be taken as fundamental in the Upanishads, and which was afterwards more strongly developed by Sankara. They favour the interpretation afterwards adopted by Riimiinuja rather than ~ankara's own doctrine. They do not draw a firm distinction between two orders of knowledge or between a Brahman without qualities and a Brahman with qualities, and they show little sympathy with ~n extreme interpretation of the maya doctrine. Whether this tendency in a theistic direction is due to the influence of the GUii or itself contribuced to the particular character of the latter, will, of course, be decided differently according t(.o the view taken of the chronological<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">14</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">15</a></sup> relation between the Siuras and the Gilii. 1t gecms probable that they belonged to much the same school or thought, and genenl considerations at least prepare us for the "iew that Sailkara, and perhaps one or two of his immediate predecessors, found it necessary to give expression to a reaction against the dualistic tendencies of the school of thought assodated with the Sf;tr4s.</p>
+<p>The Gfta To a very brief characterization of the teaching of the Cua we must now turn. It had its place, as we have seen, as a member of the Prastniinatraya, or 'Canon', of the Ved;inta, and therefore must be considered in any survey of the development preparatory to Sankara's teaching. It is more of a pot:m than a treatise, and its importance is not, strictly speaking, philosophical, but lies rather in the influence which it bad upon popular thought, and in the expression which it gave to the theistic and slightly dualistic elements latent in the speculations of the Upanishads. As was suggested in the last paragrapr" it does not seem to be essential to decide whether its dualism is preparatory to that of the SUtTOs or is itself strengthened by the teaching of the latter. Thibaut takes the former view and Prof. Das Gupta the latter.1 But whatever may be the proper decision on this point, it can easily be seen that the composite character of such II. work as the Guo would naturally give encouragement to dualistic tendencies. As regards the inter-relation of its elements, 'We may either take the view that the poem was a late Upanishad, somewhat similar in type to the SveliiJvatoTa Upanishad, and containing the outlines of the generally monistic teaching of the Upanishads and that this monism was then brouaht into relation with the teaching of the Bhagavata sect, whose worship centred in Krishl).3, regarded as an embodiment ofVishl).u. Or the matter may be viewed from the other side, anJ, with Prof. Garbe, it may be said that the poem shows evidences of the tra.ma~ tion of primitive trust in a warrior leader sudt as KriBfta into faith in II personal supreme spirit. Krishl).a becomes identified</p>
+<p>IN THE GiTA with ViFlJU.lU or Viisudeva, the latter being either a popular designation of the former or the name of a deity already almost identified with him. But Vio;h~u (or Vasudeva) is also on the point of being identified with the impersonal non-qualitative Brahman-the subject of the more severely mt)nistic doctrine of the Upanishads. ThlLS, from whatever direction Wt view the process of modification, Vishl).u obtains the elevation which results from identification with the Absolute, and at the same time the Absolute i!&lt; prevented from receding into that:se depths of negation and unapproaLhability which are suggested by some aspects of Upanishad teaching. The All.God becomes associated with qualities which constitute him a definite object of worship, and from him the world-process emerges-as a real emanation and not simply as an illusive shadow-play. To a certain extent the tendency in the direction of realism and even dualism may be ascribed to the influence of the Sankhya philosophY, The writer of the GUa was not unaffected by the desire to adjust his teaching to the requirements of this philosophy, especially in its readiness to assign independent existence to matter, and many of his practical precepts owe much to the conception of external and resistless physical might. He does not of course go so far as conticiou!'lly and definitely to admit the validity of this conception, but we camlot but see traces of pre·occupation with such a view, and the effect of it is indicated in the indination towards a realistic view of the world. Practically, as Prof. Das Gupta points out, the 'BJwgavadgUa tried to mark out a middle path between the austere discipline of meditative abstraction, on the one hand, and the course of duties of sacrificial action ... in the life of a new type of Yogin on the other, who should combine in himself the best parts of the two paths, devote himself to his duties, and yet abstract himself from all selfish motives associated with desires'.' Th~ on a rapid ar;d conjunct view of the Prasthilnat Toya or 'CanOft' we are left with an impression that no one tendency can claim absolute ascendancy, but that, if monism and a certain degree of negation seem to prevail in the Upanishads, in the other two members of the canon there are at least signs of a<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">16</a></sup> dualistic tendency of sufficient strength to make it intelligible that in the minds of some a renewed emphasis on monistic principles would seem to be necessary. As we trace the develop-. ment further, we find such an emphasis in GaU(;)apada and his KiiTikiis.</p>
+<p>Gau¢apiida Gau4apada is a noteworthy figure in the tradition which Saokara inherited. There does not seem to be sufficient reason to doubt the authenticity of the name or to place the date of the work attributed to him so early as to render quite impossible his historical connexion with 8aokara. The Gau4apiida with whom we have to do is the reputed author of a poem known as the Mii!l{lukya Karikii, and should not be identified with the earlier author of a commentary on lsvara Kri:;hQa's Siiilkhya Kiirikiis, as Max Mu11er seems to suggest. 'Our Gau4aplida was connected by direct links of historical anticipation with Sankara, and the latter speaks even of having come under the direct influence of Gau4apada. It would therefore probably be correct, if we accept the usual dating of Sankara (to be discussed later), to place Gau4apada about the end of the eighth century A.D. His work-the Mii1J¢ilkya KariM-is one of the earliest embodiments of the doctrine of strict monism. Sankara cordially wdcomes him as a predecessor and dedares that to him is due the credit of recovering and restating ~ absolutist creed which he holds to be the true teaching of the Veda. In reverential language Sankara thus refers to his preceptor: 'That great guru ... on finding all the people sinking in the ocean made dreadful by the crocodiles of rebirth, out of kindness for all people, by churning the great ocean of the Veda by his churning rod of wisdom. recovered what Jay deep in the heart of the Veda, and is hardly :lttainable even by the immortal gods.' l It is acknowledged on all hands that Gau4apada was greatly influenced by Buddhistic teaching, and it is indeed possibleas alleged by some-that he may have been himself a Buddhist.</p>
+<p>IN GAUI;lAPADA'S KARIK.S 'without bf'ing struck by the Buddhistic character of the leadi~ ideas and of the wording itself. I He seems to have used the Buddhist doctrine of the 'void' as a key to the interpretation of the teaching of the Upanishads, and il has been suggested, as, e.g., by Prof. Das Gupta,1 that he selected one of the smallest Upanishads-the Mo~{i12kya--and at the same time one that had much to say about dreams, as the basis of his Commentary, in order that he might not be drawn aside by the multiplicity of details in the Jargt"f Upanishads from his main purpose of concentrating attention on this truth of iIlusion,J It must not be supposed, however, that Gaw;lapada used this small Upanishad simply as a peg on which to hang Buddhistic teaching. To whatever extent others may differ from him in the jnterpre~ tation of it, we mu!&gt;t in fairness believe that he regarded Buddhistic doctrine as suggesting to him an interpretation which could actually be found in the Upanishad, and was, indeed, its fundamelltal truth. It is significant of Gan4apada's attitude that the word miiyii, which was in previous literature of very rare occurrence, is to DC founrl in no fewer than sixteen passages ill his KiiTikii, and one of the four chapters is entitled Vaitathya, or 'unreality', His view is that we may discuss, if we like, th .. ories of creation and cosmogony, but it is of little importance which we arlopt, for, after all, all plurality, and indeed all creation, is a dream, and the truth liea'in the One. Cf. Miit;ltjQkya Upanishad 11.10, 'Therefore this (alse notion arises from some cause due to ignorance, and so it is unreal, and would cease when instruc~ tion is imparted by a Teacher. This is the saying of the wise, that "when One is known, the Two cease to exist". The illusion is so extreme that it can hardly have that degree of actuality which demands destruction; having practically no reality, it does not stand in need of 'burning' or removal. We do not require spades and sbovels to remove a morning mist; and when truth arises, the world-illusion disappears, as the morning mist fades. away before the rising of the sun. The world of ordinary experience is to be placed in the same category as dreams. There afe indeed many differences between the phenomena of dreams and those of waking reality, but.they have in common the condition of 'being seen', Both of them are, in other words, the product of imagination. Further the subject or conceiver of these inner states is itself unreal, at least in its supposed distinction from the All. Truth lies most of all in the Void, in the infinite of empty space I:the likiisa). Spaces enclosed in the jar or in the individual life, ffiCly appear to be separate, but when the jar is broken or the illusion of the j,va is dispelled, then follows complet(': merging in the whole of characterless being. No dual;ty n~mains anywhere; all particularity is mere illusion and magic. The world of becoming is full of puzzling contradictions, and, in true Parmenidean fashion, GaUl;laplida holds that it can be understood only when it is completely denied. The ordinary experiences of birth life, and death :tre popular superstitions, and the sage who is worthy of the name will penetrate the illusion. The categories of causality, &amp;c., cannot properly be used, for they immediately reveal insuperable contradictions and absurdities. If, e.g. yOIl admit, with the Siinkhyans, that cause and effect are inscparablt", the logical result of such identification is that the effect will have to be regarded as unoriginated like the cause and the cause will be impermanent like the effect. So, he urges, let us by wisdom seck to penetrate the illusion. In and by consciousness is generated the illusion of both perceiver and perceived, and our consciousness is not separate from the eternal consciousness. Thus the power of illusion may be traced back to God Himself, unf(':ality may be placed at the very heart of things, and everything except the one be dissolved in the conception of cosmic deception. The variety and forces of the world, and the life which we live within it, will all alike ee emptied of meaning. Our life may be compared to the continuous circle produced by a whirling firebrand, and in our life also by a metaphorical allil4ianti (or extinction of the firebrand), we may discover that all ordinary experience is unreal a8 the circle of tight produced by children at play in the gathering</p>
+<p>IN GAUQAPADA'S KARIKAS twilight. Soon all will be dark, and in the darkness the truth lies hidden, and in the sense of unreality the real. I Negation could hardly go farther than this, and it was left for Sankara to take up dre development of thought, and show how negation might reasonably go almost as far as this, and yet not lead to utter futility but form the way of approach to a reality positive in the very highest degree.</p>
+<p>, Cf. Prof. P. D. Shastri, Doctrifle of lI1a),4, 84.</p>
+<p><em>Scan pages 35–63 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Vedanta_and_Modern_Thought/nid=2650675">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p35-1">
+<p>sition from ritua.li&amp;tic and physical to philosophical and psychical</p>
+<p>RadbUtiahnan, 1. 138. Oas Ol,lpta, )1.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Cf, Farqllhar,60. , Prof. Ranade baa rccetftly inwstigated the problem. of Up.nlatuId chronoiosy md placn the ... bole of [Skt.] UpqUibt.d developmomt between 1200 and 600 B.C. He divides the principal Upanishads into the following five groups, with a rough, but by no means strict, chronological sequence: 1. BriluldarU1}yaka and ChhdNlogya. II. 1M and Kena. III. Aitareya, Taittiriya, and Kaushitaki. IV. Kalluzka, Mul;l{laka, and M4I;I{iUkya. V. Pra1na, MaitT4YU1}a, and M4I;I{Iukya. Cf. 'The Background of Upanishadic PhiIoaophy', in the PhiJ(JIopJacal (juqrJeriy, Vol. I, p. 5.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>ce. CIJJ4nd(Jfya U. Vll. 26. r.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Cf. [Skt.] U. II. 25.</p>
+<p>) I. 10.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>ChJi4M06)'Q U. HI. IS· 7. I Chha"oof.J'a U. VI. 8. 7. cr. [Skt.] VI. 9. 4: VI. 10. 3, Ike •&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>cr, Sailkara's Commentary on the ChhtIndogya U., reproduced in Deuseen, P. U. 86. l Op. cit., p. 91.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Mtf(lfJukyo U. V. 7.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>1. S. 14. that 'the path to the Self is hard,like the sharp edge of , Radhakrishnan, '175.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Cf. [Skt.] V.IV. 5. tz.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>Cf. [Skt.] J9.&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>I P.9. I SQrukrit LitnQtll.re, 56. J :&gt;euaam, S. V.17.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>I C8.l'ptnter, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>Cf. S. V. [Skt.]</p>
+<p>l MOllet, S. S. Ill.</p>
+<p>ce.J. A. O. S., 1911, p. :;t01.</p>
+<p>s Cf. S. B. E. XXXIV, p. xii. , cr. Fllrquhar, 126.&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Gild, XIII. 4.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>cr. Thibaut. S. B. E. XX-XIV, p.xix, and acorreapo:mding pBrqraph in FBrquhar, u8.</p>
+<p>'Cf. SiitrQJ, I. J. J. , Cf. S. B. E. XXXIV, p. cuvi, and [Skt.] Gupnr., 422, and fur further discussion of dare, Farquhar, 91, and Urquhart, PU1ltMinn and [Skt.] V.lle of Lift, 379.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>OB8 Gupta, 2;17. Prof. Poussin says of him that it is impossible to read his verses Milller, S. S., [Skt.] , Quoted by Das Gupta, .p3. , Cf.:!. R. A. S., Vol. X, p. 134. , P·4Z9· J Cf. especially MtityJukya U. I. 7, 'others think that the creatron is like unto a dream or an illusion.' Madhva's comment on this is that people of this c:lass are 'ignorant'. Prof. S. C. VWlU sUIlge&amp;tfI a1iO that it is ridkuloUll to think that the Almighty should revert to illu8ion. It is only, he argues, a hypnotiBt, who cannot .ctually produce an object, who is compelled to Cl'eIIte an illusion. cr. S. B. H. Mtfl!lJukyo, 12.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introductory.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. INTRODUCTORY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. INTRODUCTORY
+</div>
+</div>
+</a>
+<a href="sankara-and-ramanuja-their-lives-their-life-and-teaching.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. SANKARA AND RAMANUJA: THEIR LIVES, THEIR LIFE AND TEACHING">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. SANKARA AND RAMANUJA: THEIR LIVES, THEIR LIFE AND TEACHING
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

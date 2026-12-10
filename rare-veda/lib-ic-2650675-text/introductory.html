@@ -1,0 +1,520 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-2650675-text/introductory.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="anticipations-of-vedantic-ideas-in-the-upanishads.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. INTRODUCTORY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-introductory" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. INTRODUCTORY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vedanta and Modern Thought (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-books-by-dr-w-s-urquhart.html" class="md-nav__link">
+<span class="md-ellipsis">
+OTHER BOOKS BY DR. W. S. URQUHART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="author-s-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHOR'S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. INTRODUCTORY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introductory.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. INTRODUCTORY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-introductory" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 INTRODUCTORY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="anticipations-of-vedantic-ideas-in-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankara-and-ramanuja-their-lives-their-life-and-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SANKARA AND RAMANUJA: THEIR LIVES, THEIR LIFE AND TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-approach-to-sankara-s-central-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE APPROACH TO SANKARA'S CENTRAL TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ultimate-unity-the-two-orders-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE ULTIMATE UNITY THE TWO ORDERS OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-maya-and-avidya-relative.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE DOCTRINE OF MAYA AND AVIDYA. RELATIVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-destiny-of-the-individual-soul-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE DESTINY OF THE INDIVIDUAL SOUL. THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-comparisons-between-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SOME COMPARISONS BETWEEN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-value-of-the-vedanta-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE RELIGIOUS VALUE OF THE VEDANTA, AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-introductory" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 INTRODUCTORY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-introductory">Chapter 1: INTRODUCTORY<a class="headerlink" href="#chapter-1-introductory" title="Permanent link">&para;</a></h1>
+<h2 id="11-introductory">1.1 INTRODUCTORY<a class="headerlink" href="#11-introductory" title="Permanent link">&para;</a></h2>
+<p>TIlE AFFILIATIONS AND</p>
+<p>IMPORTANCE OF THE VEDANTA. VEDANTIC</p>
+<p>IDEAS IN THE VEDAS</p>
+<p>COMPARISON between Eastern and Western philosophy should aim:1t proving,not that one is superior to the other, but rather that the one may be supplemented or corrected by the other. When the prevailing points of view are diffcreat and origins and methods so diverse, it is to be expected that the resulting philosophies will present strikingly contrasted virtues and limitations, and that fullness of truth can be reached only through co-operation. Max Muller, e.g., was acutely conscious of the narrowness of conception which might arise from an exclusive nurture on the thought of the Jews, the Greeks, or the Romans, and felt that from India especially we might derive 'that correction which is wanted in order to make our inner life more perfect, more cQmprehensive, more universal, in fact, more truly human'.l Thus, in seeking for that unity which is behind all the diversity of the history of thought, we must not be too anxious to discover unity at the eXJ.tcn!l'e of diversity. Such haste has led to many futile efforts to establish affiliations and derivations which are hardly warranted by the facts. Similarities indeed there are, fundamental and impressive, but the differences must also be clearly kept in view, if the fullness of the co-operative work of the human spirit is to be realized; and these differences, as Emerson reminds us,~ are no more surprising than the variety of the acts of one man in which we recognize the same character. The broad and deep similarities between Greek and Indian thinkers have frequently been noted, so that there is not much risk of our forgetting them. Many recent writers have found an almost complete accord, e.g. between the Vedanta and the abstnlct philosophy of the Greek Eleatics. For Parmenides, amongst the latter, the only reality is the one and indivisible Being, destitute of qualities and superior to all distinctions of place and changes in time. And did not Plato, equally with his<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">2</a></sup></p>
+<p>AFFILIATIONS AND IMPORTANCE Eastern fellow searchers after truth, ~eek for an eternal beyond change and an essential reality behind appearances-a universal Being in which all particularity is merged? Yet even in regard to that ultimate reality which was the common object of search, there are important differences between Indian and Greek conceptions. The Hindu philCt'lopher seemed from the first to rebel against the thought of limits, whereas for the Greek, except at a very early ~tage, the unlimited seemed to be metaphysically undesirable. He sought above :til for clarity and precision of conception, whilst to the Indian mind the one which wa,s the goal of his endeavour was attractive just because of its wgueness, and becal.L'le it could not properly be described either as Being or non-Being. The Indian thinker could not intellectualize this Being, and did not wish to do so, but only to grasp it by 10tuition, under an overpowering sense of that mysterium tremendum which a recent writer has emphasized as the essence of the religious consciousness.' The Reing of the Vedanta has indeed many points of similarity to the Being of Plato, but the latter does not emphasize so earnestly, or ro)t so contentedly in, 1transcendent reality, and it is with a certain amount of reluctance that he falls back on the aid. of those myths through which alone he feels that he can hint at its character. Thus, when he relies on philosophy alone, the Being of Plato tends to become more fully intellectualh.ed than the Being of the Vedanta. Plato obtains a logical, if not an actual, transition from the One to the Many, whereas the Eastern philosopher is content with a vaguer fundamental unity frol'h which there cannot be a logical transition to the multiplicity of the , ... ·orld, and in contrast to whose impenetra'IfJe vastness the particularity of ordinary experience is best f'xplallled by being left unexplained. In fact it is even doubtful whether in an Indian /ionnexion we are justified in making use of the phrase mysteriwn tremendum; for this might be taken to suggest a Realio/lwhich might some day be explained, whereas the Indian thinker was rather inclined to the idea of a reality which he neither hoped nor desired to expJain.</p>
+<p>It can, perhaps, be said with truth that it is in the philosophy of religion that India has made her greatest contribution to the<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">3</a></sup></p>
+<p>OF THE VEDANTA thought of the world, Nowhere is it altogether possible to draw a hard-and-fast line betWefO:D the philosophy of religion and philosophy in general, but this distinction is least of all admissible in India, where it might be said that the conditions and intensity of the search for a solution of life's probl~ms and the character of the solutions offered alike invite to a religious attitude. The almost despairing realization of the need for deliverance, to~ether with the indefiniteness of the Reality which is conceived to he the only refuge, predisposes the sear~her to a. mystical mood and makes it impossible for him to be content with coldly intellectual satisfaction. The very grading of our experiences in such a way as to place deep sleep above the dreaming consciousness, and this again above the waking consciousness, in itself indicates a disposition towards mystic and abstract unity. The Indian mind is, like Newman's, subtle in analysis, but it is also simple in belief, capable of a concentration of the whole being upon an ideal of unity with a degree of intensity which is rarely equalled elsewhere, and which is of itself suffil!ient to carry the human spirit across the border-line-if there be a border-line-between philosophy and religion. A1I Prof. Das Gupta says, 'The systems of philosophy in India were not stirred up merely by the Clpeculative demands of the human mind, but by a deep craving after the realization of the religious purpose of life.' I And the more intense statement of Deussen is also justified: 'No people on earth took religion so seriously, none toiled on the way to salva~ tion as they did. Their reward for this was to have got, if not the most scientific, yet the most inw~d and immediate expression of the deepest secret of bei~.' ~, The Hindu regarded one-pointedness (lkagratii) as the indispensable condition of il1t~lIectual penetration into the deep mysteries of the universe ... and, although this qualification may be difficult for outsiders to appreciate, and the application of it may lead to certain extravagances and peculiarities, it undoubt~ edly illustrates the facility with which the philosophy of India conmc:tB itself inextricably with religion. Its use is allied with an inclination and aptitude for a quiet and contemplative life, and with a preference for the intuitive to the discursive in<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">4</a></sup></p>
+<p>AFFILIATIONS AND IMPORTANCE methGd and for intensity to extensity in the resulting knowledge. It favours passivity more than activity, and indicates a belief in the service to thought which may be rendered by the' quiet in the land', We may say that, under the cond:tions described, the pre· vailing tendency of thought is in the direction of a pantheism of an idealistic character. India has been described as 'radically pantheistic and that from its cradle onwards'; and its pantheism has b,eeo more continuous than in any other country. This means a readiness to find close at hand the materials for both philosophical speculation and religious devotion, and strengthens the alliance between the satisfdctions of th~ mind and of the spirit. Every bush may he afire with God and every natural event a manifestation of His indwelling, and, subjectively, religious devotion and speculative insight are through pantheism brought very close together. Further, the alliance between philosophy and religion is also favoured by the contemplative passivity which vrc have noteoi as a characteristic of the Indian attitude. From this arises '1 certain conscntativencss, and a readiness to look to the past rather than to the future, expressing itself often in a belief in a golden age set far back in a period of remote antiquity. This again connects itself with a reverence for the authority of tradition and an intense appreciation of the value of even the smallest details of the sacred lore. This reverence attaches itself frequently to ritualistic formulae. Take, e.g., the importance assigned to the syllable Om (or Aum). We have here not a meaningless catchword or charm, but a symbol indicative of a whole philosophical position. It is analysed and re-analysed to the fullest possible extent, and everything of possible value is extracted from it. It is USE"d alike as a guide to concentration and as the herald of a prophetic vision of the highest truth. Similarly, but in a broader Vl3.y, the reverence for tradition, religiously valued, is seen in the constant endeavour to relate philosophical conclusions to the pronouncements of the earliest literature j and the consequence of this is to link up speculation with that period in the world's history when reJigion and philosophy had hardly begun to differentiate themselves from each other .. Thus there are many reasons which would lead us to look for both a religious origin and a religions design for philosophy in India; and when we turn more !Jarticularly to the philosophy of the Vedanta we find that our expectatIons are fully justified. The very term Vedanta is an illustration of the tendencies we have just been indicating. There are many possible mean~ lngs, as we shall see, but even if we take account of only the primary and almost mechanically literal meaning-'the end of the Veda'-there is here suggested a desire to connect the speculative ideas with the body of religious literature which has the greatest claim to antiquity, and therefore the greatest authority. But this also involves the linking up of the ideas with the popular religion which the literature enshrines. The etymology itself indicates that at the end of the process of satisfying the requirements of ritual, at the end of the explanation of the significance of the ceremonies, then might come the deeper speculations. 'l'hus, from the first, speculation could be secured against the charge of being merely academic, and the foundatiolls at If'ast were laid-for the Indian conception of the closest possible union between religion and philosophy. In a comparison between Hinduism and Buddhism Dr. J. Estlin Carpenter says with truth: 'The forces of Hinduism ' ..... re rooted in a remoter past, they were intertwined more closely (than thllse of Buddhism) even with the localities as well as with the habits of the popular religion, they sprang more directly out of the \~ommon heart, they appealed more directly to the common mind.' I This generalization may be applied to later developments as well as to earliest origins. In the M«hiibhiirata, XII. 55, the term 'Vedanta' is taken to denote the Upanishad::, and this may be regarded as its primary reference. It expresses th~ essential ideas of the Upanishads, and, through the Aral;lyakas and the Brahmal;las, reaches back to the very oldest extant religious literature of India, viz. the Vedas. For the Upanishads were the concluding part of the AraJ}.yakas, and contained the essential doctrines in which the theosophical interpretations contained in the latter might be regarded as finding their culmination. The ~ragyakas. again, were the hand-books-to speak metaphoricaUy-and contained</p>
+<p>, Carpenter, J17. the most useful parts, or the most valuable ir.terpretations, of the Brihmal}.as. They were 'Brahmal).as appointed for the vow of an anchorite', and through them the Vanaprastha. or 'dweller in the woods', might be assisted in·preparation for his hermit life. Their backgrounc:r-was formed by the Briihma~s, which were ritual text~books belonging to a later and less original age than that of the Vedas, embodying sacerdotal tradition, and elaborating the ideas of the Vedas into a complex, cumbrous, and ever-growing ceremonial. Finaily, passing still farther up the stream of time, we come to the Vedas, comprising in the l!.igveda the ancient and beautiful hymns to the gods which are amongst the most cherished possessions of Indian literature, and showing affinities ",rjth that body of ideas which is common to Indo-European thought in general and perhaps to primitive thought throughout the world. Yet, while ¥Ie use the word 'primitive', we must be careful in connexion with the JJigveda not to allow it to convey any hint of disparagement, for these hymns present to us exceedingly wonderful intuition .. of the Divine, all the more impressive because they are so near to the beginnings of the religious thought of the world. , l'he Vedas comprise abo the Siimaveda, a hook of chants to be sung by the priests at the time of the Soma worship; and the Yajurveda, which contains formulae. partly in prose and partly in Verfle, designed for use at the various sacrifices. To these must also be added the Atharvaveda, later and less important than the other Vedas and considerably different froro them in thought and feeling, inasmuch as it shows traces of magical and fluperstitious ideas which had crept in from a lower stratum of thought. and were perhaps both cause and effect of a growingly pessimistic mood ..</p>
+<p>Thus by an unbroken chain the Upani!!ihads are connected in a backward direction with the Vedas; hut as the truth contained in the Vedas is considered to he inexhaustible, we must also look forwards, and regard as a continuation of the chain every elIon towards putting this truth in a more serviceable form or towards giving a fuller interpretation of it. Therefore the Vedanta will comprise not only the Upanishads and their prede. cessors, but also their successors. The Upanishads are later !lummari~d in the Vedanta SiJtTOS, a collection of """orisms in which the salient points of the Upanishads are emphasized. They are of the nature of succinct summaries for memorizing. serving the purpose of notes for discussions continued from century to century.in the different schools. While these summaries might have been intelligible to those who had taken pact in, or were familiar with, the discussions hased upon them, they could not but be somewhat obscure to others not so privileged. Thus they were practically useless without the commentaries which followed at a later date. In one sense, therefore, the &lt;;;ulmination of the Vedanta is to be found in commentaries such as those of Sal).kara, who flourished about the ninth century. and Ramiinuja of the twelfth century, and many others, whose activities, of very varying degrees of importance, extended a9 far down as the seventeenth century. To this whole development the name Vedanta is, as a rule, given, but variations in the application of the term should not be left unnoticed. As we have seen I the primary application 01 the term is to the Upanishads, but in the view of Prof. S. N. Das Gupta, the SfitrlU 'torm the original authoritative work of the Vedanta'.: To these and the Up.mishads, the Gita is added as a third authoritative source-book of the Vedant:l philosophy. Further, when the age of the commentators arrives, that:re is a natural tendency to claim exclusive importance for one or other of them. Usually Sal).kara obtains the pre-eminence. Mr. P. N. Sen, e.g., says: 'The philosophy of Sal}kara has now been unalterAbly id~ntified with the Vedanta philosophy; it is the Vedanta pOT excellence.' 3 Riimanuja, of course, .has also his votaries, though not perhaps to the same extent. The question of the importance of the various periods and contributors relativ'ely to each other will come up for later discussion. In the meantime it is suJlicient to notice that the name is not improperly applied to that whole course of the development. On the whole it would seem that the most common average usage throughout India is to allow this wider reference to the whole development, but at the same time to assign to the philosophy of SaJ;kara the central place in the field of the Vedantic consciousness, and this will be, for the moat part, the practice followed in this book.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">5</a></sup> We have found that the literal meaning of V~dinta is 'end of the Veda', but allied meanings are 'dogma of the Veda', 'final aim of the Veda'. &amp;C. It does not seem n~cessary to decide between the claims of these various meanings, because the later may be seefl to arise out of the primary by an entirely natural development of thought. The primary meaning would direct attention especially to the Upanishads, the philosophical speculations which come at the end of the ritual formulae and directions found in the Brahma~as. or, more exactly, as a suhi':equent stage of the concentrated form in which these formulae appear in the Ar"'l).yakas. Dut these speculations, when the thought of their temporal sequence is tran,cended, might very well be taken as the essence of essence, the central doctrine, to express which-or to call forth the expression of which-was that; aim or final purpose of the Veda. 1n the case of the individual pupil, also, what he learnt at the end of his course, what the Guru might communicate to him with a considerable air of secrecy and impressiveness in those days immediately precedil,g &c;parotion which have special significance for ~ll masters and pupils, would naturally seem to be the most valuable of all the instructions given during tl)e years of training and that for which the whole process JJad simply been an anticipation. To have introduced at .'in earlier stage distinctions of value between the various parts of the total body of instructiun, distinctions, in other words, selecti'~ of certain truths as worthy of being raised to the rank of central dogmas, f)r even to have made the idea of such distinctions explicit at all, might not have been judicious, inasmuch as it might have led to a neglect on the part of the pupil of the necessary preparatory stages. Hut there is not the same difficulty if it is supposed that the dLc;tinction might have emerged according to the _ unconscious logic of events by which a situation only gradually yields up its full significance. And the historical process is not altogether different from the process as it goes on in the mind of an individual pupil. People in general are at first interested only in the succession of events and take them as they come; it is only later that their significance emerges and is realized. Thus whatever stands at the end of any process comes gradually to be regarded. all containing the essential meaning of the process and as constituting the aim at which the whole process is directed. If, further, at any special period in the development this essential meaning is strikingly, even if unsystematically, set forth, the resulting situation will be that, during subsequent periods, the further interpretation of the central meaning will be the predominant concern of thinkers. Thus, by considering the mat,ter along these lines, we can easily understand that the term Vediinta will cease to invite attention most of all to its temporal aspect and will Come to indicate rather a purposeful and sustained endeavour to penetrate to the very depths of the my8teries alluded to in the earliest sacred books and to set forth the results Qf investigation in doctrinal statements possessing ever-increasing clearness, consistency, and comprehensiveness. In the Vedanta, as well as in other Indian phiiosophit's, we may notice a remarkable unity of development more closely knit than in Western philosophy. In connexidtl with the latter a conspicuous philosopher generally adopts the plan of enunciating a fairly complete system of thought. This may to a certain extent oe elaborated 'By his immediate successors, out before very long the system as a whole is superseded by another system which may, indeed, grow out of its predeecssor, but regards it rather as affording material for criticism than as posse:ssing continuing authority. For the Western philosopher it is true that our little systems have their day and cease to he. On account of the fundamental similarities of hum.ao nature there will, of course, be repetitions of the old in..the new, but such repetitions are not deliberate and in any case tend to be discouraged. In India the case is very different. Throughout the centuries a school of philosophy continues to be dominated by certain leading ideas, and free dev~lopment, though it is not absent, is of comparatively suoordinate importance. The Slitra form of literature lent itself especially to this kind of combination of old and new according to which the old unmistakably controlled, although it did not entirely exclude, the new.</p>
+<p>As has been already indicated, the Satras were summaries for memory or notes for discussion, fully intelligible only to those who had taken part in the discussion. Inasmuch as they were only notes, a certain amount of freedom of treatment and therefore variation waa possible, but the main Iinee of thought were don:unatingly fixed by the SfltTas and by the more authoritative of the ancient teachers! The newer teachers would not feel at liberty to depart from the SuirtJs or to contradict the older teachers in repd to any important issue. Reinterpretation alone was pos~ sible, with the limited object of adjusting the traditional doctrines to opposing tendencies which had emerged at later dates or of introducing topics on which the earlier teachers had kept silence.</p>
+<p>It was of fundamental importance that authority should be maintained and tradition respected, and thus the philosophical task consisted to a large extent in the repetition and elaboration of earlier views. Thus the unity of Eastern philosophy as compared with Western might be illustrated by the poetical unity of alliteration as contrasted with the less obvious hut more organic unity of blank verse. Or, perhaps, in temporary disregard of the fact that it is maintained through centuries, the Indian unit.v might be compared to that of a single individual as he grows from infancy to manhood, in contrast with the unity of successive generations of men within a single system of national or racial development. Prof. S. N. Das Gupta points out with justice that 'it is not possible to write any history of successive 1 phIlosophies of India, but it is necessary that each system should be studied and interpreted in all the growth it has acquired through the successive ages of history from its conflicts with the rival systems .... ' Earlier in the same paragraph, and perhaps with special reference to the Vedanta, he says: 'A system in the SUtras is weak and helpless as a new-born babe, but if we take it along with its developments down to the beginning of the seventeenth century, it appears as a fully developed man, strong and harmonious in all its limbs.' 3 It may easily, we think, be maintained that the Vedanta is the most important and most widely influential amongst Indian philosophies. Its 'boldness, depth, and subtlety of speculation,' 4 have attracted the attention of students everywhere, and it is fundamental in the thought of the simpler people. Other Sy8a terns have arisen in opposition to it, have had temporary success,<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">6</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">7</a></sup> and have left their mark upon the body of Vedantic theory itself. But from the earliest dawn of antiquity to the present day the Vedanta has more than held its own. Max Muller claims that it is 'clearly the native philosophy of India',' It rrlay be claimed to be the first growth of philosoph.ic thought upon the soil of India. Even in the Upanishads traces of other philosophies are few and far between, and in still earlier literature such indications are practically non-existent. whereas 'strictly Vedantic concepts meet us at every step in the Hymns, the Brahmal}3S, the AraJ.1yakas.' l</p>
+<p>Mur~ than sixty years ago Nehemiah Goreh could speak of other philusophies as having no adherents whilst the Vedanta was 'held by a large majority of Hindus'.' What was true then is still true to-day, provided that we look for signs of its prevalence not only in articulate philosophical ~Apression, but in the more subtle thought and practice-forms which hold an often unacknowledged sway over the community. Having referred briefly to the affiliations and importance of the Vedanta philosophy, we may now turn our attention to a fuller consideration of the emergcncl' of the fundamental ideas in the earliest religious literature. The remainder ·)f this chapter will be taken up mainly with the ideas in the Vedas which 3et':m to.be anticipatory of Vedantic doctrine. The Vedas are regarded in India as of fundamental religious importance. According to one Indian writer, a man is an atheist if he disbelieves in the Vedas, but not necessarily so jf he \~isbelieves in God. The dates of the books are variously stated. By strictly orthodox Brahmans they are regarded as eternal, but the word eternal may be modified so as to signify 'age-long', and the date of origin retracted only so far as the beginning of the present mundane age, i.e. to over one hundred billion years ago.4 Even when only calculable periods are considered, there is great diversity of opinion. Tilak and Jacobi favour a very early date, not tater than 3500 B.C., basing their conclusions both on astronomical data and on the normally observed slowness of development in India. Other scholars--Max Muller in a former generation and Profes.3ors Berriedale Keith and Hopkins at<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">8</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">9</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">10</a></sup> the present day-favour dates between 1200 and 800 B.C, It cannot be said that there are sufficient data to enable us to reach a definite conclusion, and the matter can hardly be settled without further archaeological investigation and discovery. In any case we are concerned here not with minute details possibly affected bv conclusions as to dates. but with certain broad tendencies-which prepare the way f'lr the leading conceptions of the Vedanta. We shall confine our attention chiefly to the \~igveda. The religion of the Veda is for the most part one of light and joyousness, an expression of the trustfulness succeeding to the unreasoning terror of evil spirits which is a frequent accompaniment of animistic religion. The terrors of the darkness have been forgotten as by a child awakening to the light of the morning and to the presence of protecting friends. The be~ nigllant forces of rtdture are relied upon to triumph over the destructive; and, if occasionally malignant demons should appear, there arc assuredly forces in nature of sufficient potency t~ u'I'tn:'&lt;lt''t them 'l.nd 1:e'l.d~ tu l,.£.Sl&gt;t toose wh.Q ?.1:'t &lt;;:ate[ut tCl worship in the appointed way. The attitude in general is one of simple trustfulnes.~ and rather easily satisfied materialism. 'Lead thou us, 0 Agni, to increasing riches."</p>
+<p>'0 U~s, waken up for me the sounds of joy, send us the riches of the great,' l are amongst the characteristic prayers. The ethical sense cannot be said to be very fully developed. What is uppermost in the mind of the worshipper is omission or error in sacrificial ceremony rather than a consciousness of sill. In the hymns addressed to VarUl;.a, indeed, there is much searching of heart and frequent confession of sin, but this deity hardly maintained a place of supremacy in the Vedic pantheon, and in any case the sins confessed ate ceremonial rather than moral, sins of ignorance rather than sins of wilfulness, social rather than personal) 'In whatever way we have sinned against the gods, in whatever manner we have through ignorance neglected thy work,Oh, do not destroy us for these sins' and again, '0 Varul)a, deliver us from the sins of our fathers.' The gods who are worshipped belong to the tbrt:e regions of the heavens, the air, and the earth. In Dyaus, the earliest ofthe gods, there: is indicated a slight personification of the sky, and this is carried farther in relation to the other gods of the same region, e.g. Varul).3, the source of steadfastness, all-seeing, following the flight· of 'the birds that fly through the heaven', 'sovran of the sea, and knowing the ships that lire thereon '. To U~s, the radiant goddess of the dawn, as she awakens the joy of the morning and puts to flight the terrors of darkness, many hymns of great beauty are addressed. Vi~l).u also appears in this group of gods, but hnlds a comparatively subordinate place amongst the Vedic gods generally. Amongst the gods of the atmosphere. or middle region, lodea, almost entirely "='eneficent in his activities although later to become the god of war, and Rudra, the terrible one, the god of the thunderbolt, are the most important, and they are surrounded by a crowd of minor deities, such as the l1aruts, or storm-god", Vala. the god of the wind, and l)arjanya, the god of the rain-cloud. The chief deities of the earth are Agni, Soma, and Yama. Agni is the god of the sacrificial fire, and is described as the youngest of the gods,·because he is horn anew whenever the \~acrificial fire is lit. He is perhaps not strictly an earth-god, as he has also easily intelligible affinities with the air and the sky and with their typical deities, Indra and Surya. The magical and medicinal qualities of the soma plant supply the characteristics of the god of this name. Personification is perhaps carried farthest of all in connexion with Yama, the god of death. Only later does he become an altogether sombre deity. In the J!.igveda he is the pioneer of the path to the world beyond; and, although the approach to him is made difficult by reason of many perils, and he himself appears at times to be jealous of human aspirations after immortality, he is, on the whole, a kindly dispenser of bliss in the realms of the depMted. But what is of most importalJl';e for our present purpose is the evidence we may gather from the V cda of that growing conception of unity, joined perhaps with a tendency in a negative direction, which we may take as a definite anticipation of the subsequent general trend of Indian thought. In this connexion we may recaU the differences already noted between Greek and Indian thought-the contentment of the latter with vagueness as contrasted with the definite personifications of th~ former. The gods of the Veda had the indefiniteness of the natural forces with which they were associated, rather than clearly dis· tinguishable characters. Thus their functions are easily interchangeable, and it becomes possible that the individual gods, instead of distributively representing each a particular quality, may represent groups of qualities several of which they possess in common. Then, by an unconscious process of generalization .. the view will be entertained that the gods, seeing that they possess common qualities, are one in essence. Attention will gradually be directed beyond the particularity of the gods towards this essence and especially towards that god who is supposed to embody it most cc.mpletely. One god will thus become supreme in the consciou!&gt;ness of the worshipper. not with the permanent primacy of a definite hierarchy, nor even with the temporary priority which is indicated by the term henotheism. We hesitate to accept unreservedly this favourite term of Max MUller, because it seems to suggest too definitely a comparison of the god selected with other gods who are deliberately disregarcied, whereas the tme state of that; maHer seems to be that the nature-form which occupies strikingly the centre of consciousness also occupies more or less vagudy the whole field of consciousness, and the other gods are not simply assigJ1ed to a lower rank but left out of account altogether.</p>
+<p>But what we wish to emphasize is the earnestness and at the same time the vagueness of the religious search after unity. Dissatisfaction with sheer particularity is manifested in various ways. As already indicated, the gods are grouped into three roughly defined classes, and certain of them, ~uch as Agoi, are regarded as having affinity with all three daSSel. Further, the physical immensity of the deities worshipped, as, c.g., the sky and the air, will tend to strengthen the feeling of all-pervadingness and universality. Conceptiolls, such as that of the All-gods, the gods taken collectively. the 'fellowship of gods ',I 'the heavenly folk ',l will be laid hold of to break down the barriers of particularity. Also, general creative activity may be penoni. fied, as in connexion with Prajiipati, and another creative deity called Visvakarman. In association with the latter there is developed an interCliting distinction between efficient and<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">11</a></sup> material cause, and men are found to be beginning to concern themselves with the original material (corresponding roughly to the Greek 'hyte') out of which the 'sole God' has fashioned the earth and the h.aven, or with the more poetical fonn of the question, 'Whereon he stood when he established all things.' I Perhaps in studying the idea of sacrifice we may reach a fuller appreciation of the Vedic conception of the underlying unity of all things. We have to attempt to replace ourselves in that mental attitude whicll was, e.g., at the back of the my:;tery religions in the centuries immediately preceding the Christian era, when the distinction which we moderns make between inner and outer, between symbol and fact, was less_ definite. and when, sensed in a mystical mood, 'the things of earth are in</p>
+<p>The sacrifice has to be sympathy with the things of heaven." viewed in its entirety, as an intricate ritualistic system of devices, every dr:taii of which has to be followed with the most scrupulous attention, but which, when properly manipulated, affords the worshipper the opportunity of increasing the hidden forces of the world-what Oldenberg calls the 'zauberfluidum' and uf 'tapping' them for his own advantage or that of his society. The sacrifice is-·to adopt a Vedic metaphor-'the thread spun out to reach the gods', 'drawn out with threads on every side, the man extends it, and the man unbinds it; even to the vault of heaven hath he outspun it'. 1 What the worshipper gives to the priest may be conceived as having or acquiring independent value and as added to the fundamental reality of the world. We are not even to regard it as offered to the gods to propitiate them. It is rather a latent power which is older and deeper in the heart of thi.ngs than the gods themselves, and the latter arc invoked only that the sum of conditions may be completed which is necessary for the efficacy of the sacrifice. If all the rules are meticulou'!'!~1 followed, the results of the sacrifice will emerge by necessary law, and in this conception of inescapable consequences we may perhaps find the germ of<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">12</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">13</a></sup> the foundation of the doctrine of Karma, so imponant in 9ubse~ quent Indian philosophy. .The conception of an underlying mysterious force or essence is also deepened metaphysically, and may not unjustifiably be taken as reappearing in the belief in the pUTusha. the mighty giant who submil"s to the dismemberment of himself for the sake of the production of the world. Here the sacrifice has become not merely a means of acces~ to the constitutive principle of the universe, but itself that principle. Through the operation of a sacrificial act the world is evolved, and therefore sacrifice is fundamental') We may g'din some light also upon the s'uhjectivity and idealism which are charac!eristic of later Indian thought if we turn back again from the ritual ,)f the sacrifice to the attitude of the worshipper towards it. We must avoid mechanizing the ritual to such an extent as to dctach it altogether from the subjective devotion which seeks to find expression in it, or from the fundamental sense of being in the presence of that mysten'um tremeru]um of which Prof. Otto speaks. If we seek to understand the aspiration of the worshipper, we may conceive it lS having at first almost a physical basis, showing itself in that agitated outbreathing which is the accompaniment of great emotion and which some modern psychologists have so closely identified with the actual emotion. The breath may be quite simply considered as dispersing and losing itself in the wider atmosphere of the external environment; and, if we can take the further step of imagining the breath as becoming articulate in prayer and can at the same time keep in mind the extremely faint line of demarcation in early thought between the physical and the psychical or spiritual, we shall find ourselVf"8 almost in a position to grasp the idea of the traasition by which prayer comes to be regarded as having efficacy in the objective world and as being itself a phase of the fundamental reality of that world. Are we not here also almost within sight of the original underlying conception which may serve to unite the various meanings assigned to the word Brahm-a? The breath of aspiration which becomes vocal in the spells and incantations of the priests and the chants of the singers and finds symbolic expression in some of the material of the ritual, such as the smoke of the sacrificial fire, is discovered also to be not alien to the spirit of man, but of the same substance and character with that spirit. We may see here fllrther the earliest conditions of the emergence of the idea of the Atman, in its meaning of the 'vital breath' of man, which has at the same time the closest connexion with the innermost essence of the objective external world,t We do not think it unreasonable to suggest that 8uch fused and confused conceptions as these may be the earliest sources from which some of the fundamental ideas of Indian philosophy have emerged amI in course of lime become gradually crystallized. In more immediate connexion with our present subject we must take account also of what might be described as a process of internalizing the sacrifice. The conception of tapas appears occasionally in the {?igveda. Later on it attracted to itself the idea of mortification or penance, but here it has little more significance than 'fervour' or 'heat', suggesting the sacrifice of devotion which goes on internally and at the same time its kinship with that power of heat by which the Primal Being generated the objective world. However slightly spiritual the conceptIOn may be, it fit least serves to turn the attention inwards as well as outwards and to hint at a da',min~ consciousness that the soul of man may he as important an elemenl in ultimate reality as the underlying forces of the external world. We art: encouraged at least to an interpretative use of this psychophysical conception, and prepared, in however slight a degree, for the idea that at the root of existence there is something more than the merely material and that the ultimate essence of the universe may have a spiritual aspect. In view of all this it will seem in no way strange that in the {?tgveda we should come across such a flight of metaphysical speculation as is to be found in Book X, lZ9· 4:</p>
+<p>Within it at first arose DCobire,</p>
+<p>Which was the primal seed of mind;</p>
+<p>The root of Being in non~Being Sages</p>
+<p>Searching by ""isdom in the heart discovered.l We may also trace the beginnings of a conception of the intrinsic value of knowledge, ar'ising probably out of the idea that the knowledge of the ritual of the sacrifice is of supreme<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">14</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">15</a></sup> importance as giving access to and control over the mysterious essence of reality. We are here on the lines of an advance to the fuller idea that knowledge itself may constitute reality; and, when the content ufthe effective knowledge'is also taken account of, there emerges the notion of a law or principle hidden beneath the immediate appearances of things. Beneath Being there is something which is not-Being in the ordinary sense of the word, inasmuch as it is not the product of merely ordinary experience. Here there is at least the beginning of a-negative procedure of thought. We describe the fundamental reality in negative terms so long as we are looking at it from the empirical point of view, and beside thig negation there is the still more significant consciousness that, though we call the ultimate reality lion-Being, yet just because it is fundamental, it is also Being in a far more t'oatisfying sense than the ordinary Being of which we are aware in our usual experience. This tendency towards negation as well as towards unity in Vedic thought deserves further cunsideration by reason of its later import&lt;!nee. Prof. B. K. Shastri points out with emphasis that the fWlliamental contrast between the Vedic and the Upanishadic attituJe to life was that, whereas the former was positive and held to the idea that life was to be Jived, the latter was negative and haci :1frived at the consciousness that 'life must pass through a phase of no bJe to reach fuller life', I Whence has come this change from the earlier joyous positive of Vedic times? Perhaps one reason may lie just in the subjective effect of this growing sense of unity amongst the gods to which we have referred. As the gods worshipped became fewer in number and at the same time more o'erwhelming by the' immensity and extent of their power, the worshippers would inevitably feel farther separated from their deities. Correspondingly, as the world became more rationalized, it would seem to the simpler minds to be emptier of friendly intimate powen" and therefore less desirablesomething to be negated, Further, in the attitude to sacrifice which we have attempted to describe, a hint of negative tendency may be discovered. With the associated magic and incantation there is closely connected the idea of ecstasy, of being caught up into a mystical excitement, and of being, therefore, detached</p>
+<p>, B, K, Shutri, p, xii. from the urdinary world. In order to participate, through the sacrifice or other ntu.:al, in the fundamental reality, sometimes conceived of as a semi-magical, .lImost physicat, fluid, the worshipper is led to depress his faculties as a whole or sacrifice the higher to the lower. The ascetic and orgiastic worshipper is the best magician, if not the best myMic. But if we depress our high" faculties, it is exceedingly natural to go farther and learn to depreciate or negate our experience as II whole. And to this may be added, on the olie hand, that growing consciousness of the complexity and distrcssfulne-ss of human life with which the dawning-only the faintest dawning, we admit-of the idea of transmigration may have had something to do; and, on the other hand, that disappointment of childlike trust in the first appearances of thin~ which is the ine ... itable accompanimellt of the natural development of the human mind. It does not take lon~ anywhere for men to learn that the mystery of reality lies deeper than the grasp of our senses. An unmistakably vivid consciousness of negation is close at hand, whene ... er reRection emerges, and the speculations to which we have:: already referred in connexioll tith that' ~"gveda, X. I29, are but the metaphysical aspect of a more popular and universal tendency. J2there seem, therefore, to be in the jJ.lgveJa ,. ... ider:ces of a tendency towards unity and of an inclination towards ntgation, sufficient to justify us in finding in the earliest tl3cred books at least the germs of what were afterwards to be the fundamental ideas of the Vedanta philosophy? It is not necessary to conside7 the other Vedas to any greatixtent. The Samaveda and the Yajurvt:da are for the most part derivati ... e from the Jjigveda. The At!:arvfrVeda belongs to a lower le ... el of thought and is rather outside of the main stream of development, a1though it is not without influrnce even upon the Upanishads.' Its authors, for the most part, ll,habit a worId of magic and incantation. TM great gods have gone from it, and the smaller gods have arrived in the guise of a horde of capricious spirits who require to be placated by the constant performance of intricate rites. which rites themselves are found gradually to be acquiring value as independent forces of the hidden world. , Cf. Prof. Rsnade, b,din" Philosophical OUQ,.t~"J', 1.4 and DiU Lidrt (1(1'" Sin has dropped from the moral to the physical or magical level. It may attach to a man without his cament after the manner of a contagious disease, and the remedy for it is degraded to the same level and consists mainly of magical devices. As Bloomfield says: 'The notion of expiation extends also to circumstances inherent Of accidental, which cannot and' do not involve personal responsibility. Expiation assumes the character of cure Of correction of inauspicious cOIil.~itioru; and accidents.' I ]t is interesting to observe that in the description of the vriJtya, or wanderer, found in the fifteenth book of the Atharoaveda, Prof. Hauer sees a foreshadowing of the negative attitude and magical claims of the later Yogi, &lt;!nd these may be placed over against a certain philosophical background, however vague and shadowy this may be. The Vratya, who 'seems to be a kind of Drahmacarin, or, at any rate, one who has entered the Brahmanical community after having been converted from an Aryan hut non-Brahmanical tribe' ,1 manifests a desire to enter i'lto unity with the original ground of things through ascetic ecstac::y and a negation of ordinary experience; and at the same time the claim is made that through magical practices supernatural power may be obtained, and the influence of the soul of the worshipper be extended to the confines of the world) We find also a more elevated, but still very dim, conception of Brahma as the prayer of the worshipper and at the same time the' supreme principle of the world.4 It will therefore not be out of place to suggest that in the Atharvaveda, as well as in the \~igveda, there are indications of that consciousness of fundamental unity, combined with a negative attitude to ordinary experience, which we have already noted in connexion with the earlier book, and which WIl-" to become dominant in later thought. To the further development of these ideas in the Upanishads and succeeding literature we shall tum in the next<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">16</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">17</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">18</a></sup><sup id="fnref:p34-4"><a class="footnote-ref" href="#fn:p34-4">19</a></sup> UPANISHADS, 'f.HE VEDJl.NTA SOTRAS, THE GITJI.,</p>
+<p>AND GAUQAPJl.DA'S KJl.RIKJl.S lfN this chapter we pass to a further stage in Indian thought, .ilat which the development of the fundamental Vedantic ideas</p>
+<p><em>Scan pages 15–34 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Vedanta_and_Modern_Thought/nid=2650675">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>, India. What C_ T: TtaCll [Skt.] 6 . •&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>Ellay on .History.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Cf. Ouu, na, [Skt.] pam'"" I 0.. Gupta, t. 71.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Deuaaen, &#36;. V., 49 •&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Sli/lfW. P-!l. , [)as Gupta, I. J Philosophy O/IM VedQftt6, 6 •&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>We may compare this with certain oonditioru which obtain in Indian mulioi,c. The TtlI/, whtth is a fixed form, dominatn the [Skt.] of U'ly new composition, but, ne .... ttheless, alloW'll ronliderable freedom for variation. , ltaliea J'Iine.</p>
+<p>l Daa Gupta, I. 64.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>S.B.E. XXXIV, p. [Skt.] I MWIer, S. S. 115.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>lb. IlS.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Gareh,2J1.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>cr. Gl"JIIWold, 61; 088 Gupta, 10.&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>t c;.f. ,flizvedQ, VU. 35. n.</p>
+<p>&gt; lb. X. 57· 5. that idea of IJittl,4 or order of the universe, which again becomes , lb. 81. 4.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Cumont, Mysticisme Altral. [Skt.] quoted in Angu6, Tire Myd"y Re. lisiom artd Clrristia".·ty.</p>
+<p>) /Jigwda, X. 130. I •&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Prof. Keith holds that riM originally meant the plryrical c&gt;rikr of the Wlivcne. Cf. [Skt.] arid PlriloIoplry of liM V.&amp;i, 85.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Cf. Da. Gupta, :z6,&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>Prof. P. D. Shastri's tMlJlslllrion.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>chapter. I Bloomfield, Athan.oa VMa, 84.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>lb. 94.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>Cf. Hauer, in Das Licht VOm [Skt.] 56.&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-4">
+<p>Atlaarvawda, V. I.&#160;<a class="footnote-backref" href="#fnref:p34-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="anticipations-of-vedantic-ideas-in-the-upanishads.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. ANTICIPATIONS OF VEDANTIC IDEAS IN THE UPANISHADS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
