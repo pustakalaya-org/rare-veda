@@ -1,0 +1,815 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-in-ernet-dli-2015-236712-text/anuvaka-ii.html">
+<link rel="prev" href="the-rig-veda.html">
+<link rel="next" href="anuvaka-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ANUVAKA II - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-anuvaka-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ANUVAKA II
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rig Veda Sanhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rig-veda-sanhita.html" class="md-nav__link">
+<span class="md-ellipsis">
+RIG-VEDA-SANHITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THIS EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RIG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ANUVAKA II
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="anuvaka-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ANUVAKA II
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-anuvaka-ii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ANUVAKA II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ANUVAKA III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ANUVAKA IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ANUVAKA V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ANUVAKA VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ANUVAKA VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ANUVAKA VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ANUVAKA IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ANUVAKA X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ANUVAKA XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anuvaka-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ANUVAKA XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-volume-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON VOLUME VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-the-hymns-suktas.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF THE HYMNS (SUktAS)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-anuvaka-ii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ANUVAKA II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-anuvaka-ii">Chapter 2: ANUVAKA II<a class="headerlink" href="#chapter-2-anuvaka-ii" title="Permanent link">&para;</a></h1>
+<h2 id="21-anuvaka-ii">2.1 ANUVAKA II<a class="headerlink" href="#21-anuvaka-ii" title="Permanent link">&para;</a></h2>
+<p>10. The flesh-devouring deity Agni, who has entered your dwelling, I turn him out, worship of the for the .Pitris, upon beholding this other (Agni) Jatavedas;</p>
+<p>let him in the most celebrate the</p>
+<p>(to the sacrifice</p>
+<p>Pitris) ' excellent assembly.</p>
+<p>11. Let Agni the of the Kavya worship the bearer Pitris, who are magnified by truth, let him declare which are the offerings to the gods, which to the</p>
+<p>Pitris,</p>
+<p>12. Longing we set thee down</p>
+<p>; longing we kindle thee do thou longing bring the longing of the</p>
+<p>Pitris to eat {sacrificial) viands.</p>
+<p>13. Cool again, Agni, the spot which thou hast burned, there let the water-lily grow, and the ripe Dwva with its many stalks.</p>
+<p>14. (Oh earth), cool and filled with cool (herbs), gladsome and filled with gladsome (trees), be thronged with female frogs and give joy to this Agni.</p>
+<p>ANUVAKA II.</p>
+<p>The deity of veiBes 1 and 2 is Sabaitsit, of verses 3 to 6 Pushab, -of verses 7 to 9 Saraswati,o£ verses 10 to 14 the Waters, of verses 15 to 17 the Waters, or Soma;</p>
+<p>the Rishi is Devashbavas, son of Yama the metre of verses 1 is TrUhtvhh,</p>
+<p>13 AnushtvJ&gt;h or verse . Purastad-brihati, and of verse</p>
+<p>14 Anushtubh. 1. Twashtbi celebrates the marriage of his daughter therefore the whole world is. assembled but the mother of Yama, the newly-married wife of the mighty Vivaswat, disappeared. 2. The Gods concealing the immortal</p>
+<p>(Saeanyu)</p>
+<p>for the sake of mortals, and having formed a woman resembling her, gave her to Vivaswat.</p>
+<p>She bore the two Ashwins when this had happened, and then Saeanyu gave birth to two twins. 3. May the discriminating Pushan, are w'hose cattle never lost, the protector of all beings, transfer thee hence</p>
+<p>\: may he give thee to these Piteis (to a better world) may Agni (give) thee to the beneficent gods. 4. May all-pervading Vayu may the protect thee, Pushan (jneserve) thee, (going) first on the excellent path</p>
+<p>\: may the divine Savitei place thee, where (to heaven)</p>
+<p>abide, whither they have the virtuous gone. 5. Pushan knows let him all these regions severally conduct us by is most free from</p>
+<p>(the path) that peril let him precede us, who is the giver of prosperity, endowed with radiance, accompanied by all pious men, ever vigilant, and knowing our</p>
+<p>(deserts). 6. Pushan has been born on the best path of paths, on the best path of heaven, on the best path of earth, he goes forward and backward over both</p>
+<p>(worlds), the assemblies longed for by all, discriminating (the merits of the dead). 7. The devout</p>
+<p>Saeaswati;</p>
+<p>invoke they worship Saeaswati the strewn the virtuous sacrifice call upon Saeaswati : may Saeaswati bestow blessings upon the donor</p>
+<p>(of the oblation). X. 2. 1] 8. Divine Saraswati, who ridest in the same chariot</p>
+<p>(along with them) by with the</p>
+<p>Fitris, and art delighted</p>
+<p>(sacrificial) viands, seated on the sacred grass be gratithe fied (by our offering), and grant us wholesome food. 9. Saraswati, whom the</p>
+<p>Pitris invoke when circumbestow upon the sacrifice on the right, ambulating the worshippers at this sacrifice a portion of food fit for thousands, and increase of riches. 10. May may maternal waters the purify the'</p>
+<p>for the shedders of water purify us with the effusion</p>
+<p>I come away from bear away divine</p>
+<p>(waters)</p>
+<p>sin all them purified</p>
+<p>(to heaven). 11. The juice of the Soma has risen to the earthly and heavenly (worlds), both this visible world, and that which offer that juice flowing through (existed) before the common region (of heaven and earth) after the sacri-</p>
+<p>(offered by the) seven</p>
+<p>(officiating priests). fices 12. Thy juice,</p>
+<p>(&gt;Soma), which escapes (from the hide), thy filaments which let fall from the hands (of the priest escape) from the of the planks</p>
+<p>(of the vicinity press),, or (from the hand) of the Adhwaryu, or from the filter 1 offer it all with my mind (to x4.gni) with the word vashat, 13. Thy juice and thy filaments, (Soma), wffiich escape, and which fall from the ladle on this side on that may this divine Brihaspati sprinkle our it for enrichment.</p>
+<p>the plants flourish by means 14. (Waters)</p>
+<p>of water, my prayer effectual through the essence w^ater purify me with it. water is vigorous through water</p>
+<p>[X. 2. 2</p>
+<p>2. 2.</p>
+<p>Mbtiyu (death) is the deity of the first four stanzas, Bhatbi of the fifth, Twashtbi of the sixth, the Pitrimedha (offering to the</p>
+<p>Pitrui) •of the next seven, and the Pitrimedha, or Pbajapati, of the last;</p>
+<p>the Riahi is Sankusuka, the son of Yama;</p>
+<p>the metre varies, it is Jagati in the first two verses, Oayatri in the two next;</p>
+<p>that of the eleventh is Praatarapankti, of the thirteenth Jagati, and of the fourteenth Anu^ shtubh;</p>
+<p>the rest are</p>
+<p>Triahtubh,</p>
+<p>. Depart, Mrityu, by a different path</p>
+<p>\: by that which is thine own, and distinct from the path of the gods I speak to thee who hast eyes, who hast ears</p>
+<p>\: do no harm to our offspring, nor to our male progeny.</p>
+<p>If, avoiding the path of death, you go (on the path of the gods), assuming a longer and better life, (my friends), then may you, (0 sacrificers), diligent in sacrifice, enriched with progeny and affluence, be cleansed and pure. 3. May those who are living remain separate from the dead: may our invocation of the gods to-day be successful let us go forw'ard to dancing and laughter, assuming a longer and better life. 4. I erect this circle</p>
+<p>(of stones) for (the protection of) the living, that none other of them may approach this</p>
+<p>; may they live a hundred years, occupied by many limit holy works, and keep death hidden by this mound. 5. As days pass along in succession as seasons are followed by seasons the does not •duly successor Abandon so, Dhatri, support the his predecessor, lives •of these (my kinsmen). 6. (Ye kinsmen of the dead man), choosing old age, other, how attain length of life, striving one after the many soever you may be</p>
+<p>\: may Twashtri, the creator X. 2. 2] of good races of men, being at one (with you), grant yon. (busy) at this (sacrifice), a long life. 7. Let these women who are not widows, who have good husbands, enter (anointed) with unguent and butter. Let women without tears, without sorrow, and decorated with jewels, first proceed to the house. 8. Rise, woman, (and go) to the world of living beings come, this man near whom thou sleepest is lifeless</p>
+<p>\: thou hast enjoyed this state of being the wife of thy husband, the suitor who took thee by the hand. 9. Taking -his bow from the hand of the dead man, for the sake of our vigour, energy and strength,</p>
+<p>(I say) thou may we (who blessed with male art there are)</p>
+<p>here, all the enemies who assail us. offspring, overcome 10. Go thy mother-earth, the this wide-spread, delightful earth this virgin (earth is) as soft as wool, to the liberal (worshipper) may she protect thee from, the proximity of Nirriti. 11. Earth, rise up above him oppress liini not attentive to him (and) comfortable cover hinwup, earth, as a mother covers her child with the skirt of her garment. 12. May the may over him earth heaped light lie</p>
+<p>; may these thousands of particles (of dust) envelope him</p>
+<p>; may mansions distil ghee (for him)</p>
+<p>they every day be an asylum to him in this world. 13. I heap up the earth around</p>
+<p>(upon thee, placing</p>
+<p>; may I not be injured</p>
+<p>\: may the thee) this clod of earth Pitris sustain this thy monument</p>
+<p>\: may Yama make thee a dwelling here.</p>
+<p>Eia-VEDA TBANSIiATrOif</p>
+<p>[X. 2. 3 decline of the day they have placed me (in 14. At the the grave) like the feathers of an arrow</p>
+<p>; I have restrained my declining voice as (they check) a horse with a bridle.</p>
+<p>The deities are the Cows or the of the second half of the first stanza Agni and Soma;</p>
+<p>the Rishi is either Mathita the son of Yama, Bhrigu the son of Varuna, or Chyavana of the family of Bhrigu the metre is Anushtubh, except in the sixth verse, in which it is Gayatri. L. Come back go not elsewhere</p>
+<p>\: abounding in wealth,</p>
+<p>; Agni and Soma, yon who clothe</p>
+<p>(your worsprinkle us shippers) again, bestow upon us riches.</p>
+<p>\: may 2. Bring them back again, render them obedient Indra restore them mo.y Agni bring them nigh. 3. May they come back to me and be fostered under keep them here thou, Agni, thi&gt;s (their) protector may whatever wealth is) remain here.</p>
+<p>(there</p>
+<p>I invoke the knowledge of the place, of their going, of their coming, of their departure, wandering,</p>
+<p>(d their</p>
+<p>(1 invoke) him who of their returning is their keeper. 5. May the keeper return (with them)</p>
+<p>; he who reaches</p>
+<p>; who reaches them when straying</p>
+<p>; who them when lost reaches them when wandering, and returning. 6. In.dra, come and back bring back</p>
+<p>(the cattle)</p>
+<p>again, may we rejoice in our cows being , give us our cows alive.</p>
+<p>gods, who 7. I nomish you are everywhere present,</p>
+<p>; may with curds, with butter, with milk all those deities who are entitled to worship reward us with riches. 8. Come bring them back back return cows), bring them back;</p>
+<p>and</p>
+<p>(you cows) coming (ye cows), bring back, return</p>
+<p>; there are four quarters of the earth, them back from them.</p>
+<p>is Vimada, of Indra, or of</p>
+<p>The deity is Aoxi;</p>
+<p>son the</p>
+<p>Rishi pRAJAPATi, or Vasukrit, the son of Vasukra ; the metres are of verso 1 Ekapada (decasyllabic</p>
+<p>Viraj)^ of verse 2 Anushtuhli, of verse 9 Viraj,</p>
+<p>TrisJituhh^ of the six middle verses</p>
+<p>Oayatri. of verse 1. (Agni), manifest towards us a favourable mind.</p>
+<p>I glorify Agni, the youngest of the feeders (on obat whose lations), friendly in counsel, difficult to resist, rite the oblations seek heaven, as (calves) the udder of the mother cow. 3. He magnify w^hom with w'orshippers)</p>
+<p>(the their mouth, the sustainer of pious works whose banner the light, he shines, bestowing upon them all their desires. 4. The refuge of the people, the mover, who, when he moves, penetrates to the ends of the sky</p>
+<p>; the sage illumining the firmament. 5. Accepting the oblations at the</p>
+<p>(offered)</p>
+<p>sacrifice the worshipper, he blazes u]&gt;, wdth a mighty flame fixing his abode, he advances. 6. Agni is capable (of protecting all men), he is himself the oblation, and the rapidly indeed does sacrifice his spirit move.</p>
+<p>gods come</p>
+<p>The</p>
+<p>Agni, bears the wffio praises.</p>
+<p>BiG-V£BA Tban^Ation</p>
+<p>7. AgnI, who goes to (summon the gods), the bearer of the oblation, whom men call the sow of the stone him I desire to worship (for the sake) of supreme felicity..</p>
+<p>8. May all the men who belong to us be</p>
+<p>(gratified) in. all that is desirable, augmenting Agni with oblations.</p>
+<p>9. His chariot red, tawny, dark red, black, white, crimson, and glorious all has given the progenitor of him a chariot of gold.</p>
+<p>10. Grandson of strength, Agni, who art gratified by</p>
+<p>Vimada, wisdom,, the ambrosial</p>
+<p>(viands),</p>
+<p>(desirous recited thy do thou, approaching with a has praises intention, bestow upon us strength, and kind food, prosperous abode.</p>
+<p>The deity aad Bishi as befoxe;</p>
+<p>the metre is Aatarapankti, 1. We invoke thee now, Agni, invoker</p>
+<p>(of the gods), at which with our voluntary</p>
+<p>(praises) for the sacrifice,</p>
+<p>; thee, who underJiest (all things), the sacred grass is spread who</p>
+<p>(diliusest) purifying radiance,</p>
+<p>(we invoke) for thine</p>
+<p>; thou art mighty. exhilaration opulent horses, they glorify thee;</p>
+<p>Self-radiant, the oblation pomed out over (thee) proceeds in a straight course, Agni, to thee thou art for thine exhilaration mighty. 3. The establishers (of the rite) worship thee with their</p>
+<p>(filled with the</p>
+<p>(earth-)sprinkling ladles oblation), like</p>
+<p>; thou sustainest exceedingly black forms and (showers) X. 2. 6] white and thou art all beauties for thine exhilaration mighty.</p>
+<p>4. Powerful and immortal Agni, for our bring to sustenance, the precious wealth which thou thinkest best thou (bring it) for thine exhilaration at the sacrifices art mighty.</p>
+<p>Agni, generated by Atharvan, is cognizant all is the messenger of Vivaswat, the beloved praises friend of Yama, for your exhilaration thou art mighty.</p>
+<p>6. The (worshipper)</p>
+<p>Agni, at sacrifices, glorifies thee, when the solemnity thou grantest being celebrated all desirable treasures to the donor in thine exhilaration</p>
+<p>; thou art mighty. (of the oblation) 7. The men</p>
+<p>Agni, establish thee, the sacrifices, ministrant priest, graceful, whose face shines with butter, radiant, most intelligent with thine eyes, for thine exhila-</p>
+<p>(hence) thou art mighty. ration art known the mighty far and 8. Agni, thou, one, wide by thy radiant lustre bellowing, thou rushest like thou impregnatest the thine sister</p>
+<p>(plants)</p>
+<p>bull, thou art mighty. exhilaration the BisM Vimada;</p>
+<p>The deity is Indea;</p>
+<p>the metre of the fifth, seventh, and ninth</p>
+<p>Anushtubh, verses the fifteenth</p>
+<p>Trishtubh, and of the lest Puraatadbrihati. 1. In what place to-day is Indra renowned</p>
+<p>In what nation is he famed like Mitra ?</p>
+<p>(Indra), who is worshipped with sacred praise at the dwelling of the rishisj or in secret.</p>
+<p>[X. 2. 6</p>
+<p>; to-day he is praised by us, 2. Here is Indra renowned the wielder of the thunderbolt, the deserving of praise he who, like Mitra, bestows u|K)n men unequalled abundance.</p>
+<p>who 3. (May Indra protect is the lord great of unequalled</p>
+<p>(power), the distributor of great strength, of the dreadful thunderbolt, wealth, cherisher the a dear son. father (cherishes) 4. Thunderer, thou who art divine, yoking thy horses which are sw'ifter than the divine wind, and gliding along the resplendent road, thou, opening out the way (to battle)^ art glorified. 5. Thou hast come to these two</p>
+<p>(which have horses the speed) of the wind, straight-going, for them to draw thee of themselves, whom no deity, no mortal is able to whose fleetness no one comprehends. restrain (). UsuANAS inquires of you two as you pass, ‘‘(Why) have you come to (our dwelling) from a distance from a mortal ? ” heaven and earth upraised by</p>
+<p>Indra,</p>
+<p>Accept, the oblation of thee that protection by which thou didst slay solicit the non-human Shushna. 8. The Dmifu practising no religious rites, not knowing us thoroughly, following other observances, obeying no human laws, baffle, destroyer yf enemies, the weapon of that slave.</p>
+<p>hero (Maruts defend) us 9. Hero,</p>
+<p>Indra, with the</p>
+<p>(w’^e may that protected by thee able) to overcome diffused among many thy i(our enemies)</p>
+<p>blessings are ((praisers), as men (repair to their lord). 10. Hero, Indra^ wielder of the thunderbolt, thou hast</p>
+<p>(the Maruts) aiiiniated those to the slaughter of chiefs when Vritra the mystical</p>
+<p>(thou hearest)</p>
+<p>battle, (praises) of the sages, the worshippers praising the might ot the constellations. 11. Hero, lNDRA,(thy worshippers glorify) those prompt</p>
+<p>(by thee who art) exploits performed by thee battle, ever bountiful, when with thy associate</p>
+<p>(Maruts) thou destroyedst the whole of Shushna.</p>
+<p>race</p>
+<p>Indra, 12. Hero, not our manifold sacrihees let but may we thy thunderer,</p>
+<p>(through) unavailing, all, (favour) continue in the fruition of these (our desires). 13. May these our</p>
+<p>(praises) reaching thee, Tndra, successful, doing no detriment (to thee), so that, thunderer, we may obtain the derivable from them, benefits cowherd enjoys those) from the milch kine. 14. When the earth which has neither hands nor feet through the acts</p>
+<p>(devotion paid the flourished</p>
+<p>(deities), then thou dhlst smite down Shushna^ adorable circumambulating right, the sake the for. VlSHWAYU.</p>
+<p>15. Drink, hero Indra, drink the Soma</p>
+<p>; ‘being excellent, harm (us) not, possessor of opulence preserve those who praise thee, and are affluent</p>
+<p>(in offerings), and render us rich with great riches.</p>
+<p>[X. 2. T the metre of the first and sevenths</p>
+<p>The deity and Riahi as before verses is Triahiubh, of the fifth Abhiaarini, of the rest Jagati, 1. We worship Indra, bearing right hand the his of the bay horses which have'</p>
+<p>driver thunderbolt, the many functions shaking his beard, he mounts on high,</p>
+<p>(his enemies) by his armies he gives wealth, destroying (to his worshippers). 2. With his two bay horses which bestow riches at the slayer of sacrifice, Indra, vrealthy with wealth, is the Vritra powerful, mighty Indra the is the brilliant, off the head of thelord of strength</p>
+<p>(through him) I cut Dasa. 3. When he grasps his golden thunderbolt, then the opulent Indra ascends with his the chariot praisers, which his two bay horses draw, (Indra) the lord of long celebrated and widely renowned food. 4. As the rain (bedews all), so, Indra, accompanied by his troops</p>
+<p>(of the Marcjts), sprinkles their beards, with</p>
+<p>\: he repairs to the pleasant chamber the green (Soma-juice)</p>
+<p>; (the Soma) being effused, the sweet beverage (of sacrifice) agitates (his frame), as the breeze (shakes) the forest. 5. We praise^ his manhood, who, having by his voice alone made the many-tongued speechless, has slain many thousand enemies, who supports the strength (of the world)- as a father the strength</p>
+<p>(of his son). 6. We, ViMADAS, have generated this thy unprecedented, and most praise, Indra, to obtain thy bounty varied as we know what the opulence of that lord is, (therefore)- we call it (before us), as a cowherd (calls) his cattle. X. 2. 8]</p>
+<p>7. Never may these friendships thee, Indra, and of the Rishi Vimada be disunited</p>
+<p>\: for we know thy attachment, divine to be like</p>
+<p>(to a</p>
+<p>(Indra), that of a sister brother) so may the between and friendship thee prosper.</p>
+<p>. The deity of the is Indba;</p>
+<p>the Ashwins are first three stanzas is Vimada;</p>
+<p>The Riahi the metre of the 'the deities of the last three. ^rst three stanzas is Aatarapanhii, of the last three Anuahtvbh.</p>
+<p>1. Drink, Indra, this most sweet Soma, expressed by the planks (of the /So&gt;na-press), then bestow upon us riches thine thousandfold exhilaration lord</p>
+<p>(riches), infinite wealth;</p>
+<p>thou art mighty. 2. We sacrifices, with prayers, with solicit thee with lord of all pious acts, grant us in thine exhilaoblations and thou desirable art ration, excellent</p>
+<p>(affluence) mighty. 3. Indra, who art the lord of desirable</p>
+<p>(riches), the •encourager of the worshipper, the protector of the eulogists, defend us, in thine exhilaration, from adversaries</p>
+<p>; (guard us) from sin, thou art mighty. 4. Powerful and sagacious (Ashwins)</p>
+<p>mutually assowhen ciated, you have churned forth you,</p>
+<p>(the fire) Nasatyas, glorified by Vimada, have churned it forth.</p>
+<p>you as you were mutually as- 6. All the gods praised</p>
+<p>(the sparks) to fly up</p>
+<p>; the gods have sociated, and caused said to the two Nasatyas, fire again bear</p>
+<p>*‘let the oblations).”</p>
+<p>pleasant, may my coming 6. May my going forth be back be pleasant, you two divine</p>
+<p>Ashwins, render through your divine x^ower, possessed of pleasure.</p>
+<p>X. 2. 9.</p>
+<p>the Rishi may be Vimada, the son of Praja-</p>
+<p>The deity is Soma;</p>
+<p>of Vasukra PATi, or the son of Indra, or Vastorit, the son the metre is</p>
+<p>Astarapankti. 1. Sanctify (Soma) our mind, our heart, our intellect and may (thy worshippers) delight in thy friendship, like exhilaration (produced)</p>
+<p>in fresh pasture, in thine cattle by the (sacrificial) food for thou art mighty. 2. They who seek to touch thy heart. Soma, worship and these desires for W'ealth rise from thee in all places my heart at thine exhilaration for thou art mighty.</p>
+<p>Verily, Soma, all thy observances with practise and as a father to his son, so do thou in thy fullness exhilaration make happy from being protect for thou art mighty. killed (by our enemies) 4. Our praises converge (Soma) towards thee, as herds establish our pious acts. Soma, towards a for us</p>
+<p>Avell</p>
+<p>(the priest sets up) the cups for thine to live</p>
+<p>(long), as for thou art mighty. exhilaration 5. The intelligent (priests), whose desires are fixed (on of good works), wdth sacred rites show forth the fruit (the praises) of thee. Soma, w’ho art wise and powerful do thou, in thy exhilaration, (grant us) pastures, abounding with cattle, and with horses</p>
+<p>; for thou art mighty. 6. Thou protectest our cattle. Soma, and the variously occupied world, contemplating all existing beings thoa X. 2. 10] preparest (the world) for them to live iu for thy exhilafor thou art mighty. ration 7. Be on all sides our preserver. Soma, thou, who art drive away, monarch, our unassailable adversaries thine exhilaration, and let no calumniator rule over us for thou art mighty. 8. Soma, author of good works, liberal granter of fields,, be vigilant in supplying us with food and in thy exhilaration preserve us from oppressive men, (and) from sin for thou art mighty. 9. Utter destroyer of enemies, Soma, avIio art the auspicious friend of Inoka, (protect us), when hostile warriors everywhere call us to the combat that bestows offspring by thine exhilaration (preserve us)</p>
+<p>art mighty for thou 10. Such is the Soma which, swiftly moving, exhilarating, acceiDtable to Indra, has given</p>
+<p>(to our underincrease of the great standing)</p>
+<p>it has increased the intelligence pious Kakshivat in thine for thou and exhilaration art mighty.</p>
+<p>bestows, upon the pious donor of the 11. This wealth to the seven libation, food with cattle it gives manifold has the exhilaration restored (priests) (their faculties) to the blind, and the lame.</p>
+<p>The deity is Pushan the metre of the first the Riahi as before; suid fourth stanzas is Ushnik, of the rest Anuahtubh. 1. Since our appointed and acceptable prayers proceed to him, may* the mighty Pushan, of pleasing asi)ect, whose car is ever harnessed, protect us.</p>
+<p>[X. 2. 10 2. (May he) whose greatness (manifested as) the matured rain, this pious man celebrates with pious rites—may he be cognizant of such excellent praises. 3. He, PusHAN, is cognizant of such excellent praises like Sorm he is the showerer (of benefits)</p>
+<p>the graceful deity rains down upon us, he rains upon our cow-pastures. 4. We glorify thee, divine Pushan, the accomplisher of our desires, who makest the pious to quake.</p>
+<p>sacrifices, who is drawn by chariot- 5. The sharer in rishii the benefactor of men horses, the the friend of the devout, scattering (his foes).</p>
+<p>(she-goat), and 6. Lord both of the pure desirable weaver of the cloth (of the w’ool) of the pure (he-goat) the sheep he has cleansed the vestments. 7. The viands, the sovereign, the ruler, the lord of</p>
+<p>; he who is unassailable, friend of the contentment (of all) gently shakes his beard (when drinking the Soma of the sacrificer), desiring (his favour). 8. The goats, Pushan, bear the burthen of thy car, who born long ago, art the of every suppliant, friend</p>
+<p>(in thy duty). never-failing 9. May the mighty Pushan protect our chariot by his</p>
+<p>\: may he be to us the augmenter of food</p>
+<p>\: may might he hear this our invocation.</p>
+<p>the Biahi is Vasukba his son;</p>
+<p>the metre</p>
+<p>The deity is Indba; lis Trishlvhh, is my pleasant</p>
+<p>1. (Indra speaks</p>
+<p>Such disposition, rite, who</p>
+<p>I help the institutor of the worshipper, that but I am the punisher of him who offers offers libations libations, who disregards not the perpetrator truth, sin, the malignant.</p>
+<p>If I encounter in combat the undevout, resplendent in their bodies, then will I cook a vigorous bull for them, and will sprinkle (upon the fire) the exhilarating effused the fifteenfold (Soma). juice</p>
+<p>I know not that man who says that he is the slayer in battle of those who do not reverence the gods but when fierce war commenced, then (my the behold) enemies) proclaim my prowess.</p>
+<p>4. When enter upon unprecedented combats, then affluent in oblations approach me so all those who are destroy the mighty and overpowering foe engaged for the protection of the world, and, seizing him by the feet, throw him down from the mountain. 5. None resist me (engaged) in combat, not even the at my shout the dullest mountains when I am resolved of hearing is alarmed, and so too even the bright-rayed (sun) trembles day by day.</p>
+<p>libations who 6. Beholding here the drinkers of the serve not Indra, who cut (the worshippers) to pieces with</p>
+<p>; my shafts their hands, assailing them to do them harm quickly fall upon them, as well as on those who revile •{your) powerful friend.</p>
+<p>[X. 2. IT 7. (The</p>
+<p>\:) Thou,</p>
+<p>Indra, manifest</p>
+<p>Eiski speaks art</p>
+<p>Indra (from time to time) thou waterest earth)</p>
+<p>(the the ancient Indra verily destroys pervades all existence</p>
+<p>The united (his foe), the other does not destroy (Indra).</p>
+<p>surpass not him who two (heaven and extends earth) beyond the confines of the universe. 8. The assembled cattle feed ujx)!! the barley</p>
+<p>I their master have beheld them grazing, tended by the herdsman when called, they collect around their lord when they approach, how much milk does he desire</p>
+<p>(to take) 9. When, we, the of men, together, grass-eaters</p>
+<p>(are) I (am) amongst the barley-eaters in the wide field here he who is yoked would like one to unloose him, and the assailant would yoke him who is unyoked.</p>
+<p>Thou knowest that what 10. (Indra speaks is said by me at this time is the truth-, that I may create both and bipeds quadrupeds.</p>
+<p>without distribute conflict (among my worshippers) the wealth (that</p>
+<p>I have taken from him), who (neglecting me), the showerer (of desires),, wishes to contend with women. 11. What (other god but me) whose eyeless daughter is ever present knows her and honours (her) the blind one which of the two</p>
+<p>(deities) lets loose that bolt against foe)—he who assails, (or) he who protects him 12. How many a woman gratified by the has been flattering praise of man’s desire, when the bride is fortunate and beautiful, she of herself chooses her husband amongst men. 13. He seizes it when</p>
+<p>(it) with his feet</p>
+<p>; he swallows approaches him, he places the head</p>
+<p>(of heaven) as a guard</p>
+<p>Tenxb: Maistdala aroiuid his head</p>
+<p>(above) he sends (his rays) upseated</p>
+<p>; he sends them downwards to the proximate heaven wards, on the outspread earth. 14. The great (sun), shadeless, undecaying, ever-moving,</p>
+<p>(of the world), who is liberated, the abides</p>
+<p>; the builder germ</p>
+<p>(of the three worlds), eats</p>
+<p>(the oblations), fondling the another constructs offspring</p>
+<p>(mother),</p>
+<p>(the with what design has the milch quarters of the world) cow offered her udder ? 15. Seven sprang from sages the lower portion Indra as pRAJAPATi)</p>
+<p>born from the upper eight were stations came from behind, nine occupants of portion and generated the partaking ten, front, food, traversed the summit</p>
+<p>(of heaven). 16. (The other Angirasas) despatched one of the ten, Kapila, as equal (to the task)</p>
+<p>for the completion of the the gratified mother cherishes the embryo well sacrifice in the waters, and not desirous of an abiding deposited place. 17. The sages cooked a fat ram</p>
+<p>\: they followed (Prajadice thrown two in gambling succession PATl)</p>
+<p>like (of them), having the means of purification and becoming purified, proceed in the midst of the waters to (Prakriti) the augmenter, to (Kapila) the implement of destruction. 18. They</p>
+<p>(the Angirasas) go in directions calling all half of them cook (upon pRAJAPATi),</p>
+<p>(their oblation.s), cook not the other divine Savitri has told half this whose food is wood and</p>
+<p>(Agni), ghee, thi.s servevs* (Pbajapati by means of oblations).</p>
+<p>[X. 2. 11 afar, moving of</p>
+<p>19. I beheld the crowd coming from</p>
+<p>(Indra), themselves without wheels the lord all,</p>
+<p>(for the worship of men), younger regulates the seasons in vigour, destroying at once the herds of evil beings.</p>
+<p>these two 20. Turn but repeatedly praise not back, yoked (steeds) of me the destroyer, which advance (to the fulfil Indra’s purpose, foe and to the sacrifice)</p>
+<p>; the waters . and (so does) the all-cleansing sun, being (swift as) a cloud.</p>
+<p>is the thunderbolt which repeatedly falls (on 21. This those who are) below the orb of the vast sun</p>
+<p>; the worshippers easily cause this water (in the sun’s orb) above which is different from that</p>
+<p>(in the clouds) to pass through (the firmament). 22. The bowstring fixed to each bow clangs loudly then the man-destroying upon</p>
+<p>(shafts birds like)</p>
+<p>fall</p>
+<p>\: and the whole of this world is alarmed, present- (the foes) ing libations to Indra, and donations to the Rishis. 23. At the of the gods, the</p>
+<p>(clouds) stood creation came from their division, the waters</p>
+<p>(of the rain) first</p>
+<p>\: the three divinities (Parjanya, VAYuand Aditya), forth 'sowing in succession, warm the earth</p>
+<p>(Vayu</p>
+<p>\: two of them and Aditya) convey water all-delighting</p>
+<p>(to the sun’s sphere). 24. That thy (divine) nature identified with the (sun)</p>
+<p>and know such is the cause of life</p>
+<p>(solar form) of his ‘(to be worthy at the adoration)</p>
+<p>sacrifice conceal nothing:</p>
+<p>motion of him that the all-cleansing</p>
+<p>(sun) makes manifest the universe it absorbs the moisture i t is never discontinued. X. 2. 12]</p>
+<p>This is a dialogue between Indra and his- son Vasukea ; Vasxjkra’s</p>
+<p>1 and Indra is the deity;</p>
+<p>of some of the wife is the Riahi of verse other verses Indra is the Riahi and Vasttkra the deity, of the rest Vasukba is the Riahi and Indra the deity;</p>
+<p>the metre is Triahtubh. 1. (The wife of Vasukra speaks</p>
+<p>\:) Every other (divine) lord has come, but my father-in-law has not come</p>
+<p>\: may and drink the Soma when parched grain he eat the is well satisfied, may he return home.</p>
+<p>\:) (Indra) the showerer (of blessings), 2. (Indra speaks having hot rays, abides roaring in the resounding expanse</p>
+<p>\: in all conflicts I defend him, (Vasukra), of the finnament fills my flanks. who, having effused the libation,</p>
+<p>Thy worshippers express with 3. (Vasukra speaks the stone fast flowing exhilarating 5e&gt;ma-juices for thee, thou drinkest them</p>
+<p>; they roast bulls for thee, thou eatest them, when thou art invoked, Maghavan, to the sacrificial food. 4. Overconier of foes, (Indra) be cognizant of this my (power, whereby) rivers bear their water backwards, and the eater of cut (grass) confronts the lion, the jackal drives the wild boar from his lair. 5. How, Indra, should I, yet immature (in understanding), be capable of comprehending this (thy power, so as to render fitting) praise to thee who art wise and powerful Therefore do thou who art all-knowing instruct us in fit</p>
+<p>(praise), 0 Maghavan, which</p>
+<p>; the portion of thy season (we offer) is a burthen easy to be borne. 6. (Indra speaks</p>
+<p>\:) Since (thy laudations) thus increase my strength,</p>
+<p>(let) the praise of me 'who am mighty, (rise)-</p>
+<p>EiG'VBda Translation</p>
+<p>[X. 2. 12 at once many even higher than the heavens.</p>
+<p>I destroy thousand (of foes), for the generator (of all) has engendered me without an enemy.</p>
+<p>Since, 1nj)RA. the gods have known me to be powerful, fierce in every act, the showerer (of oblations)</p>
+<p>exulting slfiin Vritra with thy thunderbolt, and by my i have might have opened the clouds for the donor (of oblations).</p>
+<p>8. The gods their axes clearing the caiijo, they bare w^oods, tlieycaine with men in front of the waters</p>
+<p>\: depositof good wood</p>
+<p>(of the ing</p>
+<p>(the the belly river), tree) vvliere Ihe underwood</p>
+<p>(is), they burnt it up. 9. (Vasukra speaks</p>
+<p>The hare grasps the assailing beast of prey with a clod of clay I cleave the distant</p>
+<p>I can compel the great to submit to the small .(hiountain) swelling</p>
+<p>(w^itli courage) the calf attacks the bull.</p>
+<p>10. The hawk has fastened her claw in heaven as a</p>
+<p>(in a cage) places one foot over the other. lion confined As a captive bidfalo (is) thirsty, (so) Indra thirsted for the Somi. (tAYATRI brought it to him easily (from heaven). 11. Gayatri drew it away without for the difficulty, good of those</p>
+<p>(satisfied) with the viands</p>
+<p>(gods) vho, Indra, retaliate the injuries</p>
+<p>(of the enemies of the gods) they devour all the sprinkling {Soma libations)</p>
+<p>left Indra), spontaneously destroying the armies and bodies (of the enemy). 12. They have been sanctified by holy rites, who have fostered their bodies with prayers, at the Soma (sacrifice) speaking like a man, grant us food, thou possessest heaven name and fame as a hero.</p>
+<p>The deity is Indra ; ho Rishi is Vasukea;</p>
+<p>metre as before.</p>
+<p>. As (the bird) who deposits its young (in its nest) in the tree (is) eagerly looking around, so ye bearers (Ashwtns) your pure praise</p>
+<p>(ever) keeps you awake</p>
+<p>(that praise)</p>
+<p>for many days been the of which Indra has invoker, the manliest of men, (to whom '(Indra) the friend of man. the Soma is offered) at night. 2. May we be prosperous at the coming of the present or of any future dawn, the adoration) of thee,</p>
+<p>(through the chief leader of men thy favour Trishoka</p>
+<p>; through hundred which obtained the chariot followers</p>
+<p>Avas common to him and thee was actpiired by Kutsa. 3. What</p>
+<p>Indra, agreeable sort exhilaration,</p>
+<p>Thou who powerful hasten the doors thee art when sacrificial chamber)</p>
+<p>to our praises will the the Soma be present intelligence (come) to me</p>
+<p>(when will) when, having propitiated thee, may I acquire wealth and food 1. When,</p>
+<p>Indra,</p>
+<p>(having partaken our oblation, and by what sacred rite, wilt thou render men resembling when w ilt thou bring them to us thou, who art thee widely renowned, art to us like a true friend,</p>
+<p>(attentive) for our support, when the minds of all were</p>
+<p>(anxious) for food. 5. As the sun (brings) the ascetic, do thou bring to the worshippers), who end satisfy thy</p>
+<p>(thy existence)</p>
+<p>Sonia), as husbands desire</p>
+<p>(for the</p>
+<p>(the desire of their</p>
+<p>; and who (being) leaders of rites, multifonu Indra, wives) •offer to thee ancient praises with</p>
+<p>(sacrificial) viands.</p>
+<p><em>Scan pages 35–57 of the <a href="https://archive.org/details/in.ernet.dli.2015.236712">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-rig-veda.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE RIG-VEDA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE RIG-VEDA
+</div>
+</div>
+</a>
+<a href="anuvaka-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. ANUVAKA III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. ANUVAKA III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
