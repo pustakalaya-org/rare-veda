@@ -1,0 +1,723 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg911-text/index-2.html">
+<link rel="prev" href="introduction-to-the-sabbasava-sutta.html">
+<link rel="next" href="addenda-et-corrigenda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books Of East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-book-of-the-great-decease.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE BOOK OF THE GREAT DECEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-foundation-of-the-kingdom-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE FOUNDATION OF THE KINGDOM OF RIGHTEOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-tevigga-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-akankheyya-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE AKANKHEYYA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atetokhila-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ATETOKHILA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-atetokhila-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE ATETOKHILA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAHA-SUDASSANA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE MAHA-SUDASSANA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-sabbasava-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE SABBASAVA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0365.jpg" alt="Page 365 of the scan: a picture, a plate or a page with little text." loading="lazy" width="605" height="963">
+<figcaption><strong>Scan page 365.</strong> Page 365 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 360–365 of the <a href="https://archive.org/details/wg911">original scan</a>.</em></p>
+<p><sup id="fnref:p360-1"><a class="footnote-ref" href="#fn:p360-1">1</a></sup><sup id="fnref:p360-2"><a class="footnote-ref" href="#fn:p360-2">2</a></sup><sup id="fnref:p360-3"><a class="footnote-ref" href="#fn:p360-3">3</a></sup><sup id="fnref:p360-4"><a class="footnote-ref" href="#fn:p360-4">4</a></sup></p>
+<p>and Buddhas,</p>
+<p>Earthquake, occurrence of, 44.</p>
+<p>past future,</p>
+<p>— eight causes of, 45-48. — description of character of, 186.</p>
+<p>104.</p>
+<p>Elephant look, curious belief as to, Buddhism, ancient summary of, 62,</p>
+<p>Era, date of the Buddhist, xlv-xlviii. — another, 65.</p>
+<p>Budnone</p>
+<p>Esoteric doctrine, — central doctrine of, 143, 144.</p>
+<p>dhism, 36. Buddhist era, date of, xlv-xlviii.</p>
+<p>Existence, cause of renewed, 6. Buddhists, modern sects of, 129.</p>
+<p>Eye, epithet of the Buddha, 84.</p>
+<p>Eye of Truth. SeeDhamma-^akkhu. Bulis of Allakappa, a clan, 132. Burial rites, xl-xlv, 92. Burnouf, Eugene, 50, 65, 75, 167.</p>
+<p>Fairies of the earth,</p>
+<p>18, 19, 45.</p>
+<p>Faith, reason, and works, n.</p>
+<p>Fa Kheu Pi Hu, a Chinese work, Cats, 14. Causation, chain of, 208.</p>
+<ol>
+<li>Cave dwellings, 56.</li>
+</ol>
+<p>Fausboll, Professor, 100.</p>
+<p>Feer, M. L£on, 139, 140.</p>
+<p>See Zetiya. — the seven at Vesali, 40, 58. Chetiyas, 4, 66.</p>
+<p>Fetters, the ten, 222, 307.</p>
+<p>— the first three, 299. Chinese works on the Great</p>
+<p>Final perseverance of the saints, 26, cease, xxxvi-xxxix.</p>
+<p>it indebted to Bud- Christianity, is</p>
+<p>27, 114.</p>
+<p>dhism? 165, 166.</p>
+<p>Fortune-telling, 197, 199. Clans, customs of,</p>
+<p>Foucaux, M., 139.</p>
+<p>3, 4. Cloth of gold, 80-82.</p>
+<p>Funeral ceremonies, xl-xlv. — of Benares, 92. Conditions of the welfare of a com-</p>
+<p>Gaha«i, curious belief as to, 260.</p>
+<p>munity, 6-1 1.</p>
+<p>Gahapati, pater familias, 257, 258. — the Four Noble, 64, 65.</p>
+<p>Games of chance and skill, 193.</p>
+<p>Gandhara, a city, 135. Confections (Sawkhara), 242, 243.</p>
+<p>Gods, good men so called, 20, 21. Council of Ra^agaha, xii, xiii, xv. — of Patna, xiii.</p>
+<p>Gogerly, the Rev. Samuel, 139, 144, — of Vesali, xvii, xix.</p>
+<p>150, 260.</p>
+<p>Gotama, name of the Buddha, 103, Cremation ceremonies, xl. Cunningham, General, 47, 263.</p>
+<p>104, 169.</p>
+<p>Gotama's gate, 21.</p>
+<p>— own teaching, xx-xxii. Da Cunha, Mr., 140. Da Silva, the Rev. David, 211, 293.</p>
+<p>Gotamaka A"etiya, 40. Dagaba, or tope, 93, 131-135.</p>
+<p>Great Decease, meaning of, xxxii.</p>
+<p>&lt; Sept Suttas Palis/ 50. Dagabas, date of earliest, xvii.</p>
+<p>Grimblot's Dawn, as the Woman-Treasure of the King of Glory, 257.</p>
+<p>Gains (and see Niga«//&gt;a),</p>
+<p>Gambugama, near Vesali, 66. Deliverance, eight stages of, 51, 52.</p>
+<p>See Dittbi.</p>
+<p>Ganussoni, a Brahman, 167. Delusion. Destiny, result of actions, 25, 26.</p>
+<p>G^ana, 115, 210, 212.</p>
+<p>— the four, in detail, 272. Devata, note on meaning of, 45. Dhamma, 62, 64, 117, 118. Dhamma-^akkhu,</p>
+<p>Hardy, the</p>
+<p>Rev. Spence,</p>
+<p>119,</p>
+<p>129, 142,</p>
+<p>127,</p>
+<p>153.</p>
+<ol>
+<li>Dibba-^akkhu, 209, 218.</li>
+</ol>
+<p>Hatthi-gama, near Vesali, 66. Dipavawsa, xxii.</p>
+<p>Hell, corresponding belief to, among</p>
+<p>See Asava. — six kinds of, in detail, 297.</p>
+<p>the Buddhists, 17. Ditth'i.</p>
+<p>Hindrances, the five, 182. Divinations condemned, 196.</p>
+<p>Huth's</p>
+<p>'Life</p>
+<p>Buckle/ quoted, Do«a, a Brahman, 133, 134.</p>
+<ol>
+<li>Earth rests on water, 45.</li>
+</ol>
+<p>Iddhi,</p>
+<p>2, 40, 259.</p>
+<p>INDEX.</p>
+<p>311</p>
+<p>European and</p>
+<p>Buddhist,</p>
+<p>Love, the true path to union with Idealists,</p>
+<p>God, 161.</p>
+<p>— how a Buddhist should love the I/£/££agala, in Kosala, 167. Incarnation of the Buddha, 46, 47.</p>
+<p>world, 201, 273. Infinite feelings, the four, incumbent on the Buddhist, 201, 273.</p>
+<p>Maddaku£££i at Rag-agaha, 56. Isigili, Mount at Rag-agaha, 56.</p>
+<p>Maha-Kassapa, great disciple,<sup id="fnref:p362-1"><a class="footnote-ref" href="#fn:p362-1">5</a></sup> 312 Nirvawa, emancipation of heart and</p>
+<p>Rapti river, 167.</p>
+<p>Realists, European and Buddhist, 49.</p>
+<p>mind, 218. — is the cessation of the Sawkharas,</p>
+<p>Rebirth, four kinds of, 25, 26.</p>
+<p>Rest house, public, in a village, 15, 25. — is one side of Arahatship, 243.</p>
+<p>241.</p>
+<p>Ritualism condemned, 10.</p>
+<p>— various kinds of, 199. Nissanka Malla, xlv. Nivarana, hindrances, 182.</p>
+<p>Robbers' Cliff, 56.</p>
+<p>INDEX.</p>
+<p>313</p>
+<p>See Devata.</p>
+<p>Uposatha, the Sabbath day, 251.</p>
+<p>— name of the solar elephant, 254. Spirits. Spiritualism, 208. Storehouse beneath</p>
+<p>Uttara-sisakaw, 85.</p>
+<p>waters earth, 130. Subhadda, the barber, xi, 127.</p>
+<p>Va^ians, 1-4. — the last convert,</p>
+<p>Valahaka, name</p>
+<p>1 03-1 11. — convert at Nadika, 25, 26.</p>
+<p>sun-horse,</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p360-1">
+<p>INDEX. Abhibhayatanani, the eight, pages 49,</p>
+<p>Benares, 99.</p>
+<p>Benares muslin, 54, 92. Addhariya Brahmans, 171.</p>
+<p>Bhadda, convert at Nadika, 25, 26. Age of the Suttas, x.</p>
+<p>Bhagu, a Vedic poet, 172.</p>
+<p>Magadha,</p>
+<p>king</p>
+<p>BhatfJa-gama, near Vesali, 64, 66. A^g-atasattu,</p>
+<p>Bharadvag-a, a young Brahman, 168-</p>
+<ol>
+<li>A^ita, one of the Six Teachers, 106.</li>
+</ol>
+<p>— a Vedic poet, 172.</p>
+<ol>
+<li>A&amp;ravati river, 167, 178.</li>
+</ol>
+<p>Bhikkhu, meaning of, 5. Alabaster, Mr., 141. Allakappa, name of a place, 132.</p>
+<p>Bhoga-nagara, near Vesali, 66. A/ara Kalama, teacher, 75-77.</p>
+<p>Bible, texts in, referred to Ambagama, near Vesali, 66.&#160;<a class="footnote-backref" href="#fnref:p360-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-2">
+<p>Samuel xxviii,</p>
+<ol>
+<li>Ambala/^ika, near Ra^agaha, 12.</li>
+</ol>
+<p><a class="footnote-backref" href="#fnref:p360-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-3">
+<p>Kings vi. 17,</p>
+<p>Matthew v. 20, Ambapali, the courtezan, 28. — entertains the Buddha, 30-32.</p>
+<p>160.</p>
+<p>Matthew xi. 21,</p>
+<p>Matthew xv. 14, xxii. 26, Ananda's sorrow and imperfection,</p>
+<p>173.</p>
+<p>Matthew xvii. 31, — his character, 97, 98, 118, 119.</p>
+<p>95, 96.</p>
+<p>207.</p>
+<p>Mark ix. 29,</p>
+<ol>
+<li>Ananda £etiya, 66.</li>
+</ol>
+<p>Luke vii. [Skt.] Angels.</p>
+<p>See Tavatiwsa.</p>
+<p>Acts — called devata, 45.</p>
+<p>ii. 6,</p>
+<ol>
+<li>— on the point of a needle, 88.</li>
+</ol>
+<p>Philippians</p>
+<p>ii. 12,</p>
+<p>114.</p>
+<p>Philippians — desire to become an,</p>
+<p>iii. 13,&#160;<a class="footnote-backref" href="#fnref:p360-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-4">
+<p>Peter</p>
+<p>spiritual</p>
+<p>i. 10,</p>
+<p>114.</p>
+<p>bondage, 227.</p>
+<p>Revelation xxi. 19-21,</p>
+<p>245, 249.</p>
+<p>Bigandet's Legend ofGaudama,xxxii. Angirasa, a Vedic poet, 172.</p>
+<p>— quoted, xvi, 32, 33, 34, 82. Apadesa, 66. Appama#/zas, the four, 201, 273.</p>
+<p>Bodisat, the, 239.</p>
+<p>Bo^anga, 9, 14. Arahat Buddhas, 13, 104. Arahats, who are, &amp;c, 107, 119.</p>
+<p>Bonds, the five, 181.</p>
+<p>— the ten, 222.</p>
+<p>the Ten</p>
+<p>and Arahatship</p>
+<p>Fetters,</p>
+<p>Brahma,</p>
+<p>supreme</p>
+<p>222.</p>
+<p>the</p>
+<p>deity,</p>
+<p>116, Arahatship and Nirva«a, 243.</p>
+<p>162-165. Asavas, 293-307.</p>
+<p>Brahma^ariya Brahmans, 171. — translation of, 295.</p>
+<p>Brahmans, 160, 180-185.</p>
+<p>— different schools of, 171. Assemblies, the eight, 48, 49. Astrology, 197, 198.</p>
+<p>Brahma-viharas, the four, 201, 273. Atuma, name of a village, 77.</p>
+<p>Brick Hall, the, at Nadika, 24. Art^aka, Vedic poet, 172.</p>
+<p>Buddha, the, description of character</p>
+<p>— his relation to the Order, 37.</p>
+<p>of, 27, 169. Bahuputta £etiya, 40.</p>
+<p>— his last illness, 35. Baptism, 1.</p>
+<p>— date of death of the, xlviii. Beal, the Rev. Samuel, 118, 255.</p>
+<p>Buddhahood, how reached, 14. Beluva, near Vesali, 34.&#160;<a class="footnote-backref" href="#fnref:p360-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p362-1">
+<p>126-129. Kakudha, convert at Nadika, 16, 25.</p>
+<p>Mahapadesa, the four, 66-69.</p>
+<p>Mahavana, at Vesali, 59, 60. Kakuttha river, 74. Ka^ayana, one of the Six Teachers,</p>
+<p>Makkhali, one of the Six Teachers,</p>
+<p>106.</p>
+<ol>
+<li>Kalandaka-nivapa, 56.</li>
+</ol>
+<p>Maku/a-bandhana, shrine of the Mal- Kalinga,</p>
+<p>convert</p>
+<p>Nadika,</p>
+<p>las, 124.</p>
+<p>Malalankara-vatthu, the, xvi, xxxii. Kalpa, an aeon, 41.</p>
+<p>Mallas of Kusinara, 121-135.</p>
+<p>— of Pava, 133, 135. Ka/asoka, xvi. Karma, 84, 165, 214, 217, 271.</p>
+<p>Manasakata, in Kosala, 167, 168.</p>
+<p>See Purawa-Kassapa and</p>
+<p>Mandarava flowers from heaven, 124. Kassapa.</p>
+<p>Maha- Kassapa.</p>
+<p>Mara, 41, 53. — a Vedic poet, 172.</p>
+<p>Max</p>
+<p>Miiller,</p>
+<p>Professor,</p>
+<p>105,</p>
+<p>180,</p>
+<p>Nadika, Ka/issabha, convert</p>
+<p>246.</p>
+<p>Milinda, king, xlviii. Koliyas of Ramagama, a clan, 132.</p>
+<p>and</p>
+<p>Mindful</p>
+<p>thoughtful,</p>
+<p>doctrine Kowika = A^atasattu,</p>
+<p>of, 29, 38.</p>
+<p>Mirror of Truth, the so-called, 27. Kosambi, a great city, 99.</p>
+<p>Monotheism, 164. Ko/igama, near Patna, 23. Kuwika = A^atasattu,</p>
+<p>Moriyas of Pipphalavana, a clan, 1 34, Kusavati, former name of Kusinara,</p>
+<p>Morris, Dr. Richard, 29, 221, 293.</p>
+<p>100, 248. Kusinara, where the Buddha</p>
+<p>Muhammadanism, 163.</p>
+<p>died,</p>
+<p>73, 100, 248. Kfoagara Hall at Vesali, 59.</p>
+<p>Nadika, near Patna, 24.</p>
+<p>Naga Thera, 46. Aakkavatti, ideal of, xviii-xx.</p>
+<p>Nagas, the race of, 135, 136. A"ampa, a city, 99.</p>
+<p>Nalanda, near Ra^agaha,</p>
+<p>Names (family, tribal, &amp;c), 1. Aandragupta, xix. ATanki, a Brahman of Kosala, 167.</p>
+<p>Nanda, king of Magadha, xix.</p>
+<p>Nature of things, doctrine of, 59. Aapa!a Aetiya, 40, 58.</p>
+<p>[Skt.] river, 53. A7&gt;andava Brahmans, 171. A^andoka Brahmans, 171.</p>
+<p>Niga«/^a, founder of the Gains, 106. AT^anna, the penalty imposed upon,</p>
+<p>Nikata, convert at Nadika, 25, 26.</p>
+<p>Brethren</p>
+<p>not</p>
+<p>the — attains Nirvana, 113.</p>
+<p>112.</p>
+<p>Nirva/za,</p>
+<p>till they have attained,</p>
+<p>satisfied Aunda, the smith,</p>
+<p>of Pava, 70-7 3,</p>
+<p>— perception</p>
+<p>due</p>
+<p>earnest</p>
+<p>83,84. Aundaka, a mendicant, 82, 83.</p>
+<p>thought, 9.</p>
+<p>— attainment of, dependent on one- Lalita Vistara, quoted,</p>
+<p>— consists</p>
+<p>self, 38.</p>
+<p>75, 139,</p>
+<p>of the</p>
+<p>seven jewels of</p>
+<p>209, 216, 218, 251.</p>
+<p>the Law, 62. Life, future, virtue inspired by hope</p>
+<p>— is the rooting out of lust, bitter-</p>
+<p>of is impure,</p>
+<p>10, 222.</p>
+<p>ness, and delusion, 84. Light of the world, 89.</p>
+<p>— the Supreme Goal of the higher Li^^avis, of Vesali, 31, 131.</p>
+<p>life, no. Lineage of the Buddhist faith,</p>
+<p>— how the gods can attain to Love, duty of universal, 163.</p>
+<p>it, 163. Noble Ones, the, 182, 272, 295, 298. Nymphs included under devata, 45. Sabbath day, the Buddhist, 251. Sahaka, a Bhikkhu, 163. Oldenberg, Dr., xi, 139. Sakadagamin, 25, 26. Opasada in Kosala, 167. Saketa, a town, 99. Order, the Buddhist, description Sakka, king of the gods, 1 1 3, 142, 264. Sakyas, the clan, 131. Sala trees, the twin, 85. Sa/£a, native of Nadika, 25. Parables — the Thera, 164. The city guard and the cat, 14. Blind leading the blind, 173. Samadhi, 11, 145. The man in love, 175. Sama»a-brahmans, 105. The staircase up to nothing, 177. Samson and sun-myths, 245. Sawgharakkhita Thera, story of, 46. Praying to the further bank, 179. The man bound on the bank, 180. Sawkharas, the Confections, 242. The man veiled on the bank, 182. Sa^ya^anas, the ten, 222. The skilful musician, 201, 270. Santuttha, convert at Nadika, 25. The hen and her chickens, 233. Sa^g-aya, one of the Six Teachers, Pati^a-samuppada, 209. 106. Patimokkha, quoted, 10 1. — referred to, 188, 210. Sa/z/za, sevenfold, 9. SappasoWika Cave at Ra^-agaha, 56. Sarandada, name of a shrine, 4, 40. See Pataliputta. Patna. Pa/aligama, on the Ganges, 15-22. 1, 12-14. Sariputta, prophecy concerning, Pa/aliputta, Satippatt^ana, 14, 29, 38. Sattambaka Zetiya, 40. xv, 18. Pava, last journey of the Buddha to, Sattapawzi Cave at Ra^-agaha, 56. Savatthi, on the Rapti, 99, 167, 168. Pavarika, grove at Nalanda, Senart's 'Legende du Bouddha,' xix, Penetrability of matter, 214. 245. Pentecost, day of, 141. Service Hall, 5, 60. religious, how Pilgrimage, the four places of, 90. conducted Service, Pipphalavana, name of a place, 134. among Buddhists, 16-18. Seven classes of gods, 154. Pischel, Professor, 75, 102. Piteka, lateness of the word, 67. Seven conditions of welfare, 2-7. the New Testament, and Seven jewels of the Law, 29, 61-63. Pi/akas Seven Ra^agaha, 165, 166. sacred places Pokkharasati, a Brahman, 167. 56, 57. Positions of mastery, the eight, 49,50. Seven sacred places at Vesali, 40, 58. Probation before entering the Order, Seven Treasures of a king of kings, 109. 63, 251. Pubbe-nivasa-^ana, 209, 215. Seven wondrous gems, 249. Public assemblies of a clan, Sevenfold higher wisdom, 9, 14, 211. Pukkusa, the young Mallian, 75-82. Shows of various kinds, 192. — name of a caste, 75. Silas, the three, 188-200. Purawa-Kassapa, one the Six Sitavana, grove, 56. Sorrow, cause of, &amp;c, 23, 24. Teachers, 106. Soul, early Buddhist doctrine as to, Ra^agaha, 1-12, 56, 99. 162, 165, 299. Ramagama, 132, 135. Spells, 196, 199. 255&gt; 274. Subhadda, the Queen of Glory, 240, Vamadeva, Vedic poet, 172. Vamaka, Vedic poet, 172. 241, 276. Subhuti Unnanse, xxxi. Vanishing away, 21, 22, 118. Brahman, 168a young Sudatta, convert at Nadika, 25. Vase#£a, Su^ata, convert at Nadika, 25. — a Vedic poet, 172. 203. Sukhavativyuha, quoted, 246, 249. Vase^as, epithet of the Mallas, 121. Sunidha, minister, 18, 19, 21. Sun-myths, 244, 245. Vassa, season of, 34. Vassakara, Brahman, 2-4, 18, 19, 21. Susunaga, xvi. Vebhara Mount, at Rag-agaha, 56. Tapoda, grove at Ra^-agaha, 56. Vedehi-putto, Vedic images adopted by the Bud- Taranatha, quoted, xix. Tarukkha, a Brahman, 167. dhists, 141, 245. Tavatiwsa Vedic poets, 172. angels, 18, 32. Ve/uriya, a kind of gem, 256. Tevi^g-a-va^j&amp;agotta Sutta, 159, 209. Textile fabrics of various kinds, 193. Vesali, xvi, 28, 40, 58, 64. Theism, 163. Vessamitta, a Vedic poet, 172. Ve^adipa, a Brahman village, 132. See the Noble Thirst, or craving. Truths. Videha, See Ta- Vimokkha, the eight, 51, 52, 213. Thirty-Three, the Great. Virtue, description of Buddhist, 10. vatiwsa. Thunder-cloud, name Vissakamma, the god (Vulcan), 265. the sun- Vulture's Peak, horse, 255, 274. 1, 55. Thupa. See Dagaba. Wheel of the Law, 140, 141, 153. Tittiriya Brahmans, 171. Wisdom, the sevenfold higher, 9. Todeyya, a Brahman, 167. — its details, 306. Tope. See Dagaba. — possessed by the Buddhas, 14. Transfiguration of the Buddha, 82. Truth, nature of the Buddhist, 27. Witchcraft, 208. Women, 43, 53, 91, 98, 103, 257. Four Truths, the Noble, Word of the Buddhas enduring for 148-150. Tudigama, in Kosala, 168. ever, 233. Tuttha, convert at Nadika, 25, 26. Writing, introduction of into India, xxii. Udena jRfetiya, 40. Ukka/^a, in Kosala, 168. Yamataggi, a Vedic poet, 172. Upatissa = Sariputta, Yatramulle Unnanse, xxxi. Upava«a, a mendicant, 87. Zoysa, Mudaliyar de, xxxi. Upavattana, at Kusinara, 85.&#160;<a class="footnote-backref" href="#fnref:p362-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction-to-the-sabbasava-sutta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION TO THE SABBASAVA SUTTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION TO THE SABBASAVA SUTTA
+</div>
+</div>
+</a>
+<a href="addenda-et-corrigenda.html" class="md-footer__link md-footer__link--next" aria-label="Next: ADDENDA ET CORRIGENDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ADDENDA ET CORRIGENDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

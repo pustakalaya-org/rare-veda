@@ -1,0 +1,792 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg911-text/general-introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="introduction-to-the-book-of-the-great-decease.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>GENERAL INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#general-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books Of East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="general-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-book-of-the-great-decease.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE BOOK OF THE GREAT DECEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-foundation-of-the-kingdom-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE FOUNDATION OF THE KINGDOM OF RIGHTEOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-tevigga-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-akankheyya-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE AKANKHEYYA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atetokhila-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ATETOKHILA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-atetokhila-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE ATETOKHILA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAHA-SUDASSANA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE MAHA-SUDASSANA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-sabbasava-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE SABBASAVA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="general-introduction">GENERAL INTRODUCTION<a class="headerlink" href="#general-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="general-introduction_1">GENERAL INTRODUCTION<a class="headerlink" href="#general-introduction_1" title="Permanent link">&para;</a></h2>
+<p>On being asked to contribute a volume of translations from the Pali Suttas to the important series of which this work forms a part, the contributor has to face the difficulty of choosing from the stores of a nearly unknown literature a difficulty arising from the embarrassment, not of poverty,</p>
+<p>I have endeavoured to make such a choice but of wealth. as would enable me to bring together into one volume a collection of texts which should be as complete a sample as one volume could of what the Buddhist afford scriptures,</p>
+<p>With this object in view I have re-on the whole, contain. trained from confining myself to the most interesting books —those, namely, which deal with the Noble Eightfold Path, the most essential, the most original, and the most attractive part of Gotama's teaching</p>
+<p>; and I have chosen accordingly, of the Kingdom besides the Sutta of the Foundation</p>
+<p>Dhamma- ^akka-ppavattana- Righteousness Sutta), which treats of the Noble Path, six others which treat of other sides of the Buddhist system less interesting perhaps matter, but of no their subject historical less value. These are i. The Book of the Great Decease</p>
+<p>(the Mahdparinibb&amp;na-Suttanta), which is the Buddhist representative of what, among the Christians, is called a Gospel. 2. The Foundation of the Kingdom of Righte-</p>
+<p>(the Dhamma-^akka-ppavattana-Sutta), ousness containing the Four Noble Truths, and the Noble Eightfold Path which ends in Arahatship. 3. The Discussion on Knowledge of the Three Vedas^heTevi^a-Suttanta), which is a controversial dialogue on the right method of attaining to a state union with Brahmd. 4. The Sutta entitled 'If he should desire—'(Akarikheyya-Sutta), which shows course of a very beautiful argument some of early Buddhist curious sides mysticism and of curiously unjustified belief.</p>
+<p>and</p>
+<p>Bondage 5. The Treatise on</p>
+<p>Barrenness (the isfetokhila-Sutta), which</p>
+<p>Buddhist treats Order of Mendicants, from the moral, as distinguished from the disciplinary, point of view. 6. The Legend of the Great King of Glory (the Maha-sudassana-Suttanta), which is an example of the way in which previously existing legends were dealt with by the early Buddhists. 7. The Sutta entitled 'All the Asavas' (the Sabbasava- Sutta), which of a conexplains the signification stantly recurring technical term, and lays down the essential principles of Buddhist Agnosticism. The</p>
+<p>Discipline of the Buddhist Mendicants, the Rules of their Order—probably the most is the influential, as in the world—will be fully described, down to oldest, its of the Vinaya Pi/aka, minutest in the translation details, which appropriately form a subsequent part of this will Series of Translations of the Sacred Books of the East. There was therefore no need to include any Sutta on this subject in the present volume</p>
+<p>\: but of the rest of the matters discussed in the Buddhist Sacred Books— of Buddhist legend, gospel, controversial theology, and ethics—the works selected will I trust give a correct and adequate, if necessarily a somewhat fragmentary, idea.</p>
+<p>fixed, without much The age of these writings can be at about the latter end of the fourth or the uncertainty, beginning of the third century before the commencement is the only hypothesis which</p>
+<p>This of the Christian era.</p>
+<p>facts known about to account for the seems, present,</p>
+<p>It should not however be looked upon as anything more than a good working hypothesis to be accepted until all the texts of the Buddhist Pali Suttas shall have been</p>
+<p>For it depends only on the fact that one properly edited. of the texts now translated contains several statements, and one very significant silence, which afford ground for</p>
+<p>That argument amounts only to chronological argument. probability, not to certainty; and it might scarcely be worth it forward were while to put it not that the course of the will be found enquiry of very raise several questions considerable interest. The silence to which significant refer occurs in the account of the death of Gotama at the end of the Mahaand do better than quote parinibbana-Sutta 1 cannot Dr. Oldenberg's remarks upon p. xxvi of the able Introduction to his edition of the text of the Maha-vagga. ' The Tradition regarding</p>
+<p>Councils takes thread of the story where the accounts of the life and work of Buddha, given in the Sutta Pi/aka, end.</p>
+<p>After the death of the Master— so in the iTulla-vagga—Suis related converted by Buddha bhadda, the disciple shortly last his death 2</p>
+<p>, proclaimed views which before threatened the dissolution of the community. ' " Do not grieve, do not lament," he is said to have said is well that we have been relieved of to the believers.</p>
+<p>We were oppressed by him the Great Master's presence. when he said, 'This is permitted to you, is not perthis</p>
+<p>In future we can do as we like, and not do as we mitted.' do not like." ' In opposition to Subhadda,—-the tradition goes on to relate,—there came forward one of the most distinguished disciples, the great Kassapa, who and oldest of Buddha's proposed that five hundred of the most eminent members of the community should assemble at Ra^agaha, the royal ruler of Magadha, in order to residence of the collect the in an Master's precepts authentic form.</p>
+<p>It has already been said above, how, during the seven months' sitting of<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">2</a></sup><sup id="fnref:p14-3"><a class="footnote-ref" href="#fn:p14-3">3</a></sup> Xll the assembly, Kassapa as president fixed the Vinaya with the assistance of Upali, and the Dhamma with the assistance of Ananda. c This is the story as it has come down to us.</p>
+<p>What we have here before us is not history, but pure invention</p>
+<p>; and,</p>
+<p>Apart from moreover, an invention of no very recent date. internal reasons that might be adduced to support this, we are able to prove it by comparing another text which is older than this story, and the author of which cannot yet have known highly allude important</p>
+<p>Sutta, which gives an account of the death Buddha, and of which recently been has</p>
+<p>Pali text printed by</p>
+<p>This gives 1</p>
+<p>Professor</p>
+<p>Sutta</p>
+<p>Childers. story— in for word the same long passages word the ^Tulla-vagga— of the irreverent conduct of Subhadda, which Kassapa opposes by briefly pointing to the true consolation that should support the disciples in their separation</p>
+<p>Then follows the account of the burning from the Master.</p>
+<p>relics among of Buddha's corpse, of the distribution of his princes and cities, and festivals which the various were instituted in honour of these</p>
+<p>Everything that relics. the legend of the First Council alleges as a motive for, and as the background to, the story about Kassapa's proposal is found here altogether, except for holding the</p>
+<p>Council, is no allusion to the proposal itself, or that there to the Council. We hear of those speeches of Subhadda, which, according to the later tradition, led Kassapa to make his proposal, but we do not hear anything of the proposal</p>
+<p>We hear of the great assembly that meets for the itself.</p>
+<p>relics, in which— according to the distribution of Buddha's later tradition— Kassapa's proposal was agreed to, but we</p>
+<p>It may be do not hear anything of these transactions.</p>
+<p>that we hear in this same Sutta 2 added of the precepts which Buddha delivered to his followers shortly before his death, concerning doubts and differences of opinion that might arise, among the members of the community, with regard to the Dhamma and the Vinaya, and with regard to<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">4</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">5</a></sup></p>
+<p>Xlll the treatment of such cases when he should no longer be</p>
+<p>If anywhere, we should with certainly have here some pected to the great authentic find allusion depositions of Dhamma and Vinaya after Buddha's death, which, according to the general belief of Buddhists, established a firm standard according to which differences could be judged and have been judged through many centuries. There is not the slightest trace of any such allusion to the as the most</p>
+<p>This as valuable Council.</p>
+<p>silence direct</p>
+<p>It shows that the author of the Mahatestimony. parinibbana-Sutta did not know anything of the First Council.</p>
+<p>to me possible to The only objection which it seems raise against this argument is that the conclusion is worded somewhat too absolutely ; and that it is rather a begging of the question to state, in the very first words referring to the Maha-parinibbana-Sutta, that is older than the story in the iTulla-vagga, and that its author could not have known</p>
+<p>But no one will venture to dispute the accuracy that work. of Dr. Oldenberg's representation of the facts on which he</p>
+<p>; and the conclusion that he draws bases his conclusion at least, the easiest and readiest way of explaining the very that he has discrepancy pointed shall be real out.</p>
+<p>if we only say that we have certain facts which quite safe lend strong probability to the hypothesis that the author of the Maha-parinibbana-Sutta did not know that account of the First Council which we find in the iTulla-vagga. We do not know for certain the time at which that part of the Aulla-vagga, in which that account occurs, was comit quite possible that it was as late as the</p>
+<p>I think posed.</p>
+<p>of Patna (B.C. 250), though Dr. Oldenberg places Council</p>
+<p>But even if we put the conclusion of it somewhat earlier 1</p>
+<p>I have mentioned, the ATulla-vagga as late as the year degree improbable that the Mahain the highest still parinibbana-Sutta, supposing it to be an older work, can have been composed very much later than the fourth century B.C.—a provisional date<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">6</a></sup> XIV is only almost, and not quite This conclusion, however, is just possible that the author of the Book of certain. the Great Decease omitted all mention of the First Council at R&amp;^-agaha, not because he did not know of it, but because he considered it unnecessary to mention an event which</p>
+<p>He was dehad no bearing on the subject of his work. scribing the death of the Buddha, and not the history of the Canon or of the Order. I must confess however that</p>
+<p>I only mention this as a possibility from a desire rather to understate than to overstate my case.</p>
+<p>For, firstly, it should be remembered that the writer does not merely omit to mention an occurrence subsequent to and unconnected with</p>
+<p>Great Decease. He does more</p>
+<p>\: he gives an account of the Subhadda cident which and irreconcilable with the inconsistent legend or narrative of the Ra^agaha Council as related in</p>
+<p>Had that narrative, as we now have the iTulla-vagga.</p>
+<p>his time among the Brethren, he would been received scarcely have done this. And, secondly, he does not, after all, close his book, as he might well have done, with the Great Decease itself. will be seen from the translation below 1 that there was a point narrative, the exclamations of sorrow at the his death of the Buddha, which would have formed, had he desired to omit all unnecessary details, a very fitting con-</p>
+<p>The Book of the Great King of clusion to his narrative. Glory, the Maha-sudassana-Sutta, closes with the very exclamation our author puts, at this point, into the mouth of</p>
+<p>The</p>
+<p>Mahci-parinibb&amp;na was then Sakka.</p>
+<p>over, and Maha-parinibbana-Sutta might have been then closed. But he goes on and describes in detail the cremation, the relics, and the feasts celebrated in their distribution of the is not necessary for my point to show that honour. was in the least degree unnatural to do so.</p>
+<p>It is sufficient to be able to point out that the author having done having gone on to the arrival of Kassapa, who was afterwards (in the -ffulla-vagga) said to have held the Council having mentioned the very incident which, according to the<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">7</a></sup></p>
+<p>narrative, gave rise to the holding of the Council other and having referred to events which took place after the Council,— it is scarcely a tenable argument to say that he, knowing of it, did not refer, even incidentally and in half a sentence, to so important an event, simply because it did not come, necessarily, within the subject of his work. And when we find that in other works on the death of the Buddha,</p>
+<p>, the account of the Council of R^agaha referred to below 1 fact, been included in the has, difficult to story, withhold our assent to the very great probability of the it would have been included hypothesis, that in the also Pali Book of the Great Decease had the belief in the tradition of the Council been commonly held at the time when</p>
+<p>At the same that book was put its present shape.</p>
+<p>into time we must hold ourselves quite prepared to learn that some other explanation may turn out to be possible.</p>
+<p>The argument, if it applied to writers of the nineteenth century,</p>
+<p>But we know too would be conclusive.</p>
+<p>little about mode in which the Pali Pi/akas were composed to presume at present to be quite certain. The Maha-parinibbana-Sutta was then probably composed before the account of the First Council of Ra^agaha in the concluding part of the .STulla-vagga.</p>
+<p>It was certainly composed almost after also</p>
+<p>Pd/aliputta, modern</p>
+<p>Patna, had become the city of the kingcapital dom of Magadha after the worship of relics had become common</p>
+<p>; and in the Buddhist church after the rise of a general belief in the iTakkavatti theory, in the ideal of a sacred king, a supreme overlord in India. The last three arguments depends on the first of these prophecy placed in Gotama's mouth as to the future great-ness of Pa/aliputta— a prophecy found in the Maha-vagga as well as in the Maha-parinibbana-Sutta.</p>
+<p>It is true that the guess may actually have been made, and that quired no great boldness to hazard a conjecture so vaguely</p>
+<p>The words simply are expressed.<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">8</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">9</a></sup> XVI busy men, this will become the chief, the city of Pa/aliputta,</p>
+<p>But there a centre for interchange of all kinds of wares. will happen three disasters to Pa/aliputta, one of fire, and one of water, and one of dissension 1 .' But it is, to say the least, improbable that the conjecture would have been recorded until after the event had proved</p>
+<p>\: and it would scarcely be too hazardous it to be accurate maintain that of the guess having been tradition made would not have arisen at all until after the event had occurred. What was the event referred to may also be questioned, as the words quoted do not, in terms, declare that the city</p>
+<p>But we know, not only would become the actual capital. from Buddhist, but from Greek historians, that did, and this is most probably the origin of the prophecy. Now</p>
+<p>Pali work of modern</p>
+<p>Malalankaravatthu, the more date, but following very closely ancient books, through</p>
+<p>Burmese,</p>
+<p>Bishop has been translated, Bigandet</p>
+<p>; and it says,<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">10</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">11</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">12</a></sup><sup id="fnref:p19-4"><a class="footnote-ref" href="#fn:p19-4">13</a></sup><sup id="fnref:p19-5"><a class="footnote-ref" href="#fn:p19-5">14</a></sup><sup id="fnref:p19-6"><a class="footnote-ref" href="#fn:p19-6">15</a></sup><sup id="fnref:p19-7"><a class="footnote-ref" href="#fn:p19-7">16</a></sup><sup id="fnref:p19-8"><a class="footnote-ref" href="#fn:p19-8">17</a></sup></p>
+<p>XV11 It would seem therefore that, according to the tradition followed by this writer, Susunaga first removed the capital his successor Ka/asoka, who to Vesali, and died, in 118 after the Great opinion of the writer question, Decease, finally fixed</p>
+<p>Pa/aliputta. If we therefore apply this date to the prophecy we must come to the conclusion that the Book of the Great Decease was put into its present form at least ioo years after the and</p>
+<p>But Buddha's probably more.</p>
+<p>death, little followed by Bishop Bigandet</p>
+<p>; and authority is very late no mention found of these occurrences either Dtpava;^sa or in the Mahavawsa.</p>
+<p>I think indeed that the whole account of these two kings, as at present accepted in Ceylon and Birma, is open to grave doubt</p>
+<p>(in which should be connection noticed that the oldest account in the iTulla-vagga, Book</p>
+<p>XII,</p>
+<p>Council of Vesali, makes no mention of Ka/asoka). We have next to consider the reference to the relics the concluding sections of Chapter VI as a possible basis for</p>
+<p>These sections are almost certainly chronological argument. older than the time when especial sanctity was claimed for Buddhist dagabas on the ground that they contained parrelics of the Blessed One (such as a tooth, or the ticular bowl, or the neck bone)</p>
+<p>if such were special for relics accepted as objects of worship when the Book of the Great Decease was put together, they would naturally have been mentioned in the course of Chapter VI. It is even almost certain that when the sections were put into their present form no Buddhist dagaba was existin them ence except at the eight places mentioned</p>
+<p>; and the words quite consistent with the belief that those are eight had themselves then ceased to have any very wide-</p>
+<p>So in Chapter V, § 13, spread and acknowledged sanctity.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">18</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">19</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">20</a></sup> XV111 clearly implied that only one dagaba, or memorial burial mound, should be erected in honour of a Tathagata, just as one memorial mound should be erected in honour of a king of kings. When we and second, and in the recollect that first perhaps dagabas had third century before Christ, in honour of the Buddha already been erected distant rapidly become parts of the continent of India, and had famous as places of pilgrimage, the reasonable conclusion to be drawn from these passages is that the Book of the Great Decease is older than them all or, at the least, that it was written before any of them had become famous. On the other hand, there evidently an exaggerated belief as to the respect in which the Buddha was held by contemporaries concluding and underlying his other is probable enough that Gotama sections of the book. was held respect by people among deep simple whom he lived and moved about as a religious teacher and</p>
+<p>It may well be that the inhabitants of the village reformer. where he died gave him a sort of public funeral.</p>
+<p>But that the neighbouring clans should have vied one with the other for the possession of his remains is quite inconsistent with the position that he can reasonably be supposed to have held among them.</p>
+<p>It must have taken some time for this belief to spring up, and be received without question. In a similar way a considerable interval must have elapsed before the beautiful parable in the last section of Chapter I could have given rise to the belief in the miracle (the solitary miracle ascribed to the Buddha, so</p>
+<p>I know, in far as the Sutta Pi/aka) recorded in the previous section. So also the comparison drawn between the Buddha and a iTakkavatti Ra^a or King of Kings in Chapter V, § 37, and Chapter VI, § 33, can scarcely have arisen till the rise of a lord paramount in the valley of the Ganges had familiarised the people with the idea of a Universal Monarch. Now it was either just before or just after the well-known Councils at Vesali, of which mention has been made above, that important revolution took place which that raised a</p>
+<p>XIX low-caste adventurer to be the first ./Takkavatti Ra^a To of that time TTandragupta seemed to be the people lord</p>
+<p>India was the world — just as to them of the world, for European writers even now talk complacently of</p>
+<p>' the world' while ignoring three-fourths of the human race.</p>
+<p>5 as</p>
+<p>' that</p>
+<p>I have asked elsewhere, it surprising, this unity of power in one man made a deep impression upon like Romans worshipping surprising that, Augustus, or like Greeks adding the glow of the sun-myth to the glory of Alexander, the Indians should have formed an ideal of their ATakkavatti, and have transferred to this ideal many of the dimly sacred and half-understood new it surprising that the Budtraits of the Vedic heroes ? dhists should have found it edifying to recognise in their</p>
+<p>; " and</p>
+<p>" the iTakkavatti hero of Righteousness that story of the Buddha should have become tinged with the colouring of these iTakkavatti myths?' In point of fact we know that in later works the attraction of this poetic ideal led to the almost complete disregard of the simpler narrative which seemed so poor and meagre in and M. Senart has shown how large comparison proportion of the later poem called the Lalita Vistara is inspired</p>
+<p>When, in isolated passages of the Book of the Great Decease, we find the earliest germs of this fruitful train of thought, we are I think safe in concluding that it assumed its present form after the notorious career of iTandragupta had made him supreme in the valley of the Ganges. All the above arguments tend in one direction</p>
+<p>; namely, final redaction of the Book of the Great Decease that the must be assigned latter part of the fourth century to the before Christ, or to the earlier part of the following century. And so much alike are it and all the other Suttas translated this volume their views of life, and their form, in I have ventured in my<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">21</a></sup></p>
+<p>it may the religious doctrines they lay down, that, though be possible hereafter to show that some are a little older little younger than the others, every one will I think or a admit that they must all be assigned to about the same</p>
+<p>There is not the least reason to believe period of time. that either of them older than the Book of the Great and the argument has only been confined Decease;</p>
+<p>it alone deals with the kind of subject which can because</p>
+<p>When give foundation chronological conclusions. whole of the</p>
+<p>P&amp;li Pi/akas has been fully literature of the explored, we may perhaps be able to reach a more definite conclusion. We are in absolute ignorance as to the actual author of any of the texts I have translated.</p>
+<p>quite evident that they are not the work of Gotama himself;</p>
+<p>and difficult to believe that even his immediate disciples could of him have spoken the exaggerated in which terms</p>
+<p>On the other hand, the occasionally he is here described.</p>
+<p>us how religious movements history similar teaches quickly such notions spring up concerning the omniscience of the founder of the movement; and and sinlessness would be better to reserve our judgment as to the impossibility, on this account alone, of those Suttas having been composed even by the very earliest disciples. It would be of less importance who composed the Suttas if we could be sure that they gave an accurate account of the teachings of the great thinker and reformer whose words they purport to preserve.</p>
+<p>But though, like all other writings of a similar character, they are doubtless based upon traditions older than the time of their authors or final redactors, they cannot unfortunately be depended upon entirely</p>
+<p>And difficult, even when the will be always authentic. whole</p>
+<p>Suttas have been published, to attempt discriminate between the original doctrine of Gotama, and the later accretions to, or modifications of it. But we can already make some steps towards such discrimination, without much of being contradicted.</p>
+<p>fear</p>
+<p>XXI There can be little doubt but that the doctrines of the Four Noble Truths and of the Noble Eightfold Path, the ' Foundation of the Kingdom of Righteousness,' were not only the teaching of Gotama himself, but were the central</p>
+<p>I am aware that no method and most essential part of it. can be more misleading, or more uncritical, than first form a theory regarding the personal character of the author of a new religious movement—as some later critics of the Gospel History have done— and then to adopt those passages in the sacred books which fit in with that character,</p>
+<p>We cannot begin by and to reject those which oppose postulating that Gotama was a man of high moral earnestness, and of great intellectual acuteness</p>
+<p>; and then disregard all the passages in which erroneous, and even puerile, opinions</p>
+<p>But it does not follow or sayings are placed in his mouth. that we are obliged either altogether to reject the evidence of the Buddhist Scriptures as to what Gotama did actually teach, or altogether to accept It will be acknowledged that the Suttas have preserved earliest Buddhists—the belief of the for least</p>
+<p>India—as Buddhists what original doctrines,</p>
+<p>We have in the taught by the Buddha himself, had been. Vinaya Pi/aka an invaluable and record indisputable the mental characteristics and capabilities of these earliest</p>
+<p>Buddhist followers</p>
+<p>Sanskrit scholars are faith. engaged in elucidating the history of the in which beliefs Gotama was brought up, and which though often modified and frequently denied, still underlie, throughout, all that he</p>
+<p>We have therefore reliable is represented to have taught.</p>
+<p>of which, and we know the of the system evidence out system into which, Gotama's teaching was developed.</p>
+<p>This being so, it will be impossible to refrain, in despair, from the attempt to solve one of the most interesting problems which the history of the Aryan race presents</p>
+<p>Scholars will never be unanimously agreed on but they all points in ascribing some parts of the early Buddhist will agree Dharma or doctrine only to the early disciples; and after allowing for all reasonable doubts, they will agree in ascribing other parts to the great Teacher himself.</p>
+<p>I venture to think XX11 that not only the Four Noble Truths, but the whole of the the Law, may already be Seven Jewels placed, with certainty, in the latter category 1 The form,</p>
+<p>Suttas have been preserved, in which these</p>
+<p>Every reader will be struck at deserves careful attention. once with the constant</p>
+<p>These repetitions are repetitions.</p>
+<p>essential, and merely not designed are facilitate learning of the Suttas by heart.</p>
+<p>Writing was unknown in the age the Buddha, and probably for long after his time.</p>
+<p>probability indeed,</p>
+<p>Indians just all learnt from of coinage, but the</p>
+<p>Greeks, not art custom of issuing a legally authorised coinage 2 it was from the Greeks that they acquired, if not their earliest least the knowledge of the alphabet, at utility of writing. But even for some time after writing was generally known, it was considered a desecration to make use of it for the preservation of the sacred books.</p>
+<p>This feeling naturally passed away much sooner among adherents it did among their popular religious faith of Buddhism, than conservative opponents. With the latter it is by no means extinct even now, and the first record we have of the Buddhist the well-known Scriptures being reduced writing into passage</p>
+<p>Dipava^sa, which speaks of their being recorded in books in Ceylon towards the beginning of the</p>
+<p>And first century before the commencement of our era. all our copies of the Buddhist Pi/akas are, at present, derived from those then in use in Ceylon, we are practically concerned only with those thus in the Dipareferred vamsa. 3 of the Dipava//zsa may be The date approxiplaced mately the fourth century of our but its author era reproduces the continued tradition of the monasteries<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">22</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">23</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">24</a></sup><sup id="fnref:p25-4"><a class="footnote-ref" href="#fn:p25-4">25</a></sup><sup id="fnref:p25-5"><a class="footnote-ref" href="#fn:p25-5">26</a></sup><sup id="fnref:p25-6"><a class="footnote-ref" href="#fn:p25-6">27</a></sup></p>
+<p>XX111 more probably which he dwelt, and he correct, than</p>
+<p>It would follow that not, in the assertion I have quoted.</p>
+<p>till then, handed down by the Buddhist</p>
+<p>Scriptures were, word of mouth only and no one who is acquainted with of memory the wonderful powers</p>
+<p>Indian possessed priests, who their whole can devote to the task of lives acquiring and repeating their sacred books by heart, will for a moment the doubt this having been possibility of case. Two methods were adopted in India to aid this power of memory.</p>
+<p>chiefly by the grammarians,</p>
+<p>One, adopted was to rules to be remembered in very short clothe the enigmatical phrases (called sutras or threads), which taxed the memory but elaborate comlittle, while they required</p>
+<p>The render them mentaries other, intelligible. method adopted in the Buddhist writings (both Sutta and phrases, of which Vinaya), was, firstly, the use of stock the commencement once given, the remainder followed as a matter of course; and secondly, the habit of repeating in our modern whole sentences, or even paragraphs, which books would be understood or of being inferred, instead expressed. The stock distinguished from phrases, which must be the repetitions, belong certainly to a very early period of Buddhism, and many of them recur in Sanskrit as well as in</p>
+<p>One result of these numerous repetitions of Pali texts 1 phrases and paragraphs is that the preservation of the text, when once established, was rendered very easy and that mistakes in the MSS. can now be easily rectified when they</p>
+<p>To edit the text of such occur in such repeated passages.</p>
+<p>is therefore a comparatively easy portions of a Pali Sutta it may be said of all the Suttas here translated,</p>
+<p>; and task that they have thus acquired a valuable protection against which from that danger various readings corruption often renders uncertain the text of important passages of different and simpler system works written on the very<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">28</a></sup> XXIV</p>
+<p>On the other hand, however, to which we are accustomed. the catchwords may sometimes have given rise to serious interpolations.</p>
+<p>to much doubt is open the numerous whether, passages where such stock phrases and repetitions occur, best mode of translation to follow word for word the expressions found</p>
+<p>(but only inserted original perform longer there service necessary), make use of contractions, the fact of their being so being duly pointed out, either in notes, or by some typographical</p>
+<p>Where, for instance, a long paragraph is devoted expedient. to what an elder of the Buddhist Order of Mendicants should do, or be, under certain given circumstances, and the whole is then repeated word paragraph for word, of an ordinary member, and of a nun, and of a lay-disciple (upasaka), religious woman (upasika) 1 it would be possible or of a intended, by translating that to convey the whole sense the Order, and an ordinary member, and a elder nun, and a should do, or lay-disciple either sex, such and such things. But every is not so simple as case of repetition this;</p>
+<p>least the form and the emsuch curtailing destroys it seemed more in accordance</p>
+<p>; and phasis of the originals laid down in the prospectus with the to the Series rules</p>
+<p>Sacred Books of Translations from</p>
+<p>East, this volume forms which to adhere cases part, all</p>
+<p>With exception strictly text.</p>
+<p>earlier the Book of the Great Decease, in which a chapters few such found mentioned contractions will</p>
+<p>I have therefore reproduced almost all the repetinotes,</p>
+<p>The result will not, I trust, be embarrassing to the tions. reader who keeps constantly in mind the aim and origin of these stock phrases and repetitions, and does not allow the wearisome form in which they are presented to shut out from his view the logical sequence of the sometimes very striking ideas which these Suttas contain.</p>
+<p>I venture to go further and to maintain that is not necessary or<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">29</a></sup></p>
+<p>XXV even correct to read through the whole of passages which</p>
+<p>We shall do wisely when were never intended to be read. coming to a phrase which we already know, to make use of a judicious skipping, and, noting the course little the argument, to pass with even mind, the next paragraph. I send forth the following translations with very great is not too much to say that the discovery diffidence. of early Buddhism has placed all previous knowledge of the subject in an entirely new</p>
+<p>; and has turned the light to speak, of most of the literature on flank, existing Buddhism.</p>
+<p>term use</p>
+<p>'discovery'</p>
+<p>advisedly, for</p>
+<p>Pali texts have existed for many years though the in our public libraries, they are only now beginning to be under-</p>
+<p>; and the Buddhism of the Pili Pi^akas stood is not only thing from Buddhism as hitherto comquite different monly received, but</p>
+<p>I cannot hope is antagonistic to that the renderings of the many technical terms, now for first time submitted to the judgment of students of early Buddhism, will</p>
+<p>So perall stand the test of time. fectly dovetailed is the</p>
+<p>Buddhist old system, utterly different from European Christianity are the ideas involved, so pregnant are the expressions used with deep and earnest religious feelings resting on a foundation completely apart from our own, that the translation of each term becomes a problem of great difficulty and delicacy.</p>
+<p>Where Gogerly or Burnouf has dealt with any word, the process has been</p>
+<p>\: but there are many words they have not touched, easier and while Gogerly had no sympathy with these ancient</p>
+<p>Burnouf has confined himself beliefs, chiefly later of Buddhism. phases</p>
+<p>There paragraphs are several such one of the Book as the at Chapter</p>
+<p>I, § 12</p>
+<p>Decease — which Great more have and cost time trouble than few words they reader of contain and it would believe;</p>
+<p>to add will easily impossible a note to every word justifying the rendering which was finally adopted to convey the Buddhist idea, without volving at the same time some misleading implication. XXVI fact, when a word In order to call attention to the is one technical terms original</p>
+<p>Pali these self-training, and when Buddhist system of therefore the English expression must be taken in that technical sense, I have throughout written the technical terms with capital</p>
+<p>; and</p>
+<p>I would invite the special notice of the reader letters to the words thus distinguished from Apart, necessity great care too, make bound rendering have of single words, felt some attempt, however inadequate, to reproduce the style authors. A mere and</p>
+<p>Buddhist tone author, translation, though much word-for-word make, easier and perhaps more useful to those engaged the study of the language would not only to do justice fail original, but would even convey a wrong impression to those who these works from the point are interested view comparative history religious belief. There real, though very eloquence peculiar, considerable number more passages, and prose of each not especially closing sections chapter;</p>
+<p>mere rhetorical eloquence of a clever word-painter, the unconscious eloquence which springs from deep but</p>
+<p>So also religious emotion.</p>
+<p>in the verses scattered through the Book of the Great Decease, while there is occasional doggrel, there are also one or two passages (such as</p>
+<p>I, 34 IV, &#36;6; VI, 15-18, and 63) where the rhythm of the</p>
+<p>Pali verses is exceedingly beautiful, and the thoughts expressed</p>
+<p>The not devoid of such passages of fancy.</p>
+<p>translation</p>
+<p>I am only too conand has been beset with difficulty scious how small has been</p>
+<p>But the success attained. must ask the reader constantly to bear in mind that words, full of meaning to the Buddhist. dull and bare to us, are<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">30</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">31</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">32</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">33</a></sup></p>
+<p>XXV11 of what and is wise and kind highest great his ideal to him with and the Mango-grove is surrounded all the poetry, and tender memories associated with all which devout and</p>
+<p>Christian are wrapped earnest or the Mount of Olives.</p>
+<p>such names</p>
+<p>Bethany While impressed therefore with the knowledge of having of my come there these far short for ideal, feel reasons some justification in asking a kindly consideration for this first volume of English translations from the prose portions of the Pali Pi/akas.</p>
+<p>T. W. RHYS DAVIDS. Brick Court, Temple,</p>
+<p>August, 1880.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="605" height="963">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 12–31 of the <a href="https://archive.org/details/wg911">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>Translated below, pp.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>12-135.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-3">
+<p>This is a mistake.</p>
+<p>The Subhadda referred to</p>
+<p>is quite a different person</p>
+<p>See my note below, p. 127. from the last convert.&#160;<a class="footnote-backref" href="#fnref:p14-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Pages 67, 68 in the edition of Childers.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>Pages 39, 60, 61, ibid. sufficient at present for practical purposes.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Maha-vagga, p. xxxviii.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>See below, Chap. VI,&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>And among famous places of residence and haunts of&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>See p. xxxviii.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>That monarch [Susunaga], not unmindful of his mother's origin, re-established the city of Vesali, and fixed in</p>
+<p>it the</p>
+<p>From that time Ra^*agaha lost her rank of royal residence.</p>
+<p>He died royal city, which she never afterwards recovered.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>[that</p>
+<p>is, of the Buddhist era reckoned from the Great in 8i Decease] 2 Relying on similar authority Bishop Bigandet afterwards himself says:&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>King Ka/asoka left Ra^agaha, and removed the seat of his empire to Palibothra [the Greek name for Pa/aliputta], near the place where the modern city of Patna stands 2/&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-4">
+<p>See below, Chap. I,</p>
+<p>I have translated Pu^abhedanam, 'a centre for the interchange of all kinds of wares,' in accordance with the commentary,</p>
+<p>But I see which is clearly based on a derivation from pu^a,&#160;<a class="footnote-backref" href="#fnref:p19-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-5">
+<p>a bag or bundle.' that Trenckner in his Pali Miscellany renders nanapu/abhedanam by 'surrounded by a number of dependent towns.'&#160;<a class="footnote-backref" href="#fnref:p19-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-6">
+<p>from fire or from water or from dissension; ' on which At the end the text has</p>
+<p>for and; and the comment Buddhaghosa says that or stands here</p>
+<p>correct</p>
+<p>But in either case the enough, not of course philologically, but exegetically. last clause is of very little importance for the present argument.&#160;<a class="footnote-backref" href="#fnref:p19-6" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-7">
+<p>Bigandet's&#160;<a class="footnote-backref" href="#fnref:p19-7" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-8">
+<p>Legend of the Burmese Budha/ third edition, vol.</p>
+<p>pp.. 115,</p>
+<p>I have altered the spelling only of the proper names. 183.&#160;<a class="footnote-backref" href="#fnref:p19-8" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>which the believing man where four places are spoken of should visit with feelings of reverence and of awe,' there</p>
+<p>; and in Chapter V, [Skt.] 16, no mention of dagabas at all</p>
+<p>it is&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>See my&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>Ancient Coins and Measures of Ceylon,' p. 50.&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Ancient Coins and Measures of Ceylon,' p. 51, to point out that the Councils of Vesali were very possibly held just at the time when Nanda was defeated by JsTandragupta.</p>
+<p>Taranatha, the Tibetan histo-</p>
+<p>all the later authorities, under an As ok a rian, while placing the Councils, like (probably .Kandragupta), says (p. 41 of Wassilief 's German translation) that the assembled brethren were fed by Nanda.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>They will be found enumerated, and shortly described,</p>
+<p>in a note below</p>
+<p>I am glad to learn that my friend Dr. Morris is preparing a full (pp. 62, 63). account of them, drawn from various parts of the Sutta Pitaka, for his forth-&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>The Seven Jewels of the Law.' coming work to be accordingly entitled&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>See my&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-4">
+<p>Ancient Coins and Measures of Ceylon&#160;<a class="footnote-backref" href="#fnref:p25-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-5">
+<p>(Part VI of Numismata Orientalia), p. 13.&#160;<a class="footnote-backref" href="#fnref:p25-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-6">
+<p>Dipavawsa XX, vv. 20, 21, quoted in the Mahavamsa, p. 207.&#160;<a class="footnote-backref" href="#fnref:p25-6" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Several examples</p>
+<p>present volume</p>
+<p>in the</p>
+<p>of such</p>
+<p>passages</p>
+<p>occur</p>
+<p>the Akankheyya- and Maha-sudassana-Suttas, where they are pointed out</p>
+<p>in the notes.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>See below, Book of the Great Decease, Chap. Ill, [Skt.]</p>
+<p>7, 8.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>The Blessed Master came to the Mango-grove</p>
+<p>is a very</p>
+<p>supposed</p>
+<p>but</p>
+<p>the</p>
+<p>statement</p>
+<p>earnest plain</p>
+<p>fact&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>the Master&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>calls up to his mind Buddhist the mention of&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>I regret to say that the printer has very frequently omitted to reproduce</p>
+<p>; but they still remain in some places, and the paragraph which these capitals explains them is therefore retained.&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="introduction-to-the-book-of-the-great-decease.html" class="md-footer__link md-footer__link--next" aria-label="Next: INTRODUCTION TO THE BOOK OF THE GREAT DECEASE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INTRODUCTION TO THE BOOK OF THE GREAT DECEASE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

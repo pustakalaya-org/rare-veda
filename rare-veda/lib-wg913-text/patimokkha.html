@@ -1,0 +1,3155 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg913-text/patimokkha.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="first-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. PATIMOKKHA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-patimokkha" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. PATIMOKKHA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books Of East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. PATIMOKKHA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="patimokkha.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. PATIMOKKHA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-patimokkha" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PATIMOKKHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="first-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIRST KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECOND KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THIRD KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-patimokkha" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PATIMOKKHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-patimokkha">Chapter 1: PATIMOKKHA<a class="headerlink" href="#chapter-1-patimokkha" title="Permanent link">&para;</a></h1>
+<h2 id="11-patimokkha">1.1 PATIMOKKHA<a class="headerlink" href="#11-patimokkha" title="Permanent link">&para;</a></h2>
+<p>THE WORDS</p>
+<p>DISBURDENMENT. Reverence to the Blessed One, the Holy One, the Fully Enlightened One.</p>
+<p>NIDANA</p>
+<p>Introduction. May the Chapter 2</p>
+<p>, reverend Sirs, hear me To-day sacred day</p>
+<p>(of the or new, full, moon), the fifteenth day of the half-month 3</p>
+<p>If it be convenient to the Chapter, let the Chapter hold Upoit repeat the Patimokkha. How is it with satha, let respect to the necessary preliminaries to a meeting of the Order?</p>
+<p>Let the reverend brethren announce</p>
+<p>, and</p>
+<p>I will rehearse the Patimokkha their purity 4 We all gladly give ear and do attend 5<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">1</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">2</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">3</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">4</a></sup><sup id="fnref:p45-5"><a class="footnote-ref" href="#fn:p45-5">5</a></sup> Whosoever have let him incurred fault,</p>
+<p>If no fault have been incurred is meet clare to keep silence Now, venerable Sirs, is by your silence, that I shall know whether you are pure.</p>
+<p>As to each one question put there must be an answer, so, in such a is put 1 as many as meeting as this, each question</p>
+<p>Then if any Bhikkhu, when it has been three times. three times put, knowingly omit to declare a fault incurred, he of uttering a guilty conscious lie. Venerable</p>
+<p>Sirs, the uttering of a deliberate lie has been declared by the Blessed One to be a condition hurtful (to spiritual progress) 2</p>
+<p>Therefore a fault, if there be one, should be declared by that Bhikkhu who remembers it, and desires to be cleansed therefault, when</p>
+<p>For a from.</p>
+<p>shall be declared, light to him. Venerable Sirs, the Introduction is now recited. Thus question you, venerable</p>
+<p>Sirs, 'Are you pure in this matter ? A second time do</p>
+<p>I question you, 'Are you pure in this matter ?' A third time do question you, 'Are you pure in this matter ? The venerable ones are pure herein.</p>
+<p>Therefore do they keep silence.</p>
+<p>Thus</p>
+<p>I understand. Here endeth the recitation of the Introduction.<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">6</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">7</a></sup></p>
+<p>PARAGIKA DHAMMA.</p>
+<p>PARA£IKA DHAMMA.</p>
+<p>The Paragika Rules 1 Here concerning those these four</p>
+<p>Rules, acts</p>
+<p>, come into recitation. which bring about Defeat 2</p>
+<p>Bhikkhu who i. Whatsoever upon has taken<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">8</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">9</a></sup><sup id="fnref:p47-3"><a class="footnote-ref" href="#fn:p47-3">10</a></sup><sup id="fnref:p47-4"><a class="footnote-ref" href="#fn:p47-4">11</a></sup><sup id="fnref:p47-5"><a class="footnote-ref" href="#fn:p47-5">12</a></sup><sup id="fnref:p47-6"><a class="footnote-ref" href="#fn:p47-6">13</a></sup><sup id="fnref:p47-7"><a class="footnote-ref" href="#fn:p47-7">14</a></sup><sup id="fnref:p47-8"><a class="footnote-ref" href="#fn:p47-8">15</a></sup><sup id="fnref:p47-9"><a class="footnote-ref" href="#fn:p47-9">16</a></sup></p>
+<p>Bhikkhus' system of self-training and himself the rule of life, and has not thereafter withdrawn from shall have his weakness, training, or declared down even knowledge of any to an carnal one, animal, he defeat, he is no longer has into fallen in communion</p>
+<p>2. Whatsoever Bhikkhu shall take, from village or from wood, anything not given—what men call</p>
+<p>'—in such manner of taking as kings would ' theft 2 seize the thief for, and slay, or bind, or banish him,</p>
+<p>' Thou art a thief, thou art stupid, thou art saying, art dishonest/— the Bhikkhu who fool, thou that manner takes the thing not given, he, too, has fallen into defeat, he is no longer in communion. 3. Whatsoever Bhikkhu shall knowingly deprive of life a human being, or shall seek out an assassin against a human being, or shall utter the praises of death, or incite another to self-destruction, saying, ' Ho! my friend! what good do you get from this sinful, wretched death better to thee than life ? life!'—if, so thinking, and with such an aim, he, by various argument, utter the praises of death or incite self-destruction—he, another to too, fallen into defeat, he is no longer in communion<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">17</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">18</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">19</a></sup><sup id="fnref:p48-4"><a class="footnote-ref" href="#fn:p48-4">20</a></sup><sup id="fnref:p48-5"><a class="footnote-ref" href="#fn:p48-5">21</a></sup><sup id="fnref:p48-6"><a class="footnote-ref" href="#fn:p48-6">22</a></sup></p>
+<p>PARAGIKA DHAMMA. 4. Whatsoever</p>
+<p>Bhikkhu, without being clearly conscious of extraordinary qualities, shall give out into the knowledge regarding himself that insight has been of the noble ones accomplished, saying, 'Thus do</p>
+<p>I know/ 'Thus do and perceive:' some subsequent time whether on being pressed, without being pressed, feeling guilty, shall cleansed from fault, and desirous of being his</p>
+<p>' Brethren</p>
+<p>! when</p>
+<p>I knew not, said that shall say,</p>
+<p>I saw—telling a I knew</p>
+<p>; when I saw not,</p>
+<p>I said that fruitless falsehood ;' then, unless he so spake through undue confidence defeat, he he, too, has fallen into is no longer in communion Venerable</p>
+<p>Conditions</p>
+<p>Defeat</p>
+<p>Sirs, the four recited, of which when have been a Bhikkhu has into one or other, he is no longer allowed to fallen</p>
+<p>As before, so be in co-residence with the Bhikkhus. afterwards, he is defeated, he is not in communion 2 the Vibhanga (Par. Ill, 3, 1) explains the different kinds of Sattha. Papaka must be<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">23</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">24</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">25</a></sup></p>
+<p>ask the venerable respect ones, ' Are you pure this matter ?</p>
+<p>' Are second you time pure ask, this matter ?</p>
+<p>' Are you time pure third ask, this matter ? The venerable ones are pure herein.</p>
+<p>Therefore</p>
+<p>Thus do they keep silence.</p>
+<p>I understand. Here endeth the recitation of the P&amp;ra^ikas. form to be used, when the Patimokkha cannot be recited in full, and all the remaining Rules are to be omitted.</p>
+<p>According to Mah&amp;- vagga II, ig, i, 4 this abridged recital may be used in certain cases of danger. On Yath&amp; pure tatha pa£/£/&#36;a there is no explanation in the</p>
+<p>The phrase probably means that the Bhikkhu Old Commentary.</p>
+<p>He must remain for ever in the condiis irrevocably defeated. tion (of permanent exclusion from the Order) into which he has brought himself.</p>
+<p>SAMGHADISESA DHAMMA.</p>
+<p>SA^/GHADISESA DHAMMA. Rules which require, as well their earlier stages, formal their later meetings of the Order 1 Here, venerable Sirs, the thirteen matters, which, as well in their earlier as in their later stages, require formal meetings of the Order, come into recitation. i. The emission of semen by design, except by is a Sa^ghadisesa. a person sleeping, 2. Whatsoever Bhikkhu, being degraded shall, with perverted 3 mind, come into bodily contact with a woman, by taking hold of her hand, or by taking hold of her hair, or by touching any part of her body that is a Sa^ghadisesa. 3. Whatsoever</p>
+<p>Bhikkhu, being degraded, shall, with perverted mind, address a woman with wicked words, exciting to passion as those of a young man to a maid—that is a Sawghadisesa 4<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">26</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">27</a></sup><sup id="fnref:p51-3"><a class="footnote-ref" href="#fn:p51-3">28</a></sup><sup id="fnref:p51-4"><a class="footnote-ref" href="#fn:p51-4">29</a></sup> 4. Whatsoever</p>
+<p>Bhikkhu, being degraded, shall, the hearing of a with perverted mind, magnify, in to himself 1 (by saying), 'This, woman, ministration Sister, would be noblest of ministrations, that righteous and exalted a religious person myself you should ministrate by that act/ (meaning) sexual intercourse—that is a Sa^ghadisesa. 5. Whatsoever Bhikkhu shall act as a go-between for a woman to a man, or for a man to a woman, or for a wife, or for a paramour, or even for a harlot that is a Sawgh&amp;disesa. 6. A Bhikkhu who, begging materials)</p>
+<p>his own is having a hut put up for gether, use, to it made of due belong to no one</p>
+<p>(else), must have measurement. And herein this is the measurement length twelve spans according accepted span 2 breadth seven spans</p>
+<p>(measured)</p>
+<p>inside.<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">30</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">31</a></sup><sup id="fnref:p52-3"><a class="footnote-ref" href="#fn:p52-3">32</a></sup><sup id="fnref:p52-4"><a class="footnote-ref" href="#fn:p52-4">33</a></sup><sup id="fnref:p52-5"><a class="footnote-ref" href="#fn:p52-5">34</a></sup></p>
+<p>SAilfGHADISESA DHAMMA.</p>
+<p>Bhikkhus must be brought place</p>
+<p>; and those Bhikkhus shall approve approve the site</p>
+<p>, and with an open space free from danger 1 site</p>
+<p>If a Bhikkhu shall, at his own request, around it 2 have a hut put up on a dangerous site, without the open space around</p>
+<p>Bhikit, or shall not bring the khus to approve the shall exceed the (due)</p>
+<p>site, or measure—that is a Sa^ghadisesa.</p>
+<p>7. A Bhikkhu who is having a large 3 residence made for his own use, and to belong (also) to others, shall bring the Bhikkhus to the place to approve and those Bhikkhus shall approve a site site free from danger, and with an open space around</p>
+<p>If a Bhikkhu shall have a large residence made site, without the open space around on a dangerous shall not bring the Bhikkhus to the place to it, or approve the site—that is a Sawghadisesa. 8. Whatsoever</p>
+<p>Bhikkhu 4 harshness, malice, or anger, shall harass (another) Bhikkhu by a groundless (charge of having committed) a Para^ika offence,</p>
+<p>' Perchance I may (thus) get him thinking to himself, life 5 '—and then at some to fall from this religious later time, either when he is pressed, or without his being pressed, the case turns out to be groundless,<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">35</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">36</a></sup><sup id="fnref:p53-3"><a class="footnote-ref" href="#fn:p53-3">37</a></sup><sup id="fnref:p53-4"><a class="footnote-ref" href="#fn:p53-4">38</a></sup></p>
+<p>malice 1—that and the Bhikkhu confesses is a his Sa;/2ghadisesa. 9. Whatsoever Bhikkhu, in harshness, malice, or anger, shall harass another Bhikkhu by a groundless charge of having committed a Para^ika offence, supporting himself by some point or other of no imrests on something portance case that really of a different kind</p>
+<p>' Perchance thinking to himself, I may thus get him to fall from religious this life —and then either when he at some later time, pressed, or without his being pressed, the case turns different kind, and out rest on something of a that Bhikkhu confesses his malice—that is a Samgh&amp;disesa 2 10. Whatsoever Bhikkhu shall go about to cause in a community 3 that division at union, or shall persist in calling attention to some matter calculated to cause division, that Bhikkhu should thus be addressed by the Bhikkhus</p>
+<p>' Sir, go about not a community that cause at union division<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">39</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">40</a></sup><sup id="fnref:p54-3"><a class="footnote-ref" href="#fn:p54-3">41</a></sup><sup id="fnref:p54-4"><a class="footnote-ref" href="#fn:p54-4">42</a></sup><sup id="fnref:p54-5"><a class="footnote-ref" href="#fn:p54-5">43</a></sup></p>
+<p>SAMGHADISESA DHAMMA.</p>
+<p>If that Bhikkhu, when he has thus one authority 1/ been spoken to by the Bhikkhus, should persist as that Bhikkhu be (formally) admobefore, then let as a body 2 nished about it by the Bhikkhus</p>
+<p>, even to the third time, to the intent that he abandon that so admonished up</p>
+<p>If, while being course.</p>
+<p>to the third time, he abandon that course, it is well if he abandon it not—that is a Sa^ghadisesa. 1 1. Now if other Bhikkhus, one, or two, or three, become adherents of that Bhikkhu, and raise their</p>
+<p>* Say voices on if they should say thus his side</p>
+<p>Bhikkhu</p>
+<p>That anything not, against that</p>
+<p>Sirs, the Dhamma, Bhikkhu both speaks according and he speaks according to the Vinaya;</p>
+<p>is our too, and adopts, and wish, gives that desire, speaks, knowing that what and he expression to right :'—then he says appears to us also to be let those Bhikkhus be addressed by the Bhikkhus thus ' Say not so, Sirs</p>
+<p>! That Bhikkhu speaks not according to the Dhamma, neither does he speak according to the Vinaya.</p>
+<p>Let not, Sirs, the causing of division in the community be pleasing to you</p>
+<p>Be, Sirs, at one with the community</p>
+<p>! for the community, being at unity, in harmony, without dispute, dwells pleasantly</p>
+<p>Bhikkhus, when under one those discipline/ they have thus been spoken to by the</p>
+<p>Bhikkhus, should persist as before, those Bhikkhus should be<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">44</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">45</a></sup><sup id="fnref:p55-3"><a class="footnote-ref" href="#fn:p55-3">46</a></sup><sup id="fnref:p55-4"><a class="footnote-ref" href="#fn:p55-4">47</a></sup></p>
+<p>Bhikkhus, adjured body, (formally) even end they third time, that abandon</p>
+<p>If, while being so adjured, that course. up to the third time, they abandon that course, it not—that is a Sa^ghdif they abandon is well disesa. 12. Should a Bhikkhu to what refuse listen</p>
+<p>; and when spoken to by the Bhikkhus, is said to him 1 in accordance with the Dhamma 2</p>
+<p>, touching the precepts handed down in the body of recited law 3</p>
+<p>, will said to him (objecting), 'Say to be allow nothing nothing to me, Sirs, either good or bad</p>
+<p>\: and</p>
+<p>I will say nothing, either good or bad, to</p>
+<p>Be good you. enough, Sirs, to refrain from speaking to me!'—then that Bhikkhu be addressed by</p>
+<p>Bhikkhus let</p>
+<p>Sir, make person who thus yourself a not,</p>
+<p>\: make yourself rather, cannot be spoken</p>
+<p>Sir, a to whom we</p>
+<p>Speak can person speak. Bhikkhus, Sir, in accordance with the Dhamma</p>
+<p>; and the Bhikkhus, Sir, will speak in accordance with the Dhamma to you.</p>
+<p>For thus has the church 4 of the Blessed One grown large say, by mutual</p>
+<p>; that is to converse, and by mutual help 5/</p>
+<p>If that Bhikkhu, when he has thus been spoken to by the Bhikkhus, let that Bhikkhu be should before, then persist as<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">48</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">49</a></sup><sup id="fnref:p56-3"><a class="footnote-ref" href="#fn:p56-3">50</a></sup><sup id="fnref:p56-4"><a class="footnote-ref" href="#fn:p56-4">51</a></sup><sup id="fnref:p56-5"><a class="footnote-ref" href="#fn:p56-5">52</a></sup><sup id="fnref:p56-6"><a class="footnote-ref" href="#fn:p56-6">53</a></sup><sup id="fnref:p56-7"><a class="footnote-ref" href="#fn:p56-7">54</a></sup><sup id="fnref:p56-8"><a class="footnote-ref" href="#fn:p56-8">55</a></sup></p>
+<p>SAilfGHADISESA DHAMMA. (formally) adjured by the Bhikkhus as a body, even to the third time, to the end that he abandon that</p>
+<p>If, while being so adjured, up to the third course.</p>
+<p>if he abandon time, he abandon that course, it is well it not—that is a Sa^ghadisesa. 13. Should a Bhikkhu dwell near a certain village laity, and town, leading hurtful life devoted deeds are seen that) his evil, (so evil and heard, and the families led astray by him are seen and heard, let that Bhikkhu be spoken to by</p>
+<p>' Your</p>
+<p>Bhikkhus thus hurtful</p>
+<p>Sir, life, laity, and your evil deeds,</p>
+<p>Sir, are seen evil;</p>
+<p>are seen and heard and heard</p>
+<p>; and families to be</p>
+<p>Be so astray by you.</p>
+<p>good, Sir, as led to depart</p>
+<p>; you have dwelt here, Sir, long from this residence</p>
+<p>If, when that Bhikkhu is thus addressed enough/ by the should answer the Bhikkhus</p>
+<p>Bhikkhus he</p>
+<p>' The Bhikkhus are walking in longing, the thus Bhikkhus are walking malice, the Bhikkhus are in delusion, the Bhikkhus are walking walking fear; and, for a fault of a like nature, they send some</p>
+<p>1 :'—then away, and some they send not away that Bhikkhu should be spoken to by the Bhikkhus thus ' Say not so, Sir</p>
+<p>! The Bhikkhus walk not in longing, the Bhikkhus walk not in malice, the Bhikkhus walk not in delusion, the Bhikkhus walk not</p>
+<p>; and in fear they send not some away, for a fault of a like nature,</p>
+<p>Your while they send others not away.</p>
+<p>Sir, life, laity, and your deeds, evil hurtful evil Sir, are seen and heard, and families are seen and</p>
+<p>Be so astray by you. heard, Sir, to be led good,</p>
+<p>; you have dwelt Sir, as to depart from this residence<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">56</a></sup></p>
+<p>If that Bhikkhu, when thus here, Sir, long enough/ spoken to by the Bhikkhus should persist as before,</p>
+<p>Bhikkhu should be (formally) adjured by the that Bhikkhus as a body, even to the third time, to the end that he abandon that course.</p>
+<p>If, while being adjured, up to the third time, he abandon that it not—that if he abandon is a course, well Sawghadisesa. Venerable Sirs, the thirteen matters which require, as well in their earlier as in their later stages, formal</p>
+<p>Order, have meetings been of the recited;</p>
+<p>nine which become offences at once, and four which are not completed until the third admonition.</p>
+<p>If a Bhikkhu have committed either one or other of these for as many days as he knowingly consin, for so many days must that Bhikkhu, ceals his</p>
+<p>When even against his will, remain in probation 2 that Bhikkhu the probation must, for is over, six undergo</p>
+<p>M&amp;natta discipline 3 further days,</p>
+<p>When the Penance has been removed, (Penance). that Bhikkhu must be reinstated in some place where the community of the Bhikkhus forms a body of</p>
+<p>If a community of Bhikkhus forming twenty. body of less than twenty, even by one, should reinreinstated, and state that Bhikkhu, he not that community</p>
+<p>This blameworthy.</p>
+<p>proper course in that case.</p>
+<p>In the text there should be no full stop<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">57</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">58</a></sup><sup id="fnref:p58-3"><a class="footnote-ref" href="#fn:p58-3">59</a></sup></p>
+<p>SAil/GHADISESA DHAMMA.</p>
+<p>of them ask the venerable respect ones, ' Are you pure in this matter ?' A second</p>
+<p>I ask ones, 'Are time the venerable you pure in this matter ?'</p>
+<p>time ask venerable ones, 'Are third you pure in this matter ?' The venerable ones are pure herein.</p>
+<p>Therefore</p>
+<p>Thus do they keep silence.</p>
+<p>I understand. Here endeth the recitation of the Sawghadisesas.</p>
+<p>ANIYATA DHAMMA 1</p>
+<p>Rules regarding Undetermined Matters. Here, venerable</p>
+<p>Sirs, the two</p>
+<p>Rules regarding undetermined matters come into recitation. i. Whatsoever Bhikkhu take a seat with shall a woman, one man with one woman, in secret, on a secluded seat, suitable 2 (for sexual intercourse); and of speech, who if a believing woman, trustworthy has seen (them so), shall lay it to his charge under one or other of three</p>
+<p>Rules, either under the Para- ^ika 3</p>
+<p>, or under the Sa/^ghadisesa 4</p>
+<p>, or under the Pa-</p>
+<p>\:—let then that Bhikkhu, if he acknow- ^ittiya 5 Rules ledge that he has so sat, be dealt with (according to the circumstances reported) for a</p>
+<p>Para^ika, or for a</p>
+<p>; or let that Bhikkhu Sa^ghadisesa, or for a Pa^ittiya dealt with under that one of those three Rules believing woman, under which trustworthy speech, shall lay it to his charge. This rule relates to a matter undetermined. 2. And furthermore, even if the seat be not secluded, and not convenient (for sexual intercourse), a woman but convenient addressing with for</p>
+<p>, then whatsoever Bhikkhu wicked words 6 shall take<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">60</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">61</a></sup><sup id="fnref:p60-3"><a class="footnote-ref" href="#fn:p60-3">62</a></sup><sup id="fnref:p60-4"><a class="footnote-ref" href="#fn:p60-4">63</a></sup><sup id="fnref:p60-5"><a class="footnote-ref" href="#fn:p60-5">64</a></sup><sup id="fnref:p60-6"><a class="footnote-ref" href="#fn:p60-6">65</a></sup></p>
+<p>ANIYATA DHAMMA. a seat with a woman, one man with one woman, in secret, on such a seat, and a believing woman, trustworthy in speech, who has seen (them so), shall lay his charge under one or other of two</p>
+<p>Rules, either under the Sa/^ghadisesa, or under the Paiittiya Rule—let then that Bhikkhu, if he acknowledge that he has so sat, be dealt with (according to the circumstances reported) for a Sa;^ghadisesa, or for</p>
+<p>; or let that Bhikkhu be dealt with under a Pa/§ittiya that one of those two Rules under which the believing woman, trustworthy speech, lay shall his charge. This rule relates to a matter undetermined. Venerable Sirs, the two Rules regarding uncertain matters have been recited. In respect of them</p>
+<p>I ask the venerable ones, 'Are you pure in this matter ?' A second time</p>
+<p>' Are ask the venerable ones, you pure in this matter ?' A third time</p>
+<p>' Are you</p>
+<p>I ask the venerable ones, pure in this matter ?' The venerable ones are pure herein.</p>
+<p>Therefore</p>
+<p>Thus do they keep silence.</p>
+<p>I understand. Here endeth the recitation of the Aniyatas. NISSAGGIYA PAATITTIYA DHAMMA.</p>
+<p>Pajqttiya Rules involving Forfeiture.</p>
+<p>thirty Paiittiya Rules Here, venerable</p>
+<p>Sirs, the involving forfeiture come into recitation. i. When settled, when the the robes have been Ka^ina has been taken up by the Bhikkhu, an extra robe may be kept up to the end of a period of ten</p>
+<p>To him who goes beyond that is a days.</p>
+<p>there Pa/£ittiya offence involving forfeiture 1<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">66</a></sup></p>
+<p>NISSAGGIYA PAZITTIYA DHAMMA. 2. When the robes have been after the settled, the KaMina by the</p>
+<p>Bhikkhu, taking Bhikkhu robes, even without three his for with permission single night, unless Bhikkhus— that involving</p>
+<p>Pa^ittiya forfeiture 1 by the formal 'taking up of the store of robes' (Ka/^inuddhara or Ka/^inassa ubbh&amp;ra);—and with it that Bhikkhu' s claim to a share in the common store. These eight reasons are merely eight in w particular Bhikkhu's wants are already amply ways rhich that and the for a relaxation of the supplied;</p>
+<p>necessity, in his case, rules no longer exists. One of these reasons is that his settled or done set of robes old commenfor (£ivara/ra ni/Mita;^); which, according to the tator on our rule here, means that his set has been made, or spoiled, or destroyed, or burnt, or that his hope of receiving one from the laity has been disappointed (ni///£ita&gt;£ivarasmin ti ^ivara^ katazrc va hoti xi&amp;tlhdim va vina///&#36;a#z va faddhzm va ^ivarasa va upa^Minna, according to which the Scholion in Dickson's note must be corrected). In each of these cases his wants are already supplied by the set of robes he has retained for wear during the process of drying only settled who have not case of those Bhikkhus remains to be had new robes made, and whose old ones were still good enough to wear during that process.</p>
+<p>Ka/^inuddhara, general, no After particular either for his own use an atireka-^ivara, a spare Bhikkhu can retain</p>
+<p>He must give it up to any brother who has need of it. robe. As to the<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">67</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">68</a></sup><sup id="fnref:p63-3"><a class="footnote-ref" href="#fn:p63-3">69</a></sup></p>
+<p>3. When the robes have been settled, when the Ka^ina has been taken up by the Bhikkhu, if a set of robes should be offered to a Bhikkhu out of it may be accepted by that Bhikkhu, should season,</p>
+<p>But when he has accepted it must he so wish. be made up at once</p>
+<p>; and if it be not sufficient for him, it may be kept up to the end of a month by that Bhikkhu should he have any hope that the deficiency may be supplied.</p>
+<p>If he keep it beyond that time, even if there be hope of (the deficiency) being supplied that is a Pa/Httiya offence requiring forfeiture. 4. Whatsoever Bhikkhu shall have his soiled robe 1 washed, or dyed, or beaten by a Bhikkhuni</p>
+<p>(sister)</p>
+<p>is not related to him—that is a Pa/£ittiya offence who involving forfeiture 3 5. Whatsoever Bhikkhu shall receive a robe from the hands of a Bhikkhuni not related to him, except in exchange—that is a</p>
+<p>Pa/£ittiya offence involving forfeiture. 6. Whatsoever Bhikkhu shall ask a householder, or a householders wife 4</p>
+<p>, not being related to him,<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">70</a></sup><sup id="fnref:p64-2"><a class="footnote-ref" href="#fn:p64-2">71</a></sup><sup id="fnref:p64-3"><a class="footnote-ref" href="#fn:p64-3">72</a></sup><sup id="fnref:p64-4"><a class="footnote-ref" href="#fn:p64-4">73</a></sup><sup id="fnref:p64-5"><a class="footnote-ref" href="#fn:p64-5">74</a></sup></p>
+<p>PAtflTTIYA DHAMMA.</p>
+<p>NISSAGGIYA season—that for a robe, except is a right Paiittiya offence involving forfeiture. Here the right season means when the Bhikkhu has been robbed of his robe, or when his robe has been destroyed.</p>
+<p>This season right this connection.</p>
+<p>If the householder, or the householders wife,</p>
+<p>1 from (the materials for) many should offer him a choice robes, that Bhikkhu may have robes made out of it up to the (due portion of) inner and outer robes.</p>
+<p>limit—that robes made beyond has this offence involving Pa^ittiya forfeiture.</p>
+<p>In case the value in barter of a set of robes by a has been particular Bhikkhu, for a laid householder who is not a relative of his, or a householder s lady, with the intention</p>
+<p>* I wilL get a set of robes in exchange for this robe-fund, and so provide</p>
+<p>\:'—in that case, a dress for such and such a Bhikkhu<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">75</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">76</a></sup><sup id="fnref:p65-3"><a class="footnote-ref" href="#fn:p65-3">77</a></sup><sup id="fnref:p65-4"><a class="footnote-ref" href="#fn:p65-4">78</a></sup></p>
+<p>offer has been made to if that Bhikkhu, before the as to the make of the him, go and give directions</p>
+<p>' It would be to get robe, saying, in exwell,</p>
+<p>Sir, change such and such a sort of robe with that robe-fund to clothe me with;' desiring something fine that is a Pa/^ittiya offence involving forfeiture 1</p>
+<p>In case two householders housepersons, laid by for a ladies, have each holders'</p>
+<p>particular Bhikkhu the value in barter of a set of robes, with</p>
+<p>* We will each get a set of robes intention, exchange for this robe-fund, and so provide a dress</p>
+<p>\:'— in that case, for such and such a Bhikkhu if that been made Bhikkhu, before the offer has to him, go and give directions as to the make of the robe,</p>
+<p>' It would be well, Sirs, to get in exchange, saying, with the value in barter you have each laid by, such and such a sort of robe to clothe me with, the two desiring something fine— that becoming one:'</p>
+<p>is a Pa/£ittiya offence involving forfeiture.</p>
+<p>In case a Ra^a, or a Khattiya, or a Brahman,</p>
+<p>Gahapati should send messenger, for particular Bhikkhu, the value barter of a set of</p>
+<p>' Get a in exchange for set of robes robes, saying, this robe-fund, and provide a dress for such and such that messenger should go</p>
+<p>Bhikkhu!'</p>
+<p>if then that Bhikkhu and</p>
+<p>I have brought, Sir, say, this</p>
+<p>May your reverence robe-fund for your reverence.<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">79</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">80</a></sup><sup id="fnref:p66-3"><a class="footnote-ref" href="#fn:p66-3">81</a></sup></p>
+<p>PAtflTTIYA DHAMMA.</p>
+<p>NISSAGGIYA that monk answer then accept the robe-fund!'</p>
+<p>let</p>
+<p>' We do not, my friend, accept that messenger thus but we may the value in barter for a set of robes right time, and of the accept a set of robes, at the</p>
+<p>If then that messenger shall answer suitable kind/</p>
+<p>'Has then your that Bhikkhu thus reverence person who attends such matters you)?'</p>
+<p>for</p>
+<p>, let the Bhikkhu, to whom the robes then, Bhikkhus 1 are to belong, point out, as his agent, the man who keeps the arama in order 2</p>
+<p>, or some believer, saying, ' This man, my friend, the Bhikkhus'</p>
+<p>agent.' then that messenger, when he has made an appointment with that agent, shall come to that Bhikkhu,</p>
+<p>* I have made an and appointment,</p>
+<p>Sir, with say, that agent whom your reverence pointed out.</p>
+<p>Let will clothe you with reverence come, and he your</p>
+<p>Bhikkhus robes betimes!'</p>
+<p>then, set let that Bhikkhu, to whom the set of robes is to belong, go to the agent and warn him and remind him two</p>
+<p>I have need</p>
+<p>' Sir, of a or three times, saying, set and reminding 3 warning while robes!' two or three times, he should succeed in obtaining<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">82</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">83</a></sup><sup id="fnref:p67-3"><a class="footnote-ref" href="#fn:p67-3">84</a></sup></p>
+<p>Should not succeed robes, well. obtaining them, let him up fourth, fifth, or sixth time go and stand silently on that matter 1 silently on that matter up to If, while so standing time, he fifth, or should succeed fourth, sixth</p>
+<p>Should obtaining of robes, set well.</p>
+<p>obtaining them</p>
+<p>(so), and not succeed then, exerting himself beyond that point succeed in obtaining them—that is a Pa^ittiya offence involving for-</p>
+<p>(But) if he should not succeed in obtaining feiture. them, let him either go himself, or send a messenger place) whence robe-fund was brought and which him, robe-fund your say, reverences sent for a Bhikkhu, that has in no wise</p>
+<p>Take heed, your reveadvantaged that Bhikkhu. rences, of your own, that your own go not to ruin This is the proper course in that case 2</p>
+<p>Here ends the section, first<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">85</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">86</a></sup><sup id="fnref:p68-3"><a class="footnote-ref" href="#fn:p68-3">87</a></sup><sup id="fnref:p68-4"><a class="footnote-ref" href="#fn:p68-4">88</a></sup><sup id="fnref:p68-5"><a class="footnote-ref" href="#fn:p68-5">89</a></sup><sup id="fnref:p68-6"><a class="footnote-ref" href="#fn:p68-6">90</a></sup></p>
+<p>Whatsoever Bhikkhu shall have rug mat made of pure black wool of goats' hair 1—that is a offence involving</p>
+<p>Pa/£ittiya forfeiture.</p>
+<p>is having a new rug made,</p>
+<p>In case a Bhikkhu two should be taken of pure black wool of parts of white wool, and the hair, the goats'</p>
+<p>third part fourth of the colour of oxen (reddish brown).</p>
+<p>If a Bhikkhu should have a new rug made without taking two parts of pure black wool, the third of white, and of tawny— that fourth</p>
+<p>Pa^ittiya involving forfeiture 2 14. When a Bhikkhu has had a new rug made, he should use</p>
+<p>If he should have it for six years. another new rug made within the six years, whether he has got rid, or has not got rid of the former one, unless with the permission of the Bhikkhus 3—that is a Pa^ittiya offence involving forfeiture. 15. When a Bhikkhu is having a new rug made sit upon, a piece of the breadth of the accepted span 4 must be taken from all round the old one in ponding word or 'counterpane' would in English,</p>
+<p>'coverlet' imply a state of things* different<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">91</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">92</a></sup><sup id="fnref:p69-3"><a class="footnote-ref" href="#fn:p69-3">93</a></sup><sup id="fnref:p69-4"><a class="footnote-ref" href="#fn:p69-4">94</a></sup></p>
+<p>If a Bhikkhu should have a order to disfigure new seat-rug made without span's width taking a from all round the old one—that is a Pa^ittiya offence involving forfeiture.</p>
+<p>get some case a Bhikkhu should goats'</p>
+<p>, let him accept wool whilst he is on a journey 1 it, if it, he may carry</p>
+<p>; and when he has accepted he likes in his own hand, if there are no porters, for the</p>
+<p>Should he carry it further distance of three leagues 2 porters—that than that, even are no is a if there Paiittiya offence involving forfeiture.</p>
+<p>Whatsoever Bhikkhu goats' wool get shall washed, or dyed, or combed out by a Bhikkhuni who to him—that is not is a related</p>
+<p>Pa/£ittiya involving forfeiture 3</p>
+<p>Whatsoever Bhikkhu gold shall receive silver, or get some one to receive it for him, or allow it to be kept in deposit for him 4—that is a Pa^ittiya offence involving forfeiture.<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">95</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">96</a></sup><sup id="fnref:p70-3"><a class="footnote-ref" href="#fn:p70-3">97</a></sup><sup id="fnref:p70-4"><a class="footnote-ref" href="#fn:p70-4">98</a></sup><sup id="fnref:p70-5"><a class="footnote-ref" href="#fn:p70-5">99</a></sup><sup id="fnref:p70-6"><a class="footnote-ref" href="#fn:p70-6">100</a></sup></p>
+<p>NISSAGGIYA PAiHTTIYA DHAMMA.</p>
+<p>Whatsoever Bhikkhu shall engage in any one of the various transactions in which silver is used that is a Pa/£ittiya offence involving forfeiture.</p>
+<p>Whatsoever Bhikkhu shall engage in any one selling—that is of buying and of the various kinds a Pa/£ittiya offence involving forfeiture.</p>
+<p>End of the second section,</p>
+<p>' Silk-section/ 21. A spare bowl maybe kept up to the limit</p>
+<p>To him who exceeds is a of ten days.</p>
+<p>that there Pa/Httiya offence involving forfeiture.</p>
+<p>Whatsoever Bhikkhu shall get another new bowl in exchange</p>
+<p>(old) one broken for an less than five places—that is a Pa/§ittiya offence involving forfeiture. That bowl must that Bhikkhu forfeited to the company of Bhikkhus</p>
+<p>; and whichever in that company of Bhikkhus shall be the worst bowl, that</p>
+<p>Bhikkhu given with words, shall that ' This, Bhikkhu, is thy bowl it must be kept until it breaks/</p>
+<p>This is the right course in that case. 23. Now those medicines which may be used by sick Bhikkhus—to oil, honey, wit, ghee, butter, molasses—when they have received them, they may enjoy them, storing them up seventh to the day.</p>
+<p>him who exceeds that there</p>
+<p>Pa/Httiya involving forfeiture. spending of the gold or silver, he is to be asked to throw it away.</p>
+<p>resource, some cannot be managed, this then, last l Bullion-remover ' (Rupiya- Bhikkhu is to be formally appointed c anikkhadd&amp;ka), and he is to go and throw it away somewhere, mittaw katva,' (without making any mark at the place !) 24. When he sees that a month of the hot days has yet to run, let a Bhikkhu provide himself with</p>
+<p>\: when the materials for robes for the rainy season he sees that half a month of the hot days has yet to run, let him make them, and wear them.</p>
+<p>Should he provide himself with the materials for robes for the rainy season when more than a month of the hot or should he make them, and days has yet to run them, when more than half a month wear of the hot days has yet to run—that is a Pa^ittiya offence involving forfeiture. 25. Whatsoever Bhikkhu, when he has himself given a set of robes to another Bhikkhu, shall thereafter, being angry or displeased with him, take them away, or get them taken away—that is a Paidttiya offence involving forfeiture.</p>
+<p>Whatsoever Bhikkhu shall himself ask for it woven up by weavers yarn, and have into cloth set of robes—that is a for a</p>
+<p>Pa/£ittiya offence volving forfeiture.</p>
+<p>householder, who case is not related to him, or a householder's lady, shall have the cloth set of robes woven for a particular Bhikkhu for a by weavers in that case, if that Bhikkhu, before the offer has been made to him, shall go to the weavers, and give directions as to the make of the robe, saying, robe-cloth, my ' This being woven for friends,</p>
+<p>Make long and broad, and make thick, and well woven, and evenly w</p>
+<p>7oven</p>
+<p>, and with even lines, and well carded.</p>
+<p>If you do so, ourselves will<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">101</a></sup></p>
+<p>NISSAGGIYA PAZITTIYA DHAMMA.</p>
+<p>it up to you, friends, in some way or other make</p>
+<p>, having thus spoken, should make If that Bhikkhu 1 it up 2 to them in any way, even by the contents of a begging bowl—that is a</p>
+<p>Pa^ittiya offence volving forfeiture.</p>
+<p>should case robe fall to the lot of a Bhikkhu, days gift 3 ten before special</p>
+<p>Bhikkhu may Kattika-temasa 3 full moon, that and when take it, considering it as a special gift it, he may keep he has it up till the robe time 3<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">102</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">103</a></sup><sup id="fnref:p73-3"><a class="footnote-ref" href="#fn:p73-3">104</a></sup><sup id="fnref:p73-4"><a class="footnote-ref" href="#fn:p73-4">105</a></sup><sup id="fnref:p73-5"><a class="footnote-ref" href="#fn:p73-5">106</a></sup><sup id="fnref:p73-6"><a class="footnote-ref" href="#fn:p73-6">107</a></sup></p>
+<p>it beyond that—that Should he keep is a Paiittiya offence involving forfeiture. 29. When vassa completed full moon in Kattika 1 in case a Bhikkhu, who is dwelling in a place belonging to the class of those forest which and dwellings are held insecure so, he may dangerous, should desire leave one other of his three robes in a hut inside a village, and if there is any ground for that Bhikkhu being separated from that robe, he may be separated from it up</p>
+<p>Should he separate to the sixth night.</p>
+<p>it more than that, except by permission himself from from the Bhikkhus—that is a Paiittiya offence volving forfeiture. 30. Whatsoever Bhikkhu shall cause to be diverted to himself any benefit already dedicated to the Sa^- gha—that is a Pa/Httiya offence involving forfeiture.</p>
+<p>Here ends the third section,</p>
+<p>' Bowl-section/ Venerable Sirs, the thirty Pa/^ittiya Rules involving forfeiture have been recited. In respect of them</p>
+<p>I ask the venerable ones, 'Are you pure in this matter V<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">108</a></sup></p>
+<p>NISSAGGIYA PA£TTTIYA DHAMMA.</p>
+<p>second time ask the venerable ones, 'Are you pure in this matter ?' A third time</p>
+<p>I ask the venerable ones, 'Are you pure in this matter ? The venerable ones are pure herein.</p>
+<p>Therefore</p>
+<p>Thus do they keep silence.</p>
+<p>I understand.</p>
+<p>Here ends the recitation of the Nissaggiyas.</p>
+<p>PAATITTIYA DHAMMA.</p>
+<p>1 Rules.</p>
+<p>The Pa^ittiya Now here, venerable Sirs, the ninety-two Pa^ittiya Rules (Rules regarding matters requiring expiation) come into recitation. i. There is Pa^ittiya in a deliberate lie. 2. There is Paiittiya in abusive language. 3. There is Pa/£ittiya in slander of a Bhikkhu. 4. Whatsoever Bhikkhu shall cause one not ceived into the higher grade (of the Order 2</p>
+<p>) to recite the Dhamma clause by clause 3—that is a Pa^ittiya.</p>
+<p>shall, for more than two 5. Whatsoever Bhikkhu or three nights, lie down (to sleep) in the same place with one not received into the higher grade (of the Order)—that is a Pa/£ittiya.</p>
+<p>lie down (to sleep) 6. Whatsoever Bhikkhu shall in the same place with a woman—that is a Pa^ittiya 4 shall preach the Dham- 7. Whatsoever Bhikkhu a woman, in more than six words, five<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">109</a></sup><sup id="fnref:p76-2"><a class="footnote-ref" href="#fn:p76-2">110</a></sup><sup id="fnref:p76-3"><a class="footnote-ref" href="#fn:p76-3">111</a></sup><sup id="fnref:p76-4"><a class="footnote-ref" href="#fn:p76-4">112</a></sup></p>
+<p>PAZITTIYA DHAMMA. without a man arrived at years of discretion 1 (being present)—that is a Pa^ittiya. 8. Whatsoever</p>
+<p>Bhikkhu one not shall tell higher grade the Order) ceived into that</p>
+<p>(speaker or any other Bhikkhu) has extraordiis the case 2gifts, even when such nary spiritual that is a Paiittiya. 9. Whatsoever Bhikkhu one not shall tell higher grade</p>
+<p>Order) ceived into the</p>
+<p>(of the of a Bhikkhu having fallen into any grave offence—that is a Pa/Httiya. 10. Whatsoever Bhikkhu shall dig the ground or it dug 3—that is a Pa^ittiya. have</p>
+<p>Here ends the section, first</p>
+<p>( Falsehood-section.' 1 1. There is Paiittiya in destroying any vegetable. 12. There is Pa/^ittiya in prevarication, or in wor-</p>
+<p>Bhikkhus instance, by rying assembled for refusing to answer 4 1 3. There is Pa^ittiya in stirring up ill-will against, in speaking disrespectfully of (any Bhikkhu deputed to any official duty 5<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">113</a></sup><sup id="fnref:p77-2"><a class="footnote-ref" href="#fn:p77-2">114</a></sup><sup id="fnref:p77-3"><a class="footnote-ref" href="#fn:p77-3">115</a></sup><sup id="fnref:p77-4"><a class="footnote-ref" href="#fn:p77-4">116</a></sup><sup id="fnref:p77-5"><a class="footnote-ref" href="#fn:p77-5">117</a></sup><sup id="fnref:p77-6"><a class="footnote-ref" href="#fn:p77-6">118</a></sup></p>
+<p>14. Whatsoever Bhikkhu who has put out, got another to put out to air, a bedstead, or a chair,</p>
+<p>, the common property of the or a mat, or a stool</p>
+<p>; and when going away shall not put it back, Sa/^gha or have it put back, but shall depart without saying anything to anybody—that is a Paiittiya.</p>
+<p>15. Whatsoever</p>
+<p>Bhikkhu has put got out, another to put out, a bedstead in a dwelling-place common to a Sa^gha</p>
+<p>; and when going away shall it back, or have not put it put back, but shall depart without saying anything to anybody—that is a Pa/£ittiya.</p>
+<p>16. Whatsoever Bhikkhu, in a dwelling-place common to a Sa/^gha, lie down where he knows shall that he is encroaching on (the space occupied by) a Bhikkhu who arrived before him, thinking,</p>
+<p>' If he away'—if he he may go become inconvenienced for no other 2—that object, and does it for that a Pa/£ittiya. 17. Whatsoever</p>
+<p>Bhikkhu, angry being displeased with another Bhikkhu, shall drive him out, or get him driven out of a dwelling-place common to a Sa^gha—that is a Pa^ittiya. 18. Whatsoever Bhikkhu shall hurriedly sit down, lie down, in the upper story of a dwelling-place common to a Sa^gha 3</p>
+<p>, on a bedstead or chair with removable legs—that is a Pa/£ittiya.<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">119</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">120</a></sup><sup id="fnref:p78-3"><a class="footnote-ref" href="#fn:p78-3">121</a></sup></p>
+<p>PAJsTITTIYA DHAMMA.</p>
+<p>In case a Bhikkhu is having a large dwelling-place put up, he may have the work in a rectified, place where straw scarce, round the doors, and where the in, and the are put openings bolts for set, and roof has been twice or are till the light</p>
+<p>Should he go beyond that, even thrice covered in 1 in such a place—that is a Pa^ittiya. 20. Whatsoever</p>
+<p>Bhikkhu water shall sprinkle with living creatures it, or shall cause such to be sprinkled on grass or on clay—that is a Pa^ittiya.</p>
+<p>Here ends the second section,</p>
+<p>' Bhutagama-section/ 21. Whatsoever</p>
+<p>Bhikkhu, not thereto deputed, shall exhort the Bhikkhuni's 2—that is a Pa&amp;ttiya. or fall himself, to the injury of some one who was rightfully on the ground floor.<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">122</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">123</a></sup></p>
+<p>Bhikkhu, even when</p>
+<p>If a deputed, thereto exhort the Bhikkhunfs after the sun has set—that is a Pa/£ittiya.</p>
+<p>Whatsoever Bhikkhu shall go to the dwelling-place of Bhikkhunfs, and there exhort the Bhikoccasion—that khunfs 1</p>
+<p>, except on is a</p>
+<p>(right) Pa^ittiya.</p>
+<p>wit), when Herein this is the right occasion a Bhikkhuni is</p>
+<p>This is the right occasion in this ill. passage.</p>
+<p>Whatsoever Bhikkhu shall speak thus Bhikkhus exhort the Bhikkhunfs sake for gain 2 !'—that is a Pa^ittiya.</p>
+<p>Whatsoever Bhikkhu shall give a robe to a Bhikkhuni who not related him, except exchange—that is a</p>
+<p>Paiittiya.</p>
+<p>shall make up a robe,</p>
+<p>Whatsoever Bhikkhu it made</p>
+<p>Bhikkhuni who or have not for to him—that is a related</p>
+<p>Pa/£ittiya.</p>
+<p>Whatsoever Bhikkhu, by appointment, shall in company with a Bhiktravel along a high road khuni, even to go as far as the village, except on the right occasion—that is a Paiittiya.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">124</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">125</a></sup><sup id="fnref:p80-3"><a class="footnote-ref" href="#fn:p80-3">126</a></sup></p>
+<p>PAJsTITTIYA DHAMMA.</p>
+<p>wit), when Herein this is the right occasion the road is so insecure and dangerous that travellers it have to carry arms.</p>
+<p>This is the right occasion in this passage,</p>
+<p>Whatsoever Bhikkhu, by appointment, shall go on board the same boat, whether going up stream or down stream, in company with a Bhikkhuni, except for the purpose of crossing over to the other side—that is a</p>
+<p>Pa^ittiya.</p>
+<p>Whatsoever</p>
+<p>Bhikkhu, knowing to be procured by food eat intervention of a shall Bhikkhuni, unless the laity (who give the food) had to him) 1—that already undertaken</p>
+<p>(to give is a Pa^ittiya.</p>
+<p>Whatsoever Bhikkhu seat, one shall take a man with one woman, in company with a Bhikkhuni, in a secret place 2—that is a Pa^ittiya.</p>
+<p>Here ends the third section,</p>
+<p>' Bhikkhunovada-section/ 31. A Bhikkhu who sick may take one not</p>
+<p>Should he take more meal at a public rest-house 3 than that—that is a Pa£ittiya.<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">127</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">128</a></sup><sup id="fnref:p81-3"><a class="footnote-ref" href="#fn:p81-3">129</a></sup><sup id="fnref:p81-4"><a class="footnote-ref" href="#fn:p81-4">130</a></sup><sup id="fnref:p81-5"><a class="footnote-ref" href="#fn:p81-5">131</a></sup></p>
+<p>There in going a body</p>
+<p>Paiittiya receive a meal 1</p>
+<p>, except on the right occasion.</p>
+<p>wit), when Herein the right occasion this is sickness, when robes are being given, when there robes are being made, when on a journey (on foot), when on board a boat, when (the influx of Bhikkhus)</p>
+<p>, when a general invitation is given to Sais great 2 maras 3</p>
+<p>This is right occasion in this passage.</p>
+<p>There taking food turn 4</p>
+<p>Paiittiya in except on the right occasion.</p>
+<p>(to wit), when Herein the right occasion this:</p>
+<p>is sickness, when robes are being given, when there these a constant supply of rice was provided</p>
+<p>See for travellers.</p>
+<p>Maha-parinibbana</p>
+<p>Gataka,</p>
+<p>Sutta</p>
+<p>10, 16);</p>
+<p>Stories/ pp. 280-285)</p>
+<p>; Maha-sudassana No. 31 ('Buddhist Birth Sutta I, 63; Dhammapada Commentary apud Fausboll, 185. Samanta-Pasadika on this rule (Minayeff, p. 88) says that avasathaipindo is a meal in such an avasatha.<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">132</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">133</a></sup><sup id="fnref:p82-3"><a class="footnote-ref" href="#fn:p82-3">134</a></sup><sup id="fnref:p82-4"><a class="footnote-ref" href="#fn:p82-4">135</a></sup></p>
+<p>PA^TITTIYA DHAMMA.</p>
+<p>This is right occasion in this robes are being made. passage.</p>
+<p>offer a Bhikkhu, who</p>
+<p>In case people should has gone to some house, to take as much as he chose of their sweetmeats and cakes, that Bhikkhu, should he so wish, may accept two or three bowls full 1</p>
+<p>If he should accept more than that—that is a Pa/£ittiya. When he has accepted two or three bowls full must take them away, and divide them up among the</p>
+<p>That is the proper course in this case. Bhikkhus.</p>
+<p>Bhikkhu, when</p>
+<p>Whatsoever has once meal, though finished invited</p>
+<p>(to continue his still</p>
+<p>), shall eat or partake of 3 food that has not eating 2 soft 5— that been</p>
+<p>, whether hard left over 4 is a Pa^ittiya.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">136</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">137</a></sup><sup id="fnref:p83-3"><a class="footnote-ref" href="#fn:p83-3">138</a></sup><sup id="fnref:p83-4"><a class="footnote-ref" href="#fn:p83-4">139</a></sup><sup id="fnref:p83-5"><a class="footnote-ref" href="#fn:p83-5">140</a></sup><sup id="fnref:p83-6"><a class="footnote-ref" href="#fn:p83-6">141</a></sup><sup id="fnref:p83-7"><a class="footnote-ref" href="#fn:p83-7">142</a></sup><sup id="fnref:p83-8"><a class="footnote-ref" href="#fn:p83-8">143</a></sup></p>
+<p>Whatsoever Bhikkhu</p>
+<p>Bhikkhu offer a shall who has meal, though finished invited his still continue eating, his choice of food, whether hard or that has been over, saying, 'Come, not soft, left now, Bhikkhu; take and eat!'</p>
+<p>deliberately desiring stir up longing</p>
+<p>(in that Bhikkhu)</p>
+<p>then if that eats 1—that Bhikkhu is a</p>
+<p>Pa/^ittiya.</p>
+<p>Whatsoever</p>
+<p>Bhikkhu shall take or eat any time 2soft, at the wrong food, whether hard is a that</p>
+<p>Paiittiya.</p>
+<p>Whatsoever Bhikkhu shall eat food, whether hard or soft, that has been put by—that is a Pa^ittiya.</p>
+<p>Whatsoever Bhikkhu, when he not sick, request, for his own use, and shall partake of shall delicacies—to wit, ghee, butter, oil, honey, molasses, fish, flesh, milk, curds 3—that is a Pa/£ittiya.</p>
+<p>Whatsoever</p>
+<p>Bhikkhu shall food, place, within the door of his mouth, anything not given to him, save only water and a tooth-cleaner 4—that is a Paidttiya.</p>
+<p>Here ends the fourth section, the 'Bho^ana-section/ own</p>
+<p>Whatsoever</p>
+<p>Bhikkhu with his shall,</p>
+<p>The two words term of soft foods, such as boiled rice, curries, &amp;c. for eating correspond to these two ideas.<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">144</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">145</a></sup><sup id="fnref:p84-3"><a class="footnote-ref" href="#fn:p84-3">146</a></sup><sup id="fnref:p84-4"><a class="footnote-ref" href="#fn:p84-4">147</a></sup></p>
+<p>PAKITTIYA DHAMMA. hand, give food, whether hard or soft, to an A/&amp;elaka or to a Paribba^aka or to a Paribba^ika 1—that is a Pa^ittiya.</p>
+<p>Whatsoever Bhikkhu shall address a Bhikkhu</p>
+<p>' Come, brother thus let us go, for a meal, to the and then, whether after he village, or town!' has got an alms for him, or without having got an him alms away, him, send saying, for shall away, brother</p>
+<p>Talking with you, or sitting with you, is not pleasant to me.</p>
+<p>Talking, or sitting each is more pleasant to me!'—if he does one by himself,</p>
+<p>2—that cause, and for no other for this this Pa^ittiya.</p>
+<p>Whatsoever Bhikkhu shall force his way into a house where a meal is going on 3</p>
+<p>, and take a seat there—that is a Pa/£ittiya.<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">148</a></sup><sup id="fnref:p85-2"><a class="footnote-ref" href="#fn:p85-2">149</a></sup><sup id="fnref:p85-3"><a class="footnote-ref" href="#fn:p85-3">150</a></sup></p>
+<p>Whatsoever Bhikkhu take shall seat, secret, with a woman, in a concealed place 1—that is a Pa/£ittiya.</p>
+<p>Whatsoever Bhikkhu take shall seat, secret, with a woman, one man with one woman that is a Pa/£ittiya.</p>
+<p>Whatsoever Bhikkhu, who has been invited (to a house), and has been (thus already) provided with a meal, shall, without having previously spoken about is one there, go on to a Bhikkhu, if there his (begging) rounds among the families, either before meal-time or</p>
+<p>, except on the right after meal-time 2 occasion—that is a Pa/6ittiya.<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">151</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">152</a></sup><sup id="fnref:p86-3"><a class="footnote-ref" href="#fn:p86-3">153</a></sup><sup id="fnref:p86-4"><a class="footnote-ref" href="#fn:p86-4">154</a></sup></p>
+<p>PAATITTIYA DHAMMA. Herein the right occasion</p>
+<p>(to wit), a time this: of giving of robes, a time of making of robes.</p>
+<p>That is right occasion in this passage. 47. A sick may</p>
+<p>Bhikkhu who not accept a (standing) invitation with regard to the requisites 1</p>
+<p>If he accept it for a period longer for four months. than that—unless there be a second invitation, or a perpetual invitation— that is a Pa^ittiya. 48. Whatsoever Bhikkhu shall go to see an army drawn up in battle-array, except for a cause thereto sufficient—that is a Paiittiya. 49. And if there be any reason for that Bhikkhu's going to the army, that Bhikkhu may remain there for two or three nights.</p>
+<p>If he remain longer than that—that is a Pa^ittiya. 50. And remaining two if while there for three nights he should go to the battle-array, or to forces, or to the drawing up the numbering of the of the forces, or to a review 2— that is a Pa^ittiya.</p>
+<p>End of the section, fifth the 'A^elaka-section.' The Bhikkhus told the matter to the Blessed One. He directed the till Upananda should laid by to be accepted, and return. present After Upananda returned, he nevertheless went out again to attend on other families, and the food so sent went bad. The Bhikkhu is to tell a resident Bhikkhu before, on account of this rule, giving up his usual rounds, in order that he may still go if a sick Bhikkhu wants medicine.</p>
+<p>to prevent stock of robes as above, exceptions are, falling short.<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">155</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">156</a></sup></p>
+<p>There drinking</p>
+<p>Paiittiya fermented liquors, or strong drinks 1</p>
+<p>There is Pa^ittiya in poking (another person) with the finger.</p>
+<p>There in sporting in the water 2 is Paiittiya</p>
+<p>There is Pa/£ittiya in disrespect 3</p>
+<p>Whatsoever Bhikkhu shall frighten a</p>
+<p>Bhikkhu 4—that is a Pa£ittiya.</p>
+<p>Whatsoever Bhikkhu, who is not sick, shall, to warm himself 5 fire, or have a desiring</p>
+<p>, kindle a thereto— that fire kindled, without cause sufficient is a Paiittiya.</p>
+<p>Whatsoever Bhikkhu shall bathe at intervals half a month, except on of less than proper occasion— that is a Pa/^ittiya. Herein this</p>
+<p>(to wit), the two is proper occasion and a half months during which there is hot weather, and during which there namely, the fever last month and a half of the first month heats, and the and the third section of the Maha-Sila (translated in Rh. D.'s 'Bud-<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">157</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">158</a></sup><sup id="fnref:p88-3"><a class="footnote-ref" href="#fn:p88-3">159</a></sup><sup id="fnref:p88-4"><a class="footnote-ref" href="#fn:p88-4">160</a></sup><sup id="fnref:p88-5"><a class="footnote-ref" href="#fn:p88-5">161</a></sup><sup id="fnref:p88-6"><a class="footnote-ref" href="#fn:p88-6">162</a></sup></p>
+<p>PAXHTIYA DHAMMA.</p>
+<p>\: when sick</p>
+<p>; when there is work</p>
+<p>; when of the rains 1</p>
+<p>; when there has been wind and rain. on a journey This is right occasion in this connection. 58. A</p>
+<p>Bhikkhu who receives a new robe must choose one or other mode of disfigurement out of the three modes either (making of disfigurement it) dark part of blue, or (marking part of it with) mud, or (making part of</p>
+<p>If a Bhikkhu black. should make of a new robe without choosing use one or other mode of disfigurement out of the three modes of disfigurement 2— that is a Paiittiya.</p>
+<p>Whatsoever Bhikkhu who has made over 3 his robe to a Bhikkhu, or to a</p>
+<p>Bhikkhuni, or to a to a Sama^eri, probationer, to a</p>
+<p>Sama/zera, to make use continue thing not shall (formally) given—that is a Pa^ittiya.<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">163</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">164</a></sup><sup id="fnref:p89-3"><a class="footnote-ref" href="#fn:p89-3">165</a></sup><sup id="fnref:p89-4"><a class="footnote-ref" href="#fn:p89-4">166</a></sup><sup id="fnref:p89-5"><a class="footnote-ref" href="#fn:p89-5">167</a></sup></p>
+<p>Whatsoever</p>
+<p>Bhikkhu cause shall hide, another hide, a Bhikkhu's bowl, or his robe, or the mat on which he sits, or his needle-case 1 y or his girdle, even though in fun—that is a Pa/£ittiya.</p>
+<p>End sixth section,</p>
+<p>' Sura p ana- section/</p>
+<p>Whatsoever</p>
+<p>Bhikkhu deliberately shall prive any living thing of life—that is a Paiittiya.</p>
+<p>Whatsoever Bhikkhu shall, knowingly, drink it—that is a Pa/£ittiya. water with living things in</p>
+<p>Whatsoever</p>
+<p>Bhikkhu shall for stir knows which have matter again cision the Dhamma 2—-that been according settled a Pa&amp;ttiya.</p>
+<p>Whatsoever Bhikkhu, who knows of it, shall conceal a serious offence 3 committed by a Bhikkhu that is a Pa^ittiya.</p>
+<p>Whatsoever Bhikkhu admit person shall under twenty years of age to the higher grade the Order, knowing him (or her) to be so—(while)</p>
+<p>is not admitted to the higher grade, and the person assist) are blameworthy the other Bhikkhus (who this is in him 4 a Pa/£ittiya.</p>
+<p>Whatsoever Bhikkhu shall, by appointment, the same with a caravan journey along route<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">168</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">169</a></sup><sup id="fnref:p90-3"><a class="footnote-ref" href="#fn:p90-3">170</a></sup><sup id="fnref:p90-4"><a class="footnote-ref" href="#fn:p90-4">171</a></sup></p>
+<p>PAJHTTIYA DHAMMA. robbers, knowing such, even it to be far as the</p>
+<p>1—that is a Pa^ittiya. next village shall, by appointment,</p>
+<p>Whatsoever Bhikkhu journey along the same route with a woman</p>
+<p>, even as far as the next village—that is a Pa^ittiya.</p>
+<p>Whatsoever Bhikkhu speak thus:</p>
+<p>shall the Dhamma</p>
+<p>I understand has wise that this been proclaimed by the Blessed One that to him who which have been those</p>
+<p>Qualities cultivates called " dangerous " by the Blessed One, there is not sufficient danger (to prevent his acquiring spiritual gifts) 3 ;' then that Bhikkhu should be addressed by the Bhikkhus thus: 'Say not so, brother! bear not false witness against the Blessed One</p>
+<p>For neither it seemly to bring a false accusation against the Blessed One, nor could the Blessed One speak By many</p>
+<p>Dangerous</p>
+<p>, brother, have figure 4 Qualities been declared by the Blessed One to be</p>
+<p>, and also to be full of danger 5 sufficient to prevent him who cultivates them</p>
+<p>(from attaining spiritual</p>
+<p>If that Bhikkhu, when he thus been has gifts) 3/ spoken to by the Bhikkhus, should persist as before,</p>
+<p>Bhikkhu admonished then</p>
+<p>(formally)</p>
+<p>that let it by the Bhikkhus as a body, even about to the third time, to the intent that he abandon that course.<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">172</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">173</a></sup><sup id="fnref:p91-3"><a class="footnote-ref" href="#fn:p91-3">174</a></sup><sup id="fnref:p91-4"><a class="footnote-ref" href="#fn:p91-4">175</a></sup><sup id="fnref:p91-5"><a class="footnote-ref" href="#fn:p91-5">176</a></sup><sup id="fnref:p91-6"><a class="footnote-ref" href="#fn:p91-6">177</a></sup> If, while being so admonished, up to the third time, he abandon that course,</p>
+<p>If he abandon well. it not—that is a Pa/£ittiya 69. Whatsoever Bhikkhu, knowing him to be in company with, or dwell together with 2 shall eat or sleep in one place with a Bhikkhu who talks thus (as in 68), and has not been dealt with according to aside his delusion—that</p>
+<p>, and has not laid the law 3 is a Pa^ittiya.</p>
+<p>If a Sama^era 4 even should say thus:</p>
+<p>that the Dhamma has wise do understand this been proclaimed by the Blessed One that to him who which have been those</p>
+<p>Qualities cultivates called u dangerous" by the Blessed One there is not sufficient danger (to prevent his attaining to spiritual then that Sama^era should be addressed by gifts);'</p>
+<p>' Say not so, good Sama/zera the Bhikkhus thus</p>
+<p>For Bear not false witness against the Blessed One. neither is it seemly to bring a false accusation against</p>
+<p>Blessed One, nor could the Blessed One speak</p>
+<p>By many a figure, good</p>
+<p>Sama^era, have<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">178</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">179</a></sup><sup id="fnref:p92-3"><a class="footnote-ref" href="#fn:p92-3">180</a></sup><sup id="fnref:p92-4"><a class="footnote-ref" href="#fn:p92-4">181</a></sup></p>
+<p>PAiHTTIYA DHAMMA. Dangerous Qualities been declared by the Blessed One to be full of danger, and also to be sufficient to prevent him who cultivates them (from attaining to</p>
+<p>And</p>
+<p>Sama/zera, when if that spiritual gifts)/ addressed by</p>
+<p>Bhikkhus, that shall persist course, that Sama^era should be addressed by the</p>
+<p>' From this day forth, good Sama- Bhikkhus thus /zera, neither can that Blessed One be referred to 1 by you as your Teacher, nor can the privilege, which the other Sama^eras enjoy, of sleeping in the same the Bhikkhus for two or three nights 2 place with</p>
+<p>! away with you 3 !' any longer be yours</p>
+<p>Depart Whatsoever</p>
+<p>Bhikkhu encourage 4</p>
+<p>, or supshall</p>
+<p>, or eat with, or sleep in the same place with, a port 5 Sama^era thus expelled—that is a Pa/£ittiya.</p>
+<p>End seventh of the section, the 'Sappa/zaka^section/<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">182</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">183</a></sup><sup id="fnref:p93-3"><a class="footnote-ref" href="#fn:p93-3">184</a></sup><sup id="fnref:p93-4"><a class="footnote-ref" href="#fn:p93-4">185</a></sup><sup id="fnref:p93-5"><a class="footnote-ref" href="#fn:p93-5">186</a></sup><sup id="fnref:p93-6"><a class="footnote-ref" href="#fn:p93-6">187</a></sup><sup id="fnref:p93-7"><a class="footnote-ref" href="#fn:p93-7">188</a></sup></p>
+<p>Bhikkhu, when admonished by</p>
+<p>Whatsoever the Bhikkhus in respect of some precept in accordance with the Dhamma, shall speak thus</p>
+<p>' I cannot submit myself to that precept, brother, until</p>
+<p>I shall have enquired touching it of another Bhikkhu, an experienced master of theVinaya'—that is a Pa/Cittiya. A Bhikkhu desirous of training, Bhikkhus</p>
+<p>, should learn, and enquire, and settle in his own mind.</p>
+<p>This is the right rule in this connection.</p>
+<p>Whatsoever Bhikkhu, when the Patimokkha</p>
+<p>' What comes of is being recited, shall speak thus these minor 2 precepts being here recited, save only misgiving, and worry, and that they tend perplexity!'— there</p>
+<p>Pa/&amp;ittiya in thus throwing contempt on the precepts 3</p>
+<p>Whatsoever when</p>
+<p>Bhikkhu, half month the Patimokkha is being recited, should say</p>
+<p>\: 'Now first time do thus for the</p>
+<p>I notice that this handed down rule, they say,</p>
+<p>Suttas, embraced in the Suttas T—then, if the other Bhikkhus</p>
+<p>' This shall know concerning</p>
+<p>Bhikkhu thus that Bhikkhu has taken his place at the recitation of the Patimokkha once, or twice, not to say oftener 4 ' that Bhikkhu is not only not made free on account of</p>
+<p>, but he is to be dealt with according his ignorance 5 to the Dhamma into which he has for the offence fallen, and furthermore he be charged with<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">189</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">190</a></sup><sup id="fnref:p94-3"><a class="footnote-ref" href="#fn:p94-3">191</a></sup><sup id="fnref:p94-4"><a class="footnote-ref" href="#fn:p94-4">192</a></sup><sup id="fnref:p94-5"><a class="footnote-ref" href="#fn:p94-5">193</a></sup><sup id="fnref:p94-6"><a class="footnote-ref" href="#fn:p94-6">194</a></sup></p>
+<p>PAZITTIYA DHAMMA.</p>
+<p>that when brother, this thee, in evil is being recited you Patimokkha fail to take it to</p>
+<p>There your heart, and attend it with care/ Pa/£ittiya in such foolish conduct.</p>
+<p>Whatsoever</p>
+<p>Bhikkhu, being angry displeased with another Bhikkhu, shall give a blow that is a Pa/£ittiya.</p>
+<p>Whatsoever angry</p>
+<p>Bhikkhu, being disshall make use</p>
+<p>Bhikkhu, with another pleased any threatening gesture *—that is a Pa£ittiya.</p>
+<p>Whatsoever Bhikkhu shall harass a Bhikkhu of) Sa^ghadisesa without ground with a (charge that is a Paidttiya.</p>
+<p>Whatsoever</p>
+<p>Bhikkhu intentionally shall difficulties of conscience to a Bhikkhu, with suggest even causing him uneasiness, for idea alone—that moment that end if he does Pa^ittiya.</p>
+<p>stand by</p>
+<p>Whatsoever Bhikkhu overshall hearing when Bhikkhus quarrelling, or making are dispute, hoping engaged disturbance, or if he does hear what they that shall utter; end alone— that is a Pa/£ittiya.</p>
+<p>Whatsoever Bhikkhu, when he has declared his consent to formal proceedings conducted according to the Dhamma, shall thereafter grumble (about those proceedings) 2—that is a Pa^ittiya.<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">195</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">196</a></sup></p>
+<p>Whatsoever Bhikkhu, when</p>
+<p>Sa^gha engaged in conducting a (formal) enquiry, shall rise from his seat, and go away, without having declared his consent—that is a Pa/£ittiya.</p>
+<p>Whatsoever Bhikkhu, when, regularly constituted Sa^gha 1</p>
+<p>} he has given away a robe, shall</p>
+<p>' The Bhikkhus thereafter grumble about it, saying, appropriate the property of the Sa^gha according to</p>
+<p>'—that is a Pa/&amp;ittiya. friendship</p>
+<p>Whatsoever Bhikkhu divert to the use shall of any individual property dedicated to the Sa^gha, knowing it to be so—that is a Pa^ittiya.</p>
+<p>Here ends eighth section,</p>
+<p>' Sahadhammika-section.'</p>
+<p>Whatsoever Bhikkhu shall cross the threshold of an anointed Khattiya king, when the king has not gone forth, and the queen has not withdrawn, withfirst having had himself announced 2—that is a out Pa/cdttiya.<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">197</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">198</a></sup><sup id="fnref:p96-3"><a class="footnote-ref" href="#fn:p96-3">199</a></sup><sup id="fnref:p96-4"><a class="footnote-ref" href="#fn:p96-4">200</a></sup><sup id="fnref:p96-5"><a class="footnote-ref" href="#fn:p96-5">201</a></sup></p>
+<p>PAZITTIYA DHAMMA.</p>
+<p>Whatsoever Bhikkhu shall pick up, or cause grove another except pick dwelling-place, a jewel, or anything deemed a jewel that is a</p>
+<p>Pa/£ittiya. Should a Bhikkhu have picked in a either jewel, or anything grove or dwelling-place, a deemed a jewel, it is to be laid aside, that he to whom it may belong may take it away.</p>
+<p>This is the right course in such a case.</p>
+<p>Whatsoever Bhikkhu of hours 2 out shall, enter a village, without having informed a Bhikkhu</p>
+<p>, except on account if one present 3 of business sufficient—that nature 4 thereto special Pa^ittiya.</p>
+<p>have</p>
+<p>Whatsoever Bhikkhu needleshall case made shall be of bone, or horn, ivory, broken up—and that is a P&amp;iittiya. 87. When a Bhikkhu is having a new bedstead it should be made with legs chair made, eight height, according the accepted inch 5 inches exclusive of the lowermost piece of the bed frame 6 To him who exceeds that limit there is a Pa^ittiya, of ra^aka and</p>
+<p>Old</p>
+<p>Commentator's the whole explanation ratanaka.<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">202</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">203</a></sup><sup id="fnref:p97-3"><a class="footnote-ref" href="#fn:p97-3">204</a></sup><sup id="fnref:p97-4"><a class="footnote-ref" href="#fn:p97-4">205</a></sup><sup id="fnref:p97-5"><a class="footnote-ref" href="#fn:p97-5">206</a></sup><sup id="fnref:p97-6"><a class="footnote-ref" href="#fn:p97-6">207</a></sup> and (the legs of the piece of furniture) shall be cut down (to the proper size).</p>
+<p>Whatsoever Bhikkhu shall have a bedstead chair made, stuffed with or a cotton stuffing shall be torn out—and that is a</p>
+<p>Pa/§ittiya. 89. When a Bhikkhu mat is having a rug must be made of the upon made, right sit the measure measure.</p>
+<p>Herein length this two spans, according to the accepted span</p>
+<p>; in breadth him who one one span border span.</p>
+<p>Paiittiya, and exceeds there that limit article) shall be cut down (to the proper size). 90. When</p>
+<p>Bhikkhu having itch-cloth 2 made, it must be made of the right measure.</p>
+<p>Herein this is the measure in length four spans, according</p>
+<p>To him in width two spans. to the accepted span who exceeds that limit there is a Pa/cdttiya, and (the cloth) shall be cut (down to the proper size). 91. When a Bhikkhu is having a garment made it must be made of the right for the rainy season,</p>
+<p>Herein measure measure.</p>
+<p>right this length spans, according to the accepted span six</p>
+<p>To him who two and breadth spans half.</p>
+<p>and exceeds that there limit</p>
+<p>Pa/£ittiya, garment) shall be cut (down to the proper size).</p>
+<p>Whatsoever Bhikkhu shall have a robe made of the dimensions of a Sugata's robe 3</p>
+<p>, or larger<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">208</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">209</a></sup><sup id="fnref:p98-3"><a class="footnote-ref" href="#fn:p98-3">210</a></sup></p>
+<p>PA^ITTIYA DHAMMA. that is a P&amp;iittiya, and (the robe) shall be cut down to the proper size.</p>
+<p>is the measure of the Sugata robe Herein this of a Sugata in length nine spans, according to the</p>
+<p>This accepted span in breadth six spans.</p>
+<p>is the measure of the Sugata robe of a Sugata.</p>
+<p>End of the ninth section, the 'Ratana-section.' Venerable regarding ninety-two rules</p>
+<p>Sirs, matters requiring expiation have been recited. In respect of them</p>
+<p>I ask the venerable ones, 'Are you pure in this matter ?'</p>
+<p>ones, 'Are second time ask the venerable you pure in this matter?' A third time</p>
+<p>I ask the venerable ones, 'Are you pure in this matter ? The venerable ones are pure herein.</p>
+<p>Therefore</p>
+<p>Thus do they keep silence.</p>
+<p>I understand.</p>
+<p>Here endeth the recitation of the Pa/Httiyas.</p>
+<p>is no reason whatever to</p>
+<p>There believe that the 28th Nissaggiya.</p>
+<p>proportion, than those worn by the Gotama's robe was larger, in with Maha exchanged robes other members of his order.</p>
+<p>Of the two sets of robes brought by Pukkusa, one was Kassapa.</p>
+<p>for the Buddha himself; given to Ananda, and one was reserved and no one can read the account in the Maha-parinibbana Sutta without feeling that both are supposed to be of the same size.</p>
+<p>PA71DESANIYA DHAMMA. Rules regarding Matters which ought to be</p>
+<p>Confessed. Here, venerable</p>
+<p>Sirs, the four regarding rules confessed come which ought to be matters into recitation.</p>
+<p>Bhikkhu, when a Bhikkhuni not i. Whatsoever related to him has entered within the houses *, shall, his own hand, accept at her hands food, either with it—that soft, and eat or enjoy hard or is a matter which ought to be confessed by that Bhikkhu, saying, ' I have fallen, Brethren, into a blameworthy offence, unbecoming, which ought to be confessed and confess 2. Now Bhikkhus, when they have been invited</p>
+<p>If the Bhikkhuni stay there to laymen's houses, eat.</p>
+<p>' Here give curry, give rice giving directions, saying, the Bhikkhuni ought to be rebuked by those here</p>
+<p>* Stand Bhikkhus, saying, long aside,</p>
+<p>Sister, the Bhikkhus are it should not occur eating!' to a single Bhikkhu to rebuke the Bhikkhuni, saying, ' Stand the Bhikkhus are</p>
+<p>Sister, as long aside, eating F—that is a matter that ought to be confessed by those Bhikkhus, saying, 'We have fallen, Brethren, into a blameworthy offence, unbecoming, which ought</p>
+<p>; and we confess to be confessed it V</p>
+<p>Whatsoever</p>
+<p>Bhikkhu with shall accept, his<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">211</a></sup></p>
+<p>PAFIDESANIYA DHAMMA. own hand, food, either hard or soft, in such households as have been (by a formal sammuti) declared to be households, under</p>
+<p>, without having discipline 1 been previously invited, and without being sick, and it—that is a matter that ought to be it or enjoy eat confessed by that Bhikkhu, saying,</p>
+<p>' I have fallen, Brethren, into a blameworthy offence, unbecoming, which ought to be confessed</p>
+<p>; and</p>
+<p>I confess</p>
+<p>Whatsoever Bhikkhu, while he is dwelling a place belonging to the class of those forest dwellings which are held to be insecure and dangerous accept, with his own hand, at his home, food, shall either hard or soft, without having previously given notice (of the danger incurred by people that enter that forest), unless he is sick, and shall eat it or enjoy it—that is a matter that ought to be confessed by</p>
+<p>' I have that Bhikkhu, saying, fallen, Brethren, into a blameworthy offence, unbecoming, which ought to be confessed</p>
+<p>; and</p>
+<p>I confess</p>
+<p>Here end the Pa/idesaniyas. Venerable Sirs, the four rules regarding matters which require confession have been recited.</p>
+<p>In respect of them</p>
+<p>I ask the venerable ones, 'Are you pure in this matter ?' 1 Sekha-sammatani kulani;<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">212</a></sup> A second time</p>
+<p>I ask the venerable ones, 'Are you pure in this matter ?'</p>
+<p>' Are you</p>
+<p>I ask the venerable third time ones, pure in this matter ?' The venerable ones are pure herein.</p>
+<p>Therefore</p>
+<p>Thus do they keep silence.</p>
+<p>I understand. Here endeth the recitation of the Pa^idesaniyas.</p>
+<p>Rules regarding Matters connected with</p>
+<p>Discipline. Here, venerable Sirs, the rules regarding matters connected with discipline come into recitation.</p>
+<p>will put on my under garment all around</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' I will put on my robe all around me/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>I go amidst the houses V</p>
+<p>' Properly clad will This is a discipline which ought to be observed.</p>
+<p>I take my seat amidst the</p>
+<p>' Properly clad will</p>
+<p>This to be houses/ is a discipline which ought observed.</p>
+<p>'(With my body) under proper control 3 will go amidst the houses/</p>
+<p>This discipline which is a ought to be observed.</p>
+<p>'(With my body) under proper control will take my seat amidst the houses/</p>
+<p>This is a discipline which ought to be observed.<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">213</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">214</a></sup><sup id="fnref:p103-3"><a class="footnote-ref" href="#fn:p103-3">215</a></sup><sup id="fnref:p103-4"><a class="footnote-ref" href="#fn:p103-4">216</a></sup><sup id="fnref:p103-5"><a class="footnote-ref" href="#fn:p103-5">217</a></sup> houses/</p>
+<p>This which ought to be discipline observed.</p>
+<p>I take my seat amidst</p>
+<p>'With downcast eye will the houses/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' With robes not pulled up</p>
+<p>1 will</p>
+<p>I go amidst the houses/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>take my</p>
+<p>'With robes not pulled up will seat amidst the houses/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>End of the section.</p>
+<p>first</p>
+<p>' Not with loud laughter will</p>
+<p>I go amidst the</p>
+<p>This discipline which is a ought to be houses.' observed.</p>
+<p>I take my seat</p>
+<p>' Not with loud laughter will</p>
+<p>This is a discipline which ought amidst the houses/ to be observed.</p>
+<p>'Making but a</p>
+<p>I go amidst little sound will</p>
+<p>This is a discipline which ought to be the houses/ observed.</p>
+<p>I take my seat</p>
+<p>' Making but a little sound will</p>
+<p>This is a discipline which ought amidst the houses/ to be observed.</p>
+<p>'Without swaying my body about</p>
+<p>I go will</p>
+<p>This is a discipline which ought amidst the houses/ to be observed.</p>
+<p>'Without swaying my body about will</p>
+<p>I take<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">218</a></sup><sup id="fnref:p104-2"><a class="footnote-ref" href="#fn:p104-2">219</a></sup></p>
+<p>This seat amidst houses/ is a discipline which ought to be observed.</p>
+<p>' Without swaying my arms about</p>
+<p>I go will amidst the houses/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>* Without swaying my arms about will</p>
+<p>I take my seat amidst the houses/</p>
+<p>This discipline which ought to be observed.</p>
+<p>'Without swaying my head about</p>
+<p>I go will</p>
+<p>This is a discipline which ought amidst the houses/ to be observed.</p>
+<p>l Without swaying my head about will</p>
+<p>I take my seat amidst the houses/</p>
+<p>This discipline which ought to be observed.</p>
+<p>End of the second section.</p>
+<p>' With my arms not akimbo 1 will</p>
+<p>I go amidst the houses/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>'With my arms not akimbo will I take my seat</p>
+<p>This is a discipline which ought amidst the houses/ to be observed.</p>
+<p>'With my head uncovered 2 will</p>
+<p>I go amidst the houses/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' With my head uncovered will</p>
+<p>I take my seat amidst the houses/</p>
+<p>This is a discipline which ought to be observed. 1 Nakkhambhakato<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">220</a></sup></p>
+<p>'Without walking on my heels or my toes 1</p>
+<p>I go amidst the houses/</p>
+<p>This is a discipline will which ought to be observed.</p>
+<p>I take my seat amidst</p>
+<p>'Without lolling 2 will</p>
+<p>This is a discipline which ought to be the houses/ observed.</p>
+<p>'With mind receive an alms/ alert 3 will This is a discipline which ought to be observed.</p>
+<p>' Paying attention to my bowl receive will alms/</p>
+<p>This discipline which ought to be is a observed.</p>
+<p>'With equal curry 4 receive an alms/ will This is a discipline which ought to be observed.</p>
+<p>' Equally full 5 will</p>
+<p>I receive an alms/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>End of the third section.</p>
+<p>'With mind alert will</p>
+<p>I eat the alms placed in my bowl/</p>
+<p>This is a discipline which ought to be observed.<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">221</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">222</a></sup><sup id="fnref:p106-3"><a class="footnote-ref" href="#fn:p106-3">223</a></sup><sup id="fnref:p106-4"><a class="footnote-ref" href="#fn:p106-4">224</a></sup><sup id="fnref:p106-5"><a class="footnote-ref" href="#fn:p106-5">225</a></sup><sup id="fnref:p106-6"><a class="footnote-ref" href="#fn:p106-6">226</a></sup><sup id="fnref:p106-7"><a class="footnote-ref" href="#fn:p106-7">227</a></sup><sup id="fnref:p106-8"><a class="footnote-ref" href="#fn:p106-8">228</a></sup> alms placed in my bowl/</p>
+<p>This is a discipline which ought to be observed. 33. /Begging straight on from house to house</p>
+<p>I eat the alms placed in my bowl/</p>
+<p>This is a will discipline which ought to be observed.</p>
+<p>' With equal curry will</p>
+<p>I eat the alms placed in my bowl/</p>
+<p>This discipline which ought is a be observed.</p>
+<p>* Without pressing down from the top 2 will eat the alms placed in my bowl/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' Neither condiment nor the curry will I cover up with the rice, desiring to make it nicer 3/ is a discipline which ought to be observed. This</p>
+<p>I ask for, for my</p>
+<p>' Neither curry nor rice will</p>
+<p>I am own</p>
+<p>This particular use, unless sick/ discipline which ought to be observed.</p>
+<p>' Not thoughts with envious look will others bowls/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' Not</p>
+<p>I make too large into balls will my food).'</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>I make up my<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">229</a></sup><sup id="fnref:p107-2"><a class="footnote-ref" href="#fn:p107-2">230</a></sup><sup id="fnref:p107-3"><a class="footnote-ref" href="#fn:p107-3">231</a></sup><sup id="fnref:p107-4"><a class="footnote-ref" href="#fn:p107-4">232</a></sup><sup id="fnref:p107-5"><a class="footnote-ref" href="#fn:p107-5">233</a></sup></p>
+<p>' Not till the ball is brought close will</p>
+<p>I open the door of my mouth/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' Not the whole hand, when eating, will</p>
+<p>I put into my mouth.'</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>in my mouth</p>
+<p>'When the food</p>
+<p>I not will</p>
+<p>This which ought talk/ discipline observed.</p>
+<p>' Without into my mouth food tossing</p>
+<p>This discipline which ought eat 1/ will be observed.</p>
+<p>' Without nibbling of food at the balls will</p>
+<p>This discipline which ought eat/ observed.</p>
+<p>' Without stuffing my cheeks out will</p>
+<p>I eat V This is a discipline which ought to be observed.</p>
+<p>' Without shaking my hands about 3 will</p>
+<p>I eat/ is a discipline which ought to be observed. This</p>
+<p>' Without scattering the lumps of boiled rice</p>
+<p>This is a discipline which ought to be</p>
+<p>I eat/ will observed.</p>
+<p>' Without putting out my tongue</p>
+<p>I eat/ will This is a discipline which ought to be observed.</p>
+<p>' Without smacking my lips 4 will</p>
+<p>This</p>
+<p>I eat/ is a discipline which ought to be observed.</p>
+<p>End of the section.</p>
+<p>fifth<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">234</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">235</a></sup><sup id="fnref:p108-3"><a class="footnote-ref" href="#fn:p108-3">236</a></sup></p>
+<p>' Without making a hissing sound will I eat 1/ This is a discipline which ought to be observed.</p>
+<p>' Without licking my fingers will</p>
+<p>This</p>
+<p>I eat/ is a discipline which ought to be observed.</p>
+<p>' Without licking my bowl</p>
+<p>This</p>
+<p>I eat/ will is a discipline which ought to be observed.</p>
+<p>' Without licking my lips will</p>
+<p>This</p>
+<p>I eat/ a discipline which ought to be observed.</p>
+<p>' Not with a hand soiled with food will</p>
+<p>I take</p>
+<p>This hold of the water-jar/ is a discipline which ought to be observed.</p>
+<p>' The rinsings of the bowl mixed with lumps of boiled rice will I not throw into the inner court This is a discipline which ought to be observed.</p>
+<p>' Not to a person with a sunshade in his hand,</p>
+<p>I preach the Dhamma/ unless he is</p>
+<p>This sick, will is a discipline which ought to be observed.</p>
+<p>' Not to a person with a his hand, staff in</p>
+<p>I preach the Dhamma/ unless he is sick, will</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' Not to a person with a sword in his hand,</p>
+<p>I preach the Dhamma/ unless he is sick, will</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>* Not to a person with a weapon in his hand,</p>
+<p>I preach the Dhamma/ unless he</p>
+<p>This sick, will is a discipline which ought to be observed.</p>
+<p>End of the sixth section.</p>
+<p>l Not to a person wearing slippers, unless he<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">237</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">238</a></sup></p>
+<p>the Dhamma/</p>
+<p>This preach will sick, discipline which ought to be observed.</p>
+<p>' Not to a person wearing sandals, unless he the Dhamma/ preach</p>
+<p>This sick, will discipline which ought to be observed.</p>
+<p>' Not to a person seated in a cart, unless he</p>
+<p>I preach the Dhamma/</p>
+<p>This is a sick, will discipline which ought to be observed.</p>
+<p>' Not to a person lying on a couch, unless he</p>
+<p>I preach the Dhamma/</p>
+<p>This is a disciis sick, will pline which ought to be observed.</p>
+<p>' Not person lolling, unless he sick, the Dhamma/</p>
+<p>This preach will discipline which ought to be observed.</p>
+<p>* Not to a person with a turban on his head,</p>
+<p>I preach the Dhamma/ unless he</p>
+<p>This sick, will is a discipline which ought to be observed.</p>
+<p>' Not person head with his covered,</p>
+<p>I preach the Dhamma/ unless he is sick, will</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>i Not to a person seated on a seat, unless he seated preach will earth, sick, Dhamma/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' Not to a person seated on a high seat, unless</p>
+<p>I, seated on a low seat, preach sick, will Dhamma/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' Not a person sitting, unless he sick, the Dhamma/ standing, preach</p>
+<p>This is a will discipline which ought to be observed.</p>
+<p>End of the seventh section.</p>
+<p>' Not person walking of me, front unless he</p>
+<p>I, walking behind, preach the sick, will Dhamma.'</p>
+<p>This discipline which ought to be is a observed.</p>
+<p>' Not to a person walking on a path, unless he</p>
+<p>I, walking by the side of the path, preach is sick, will the Dhamma/</p>
+<p>This is a discipline which ought to be observed.</p>
+<p>' Not standing ease myself, unless will</p>
+<p>This discipline which ought to be is a sick/ observed.</p>
+<p>* Not on growing grass will</p>
+<p>I ease myself, or</p>
+<p>This which ought spit/ discipline observed.</p>
+<p>* Not into water</p>
+<p>I ease myself, or will spit/ This is a discipline which ought to be observed. Venerable regarding matters rules</p>
+<p>Sirs, discipline have been recited.</p>
+<p>' Are In respect of them</p>
+<p>I ask the venerable ones, you pure in this matter ? A second time</p>
+<p>' Are you</p>
+<p>I ask the venerable ones, pure in this matter ? A third time</p>
+<p>' Are you</p>
+<p>I ask the venerable ones, pure in this matter ?' The venerable ones are pure herein.</p>
+<p>Therefore</p>
+<p>Thus do they keep silence.</p>
+<p>I understand. Here endeth the recitation of the Sekhiyas.</p>
+<p>THE ADHIKARAiVA-SAMATHA</p>
+<p>DHAMMA. The Rules regarding the Settlement of Cases. Here, venerable</p>
+<p>Sirs, the seven regarding rules the settlement of cases come into recitation. For the decision and settlement of cases as they from time to time arise, the Proceeding in presence must be performed, or the</p>
+<p>Proceeding for the coninnocent 2</p>
+<p>Proceeding sciously</p>
+<p>, or the case of those who are no longer out of their mind 3 the Proceeding on confession of guilt 4</p>
+<p>, or the Proceeding by majority of the chapter 5</p>
+<p>Pro-</p>
+<p>Proceeding by ceeding for obstinate 6 covering over as with grass 7 Venerable seven regarding the rules</p>
+<p>Sirs, settlement of cases have been recited. In respect of them</p>
+<p>' Are</p>
+<p>I ask the venerable ones, you pure in this matter ?' A second time</p>
+<p>' Are you</p>
+<p>I ask the venerable ones, pure in this matter?' A third time</p>
+<p>* Are you</p>
+<p>I ask the venerable ones, pure in this matter ?' 1 Sammukha-vinaya.</p>
+<p>See iTullavagga</p>
+<p>16, and following.<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">239</a></sup><sup id="fnref:p112-2"><a class="footnote-ref" href="#fn:p112-2">240</a></sup><sup id="fnref:p112-3"><a class="footnote-ref" href="#fn:p112-3">241</a></sup><sup id="fnref:p112-4"><a class="footnote-ref" href="#fn:p112-4">242</a></sup><sup id="fnref:p112-5"><a class="footnote-ref" href="#fn:p112-5">243</a></sup><sup id="fnref:p112-6"><a class="footnote-ref" href="#fn:p112-6">244</a></sup></p>
+<p>ADHIKARAiVA-SAMATHA DHAMMA. The venerable ones are pure herein.</p>
+<p>Therefore</p>
+<p>Thus do they keep silence.</p>
+<p>I understand.</p>
+<p>Here endeth the recitation of the</p>
+<p>Adhikara^a-samathas. Venerable Sirs!</p>
+<p>Recited is the Introduction. Recited are the four Para^ika Rules. Recited are the thirteen Sa^ghadisesa Rules. Recited are the two Aniyata Rules.</p>
+<p>thirty Nissaggiya-Pa^ittiya Recited are Rules. Recited are the ninety-two Pa/£ittiya Rules. Recited are the four Pa/idesaniya Rules. Recited are the Sekhiya Rules.</p>
+<p>seven Adhikara^a-samatha Recited are Rules. So much</p>
+<p>One, words)</p>
+<p>Blessed handed down in the Suttas, embraced in the Suttas,</p>
+<p>It behoveth comes into recitation every half month. all to train themselves according thereto in concord, in pleasantness, without dispute</p>
+<p>Here endeth the recitation of the Patimokkha for the use of the Bhikkhus.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0043.jpg" alt="Page 43 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="957">
+<figcaption><strong>Scan page 43.</strong> Page 43 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0044.jpg" alt="Page 44 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="957">
+<figcaption><strong>Scan page 44.</strong> Page 44 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0114.jpg" alt="Page 114 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="957">
+<figcaption><strong>Scan page 114.</strong> Page 114 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 43–114 of the <a href="https://archive.org/details/wg913">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p45-1">
+<p>The whole of this Introduction, with the ancient commentary upon</p>
+<p>it (referred to above, in the Introduction), recurs in the Maha-</p>
+<p>The vagga</p>
+<p>where</p>
+<p>will be</p>
+<p>notes</p>
+<p>found.</p>
+<p>previous</p>
+<p>further</p>
+<p>entitled the Pu^Mvissa^ana chapter in Dickson</p>
+<p>is not</p>
+<p>part of the ancient text of the Patimokkha.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Sa/rcgho: of course not the whole Order, but those members then present, spoken of collectively.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>Uposatho pa#/zaraso.</p>
+<p>v below, Mahavagga, Book</p>
+<p>See and especially chap. 14.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>That</p>
+<p>disabilities which</p>
+<p>their freedom from</p>
+<p>any of those are declared below, Book II, to incapacitate a member of the Order from assembling at a formal meeting on the Uposatha day.&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-5">
+<p>On sabbe 'va santa compare ubho 'va santa</p>
+<p>in the nimh Nissaggiya, and the Old Commentary loc. cit.&#160;<a class="footnote-backref" href="#fnref:p45-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The</p>
+<p>Pali word</p>
+<p>spelling of the</p>
+<p>text should be anus-</p>
+<p>in the</p>
+<p>so below, anussaviyamane. savitaw, and</p>
+<p>By 'the</p>
+<p>text' we</p>
+<p>throughout</p>
+<p>to Mr. Dickson's refer</p>
+<p>very</p>
+<p>careful</p>
+<p>the</p>
+<p>edition,</p>
+<p>in which—they are mostly only misprints</p>
+<p>all necessary corrections will be noticed in the following notes.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>See Mahavagga II, 3,&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>The whole of the following portion of the Patimokkha, together with the ancient commentary upon</p>
+<p>is contained in the first book of the Vibhanga, also called the Paragikaw.</p>
+<p>throughout DhammS, by 'offences.' Dickson</p>
+<p>translates</p>
+<p>doubt</p>
+<p>in taking the word, not</p>
+<p>its ordinary sense of</p>
+<p>right condition or quality, but in a more</p>
+<p>strictly technical, legal, sense.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>Offences ' is however not the right direction in which to</p>
+<p>limit the</p>
+<p>Dhamm&amp; must here be general&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-3">
+<p>Rules/</p>
+<p>in accordance</p>
+<p>sense. with the passages quoted in our Introduction, pp. xxviii-xxx.</p>
+<p>Burnouf</p>
+<p>Childers</p>
+<p>(sub</p>
+<p>voce)</p>
+<p>(Introduction,</p>
+<p>follows</p>
+<p>deriving the word Para^ika from AG with para pre-p. 301) in fixed, taking that compound in the sense of&#160;<a class="footnote-backref" href="#fnref:p47-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-4">
+<p>to expel/</p>
+<p>Dickson's&#160;<a class="footnote-backref" href="#fnref:p47-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-5">
+<p>deadly sin&#160;<a class="footnote-backref" href="#fnref:p47-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-6">
+<p>rests upon the same basis.</p>
+<p>The Buddhist translation commentators refer the word to the passive of GI with pard pre-&#160;<a class="footnote-backref" href="#fnref:p47-6" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-7">
+<p>to suffer defeat'</p>
+<p>So the Samanta-Pasadik&amp; fixed, in the sense of</p>
+<p>Now the root AG</p>
+<p>para^ito para^ayaw dpanno. P&amp;rdgiko hotiti</p>
+<p>dialect only, and</p>
+<p>is not met</p>
+<p>in any belongs</p>
+<p>the Vedic</p>
+<p>with</p>
+<p>expressions, and even</p>
+<p>in the Vedas Buddhist</p>
+<p>it does not occur</p>
+<p>The Buddhist forms of speech have with para</p>
+<p>prefixed.</p>
+<p>quite different and</p>
+<p>settled terms with which</p>
+<p>to convey the idea of ex-</p>
+<p>On the other hand, there was a considerable group pulsion.</p>
+<p>in the Buddhist community with which para^ika words</p>
+<p>in use stands in close connection:</p>
+<p>suffer defeat;' para^ita,</p>
+<p>par&amp;g-i, 'to 'defeated;' para^-aya, 'defeat.' We cannot therefore but think that</p>
+<p>associating para^ika</p>
+<p>native commentators</p>
+<p>are</p>
+<p>also the</p>
+<p>right with this group, and that the word really means&#160;<a class="footnote-backref" href="#fnref:p47-7" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-8">
+<p>involving defeat/ This may mean</p>
+<p>struggle with Mara the</p>
+<p>specifically defeat in the Evil One;</p>
+<p>but more probably defeat</p>
+<p>in the</p>
+<p>struggle against</p>
+<p>evil</p>
+<p>the object for which</p>
+<p>to accomplish generally, defeat in the</p>
+<p>effort&#160;<a class="footnote-backref" href="#fnref:p47-8" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-9">
+<p>supreme the Bhikkhu entered the Order, in the effort to reach the goal' of Arahatship.&#160;<a class="footnote-backref" href="#fnref:p47-9" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Declared</p>
+<p>weakness</p>
+<p>permission</p>
+<p>his</p>
+<p>refers</p>
+<p>the</p>
+<p>the ground</p>
+<p>it was better to leave the Order than</p>
+<p>that</p>
+<p>to burn) for a Bhikkhu</p>
+<p>discipline, and</p>
+<p>to acknowledge himself unfit</p>
+<p>the</p>
+<p>for&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>Withdrawn from the training throw off the robe.</p>
+<p>is the formal</p>
+<p>below, Maha-</p>
+<p>for thus throwing</p>
+<p>off the Robes.</p>
+<p>See expression vaggall, 22, On sikkhasag-iva/rc, which is by no means only&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>Rules of the Order/ see the Vibhanga (Par.&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-4">
+<p>The Vibhanga</p>
+<p>theyya-sawkhatazra</p>
+<p>takes</p>
+<p>(Par. meaning&#160;<a class="footnote-backref" href="#fnref:p48-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-5">
+<p>with dishonest intent.'&#160;<a class="footnote-backref" href="#fnref:p48-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-6">
+<p>The deviations here from Mr. Dickson's version will, we hope,</p>
+<p>There</p>
+<p>is no commentary on haraka, though justify themselves.&#160;<a class="footnote-backref" href="#fnref:p48-6" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>sinful/ not merely 'poor;'</p>
+<p>the suggestion</p>
+<p>destroying your</p>
+<p>life you</p>
+<p>will escape from</p>
+<p>the</p>
+<p>possibility sinning.'&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>The extraordinary qualities (literally, 'superhuman qualities') are defined to be the Vimokkhas, Samadhis, the Samapattis, the iVa«adassana, the having experienced the Noble Path, and having realised the Fruit thereof ; that is to say, Arahatship and the highest forms of spiritual emotion and intelligence which can accompany Arahatship. They are in fact, therefore, superhuman only in the sense of extra-</p>
+<p>it is precisely human beings, and only human beings, ordinary; who were supposed to be able to acquire these qualities. Uddha£/£ a, 'Self-righteousness/</p>
+<p>last but one</p>
+<p>the</p>
+<p>of the</p>
+<p>also ten Sa^yo^-anas, or 'Fetters/ which the Arahat has to break.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>The sentences which follow in the text, but are not here translated, and</p>
+<p>in which</p>
+<p>declared</p>
+<p>all the following portions</p>
+<p>that of the Patimokkha have already been heard, do not occur</p>
+<p>in the</p>
+<p>They are not part Vibhanga.</p>
+<p>of the Patimokkha</p>
+<p>; but only the&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>The expression is carious, but the authorities given by Childers</p>
+<p>Whereas the Para^ika</p>
+<p>its meaning. (sub voce) are decisive as to offences were dealt with in one meeting of the Order, these thirteen offences gave rise to the various Sawghakammas (formal resolutions or proceedings at meetings of the Order), which are explained in detail in the third Khandhaka of the iTullavagga. The text of, and the ancient commentary on this portion of the</p>
+<p>in the Book on the</p>
+<p>the Vibhanga Patimokkha</p>
+<p>will be found in Sa#zghadisesas.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>Otinno, literally, 'having gone down/ which the old commentator in the Vibhanga explains as 'lustfully, or with a mind bound by</p>
+<p>Our word 'degraded' has often a very similar connotation. desire/&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-3">
+<p>Vipari/zatena,</p>
+<p>here 'changed</p>
+<p>literally, 'changed;'</p>
+<p>for the</p>
+<p>Compare MaM-sudassana Sutta II, 39, and the Old Comworse/ ment at Minayeff, p. 64.&#160;<a class="footnote-backref" href="#fnref:p51-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-4">
+<p>Compare the second Aniyata.&#160;<a class="footnote-backref" href="#fnref:p51-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>Attakamapari/£ariya, perhaps 'to his lusts;'</p>
+<p>but we follow the old commentator.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>Sugata-vidatthiya.</p>
+<p>Dickson</p>
+<p>'of the</p>
+<p>span</p>
+<p>translates Buddha/</p>
+<p>Sugata being one of the many</p>
+<p>applied</p>
+<p>epithets</p>
+<p>the Buddha</p>
+<p>Mr. James D'Alwis</p>
+<p>poetry, or poetical</p>
+<p>prose.</p>
+<p>in the Ceylon</p>
+<p>for 1874 has a long</p>
+<p>Journal</p>
+<p>Asiatic</p>
+<p>Society's</p>
+<p>article&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-3">
+<p>Sugata' show that this cannot be the correct meaning of the word in this connection ; and we think he is right, though his discussion</p>
+<p>it does mean (evidently more than a simple span) seems as to what</p>
+<p>The older Ceylon commentators to lead to no certain conclusion.</p>
+<p>as being equal to one and a half carpenter's take</p>
+<p>the expression</p>
+<p>cubit' (Sinhalese Wadu-riyana) being two cubits, a 'carpenter's&#160;<a class="footnote-backref" href="#fnref:p52-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-4">
+<p>the Buddha's span ordinary</p>
+<p>cubits, so&#160;<a class="footnote-backref" href="#fnref:p52-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-5">
+<p>(as they translate</p>
+<p>that would be four feet and a half!</p>
+<p>But the Bhikkhus</p>
+<p>of the</p>
+<p>present day in Ceylon take</p>
+<p>it to be equal to the length</p>
+<p>of the supposed foot-print of the Buddha on Adam's Peak;</p>
+<p>that</p>
+<p>is, four ordinary cubits, or</p>
+<p>See Dickson's note</p>
+<p>; and compare Nissaggiya</p>
+<p>six</p>
+<p>feet. 15, and Pa&amp;ttiya 87-92. There</p>
+<p>is no comment on the phrase</p>
+<p>in the Old Commentary if the word Sugata meant 'the Budwhich especially curious span, when that work was the Buddha's dha's/ that say, composed.&#160;<a class="footnote-backref" href="#fnref:p52-5" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>That</p>
+<p>creatures (birds, ants, and so on) by</p>
+<p>is, either</p>
+<p>living</p>
+<p>See the</p>
+<p>or to the future resident after it is built. clearing the site old commentator's note on Sarambha at Minayeff, p. 71.</p>
+<p>for a cart drawn by a yoke of oxen to pass round&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>Sufficient it/ according to the old commentator.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-3">
+<p>Mahallaka.</p>
+<p>Compare -/Tullavagga VI, n,&#160;<a class="footnote-backref" href="#fnref:p53-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-4">
+<p>In the text read, of course, Bhikkhu, not Bhikkhu. I. e. to throw off the robes, to leave the Order.&#160;<a class="footnote-backref" href="#fnref:p53-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Persist</p>
+<p>matter</p>
+<p>not</p>
+<p>attention</p>
+<p>calling&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>Be, Sir, at one with</p>
+<p>to cause calculated</p>
+<p>division the community, for the community, being</p>
+<p>unity, in harmony, without dispute, dwells pleasantly under&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-3">
+<p>Do saw was probably meant here to</p>
+<p>refer to the do so</p>
+<p>at the beginning of the rule.&#160;<a class="footnote-backref" href="#fnref:p54-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-4">
+<p>For instance, the Bhikkhu has seen that A, who</p>
+<p>is a Khattiya,</p>
+<p>He says has committed some</p>
+<p>either that he has seen a</p>
+<p>offence. Khattiya commit</p>
+<p>offence, and</p>
+<p>harasses an</p>
+<p>innocent</p>
+<p>thus</p>
+<p>that</p>
+<p>that A</p>
+<p>committed person;</p>
+<p>or he</p>
+<p>has</p>
+<p>a Paragika</p>
+<p>says</p>
+<p>offence, whereas the offence is of a lesser nature. For ^aveyyan in the text read Mveyyan.&#160;<a class="footnote-backref" href="#fnref:p54-4" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-5">
+<p>Sawgha;</p>
+<p>that is, the company of the Brethren dwelling in one place, or in one district.&#160;<a class="footnote-backref" href="#fnref:p54-5" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Ekuddeso;</p>
+<p>authority of the</p>
+<p>that</p>
+<p>is, the</p>
+<p>rules</p>
+<p>recited</p>
+<p>in the Patimokkha.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>Samanubhasitabbo. We think&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-3">
+<p>admonish ' is not too strong a rendering of this term ; and not inconsistent with the</p>
+<p>equality of the fraternity,. as the admonition comes from the united body. The preposition sam need not imply a Sawghakamma, which appears to have been necessary only after the Sa^ghadisesa offence had</p>
+<p>We occasionally render the word by been completed.&#160;<a class="footnote-backref" href="#fnref:p55-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-4">
+<p>adjure.'&#160;<a class="footnote-backref" href="#fnref:p55-4" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Dubba/fcois not&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>unruly,' as Dickson</p>
+<p>has, following Childers, who</p>
+<p>It means&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-3">
+<p>abusive, unruly, violent/</p>
+<p>rather&#160;<a class="footnote-backref" href="#fnref:p56-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-4">
+<p>difficult to</p>
+<p>gives</p>
+<p>Compare £ataka I, 151, 152. reason with, averse to instruction/&#160;<a class="footnote-backref" href="#fnref:p56-4" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-5">
+<p>Sahadhammika/ft, which</p>
+<p>adverbial; and where</p>
+<p>here</p>
+<p>the Dhamma refers to the Rules, as</p>
+<p>is pointed out in the Introduction.&#160;<a class="footnote-backref" href="#fnref:p56-5" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-6">
+<p>Uddesa-pariyapannesu;</p>
+<p>uddesa being here</p>
+<p>practically the same as Patimokkha.&#160;<a class="footnote-backref" href="#fnref:p56-6" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-7">
+<p>Parisa,</p>
+<p>the adherents/</p>
+<p>'the</p>
+<p>the</p>
+<p>referring</p>
+<p>retinue,</p>
+<p>followers, here to the Sawgha only.&#160;<a class="footnote-backref" href="#fnref:p56-7" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-8">
+<p>In the text read vu/Mapanena.&#160;<a class="footnote-backref" href="#fnref:p56-8" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>On the use of Pabb^eti in this sense comp. the 2nd Par.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>of which/</p>
+<p>Literally, after yavatatiyaka.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>On the regulations respecting Pariv as a (Probation), see iSTullavagga II, 1-3.&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-3">
+<p>On the regulations respecting Manatta (Penance), see -Ziullavagga II, 6-8.&#160;<a class="footnote-backref" href="#fnref:p58-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>The whole of the</p>
+<p>of the Patimokkha,</p>
+<p>portion</p>
+<p>following</p>
+<p>the Old Commentary on</p>
+<p>in the Vibhahga, gether with</p>
+<p>recurs Book</p>
+<p>III.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>Ala^zkammaniye, an expression found only in this passage. The Vibhanga interprets</p>
+<p>it as above (Aniyata I,&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-3">
+<p>The 2nd SawgMdisesa.&#160;<a class="footnote-backref" href="#fnref:p60-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-4">
+<p>The 1st Paragika.&#160;<a class="footnote-backref" href="#fnref:p60-4" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-5">
+<p>Pa&amp;ttiya 44, 45; and compare also 7, 27.&#160;<a class="footnote-backref" href="#fnref:p60-5" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-6">
+<p>Compare the 3rd Sawghadisesa, and probably the 4th is also referred&#160;<a class="footnote-backref" href="#fnref:p60-6" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>The following Rules, most of which have long ago fallen into abeyance, depend in great measure upon communistic customs of the ancient Fraternity, which are now somewhat difficult to under-</p>
+<p>The following explanation of this rule, and more especially stand. of the first few words of it, is therefore submitted with diffidence. the end of the Vassa period (see below, Mahavagga, Books III and VII) the Sa/rcgha, or community of brethren in any place, was accustomed to give over to some one of the Bhikkhus such store ofrobes (KaMina-dussa) as</p>
+<p>it possessed; and</p>
+<p>it should here be observed that no Bhikkhu had a separate personal ownership over his robes, though nominally given to him for his own use, and really his own subject to the rules,</p>
+<p>they were, technically speaking, the property of the whole</p>
+<p>Sangria (that</p>
+<p>is, here, of the Order as a whole, not of the community residing together at that place). The Bhikkhu above referred to then spread the store of robes out to dry (suriye</p>
+<p>and attharati);</p>
+<p>the wants of any</p>
+<p>afterwards</p>
+<p>satisfied out of brother whose robes, through the dampness of the season or other causes, had become</p>
+<p>Meanwhile, each of the Bhikkhus</p>
+<p>spoiled.</p>
+<p>to wear something— it being one of the had,</p>
+<p>of course,</p>
+<p>points most frequently insisted upon that a Bhikkhu should be</p>
+<p>decently clad, in direct contradiction to certain then popular views as to the sanctity of nakedness— but, during the</p>
+<p>interval, some of the</p>
+<p>rules about the robes were temporarily relaxed. Now the Mahavagga (VII,</p>
+<p>i, 7) gives eight reasons by which the Ka/&#36;ina</p>
+<p>license would</p>
+<p>extinguished</p>
+<p>any one</p>
+<p>for</p>
+<p>particular Bhikkhu alone—as</p>
+<p>it would be</p>
+<p>for the community at</p>
+<p>that place&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>ten days,' the Sutta Vibhahga has the following story.</p>
+<p>He wants to Ananda, after the Ka/^inuddhara, has a spare</p>
+<p>robe.</p>
+<p>but the latter is in Saketa, and is not expected give</p>
+<p>it to Sariputta; back</p>
+<p>the Buddha, to meet such</p>
+<p>the</p>
+<p>ninth</p>
+<p>tenth</p>
+<p>day.</p>
+<p>till cases, establishes the rule that the spare robe may be kept up to the tenth</p>
+<p>day. The words&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>a Pa/£ittiya offence</p>
+<p>involving forfeiture/ repeated at the end of each of the Nissaggiyas, are intended to mean that that offence involves,</p>
+<p>firstly, all that a Pa&amp;ttiya involves</p>
+<p>; and secondly, forfeiture.&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-3">
+<p>To this Rule there is the following story in the Sutta Vibhanga. Certain Bhikkhus</p>
+<p>left their robes in charge of the other Bhikkhus, The robes, being laid by for a long time, and went on a journey. The Buddha thereupon became forbad a Bhikkhu, under spoilt. in this Rule, to separate himself from his the circumstances stated robes (ti-^ivara). As regards the permission we have the story that a sick Bhikkhu invited home that his friends might nurse him. was answers,&#160;<a class="footnote-backref" href="#fnref:p63-3" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>The Blessed One has forbidden us to separate ourselves from our</p>
+<p>in my robes.'</p>
+<p>I am sick, and unable</p>
+<p>Then the robes.</p>
+<p>travel Blessed One allows a sick brother to obtain leave to dispense with</p>
+<p>Rule. the&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-2">
+<p>an old robe,' which the Vibhahga (Nissaggiya IV, 2, 1)</p>
+<p>Literally, explains as one that has been once worn.&#160;<a class="footnote-backref" href="#fnref:p64-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-3">
+<p>And so, frequently, below.&#160;<a class="footnote-backref" href="#fnref:p64-3" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-4">
+<p>Compare the 17th Nissaggiya.&#160;<a class="footnote-backref" href="#fnref:p64-4" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-5">
+<p>Householder is here gahapati;</p>
+<p>is, pater familias.</p>
+<p>See</p>
+<p>that Rh. D.'s note on Maha-sudassana Sutta I, 41.&#160;<a class="footnote-backref" href="#fnref:p64-5" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>One MS.</p>
+<p>of the Tibhanga</p>
+<p>reads abhiha/u/ra;</p>
+<p>but another</p>
+<p>while the Samanta-Pasadika</p>
+<p>abhiha//&#36;u#z, as does Minayeff; reads</p>
+<p>The makes</p>
+<p>it equal to abhiharitu^.</p>
+<p>right reading</p>
+<p>is probably</p>
+<p>In any case, the unusual form and grammatical abhiha/Z^u/^. construction throw some doubt on the exact meaning of the phrase. The Samanta-Pasadika, which explains it philologically as just mentioned, goes on</p>
+<p>in the next words</p>
+<p>explain</p>
+<p>syntactically</p>
+<p>of pavareyya, and abhiharitva, which</p>
+<p>the</p>
+<p>subject</p>
+<p>refers states could be done</p>
+<p>either actually, or by words.</p>
+<p>Dickson's</p>
+<p>ren-&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>arrange</p>
+<p>to supply him/ does not</p>
+<p>accurately convey dering,</p>
+<p>the force of pavareyya; but the right rendering may be 'should offer</p>
+<p>for him</p>
+<p>chose) from (amongst the</p>
+<p>(whatever</p>
+<p>bring</p>
+<p>forth material for) many robes/</p>
+<p>The only possible alternative is&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-3">
+<p>should make him an</p>
+<p>offer to take whatever he chose from amongst the material for many robes/</p>
+<p>Compare the 34th Pa&amp;ttiya. Santar-uttara-paramaTft</p>
+<p>is meant, according to the Vibhahga,&#160;<a class="footnote-backref" href="#fnref:p65-3" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-4">
+<p>to the extent of one inner, and one outer robe ;' but we to imply preserve the ambiguity of the text.&#160;<a class="footnote-backref" href="#fnref:p65-4" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>Both</p>
+<p>Childers have gone too Dickson and</p>
+<p>in rendering</p>
+<p>far&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>purchase/</p>
+<p>The Samanta-Pasadika (Minayeff, 78) £etapetva by it by parivattetva.</p>
+<p>So Rh. D., 'Ancient Coins and explains Measures of Ceylon,' p. text read KqI a pan am (compare Ka^ayana,</p>
+<p>p. 322 the&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-3">
+<p>money ;'</p>
+<p>and</p>
+<p>it should not be rendered Senart's edition);</p>
+<p>see</p>
+<p>The 'Robe-fund' consisted of things for barter. Rh. D., loc.</p>
+<p>cit. In the text the va after amlatakassa should be omitted.&#160;<a class="footnote-backref" href="#fnref:p66-3" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>This word of address</p>
+<p>is most noteworthy</p>
+<p>standing</p>
+<p>quite</p>
+<p>It must be meant as an address by</p>
+<p>the Patimokkha. isolated the Buddha himself to the Brethren</p>
+<p>it were the</p>
+<p>address of</p>
+<p>for,</p>
+<p>expression used would the Bhikkhu</p>
+<p>reciting the Patimokkha, the necessarily be ayasmanto, as in the closing words of each chapter,</p>
+<p>That</p>
+<p>it should have been or other words to that effect.</p>
+<p>left in</p>
+<p>faithfulness with which the Patimokkha has a striking proof of the</p>
+<p>it a survival of some form of words older even been preserved. than the Patimokkha ?</p>
+<p>it merely an ancient blunder ?</p>
+<p>or is&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>The arama is, literally, the grove or pleasure-ground in which</p>
+<p>but it had probably before this already the monks' residence stood; come to include the residence, or vihara,</p>
+<p>itself.&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-3">
+<p>In</p>
+<p>text read /fcodayamano, sarayamano;</p>
+<p>medial</p>
+<p>the</p>
+<p>the participle with</p>
+<p>often.</p>
+<p>active</p>
+<p>sense,&#160;<a class="footnote-backref" href="#fnref:p67-3" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>Robe-section/</p>
+<p>the</p>
+<p>Whatsoever Bhikkhu</p>
+<p>have</p>
+<p>rug</p>
+<p>shall</p>
+<p>it—that mat made with silk in</p>
+<p>is a Pa/£ittiya offence involving forfeiture 3&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>In the text read ^^akkhattuparama^.</p>
+<p>This silent standing is the only mode of asking for food permitted to a Bhikkhu.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-3">
+<p>Both</p>
+<p>here, and</p>
+<p>in the Conclusion of the</p>
+<p>Sa/rcghadisesa, and further below</p>
+<p>22nd</p>
+<p>Nissaggiya, where</p>
+<p>the same</p>
+<p>the</p>
+<p>phrase occurs, Mr. Dickson takes</p>
+<p>it to mean,&#160;<a class="footnote-backref" href="#fnref:p68-3" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-4">
+<p>This is the way to Nirvana.' We are unable to see any foundation for such a rendering.&#160;<a class="footnote-backref" href="#fnref:p68-4" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-5">
+<p>The following</p>
+<p>rules were for</p>
+<p>use</p>
+<p>in a</p>
+<p>climate, and</p>
+<p>tropical</p>
+<p>to bed refer not</p>
+<p>coverings, but</p>
+<p>materials spread over a hard</p>
+<p>The word&#160;<a class="footnote-backref" href="#fnref:p68-5" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-6">
+<p>rug</p>
+<p>couch.</p>
+<p>a more seat</p>
+<p>translated</p>
+<p>mat'</p>
+<p>£ a thing spread;' but general term, meaning</p>
+<p>is no</p>
+<p>there</p>
+<p>corres-&#160;<a class="footnote-backref" href="#fnref:p68-6" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>The Sutta Vibhahga says that ka/aka</p>
+<p>is of two</p>
+<p>kinds, either ^•atiy a ka/aka or ra^ana-ka/aka</p>
+<p>is, that the wool is either</p>
+<p>that</p>
+<p>Elaka</p>
+<p>dyed</p>
+<p>of that</p>
+<p>goat, not naturally</p>
+<p>black,</p>
+<p>colour. sheep.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>This</p>
+<p>deliberately chosen</p>
+<p>as an ugly mixture, which would</p>
+<p>value of the rug, by making lessen the commercial</p>
+<p>it unfashionable.&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-3">
+<p>Regarding</p>
+<p>this permission the Vibhahga</p>
+<p>gives</p>
+<p>the</p>
+<p>following</p>
+<p>A sick monk was asked by</p>
+<p>to come home, story.</p>
+<p>his</p>
+<p>relatives</p>
+<p>He answered that they might nurse him.</p>
+<p>that he was too</p>
+<p>ill to carry his rug, could not get on without one, and could not have a new one made within six years.</p>
+<p>Then the Blessed One established this exception to the general Rule.&#160;<a class="footnote-backref" href="#fnref:p69-3" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-4">
+<p>See the note on the 6th Sawghadisesa.&#160;<a class="footnote-backref" href="#fnref:p69-4" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Addhana-magga-pa/ipanno;</p>
+<p>which</p>
+<p>Kafikha</p>
+<p>the</p>
+<p>Vitaram (Minayeff,</p>
+<p>as being on</p>
+<p>a long</p>
+<p>explains</p>
+<p>road,</p>
+<p>called</p>
+<p>p. 80) addhana (high-road).</p>
+<p>But one may be on a high-road without going a long journey.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>Yo^anas;</p>
+<p>a yo^ana being a</p>
+<p>trifle under</p>
+<p>See</p>
+<p>eight miles. Rh. D., 'Ancient Coins and Measures' &amp;c, pp. 16, 17.&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-3">
+<p>Compare the 4th Nissaggiya.&#160;<a class="footnote-backref" href="#fnref:p70-3" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-4">
+<p>Upanikkhitta^ va sadiyeyya; which cannot possibly mean&#160;<a class="footnote-backref" href="#fnref:p70-4" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-5">
+<p>if he thinks to appropriate money entrusted to him/ as Mr. Dick-</p>
+<p>See Rh. D.,&#160;<a class="footnote-backref" href="#fnref:p70-5" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-6">
+<p>Ancient Coins son translates. The method of procedure on a breach of this</p>
+<p>or of the</p>
+<p>rule,</p>
+<p>is thus described in the Vibhanga. The guilty Bhikkhu has to next, give up the gold or silver to the community (Sawgha, not here, as elsewhere in sentences concerning forfeiture, 'or to a ga^a or to a puggala'). Then when an aramika or an upasaka comes,</p>
+<p>it is</p>
+<p>it for the Sangria ; and to be given to him, to buy ghee or oil with whatever is bought is the common property of all the Sawgha, save</p>
+<p>Should the layman object</p>
+<p>to undertake the</p>
+<p>guilty Bhikkhu. the&#160;<a class="footnote-backref" href="#fnref:p70-6" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Suppavayita^, literally, 'well woven</p>
+<p>forth/</p>
+<p>follow the Samanta-Pasadika</p>
+<p>explanation of this</p>
+<p>word, but with con-</p>
+<p>its</p>
+<p>Compare the relation between</p>
+<p>Sanskrit ota siderable</p>
+<p>hesitation. and prota; and between English 'web' and 'woof.'&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>In the text read Eva^ ka so bhikkhu.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>Anupada^g-eyya</p>
+<p>Da^g-ama would</p>
+<p>a double</p>
+<p>potential.</p>
+<p>Sanskrit dadyama; and to that a second potential terequal mination has been added.&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-3">
+<p>The expression in the Pali&#160;<a class="footnote-backref" href="#fnref:p73-3" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-4">
+<p>should a</p>
+<p>special robe</p>
+<p>literally come</p>
+<p>; where 'special robe'</p>
+<p>a/£#eka-/£iva-</p>
+<p>a Bhikkhu,' &amp;c.</p>
+<p>the Samanta-Pasadika</p>
+<p>(Minayeff, 83)</p>
+<p>as equal ra#z, explained</p>
+<p>says, 'If a man wants to</p>
+<p>The Vibhahga to a/£Myika-kivara7;z. join the army or to emigrate, or if a man has fallen sick, or a woman is with child, or an unbeliever has come to believe, or a believer is edified (pasado uppanno</p>
+<p>a one</p>
+<p>if such</p>
+<p>send a</p>
+<p>hoti);</p>
+<p>then,</p>
+<p>their reverences come</p>
+<p>saying, "Let messenger</p>
+<p>the Bhikkhus,</p>
+<p>gift for the rainy season " (vassavasikazrc</p>
+<p>perhither, I will give a haps, " such a gift as the laity are wont to give to the Bhikkhus who have spent the vassa among them") —that is an a&amp;£eka-£ivaraw'</p>
+<p>A/£#aya is an immediate, threatening, danger (Minayeff, 82, 83).</p>
+<p>c donatio mortis causa.'&#160;<a class="footnote-backref" href="#fnref:p73-4" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-5">
+<p>Special robe compare the expression</p>
+<p>; but we have chosen no doubt, an inadequate rendering</p>
+<p>it in refer-</p>
+<p>under which</p>
+<p>circumstances</p>
+<p>the</p>
+<p>donation ence</p>
+<p>the</p>
+<p>special</p>
+<p>Compare made, and</p>
+<p>the 85th</p>
+<p>default of a</p>
+<p>better</p>
+<p>translation. Pa&amp;ttiya. The Kattika-temasi-pu^ama</p>
+<p>is, according to the Vibhahga (Minayeff, p. 82), the close of the Pavara/za, the ceremony at the end of Vassa (see below, Book IV).</p>
+<p>The The robe time</p>
+<p>the time when the robes were</p>
+<p>settled.&#160;<a class="footnote-backref" href="#fnref:p73-5" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-6">
+<p>Robe time</p>
+<p>is, if the robes have not been</p>
+<p>laid out Vibhahga says,</p>
+<p>division of the Pati-</p>
+<p>the note to dry (see</p>
+<p>the</p>
+<p>first rule</p>
+<p>in this</p>
+<p>last month mokkha),</p>
+<p>of the</p>
+<p>if they have,</p>
+<p>the</p>
+<p>rains;</p>
+<p>five months/&#160;<a class="footnote-backref" href="#fnref:p73-6" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>This</p>
+<p>date from that mentioned in the</p>
+<p>is a different</p>
+<p>last</p>
+<p>rule,</p>
+<p>The Vibhahga explains and one month</p>
+<p>date here</p>
+<p>the</p>
+<p>later. Kattika-Mtumasini, whereas the date</p>
+<p>in Rule 28</p>
+<p>is temasin?, and is called by the Samanta-Pasadika (Minayeff, p. 82) paMamakattika-puTZT/ama. The same distinction is evident, from Mahavagga IV, 14, 7-1 1,</p>
+<p>the Saturn a sin i.</p>
+<p>But how both these between Pavara^a and full moons came to be called Kattika is not clear.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>That</p>
+<p>Compare the Sanskrit terms&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-2">
+<p>requiring repentance/ Prayaj^ittika and Praya^ittiya. Literally, 'one who has not received the upasampada/&#160;<a class="footnote-backref" href="#fnref:p76-2" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-3">
+<p>Anupasampanna^</p>
+<p>padaso dhammaw</p>
+<p>va^eyya.</p>
+<p>This is directed against a wrong method of teaching the Dhamma rule</p>
+<p>See the extracts from the Old Commentary, and to a Sama^era.</p>
+<p>given by Minayeff on</p>
+<p>Read from</p>
+<p>the Samanta-Pasadika,</p>
+<p>p. 84.</p>
+<p>for asapenti; and then go however in the second line osapenti anvakkhara/ft nama, mpam ani^an</p>
+<p>ti vu^amano ruppan opateti : anuvya^ana^ nama, mpam aniMan</p>
+<p>ti vu^amano vedana ani^a</p>
+<p>ti saddaw ni/£/£Mreti, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p76-3" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-4">
+<p>For the text read matugamena.&#160;<a class="footnote-backref" href="#fnref:p76-4" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>Vm^u.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-2">
+<p>a man able to understand what</p>
+<p>The Vibhanga says, is well said, and what is wrongly said ; what is wicked, and what is</p>
+<p>Compare the use of vi^muta at Gataka not wicked/</p>
+<p>I, 231.&#160;<a class="footnote-backref" href="#fnref:p77-2" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-3">
+<p>To do</p>
+<p>so when</p>
+<p>it was not</p>
+<p>case, would be a</p>
+<p>the</p>
+<p>Para^ika. See the 4th Para^ika, and our note there on the meaning of utta-</p>
+<p>The 'even' here means rimanussa-dhammazra.</p>
+<p>that the</p>
+<p>truth of the averment makes no excuse for&#160;<a class="footnote-backref" href="#fnref:p77-3" title="Jump back to footnote 115 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-4">
+<p>Because doing so might bring some living thing into danger.&#160;<a class="footnote-backref" href="#fnref:p77-4" title="Jump back to footnote 116 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-5">
+<p>Vihesake;</p>
+<p>which must be understood</p>
+<p>as being done formal meeting of the Sa/^gha during an official enquiry.&#160;<a class="footnote-backref" href="#fnref:p77-5" title="Jump back to footnote 117 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-6">
+<p>The words in parentheses are supplied from the explanations in the Vibhanga.&#160;<a class="footnote-backref" href="#fnref:p77-6" title="Jump back to footnote 118 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Kokkkam,</p>
+<p>The</p>
+<p>the meaning of which</p>
+<p>is not</p>
+<p>quite</p>
+<p>clear. Vibhanga says there are four kinds, made of bark, of usira roots, ofmuw^a</p>
+<p>grass, and of bulrushes.</p>
+<p>apparently therefore of wickerwork.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 119 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>That</p>
+<p>the Vibhanga, the rule does not</p>
+<p>is, according</p>
+<p>apply</p>
+<p>suffering from the heat, or the</p>
+<p>cold ; and to an invalid, or to one so on.&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 120 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-3">
+<p>Because if he does so, he might unwittingly upset the furniture,&#160;<a class="footnote-backref" href="#fnref:p78-3" title="Jump back to footnote 121 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>In the</p>
+<p>text read dvittiM/£adanassa:</p>
+<p>Mite</p>
+<p>This</p>
+<p>rule, directed against</p>
+<p>too</p>
+<p>luxury</p>
+<p>great</p>
+<p>the</p>
+<p>matter</p>
+<p>of a</p>
+<p>perfectly</p>
+<p>is somewhat finished dwelling,</p>
+<p>owing</p>
+<p>our want</p>
+<p>obscure,</p>
+<p>the mode information</p>
+<p>in which such</p>
+<p>dwellings should be put</p>
+<p>probably</p>
+<p>refers</p>
+<p>hut,</p>
+<p>one, of</p>
+<p>albeit</p>
+<p>large and daub</p>
+<p>(kudda:</p>
+<p>comp. Rh.</p>
+<p>D.'s note on</p>
+<p>the Mahawattel</p>
+<p>The Samanta-Pasadika divides dvaraparinibbana Sutta V, 41). kosa into dvara-okasa, and quotes</p>
+<p>estimates from</p>
+<p>various</p>
+<p>the old Sinhalese commentaries as to the proper extent of this space (see Minayeff, p. 87).&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 122 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>Ovadeyya;</p>
+<p>eight Garu-</p>
+<p>is, shall preach</p>
+<p>to them</p>
+<p>that</p>
+<p>the dhamma.</p>
+<p>these</p>
+<p>passages mentioned</p>
+<p>see the</p>
+<p>the Index appended to the</p>
+<p>text of the iTullavagga; and on the ovada see ^ullavagga X,</p>
+<p>The mode of procedure</p>
+<p>2, and</p>
+<p>following.</p>
+<p>&lt; The Bhikkhu asks the laid down</p>
+<p>in the Vibhanga</p>
+<p>follows Bhikkhuni's, "Are</p>
+<p>you</p>
+<p>sisters, and</p>
+<p>none</p>
+<p>present,</p>
+<p>all</p>
+<p>raise</p>
+<p>is, are you samagga) ?"</p>
+<p>If they say, " That is so, objections (that he asks, "Are the eight Garu-dhamma being kept up?" Sir!" say, "They are, Sir !" he If they</p>
+<p>say, "That, sisters, is the</p>
+<p>If they say, « They are exhortation</p>
+<p>I " and so</p>
+<p>deliver it to them. all through them, saying, " A sister who&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 123 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>" he should go not,</p>
+<p>Sir has been received</p>
+<p>the higher grade even one hundred years,</p>
+<p>into &amp;c. (and so on to the end of the Garu-dhamma)." 'If he preach any other Dhamma to those who</p>
+<p>say, "We,</p>
+<p>Sir,</p>
+<p>all present, and none raise objections</p>
+<p>guilty of a Dukare</p>
+<p>eight Garu-dhamma to those who say,</p>
+<p>If he preach</p>
+<p>the ka/a.</p>
+<p>ti, where vagga</p>
+<p>is not so!" (vagg' amh' ayya</p>
+<p>that</p>
+<p>Sir,</p>
+<p>of samagga), he is vyagra, the opposite</p>
+<p>guilty of a Dukka/a.</p>
+<p>eight Garu-dhamma If he preach another Dhamma, when</p>
+<p>the have not committed to their charge, he is guilty of a Dukka/a.'&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 124 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>Compare ^Tullavagga X,&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 125 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-3">
+<p>Amisa-hetu</p>
+<p>is, in order that the sisters may be induced</p>
+<p>; that to supply the preachers with food, medicine, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p80-3" title="Jump back to footnote 126 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>The introductory story in the Vibhanga</p>
+<p>is of a Bhikkhu born in Ra^-agaha, who</p>
+<p>went</p>
+<p>house, and</p>
+<p>meal was</p>
+<p>relative's</p>
+<p>A kulupika</p>
+<p>for him</p>
+<p>being</p>
+<p>prepared there</p>
+<p>his</p>
+<p>relatives.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 127 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>My friends, give the bhikkhuni then</p>
+<p>arrives, and</p>
+<p>gentle-</p>
+<p>says, man a meal</p>
+<p>Then the Bhikkhu was in doubt whether he ought</p>
+<p>it as being Bhikkhuni-paripa£itaz#. not to refuse&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 128 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-3">
+<p>Compare the Aniyata Dhamma.&#160;<a class="footnote-backref" href="#fnref:p81-3" title="Jump back to footnote 129 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-4">
+<p>Eko avasatha-pi^o bhung-itabbo.</p>
+<p>An avasatha</p>
+<p>is one&#160;<a class="footnote-backref" href="#fnref:p81-4" title="Jump back to footnote 130 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-5">
+<p>chaultries/ or public resting-places, which good Buddhists of those</p>
+<p>At some of were wont to put up in the villages or at cross roads.&#160;<a class="footnote-backref" href="#fnref:p81-5" title="Jump back to footnote 131 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>On</p>
+<p>rule compare jMlavagga VII,</p>
+<p>'In a body'</p>
+<p>this</p>
+<p>3, 13. means four or more Bhikkhus going together to the same house.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 132 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>Maha-samayo.</p>
+<p>The Vibhanga</p>
+<p>how, when vassa</p>
+<p>relates</p>
+<p>the Bhikkhus</p>
+<p>great numbers was</p>
+<p>repaired</p>
+<p>the</p>
+<p>over,</p>
+<p>visit</p>
+<p>On such occasions</p>
+<p>it was difficult or impossible for them Buddha. all, if they adhered to the strict rule, to obtain their meals.&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 133 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-3">
+<p>Samawa-bhatta-samayo.</p>
+<p>See the Vibhanga, and the</p>
+<p>l Samaras/ of manta-Pasadika, quoted by Minayeff,</p>
+<p>pp. 88, course, includes others besides Buddhists.&#160;<a class="footnote-backref" href="#fnref:p82-3" title="Jump back to footnote 134 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-4">
+<p>Parampara-bho^-ane</p>
+<p>and</p>
+<p>choosing</p>
+<p>picking</p>
+<p>that</p>
+<p>The with regard to</p>
+<p>or in regard</p>
+<p>food,</p>
+<p>different</p>
+<p>invitations.</p>
+<p>straight on</p>
+<p>whatever was Bhikkhus were</p>
+<p>and</p>
+<p>given,</p>
+<p>eat</p>
+<p>in which they were</p>
+<p>But accept invitations in the order</p>
+<p>received. a sick Bhikkhu might choose one morsel rather than another ; and Bhikkhus in health might accept an</p>
+<p>invitation to a house where robes are going to be given, or made, rather than to a house where</p>
+<p>The last exception was simply to guard only a meal was offered. against the stock of robes falling short (Bhikkhu</p>
+<p>. nadhivasenti £ivaraw parittaw uppa^ati, says the Vibhanga).&#160;<a class="footnote-backref" href="#fnref:p82-4" title="Jump back to footnote 135 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>In the text read dvittipattapura. The word</p>
+<p>sweetmeats, puva, includes</p>
+<p>all those sweetmeats</p>
+<p>for which</p>
+<p>it was then (as</p>
+<p>it is now) the custom to send as presents from one house to another at weddings, funerals, and such occasions. 'Cakes' (man t ha) refers</p>
+<p>rice-cakes, &amp;c, which were</p>
+<p>those</p>
+<p>Compare usually prepared</p>
+<p>for a journey.</p>
+<p>provision</p>
+<p>(jrataka I, 80.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 136 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>Should offer to take as much as he chose' is the phrase referred</p>
+<p>The Vibhariga above</p>
+<p>our</p>
+<p>note</p>
+<p>Nissaggiya.</p>
+<p>the</p>
+<p>7th</p>
+<p>yavataka/ra i^asi tavatakaw</p>
+<p>here, Abhiha/uztf pavareyya says ga^hahiti.&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 137 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-3">
+<p>Pavarito.</p>
+<p>The Vibhanga</p>
+<p>says, Pavarito nama asanas pa?lwayati bho^anaw pa?mayati hatthapase</p>
+<p>tkito abhiharati pa/ikkhepo&#160;<a class="footnote-backref" href="#fnref:p83-3" title="Jump back to footnote 138 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-4">
+<p>A seat for him is there, food is paimayati, which means, we think, there, (the host) standing near- him</p>
+<p>still makes invitation, but there takes place a refusal (of the proferred food)/&#160;<a class="footnote-backref" href="#fnref:p83-4" title="Jump back to footnote 139 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-5">
+<p>Khadeyya vd bhu^eyya&#160;<a class="footnote-backref" href="#fnref:p83-5" title="Jump back to footnote 140 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-6">
+<p>The&#160;<a class="footnote-backref" href="#fnref:p83-6" title="Jump back to footnote 141 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-7">
+<p>not</p>
+<p>case of a sick Bhikkhu.</p>
+<p>left over' refers only to the A Bhikkhu</p>
+<p>health, when he has once</p>
+<p>his meal, ought</p>
+<p>finished not to eat what he has left.&#160;<a class="footnote-backref" href="#fnref:p83-7" title="Jump back to footnote 142 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-8">
+<p>Khadaniyaw va bho^aniyaw va</p>
+<p>The former term is used of hard food, such</p>
+<p>biscuits, cakes, meats, fruits, &amp;c.</p>
+<p>the</p>
+<p>latter&#160;<a class="footnote-backref" href="#fnref:p83-8" title="Jump back to footnote 143 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Bhuttasmitfz</p>
+<p>pa/Httiya;</p>
+<p>offence</p>
+<p>is completed</p>
+<p>that</p>
+<p>the when the</p>
+<p>eating has taken place</p>
+<p>but</p>
+<p>is not a</p>
+<p>the</p>
+<p>offer alone</p>
+<p>the Vibhanga. Pa/£ittiya.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 144 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>After sun-turn.&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 145 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-3">
+<p>In the text read tani; madhu pha^itaw.&#160;<a class="footnote-backref" href="#fnref:p84-3" title="Jump back to footnote 146 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-4">
+<p>Dantapo/za;</p>
+<p>doubtless the same, perhaps an older expression for, the dantaka/Ma referred to in .STullavagga V, 31.</p>
+<p>It is a piece of fragrant root (cinnamon, betel, &amp;c.) about eight inches long.&#160;<a class="footnote-backref" href="#fnref:p84-4" title="Jump back to footnote 147 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>These</p>
+<p>non-Buddhist</p>
+<p>are</p>
+<p>the</p>
+<p>various</p>
+<p>teachers</p>
+<p>religious devotees, most of whom rejected the Vedas.</p>
+<p>The Paribba^akas were mostly, though not</p>
+<p>always, wandering</p>
+<p>logicians,</p>
+<p>willing maintain theses against</p>
+<p>all the world.</p>
+<p>Paribba^ika</p>
+<p>is merely the</p>
+<p>A^elaka, which</p>
+<p>naturally has no feminine of the last.</p>
+<p>feminine, were the naked ascetics. The sect now called Gains are divided into two classes, Svetambaras and Digambaras, the latter of which eat naked.</p>
+<p>They are known to be the successors of the school called Niga/zMas in the</p>
+<p>the NigawMas</p>
+<p>and</p>
+<p>certain whether</p>
+<p>Pi/akas;</p>
+<p>not Pali</p>
+<p>are</p>
+<p>It is probable that the Brahman ascetics, included in the A^elakas. the Vanaprasthas, were not included under the term Paribba- ^•akas; but our information on the exact meaning</p>
+<p>of these terms is, as yet, very imperfect.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 148 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-2">
+<p>That is merely to get rid of him, in order to gain any purpose</p>
+<p>The Vibhahga gives</p>
+<p>as examples</p>
+<p>the Bhikkhu of his own.</p>
+<p>that sees some valuable things, and wants to get them;</p>
+<p>or sees some woman, and wants to speak to her.&#160;<a class="footnote-backref" href="#fnref:p85-2" title="Jump back to footnote 149 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-3">
+<p>Sabho^-ane kule;</p>
+<p>the meaning of which</p>
+<p>is not quite</p>
+<p>clear.</p>
+<p>says, 'A sabho^ana kula The Old Commentary</p>
+<p>is one where is a husband and a wife and they both, husband and wife, there are not gone forth from, are not devoid of lust&#160;<a class="footnote-backref" href="#fnref:p85-3" title="Jump back to footnote 150 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>(Minayeff, p. 89,</p>
+<p>Then</p>
+<p>for anatikkanta read anikkhanta). under P.;</p>
+<p>but</p>
+<p>the Samanta-Pasadika, doubtless to</p>
+<p>justify this suggested</p>
+<p>implication,</p>
+<p>to saha ubhohi g-anehi (!); makes sabho^ana/tf equal</p>
+<p>or, in</p>
+<p>is the bhoga of a</p>
+<p>alternative, to sabhoga#z, since 'the wife the man</p>
+<p>to passion, and the husband the bhoga of a wife/</p>
+<p>still given The use</p>
+<p>of Bho^ana in any such</p>
+<p>is extremely forced, and</p>
+<p>sense was perhaps only suggested by the following</p>
+<p>but</p>
+<p>rules</p>
+<p>it is just possible we should translate,&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 151 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>a household</p>
+<p>still given to pleasure</p>
+<p>1), or 'fond of good food' (compare (compare ^ullavagga VIII, 5, Milinda Pa^ha 76). On anupakha^a compare the 16th Pa^ittiya.&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 152 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-3">
+<p>Compare the 30th Pa#ittiya, and the two Aniyata Dhamma.&#160;<a class="footnote-backref" href="#fnref:p86-3" title="Jump back to footnote 153 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-4">
+<p>The Vibhanga has the following stories in regard to these two</p>
+<p>Upananda</p>
+<p>him</p>
+<p>devoted</p>
+<p>and</p>
+<p>family particulars.</p>
+<p>invited</p>
+<p>attend on other another Bhikkhu.</p>
+<p>Before meal-time he went to</p>
+<p>The families (purebhattaw</p>
+<p>kulani</p>
+<p>payirupasati).</p>
+<p>people delayed</p>
+<p>Bhikkhu</p>
+<p>Upananda</p>
+<p>meal giving</p>
+<p>the</p>
+<p>other</p>
+<p>should</p>
+<p>his</p>
+<p>till</p>
+<p>He came</p>
+<p>and the other Bhikkhu was thereby disarrive.</p>
+<p>late comforted. The</p>
+<p>to Upananda</p>
+<p>sent him food</p>
+<p>family devoted</p>
+<p>use</p>
+<p>for</p>
+<p>his</p>
+<p>it was to be given to the saying</p>
+<p>Sa/rcgha, with special reference to</p>
+<p>He had gone for an alms to the village.</p>
+<p>The messengers him. delivered the food and the message, and asked where Upananda was.&#160;<a class="footnote-backref" href="#fnref:p86-4" title="Jump back to footnote 154 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>These are usually four—clothing, food, residence, and medicine.</p>
+<p>refers more</p>
+<p>especially to medicine, as appears from the This rule explanation in the Vibhanga.&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 155 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>On this rule compare the third section of the Magg^ima-Sila,&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 156 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>98). We follow the Vibhahga dhist Suttas from the Pali,' pp. 192, in the interpretation of the various terms.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 157 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>The Old Commentary (quoted by MinayerT, p. 90) distinguishes between sura and meraya by the former being derived from flour, water, &amp;c., and the latter from flowers, fruits, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 158 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-3">
+<p>Throwing water over one</p>
+<p>another, and chasing one</p>
+<p>another, were common amusements at the public and private bathing-places. Our [Skt.] read throughout hasa-dhamme.&#160;<a class="footnote-backref" href="#fnref:p88-3" title="Jump back to footnote 159 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-4">
+<p>Anadariye.</p>
+<p>is, according to the Vibhahga, paying no</p>
+<p>That</p>
+<p>is drawn by an upasampanna to the heed, when one's attention</p>
+<p>laid down (pawwatfact that this or that action</p>
+<p>against the rule</p>
+<p>But compare also iTullavagga VIII, 8, 1. taz«).&#160;<a class="footnote-backref" href="#fnref:p88-4" title="Jump back to footnote 160 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-5">
+<p>In the text read bhi^sapeyya.&#160;<a class="footnote-backref" href="#fnref:p88-5" title="Jump back to footnote 161 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-6">
+<p>H. O.'s MS. reads visibbanapekho.</p>
+<p>At Mahavaggal, 20, 15,</p>
+<p>of 'they warmed</p>
+<p>themselves/ visibbesuzra</p>
+<p>occurs</p>
+<p>the</p>
+<p>sense</p>
+<p>p. 47 of the Milinda Pawha reads aggi#z ^aletvd Trenckner visivetva; and at p. 102, sazrcsibbitavisibbitatta sakhana^.&#160;<a class="footnote-backref" href="#fnref:p88-6" title="Jump back to footnote 162 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>The Vibhanga</p>
+<p>the</p>
+<p>of these</p>
+<p>periods</p>
+<p>hot</p>
+<p>refers</p>
+<p>the</p>
+<p>first weather, and the second to the fever weather.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 163 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>In</p>
+<p>after ka/asamaw</p>
+<p>The</p>
+<p>the</p>
+<p>stop</p>
+<p>text</p>
+<p>insert</p>
+<p>full</p>
+<p>rule, according</p>
+<p>the Vibhanga, object</p>
+<p>enable</p>
+<p>this Bhikkhu</p>
+<p>it get lost by being mixed up</p>
+<p>trace</p>
+<p>his robe</p>
+<p>should</p>
+<p>Compare the 15th Nissaggiya. with others.&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 164 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-3">
+<p>The Vibhanga&#160;<a class="footnote-backref" href="#fnref:p89-3" title="Jump back to footnote 165 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-4">
+<p>There</p>
+<p>two ways</p>
+<p>of appointment</p>
+<p>says,</p>
+<p>are (in making</p>
+<p>over, vikappana), promising</p>
+<p>and</p>
+<p>the</p>
+<p>presence, promising in the absence (of the person to whom the appointment</p>
+<p>is by the words, " I make over</p>
+<p>Promise in the presence is made).</p>
+<p>such and</p>
+<p>one this robe</p>
+<p>you,</p>
+<p>such</p>
+<p>(then present)!" Promising in the absence is by the words, " I give this robe to you</p>
+<p>Then the person spoken for you to appoint (to some one else)."</p>
+<p>say, " Who to should</p>
+<p>is your</p>
+<p>friend, or intimate acquaintance ?&#160;<a class="footnote-backref" href="#fnref:p89-4" title="Jump back to footnote 166 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-5">
+<p>Such</p>
+<p>Then</p>
+<p>a one,</p>
+<p>or such a</p>
+<p>one."</p>
+<p>the other</p>
+<p>should</p>
+<p>say,</p>
+<p>Wear</p>
+<p>This</p>
+<p>this to them.</p>
+<p>it, or part with give</p>
+<p>their property. it, or do with</p>
+<p>it as you like These last are the formal words used on presenting a robe</p>
+<p>; and by their use the property in the robe</p>
+<p>is transferred.</p>
+<p>After that the original owner, in spite of the formal words, may not, according to our rule, continue to use the robe. On apa/£/£uddharaka/# see Childers, sub voce pa^/v'uddharo.&#160;<a class="footnote-backref" href="#fnref:p89-5" title="Jump back to footnote 167 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>In the text read su/Hghara/rc.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 168 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Compare the 79th Pa&amp;ttiya, and ATullavagga IV, 14 passim.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 169 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-3">
+<p>That is, a Para^ika, or a Sawghadisesa.&#160;<a class="footnote-backref" href="#fnref:p90-3" title="Jump back to footnote 170 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-4">
+<p>The upa^Mya</p>
+<p>a/£ariya, and</p>
+<p>guilty of a Pa&ttiya;</p>
+<p>the the ga^a, of a Dukka/a, says the Vibhanga.&#160;<a class="footnote-backref" href="#fnref:p90-4" title="Jump back to footnote 171 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Compare</p>
+<p>A caravan</p>
+<p>out with</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 172 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>th Pa&amp;ttiya.</p>
+<p>that</p>
+<p>sets intent to steal or rob on the way is meant.&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 173 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-3">
+<p>Compare the 27th and 28th Pa&amp;ttiyas.&#160;<a class="footnote-backref" href="#fnref:p91-3" title="Jump back to footnote 174 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-4">
+<p>These are specified in detail in Mahavagga II,&#160;<a class="footnote-backref" href="#fnref:p91-4" title="Jump back to footnote 175 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-5">
+<p>Pariyaya;</p>
+<p>fulness, extent, of illustration and explanation. Not</p>
+<p>Much of this pariyaya merely manner, or method, of statement. will be found in the various similes used in the ^ullavagga loc. cit.&#160;<a class="footnote-backref" href="#fnref:p91-5" title="Jump back to footnote 176 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-6">
+<p>In the text</p>
+<p>here, and in the corresponding clause of No. 70, read anekapariyayena avuso antarayika dhamma</p>
+<p>antarayika vutta bhagavat&amp;? as in iTullavagga I, 32.&#160;<a class="footnote-backref" href="#fnref:p91-6" title="Jump back to footnote 177 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>This</p>
+<p>sin, to a very</p>
+<p>is directed against</p>
+<p>delusion that</p>
+<p>rule</p>
+<p>the</p>
+<p>Compare</p>
+<p>its danger and holy man, loses</p>
+<p>the</p>
+<p>4th</p>
+<p>sinfulness.</p>
+<p>its</p>
+<p>and, on the method of procedure here laid down, Sa^ghadisesa;</p>
+<p>At iftillavagga</p>
+<p>I, 32 the 10th to the 13th Sa^ghadisesas.</p>
+<p>lust declared to be an antarayiko dhammo; and falsehood another</p>
+<p>The Samanta-Pasadika (quoted by Minaat Mahavagga yeff, p. 92) gives five divisions of these 'dangerous qualities.'&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 178 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>This the Vibhanga explains</p>
+<p>as holding Uposatha, orPavarazza, or a Sa^ghakamma with him.&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 179 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-3">
+<p>Ukkhitto anosarito, says</p>
+<p>Compare Maha-</p>
+<p>the Vibhanga. vagga IX, 4, 10, 11.&#160;<a class="footnote-backref" href="#fnref:p92-3" title="Jump back to footnote 180 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-4">
+<p>Sama^uddeso; which is explained by the Old Commentary</p>
+<p>Why, in the Patimokkha, now one and as equal to Sama^era. now the</p>
+<p>other expression should be</p>
+<p>is not</p>
+<p>the</p>
+<p>used,</p>
+<p>clear.</p>
+<p>usual form, but sama^uddeso</p>
+<p>Sama/zera</p>
+<p>is the</p>
+<p>texts later found also in a few passages.&#160;<a class="footnote-backref" href="#fnref:p92-4" title="Jump back to footnote 181 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Apadisitabbo.</p>
+<p>four Mahapadesa</p>
+<p>Compare</p>
+<p>the</p>
+<p>the Maha-parinibbana Sutta IV, 7-1 1.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 182 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>Compare the 5th Pa&amp;ttiya.&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 183 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-3">
+<p>In the text read £ara pi re;</p>
+<p>is, £ara api</p>
+<p>re, instead of</p>
+<p>that</p>
+<p>On vinassa compare Mahavagga I, 61, £ara pare.&#160;<a class="footnote-backref" href="#fnref:p93-3" title="Jump back to footnote 184 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-4">
+<p>Upalapeyya,</p>
+<p>Compare Mahavagga I, 59, and Maha-parinibbana</p>
+<p>5, and the passages quoted</p>
+<p>in Rh. D.'s version of</p>
+<p>Sutta</p>
+<p>The Old Commentary says,&#160;<a class="footnote-backref" href="#fnref:p93-4" title="Jump back to footnote 185 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-5">
+<p>Flatters him (talks the latter passage. him over, tassa upalapeti) by saying, " I will give you a bowl, or a robe, or hear you repeat, or answer your questions."&#160;<a class="footnote-backref" href="#fnref:p93-5" title="Jump back to footnote 186 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-6">
+<p>Upa//Mpeyya.</p>
+<p>The Old Commentary says, 'by providing him with chunam, or clay, or a tooth-cleanser, or water to wash his face with.' No doubt upa//Mpeti is used in the sense of showing such personal attentions to another, as the upa///&#36;aka did to the</p>
+<p>; and such services would very rightly come under this rule. Buddha</p>
+<p>often, the comment Yet here, as</p>
+<p>is rather a scholastic exegesis of the sentence, than a philologically exact explanation of the word.&#160;<a class="footnote-backref" href="#fnref:p93-6" title="Jump back to footnote 187 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-7">
+<p>This</p>
+<p>is taken from</p>
+<p>second, not, as</p>
+<p>all the other</p>
+<p>the</p>
+<p>title cases, from the first rule in the section.&#160;<a class="footnote-backref" href="#fnref:p93-7" title="Jump back to footnote 188 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>This</p>
+<p>the</p>
+<p>words), foolishness</p>
+<p>thee,</p>
+<p>loss&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 189 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>On this strange allocution see the note to the 10th Nissaggiya.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 190 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-3">
+<p>Khuddanukhuddakehi.</p>
+<p>Compare</p>
+<p>Maha-parinibbana</p>
+<p>the</p>
+<p>3, and the passages quoted there in Rh. D.'s note. Sutta VI,&#160;<a class="footnote-backref" href="#fnref:p94-3" title="Jump back to footnote 191 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-4">
+<p>In the text read viva/z/zake.&#160;<a class="footnote-backref" href="#fnref:p94-4" title="Jump back to footnote 192 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-5">
+<p>In the text read ko pana vado bhiyyo.&#160;<a class="footnote-backref" href="#fnref:p94-5" title="Jump back to footnote 193 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-6">
+<p>In the text read aw#d/*akena.&#160;<a class="footnote-backref" href="#fnref:p94-6" title="Jump back to footnote 194 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>Talasattika/ra</p>
+<p>The</p>
+<p>Old Commentary</p>
+<p>uggireyya.</p>
+<p>says, Kayaw va kayapa/ibaddha/72 va antamaso uppalapattaw pi u^areti. Compare avudhani uggiritva at (zataka</p>
+<p>I, 150.</p>
+<p>raise any formal objections so as to re-open the</p>
+<p>If he should&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 195 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>declaring question, that would</p>
+<p>fall under the 63rd Pa&amp;ttiya. one's consent' in this and the following rule, see below, Mahavagga</p>
+<p>The whole rule, as well as on No. 63, is repeatedly referred II, 23. to in iTullavagga IV, 14.&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 196 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Samaggena sa^ghena.</p>
+<p>See the note to the 21st Pa&amp;ttiya.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 197 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>Indakhila, the word translated&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 198 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-3">
+<p>threshold/ is explained in the Old Commentary by sayani-ghara,&#160;<a class="footnote-backref" href="#fnref:p96-3" title="Jump back to footnote 199 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-4">
+<p>sleeping chamber;' but this</p>
+<p>Compare the note above on is rather a didactic gloss on the rule.&#160;<a class="footnote-backref" href="#fnref:p96-4" title="Jump back to footnote 200 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-5">
+<p>when the queen has not gone in'</p>
+<p>The phrase the 43rd Pa&amp;ttiya.</p>
+<p>H. O/s MS. of the Vibhahga is somewhat</p>
+<p>doubtful.</p>
+<p>reads MinayefT does) aniggata-ratanake, instead of Dickson's aniha-</p>
+<p>The former ta-ratanake.</p>
+<p>is the better reading;</p>
+<p>is impos-</p>
+<p>nihata</p>
+<p>it must be either nihata or niha/a.</p>
+<p>But ratanaka, though sible,</p>
+<p>is one of the seven Ratanas the queen</p>
+<p>of a king,</p>
+<p>is not found</p>
+<p>a queen elsewhere used</p>
+<p>the use of ra^ake, too,</p>
+<p>absolutely</p>
+<p>for immediately</p>
+<p>after rafmo,</p>
+<p>instead of r a wile or</p>
+<p>rag-ini,</p>
+<p>is curious. A possible</p>
+<p>alternative rendering would</p>
+<p>be 'when</p>
+<p>the</p>
+<p>court</p>
+<p>has not departed, and the</p>
+<p>but we prefer on</p>
+<p>regalia not</p>
+<p>laid aside:'&#160;<a class="footnote-backref" href="#fnref:p96-5" title="Jump back to footnote 201 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>Ratanasammataw;</p>
+<p>is, a thing made of one</p>
+<p>of those</p>
+<p>that substances ranked with gems, such as jade, coral, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 202 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>Vikale;</p>
+<p>is, says the Old Commentary, from sun-turn</p>
+<p>that one day</p>
+<p>till sun-rise in the next.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 203 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-3">
+<p>Santas bhikkhu^.</p>
+<p>If one is not present, he may go with-</p>
+<p>The</p>
+<p>Old Commentary</p>
+<p>gives no</p>
+<p>of being</p>
+<p>such</p>
+<p>definition out. present, as Mr. Dickson has supplied.&#160;<a class="footnote-backref" href="#fnref:p97-3" title="Jump back to footnote 204 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-4">
+<p>AMayika.</p>
+<p>Compare the note on the 28th Nissaggiya.&#160;<a class="footnote-backref" href="#fnref:p97-4" title="Jump back to footnote 205 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-5">
+<p>Sugatangulena.</p>
+<p>See the note on the 6th Sawghadisesa.&#160;<a class="footnote-backref" href="#fnref:p97-5" title="Jump back to footnote 206 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-6">
+<p>A/ani.</p>
+<p>There</p>
+<p>is no</p>
+<p>explanation of this</p>
+<p>term, either</p>
+<p>the Old Commentary, or in the Samanta-Pasadika.&#160;<a class="footnote-backref" href="#fnref:p97-6" title="Jump back to footnote 207 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Tula #z</p>
+<p>Commentary</p>
+<p>which</p>
+<p>Old</p>
+<p>the</p>
+<p>expands</p>
+<p>into</p>
+<p>three</p>
+<p>tul&amp;m from a tree, tula^ from a creeper, and tulaw from kinds a young fowl.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 208 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>When a Bhikkhu had</p>
+<p>or running</p>
+<p>or any such</p>
+<p>boil,</p>
+<p>sore, disease, the use of an itch-cloth (so called from the</p>
+<p>first in the list</p>
+<p>laid down in Mah&amp;vagga of skin complaints</p>
+<p>there mentioned) is VIII,&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 209 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-3">
+<p>On the doubtful meaning of Sugata, see the note above on&#160;<a class="footnote-backref" href="#fnref:p98-3" title="Jump back to footnote 210 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>Antaragharaw pavi//M;</p>
+<p>during her alms-visit</p>
+<p>that</p>
+<p>Compare the 3rd Sekhiya; Mahavagga</p>
+<p>I, 23, 3; and the village. Zullavagga VIII, which the Vibhafiga explains where a household grown faith, but poor in goods; rich is given away to the Order, though the whatever they get family may be some days in want of it. Compare what is said of Anatha- (9ataka (Gataka in the Introduction to the 40th I, 228); pizzdika though his lot had not reached the very lowest limit.&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 211 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Compare the 29th Nissaggiya.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 212 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>With</p>
+<p>downcast</p>
+<p>eye 4</p>
+<p>amidst</p>
+<p>the</p>
+<p>will&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 213 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>Parima«&lt;fala^</p>
+<p>l so as to cover the navel-ma^ala, and the knee-ma^ala/</p>
+<p>Compare</p>
+<p>Old</p>
+<p>Commentary.</p>
+<p>says</p>
+<p>the</p>
+<p>Childers sub voce Tima^^ala^; and iTullavagga VIII,&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 214 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-3">
+<p>Antaraghare.</p>
+<p>The antaragharaw is the space in a village between the huts;</p>
+<p>exactly the same, and yet in the following</p>
+<p>not rules practically the same, as the village (gam a).&#160;<a class="footnote-backref" href="#fnref:p103-3" title="Jump back to footnote 215 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-4">
+<p>Not, for</p>
+<p>dirty hands</p>
+<p>instance, with</p>
+<p>feet, according</p>
+<p>the Vibhahga.&#160;<a class="footnote-backref" href="#fnref:p103-4" title="Jump back to footnote 216 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-5">
+<p>The practical</p>
+<p>for a Bhikkhu to look at a spot in the</p>
+<p>rule ground about a plough's length in front of him.&#160;<a class="footnote-backref" href="#fnref:p103-5" title="Jump back to footnote 217 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Or perhaps&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 218 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-2">
+<p>thrown</p>
+<p>to be</p>
+<p>fully dressed</p>
+<p>laid</p>
+<p>off.' down in the 1st and 2nd Sekhiyas. i putting the hands on the hips/ says the Old Commentary.&#160;<a class="footnote-backref" href="#fnref:p104-2" title="Jump back to footnote 219 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>Na ogunthito:</p>
+<p>the Old Commentary applies</p>
+<p>which</p>
+<p>the head.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 220 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Paying attention to my bowl</p>
+<p>I eat the</p>
+<p>will&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 221 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>Na ukku/ikaya; an unusual sense of the word;</p>
+<p>but</p>
+<p>it is so explained here by the Old Commentary.&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 222 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-3">
+<p>Na pallatthikaya.&#160;<a class="footnote-backref" href="#fnref:p106-3" title="Jump back to footnote 223 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-4">
+<p>Without making a rest with his hands, or with a cloth,' according to the Old Commentary.</p>
+<p>Compare the Tipallattha-miga £rataka, and No. 65 below.&#160;<a class="footnote-backref" href="#fnref:p106-4" title="Jump back to footnote 224 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-5">
+<p>Sakka£/£aw.</p>
+<p>Sati#z upa//Mpetva, says the Samanta-Pasa-</p>
+<p>See also No. 31. dika&#160;<a class="footnote-backref" href="#fnref:p106-5" title="Jump back to footnote 225 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-6">
+<p>Samasupaka^.</p>
+<p>'When the</p>
+<p>curry is</p>
+<p>in quantity one-fourth of the rice&#160;<a class="footnote-backref" href="#fnref:p106-6" title="Jump back to footnote 226 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-7">
+<p>explains the Samanta-Pasadika.</p>
+<p>See No. 34.&#160;<a class="footnote-backref" href="#fnref:p106-7" title="Jump back to footnote 227 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-8">
+<p>Samatittika/72.</p>
+<p>full, equally heaped up (samabha-</p>
+<p>'Equally</p>
+<p>Compare ritaw)'</p>
+<p>explains</p>
+<p>the</p>
+<p>Samanta-Pasadika.</p>
+<p>the</p>
+<p>several passages quoted in Rh. D.'s note on Tevi^a Sutta</p>
+<p>I, 24.&#160;<a class="footnote-backref" href="#fnref:p106-8" title="Jump back to footnote 228 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Into</p>
+<p>round</p>
+<p>mouthfuls</p>
+<p>will</p>
+<p>This</p>
+<p>to be</p>
+<p>which</p>
+<p>ought food/</p>
+<p>discipline observed.</p>
+<p>End of the fourth</p>
+<p>section.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 229 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-2">
+<p>Sapadana/ft.</p>
+<p>The Vibhanga</p>
+<p>See Childers sub voce.</p>
+<p>says, iif^abbaggiya bhikkhu</p>
+<p>taha#z tahaw omadditva pindapata?n bhim-</p>
+<p>The</p>
+<p>Samanta-PasadiM</p>
+<p>Sapadanan ^anti.</p>
+<p>says,</p>
+<p>tattha</p>
+<p>tattha odhiw akatva anupa/ipa/iya.&#160;<a class="footnote-backref" href="#fnref:p107-2" title="Jump back to footnote 230 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-3">
+<p>Na thupato omadditva;</p>
+<p>on which</p>
+<p>the Samanta-Pasadika&#160;<a class="footnote-backref" href="#fnref:p107-3" title="Jump back to footnote 231 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-4">
+<p>matthakato vema^^ato ti/ He is not to pick and choose has what morsel he takes.&#160;<a class="footnote-backref" href="#fnref:p107-4" title="Jump back to footnote 232 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-5">
+<p>Compare the 8th Nissaggiya.</p>
+<p>In the text read up ad ay a.&#160;<a class="footnote-backref" href="#fnref:p107-5" title="Jump back to footnote 233 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Pi^ukkhepakan</p>
+<p>^ind&amp;m</p>
+<p>ukkhipitva</p>
+<p>ukkhipitva,</p>
+<p>says</p>
+<p>the Samanta-Pasadika.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 234 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>Avaga/z^akarakan</p>
+<p>ti makka/o viya</p>
+<p>garage katva,</p>
+<p>says the manta-Pasadika (Minayeff, p. 93).&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 235 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-3">
+<p>That</p>
+<p>is, to disengage particles of the rice, to shake them off on</p>
+<p>the ground.</p>
+<p>Literally, without making the sound '.^Tapu-^apu/&#160;<a class="footnote-backref" href="#fnref:p108-3" title="Jump back to footnote 236 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Sum-sum/</p>
+<p>Literally, without making the sound&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 237 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>Antaraghare, which here means</p>
+<p>small open</p>
+<p>the</p>
+<p>space, square in the middle of the house.&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 238 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>Sati-vinaya. See iftillavagga IV, 14, 27.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 239 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-2">
+<p>AmuMa-vinaya.</p>
+<p>See A'ullavagga IV,</p>
+<p>5, and following, and IV, 14,&#160;<a class="footnote-backref" href="#fnref:p112-2" title="Jump back to footnote 240 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-3">
+<p>Pa/mwaya. See j^ullavagga IV,&#160;<a class="footnote-backref" href="#fnref:p112-3" title="Jump back to footnote 241 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-4">
+<p>Yebhuyyasika.</p>
+<p>See JTullavagga IV,</p>
+<p>9, and IV, 14, 24.&#160;<a class="footnote-backref" href="#fnref:p112-4" title="Jump back to footnote 242 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-5">
+<p>Tassapapiyyasika.</p>
+<p>See iTullavagga IV, 11.&#160;<a class="footnote-backref" href="#fnref:p112-5" title="Jump back to footnote 243 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-6">
+<p>Ti/zavattharaka.</p>
+<p>See iTullavagga IV, 13.&#160;<a class="footnote-backref" href="#fnref:p112-6" title="Jump back to footnote 244 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="first-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. FIRST KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. FIRST KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
