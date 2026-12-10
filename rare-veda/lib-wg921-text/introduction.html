@@ -1,0 +1,1522 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-wg921-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-lotus-of-the-true-law.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1884 -The Sacred Books Of East Vol 21 Of 50 Buddhism The Saddharma Pundarika Or The Lotus Of The True Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-lotus-of-the-true-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE LOTUS OF THE TRUE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skilfulfulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SKILFULFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-parable.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A PARABLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="disposition.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DISPOSITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="announcement-of-future-destiny.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ANNOUNCEMENT OF FUTURE DESTINY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ANCIENT DEVOTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="destiny-of-the-five-hundred-monks.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DESTINY OF THE FIVE HUNDRED MONKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="destiny-of-ananda-rahula.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DESTINY OF ANANDA, RAHULA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-preacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PREACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apparition-of-a-stupa.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. APPARITION OF A STUPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exertion.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. EXERTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peaceful-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PEACEFUL LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="issuing-of-bodhisattvas.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ISSUING OF BODHISATTVAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duration-of-life-of-the-tathagata.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. DURATION OF LIFE OF THE TATHAGATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-piety.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OF PIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meritoriousness-of-joyful-acceptance.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MERITORIOUSNESS OF JOYFUL ACCEPTANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advantages-of-a-religious-preacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. ADVANTAGES OF A RELIGIOUS PREACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sadaparibhuta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SADAPARIBHUTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transcendent-power-of-the-tathagatas.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TRANSCENDENT POWER OF THE TATHAGATAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spells.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SPELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion-of-bhaishagyaraga.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ANCIENT DEVOTION OF BHAISHAGYARAGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gadgadasvara.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. GADGADASVARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-all-sided-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE ALL-SIDED ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-devotion-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ANCIENT DEVOTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="encouragement-of-samantabhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. ENCOURAGEMENT OF SAMANTABHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>The Saddharma-pu^arika is one of the nine Dharmas titles of— i. Ash^asahasrika Prawhich are known by the</p>
+<p>2. Ga^a-vyuha ^aparamitS,</p>
+<p>3. Daiabhumlsvara</p>
+<p>4. Sa-</p>
+<p>6. Saddharma-pu^arika na adhi-ra^a</p>
+<p>Lankavatclra 7. Tathagata-guhyaka</p>
+<p>8. Lalita-vistara</p>
+<p>Suvar/za-prabhasa. These nine works, to which divine worship offered, embrace the words use of the investigator first Nepalese Buddhism 1 the the abstract first, philosophy of Buddhism 2 treatise on the seventh, a</p>
+<p>; and in the seven remaining the esoteric doctrines ones, illustration of every point of the ordinary doctrine full effective way and discipline, taught easy and the example and with anecdote, interspersed occasional</p>
+<p>With of dogmatic the exception of stances instruction. the first, these works are therefore of a narrative kind</p>
+<p>; but interwoven with much occasional speculative matter.' As to the form, it would seem that all the Dharmas may rank as narrative works, which, however, does not exclude in some of them a total difference in style of composition and character. The Lalita-vistara e.g. has the movement of a real</p>
+<p>The epic, the Saddharma-pu/z^arika has not.</p>
+<p>latter bears the character of a dramatic performance, an undeveloped mystery play, in which the chief interlocutor, not the only<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">1</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">2</a></sup></p>
+<p>is 6akyamuni, the Lord.</p>
+<p>of a one, series of consists dialogues, brightened by the magic of a would-be effects</p>
+<p>The phantasmagorical parts of the supernatural scenery. whole are as clearly intended to impress us with the idea of the might and glory of the Buddha, as his speeches are</p>
+<p>Some affinity of its to set forth his all-surpassing wisdom. technical arrangement with that of the regular Indian drama is visible in the prologue or Nidana, where Mangusrt at the auditors—both end spectators and prepares the are the same—for the beginning of the grand drama, by telling them that the Lord about to awake from mystic his slumber and to display his infinite wisdom and power.</p>
+<p>itself we find In the book it termed a Sutra or Sutranta class called Mahavaipulya.</p>
+<p>In a highly instructive of the discussion on the peculiar characteristics and comparative age of the different kinds of Sutras, Burnouf arrives at the conclusion that the Mahavaipulya Sutras are posterior to</p>
+<p>As there are two categories the simple Sutras in general 1 of simple Sutras, i. those in which the events narrated are contemporary with</p>
+<p>Buddha, which placed the</p>
+<p>3. those refer to persons living a considerable time after his reputed e. g. A^oka 2</p>
+<p>, it follows that the composition of the period, Mahavaipulya Sutras must be held to in a later time fall than the production of even the second category of simple</p>
+<p>Now in one of the latter, the A^oka-Avadana, we Sutras. read of A^oka using the word dinara 3</p>
+<p>, which leads us to the conclusion that the said Avadana was composed, not only after the introduction of dinara from the West, still more first century of our era or later, but at a the modern time, when people had forgotten the foreign origin of the coin in question. The results arrived at by Burnouf may be right so far as any Mahavaipulya Sutra, as a whole, is concerned they all the component cannot be applied parts of such a</p>
+<p>Not to go further than the Saddharma-pu^arika work.<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">3</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">4</a></sup><sup id="fnref:p14-3"><a class="footnote-ref" href="#fn:p14-3">5</a></sup></p>
+<p>it can hardly be and questioned that the</p>
+<p>Lalita-vistara, these works contain parts of very different dates, and derived</p>
+<p>The material discrepancies between from various sources.</p>
+<p>in prose and that in verse are occasionally too the version been made to suppose them to have to allow us great simultaneously or even by different authors conjointly at it can be shown that the Mahavaipulya work</p>
+<p>Further Sutras are partially made up of such materials as must be</p>
+<p>Let me adduce referred to the oldest period of Buddhism. some examples to render more clear what I mean. If we compare Lalita-vistara (Calc. ed.), p. 513, 13-p. 5 J 4&gt; 2, with MaMvagga (ed. Dr. Oldenberg)</p>
+<p>3, we perceive that the passages are to a great extent literally identical, more variations amount and than that the little varietas lectionis. The passage adduced</p>
+<p>; now let us take some is in prose</p>
+<p>In MaMvagga</p>
+<p>I, 5, 3, the Lord utters the followstanzas. ing jlokas ki^^ena me adhigata^ halam dani pakasitum, ragadosaparetehi naya^ dhammo susambudho.</p>
+<p>pa/isotagami nipunam gambhira^ duddasaw a/mm ragaratta na dakkhanti tamokhandhena Avuta This does not materially differ from Lalita-vistara, p. 515, 16 seq. pratisrotag&amp;miko m&amp;rgo gambhiro durdwo mama, na ta.ni drakshya(n)ti 2 ragandha alam tasiMt prakcLsitum. anusrota^ pray&amp;hyante kameshu patita^ pra^a^ Vrikkhxtna me*ya.ni sampraptam(I) alam tasmit prakaritum. Though is some the wording and there difference arrangement of the verses, it is of such a kind as to exclude having idea the compiler the</p>
+<p>Lalita-vistara all the words aya^ composed</p>
+<p>Even the distichs himself. dhammo susambudho and nlpunam of the</p>
+<p>Pali text were known to him, as appears from the passage in prose quoted: gambhtra^ immediately preceding the jlokas<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">6</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">7</a></sup></p>
+<p>SADDHARMA-PU-TOARlKA. Xll khalv aya;^, Mahabrahman, maya dharmo 'bhisambuddha/^ ^ukshmo nipuTza^. What follows, api £a me, Brahman, ime gathe abhiksh^a^ pratibhasata/2 slight, not very felicitous modification of what we is but a</p>
+<p>\: api 'ssu bhagavanta//z ima read in the Mahavagga</p>
+<p>1. c. ana£/£/£ariya, gathayo pa/ibha;/2su pubbe assutapubba. Evidently from the same source are the verses in Trishtubh. uttered by the god Brahma, Mahavagga</p>
+<p>7, and those found in Lalita-vistara, p. 517, 3 seq. The former text has paturahosi Magadhesu pubbe dhammo asuddho samalehi</p>
+<p>£intito, apapur' eta;^ amatassa dvara;/z su;/antu dhamma;^ vimalenanubuddha;^ 2 The other runs thus vado babhuva samalair vi^intito dharmo by 3 asuddho Magadheshu purvam amrzta^ mune tad vivrz'/zishva dvara^</p>
+<p>.srmvanti 4 dharma vipula;^ 5 vimalena buddham. On comparing the two texts we may infer that the Pali purer, that vado babhuva a corruption version padu babhuva something answering like Sanskrit pradur babhuva, but we cannot deny that the stanzas have the same origin.</p>
+<p>Mahavagga</p>
+<p>12, the Lord god addresses the Brahma with the following Trish/ubh aparuta tesam amatassa dvara ye sotavanto, pamu#/£antu 6 saddham.<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">8</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">9</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">10</a></sup><sup id="fnref:p16-4"><a class="footnote-ref" href="#fn:p16-4">11</a></sup><sup id="fnref:p16-5"><a class="footnote-ref" href="#fn:p16-5">12</a></sup></p>
+<p>Xlll vihims2LS3.nnt pagu/za/^ na bhasi dhammaw pa/zitaM manu^esu, Brahma;</p>
+<p>iti. Then</p>
+<p>\: Atha kho Brahma Sahampati kat&amp;vakaso in prose bhagavata dhammadesanaya bhagavantam kho</p>
+<p>'mhi abhivadetvi padakkhi^a^ katv&amp; tatth' ev' antaradhayi. The passage</p>
+<p>Lalita-vistara, p. 520, 19 parallel seq., has:</p>
+<p>apciwMs tesham 1 amntasya dvari iti 2 satataw ye ^rotavanta/^,</p>
+<p>Brahmann pravuanti ^raddha na vihe/^asa^M srinvamti dharmaw Magadheshu sattvaA Atha khalu</p>
+<p>*Sikhi Mahabrahma Tathagatasyadhivasana/^ pramudita^ udagra attamanal pritisaumaviditv&amp; tush^a nasya^itas Tathclgatasya p&amp;dau</p>
+<p>.rirasabhivanditva tatraiv&amp;ntaradhat. At the meeting of the A^ivaka monk Upaka and the Buddha, the latter is represented as having pronounced the following ^lokas (Mahavagga</p>
+<p>I, 6, 8 and 9)</p>
+<p>na me a^ariyo atthi, sadiso me na vigg*ati, atthi me parfpuggalo. sadevakasmi^ lokasmi/^ aha^ hi araha loke, aham sattha anuttaro, eko 'mhi sammdsambuddho, sitibhuto 'smi nibbuto.</p>
+<p>madisa ve Gm&amp; honti ye patta dsavakkhaya/^, ^ita me papak&amp; dhammi tasmaham Upaka 3 £*ino. Materially the same dokas, albeit in somewhat different arrangement, occur Lalita-vistara, p. 526, 22 seq., as being spoken at the same meeting kkaryo nahi me ka^it, sadmo me na vidyate, eko 'ham asmi sambuddha^,</p>
+<p>.ntibhtito nirasrava^.</p>
+<p>aham eviha^ 4 loke ^asta by aham anuttara^, sadevasuragandharve nasti me pratipudgala^ 5<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">13</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">14</a></sup><sup id="fnref:p17-3"><a class="footnote-ref" href="#fn:p17-3">15</a></sup><sup id="fnref:p17-4"><a class="footnote-ref" href="#fn:p17-4">16</a></sup><sup id="fnref:p17-5"><a class="footnote-ref" href="#fn:p17-5">17</a></sup> XIV G'ma hi madma ^Heyk ye prapta asravakshaya/^, ^•ita me papaka dharmas tenopa(ka) G'mo [by] aham.</p>
+<p>The following verses, taken from Mahavagga and Lalita-vistara 1. c, have likewise the same origin, notwithstanding some variations dhamma^akkaw pavattetu^ ga^Mami Kasinaw pura/^, andhabhutasmi lokasmi/^ aha/ihi amatadudrabhi/^. Compare Vara^asi/^ gamishyami gatva vai Kaiika/^ purim, andhabhutasya lokasya kartasmy asadrisim 1 prabham. Vara/zasi;^ gamishyami gatva vai Ka^ikaw purtm, sabdahinasya lokasya tadkyishye 2 'mntadundubhim. Vara^asiw gamishyami gatva vai "Kasik&amp;nt purim, dharma^akra/^ pravartishye lokeshv aprativartitam. An important passage on the divine sight of the Buddha</p>
+<p>Lalita-vistara, p. 439 seq., almost literally occurs in the Samaimaphala-Sutta, as has been pointed out by Burnouf 3 These few examples I have chosen will suffice to prove that the material of a Mahavaipulya Sutra is partly as old</p>
+<p>The as that of any other sacred book of the Buddhists. language of the prose part of those Sutras does not differ from that used in the simple Sutras of the Northern canon.</p>
+<p>to be younger than the Should the</p>
+<p>Sanskrit text prove text, then we may say that we do not possess Pali the</p>
+<p>That Northern original shape.</p>
+<p>tradition its result, distinction between for the however, affords criterion the simple Sutras and the Mahavaipulya Sutras, for both are written in the very same Sanskrit, if we except the Gathas. It would lead me too far, were</p>
+<p>I to enter into the heart of the question which of the three idioms,</p>
+<p>Sanskrit,</p>
+<p>Pali, and the so-called Gatha dialect, was the oldest scriptural</p>
+<p>Buddhists, and language of the will therefore confine myself to a few remarks.</p>
+<p>In the first place it will be granted<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">18</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">19</a></sup><sup id="fnref:p18-3"><a class="footnote-ref" href="#fn:p18-3">20</a></sup> that the same person cannot have uttered any speech or stanza in two languages at the same time, and, further, that he is not likely to have spoken Sanskrit, when expressing himself in prose, and to have had recourse to a mere dialect, when</p>
+<p>One need not suppose that the common speaking in poetry. and every-day language of the god Brahma and the Buddha was Pali or Prakrit, in order to call it an absurdity that those persons would have spoken prose in Sanskrit and poetry in the G&amp;tM dialect, such as we find in some passages already quoted and in many others.</p>
+<p>Nor is it absurd, even if we do is the original language of scripture, not believe that Pali to contend that the Sanskrit text of the canonical works is at any rate a translation from some dialect.</p>
+<p>If the Sanskrit text of the Northern Sutras, in general, were the original one, it would be impossible to account for occasional mistranslations and for the fact that the most palpable dialect forms left untouched, whenever the passage by being have been Sanskritised would have been spoilt. A striking instance is afforded in Lalita-vistara, p. 145. There we read that the pronouncing of the letter tkz. of the Indian alphabet is to be brought in connection with the word //£apaniyapra.rna, i.e. a question that should be avoided, set aside, Pali Mapaniyapawho. Here the context absolutely opposed itself to the Pali or Prakrit /Aapaniya being rendered by the Sanskrit sth&amp;paniya, because the initial syllable of this form could</p>
+<p>On the same not be made to agree with the letter /^a.</p>
+<p>Lalista-vistara we meet with a word page the also airapatha 1 initial syllable of which must needs har-</p>
+<p>, the ai, so that airapatha did not monise with the diphthong</p>
+<p>From admit of being Sanskritised into aryapatha.</p>
+<p>the occurrence of this airapatha</p>
+<p>I infer that the original text was composed in some kind of Prakrit, and not in regular primary and both because the latter has the lost Pali, it may be asked whether ai, though secondary diphthong kayira payirupasati karya), forms such</p>
+<p>(Sansk.<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">21</a></sup> xvi (Sansk. paryup£sati), and the like are anything else but</p>
+<p>This much is certain that instances of inaccurate spelling 1 of A^oka, and in these thai r a occurs in the inscriptions the diphthong cannot but have the value of a short a followed by If we eliminate the Sanskrit, there remain two dialects,</p>
+<p>Which of the two can lay claim Pali and the Gatha idiom. to being the original language of the Buddhist scriptures or the nearest approach</p>
+<p>Pali intelligible its</p>
+<p>Under phonetics, the Gdthas are ordinary circumnot. stances the comparatively greater regularity of Pali would is, however, so tend to favour its claims</p>
+<p>; the case before us peculiar that it is not safe to draw inferences from the state</p>
+<p>It seems to me that in which the Gathas have come to us. the verses in the Northern books in general, as well as the prose of the Mahavastu 2</p>
+<p>, have been Sanskritised to a large restored, as much they ought that extent, possible, to a more primitive form, before a comparison with</p>
+<p>When we come across P&amp;li can lead to satisfactory results. such words as hesh/Md (Sansk. adhastid), gunebhi/z, &amp;c, we easily perceive that these forms are more primitive than P&amp;li h e / th a, gu n eh i ; but what warrant have we of such forms being really in use at the time when the Gathas were if we observe that composed, in a verse, Lalita-vistara is reckoned as a short one in the words the syllable bih gu;zebhi^ pratipur/za?</p>
+<p>short, in their present state the GatMs afford no conclusive evidence that the language in which they were composed is older than Pali. Whatever may have been of the the phonetic aspect oldest standard dialect of the Buddhists, its vocabulary is</p>
+<p>5atapathaunmistakably closely related that of the</p>
+<p>The brahma^a.</p>
+<p>coincidences the are striking that is, kayira was probably pronounced kaira, which cannot</p>
+<p>That exactly expressed by %^, because those who were acquainted with the rules of Sanskrit grammar would pronounce this and similar words with the sound of ai.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">22</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">23</a></sup></p>
+<p>XV11 interval separating the younger parts of the Satapatha and the beginnings of Buddhist literature can hardly be sup-</p>
+<p>Among those coincidences posed to have been very great. cite sarvavat, a word which as yet has not been disin the whole range covered literature except of Sanskrit •Satap. XIV, 7,</p>
+<p>1, 10, and in Northern Buddhist writings, as</p>
+<p>The ekoti</p>
+<p>Pali (sabb&amp;va). well</p>
+<p>Keyo^evov aira£ .Satap. XII, 2, 2, 4 recurs in ekoti-bh&amp;va,</p>
+<p>Lalita-vistara,</p>
+<p>Pili ekodi-bhava 2</p>
+<p>The p. 147, 8 1 expresp. 439, 6; sion samirita in the sense of 'equipped, furnished with' occurs in »Satapatha thrice 3</p>
+<p>, in Atharva-veda once, in Saddharma-pu^arika several times, e.g. in pa/Zagha/z/isa-</p>
+<p>We may add the Prakritism ng in mirita, chap. xxii. sami^ayati, Brzhad-ara;zyaka VI, 4, 23, the usual form</p>
+<p>Sanskrit, Gatha dialect, and in Buddhist works</p>
+<p>Pdli further manku, the com-</p>
+<p>.Satap. V, maz/rfa</p>
+<p>5, 4, 11 cf. bodhi-ma^a. pound nauma^rfa, Satap. II. 3, 3, 15; An archaic is the expletive use of the trait in the stanzas in teno, yeno, tasyo, adyo, for tena, particle</p>
+<p>Both in prose and poetry 4 we meet yen a, tasya, adya. with no, sometimes in the sense of Sansk. no, which etymologically of course is identical with it, at other times in that of Sansk. na. An analogous case is Sansk. atho, almost im-</p>
+<p>Perhaps the most curious perceptibly differing from at ha.</p>
+<p>is ko, in meaning exactly of similar forms in the G&amp;th&amp;s this £0 I take to be the older form of coinciding with ka, the Magadhi kw in the A^oka edicts. From the occurrence of peculiar old words and forms we may draw inferences as to the age of certain compositions</p>
+<p>; but it is not safe to apply the same test, if in ordinary cases there is sufficient reason to suppose that the work, the date<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">24</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">25</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">26</a></sup> XV1U of which we wish to determine, has been carefully moulded</p>
+<p>In such a case new words upon time-honoured models. prove a good deal 1</p>
+<p>, old ones next to nothing.</p>
+<p>Therefore it would be an abuse of the argument ex silentioto infer of such new words from total absence in our Sadthe dharma-pu^arika that the bjilk of the Sutra must date from the earlier period of Buddhism. I had already occasion notice that the two versions, the prose and the in our Sutra show here metrical one,</p>
+<p>The and there material discrepancies.</p>
+<p>question arises the two we must palm of priwhich award the prose and</p>
+<p>Repeatedly, both</p>
+<p>Sutra poetry, the ority. is spoken of as consisting of stanzas e. g. chap, vii, st. 82 chapters x and xxii in the prose portion, several times. As the term of stanza (githa), for aught</p>
+<p>I know, is never certain number used to denote a is a of syllables, there presumption strong that the ancient text consisted verses, with an admixture of short prose passages serving to connect the more solemn as introduction poetical</p>
+<p>The idea to expand such passages into a regular pieces. prose version would especially recommend itself at a period when the poetical to become obsolete and dialect began</p>
+<p>Without being a formal commentary, the prose obscure. version would yet tend to elucidate the older holy text. It will not be objected that, because not all chapters in the Saddharma-pu/z^arika have a poetical version added,</p>
+<p>For the chapters the original cannot have been a poem.</p>
+<p>xxii, xxiii, xxv, and containing but one version, viz. xxi, show decided</p>
+<p>; and xxvi, of being later additions traces chapter, it may be held to be a moderate as to the final amplification of a short prose epilogue. In contending that the original text of our Sutra was probably, in the main, a work in metrical form, I do not mean to say that the poetical version in all the chapters must be<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">27</a></sup></p>
+<p>XIX</p>
+<p>. The Gathas of the Sadconsidered to be prior to the prose 1 dharma-pu;zdarika are nowhere very brilliant, but in some chapters they are so excessively clumsy and mechanically put together that involuntarily we are led to the assumption of their having been made by persons to whom the old dialect</p>
+<p>The stanzas, e. g. in chapters xi and was no longer familiar. xiv, are abominable in form, and unusually silly ; those chap, xxiv are a pattern of mechanical verse-making, and give the impression as if they were intended rather to stul-</p>
+<p>Now tify than to edify the credulous reader.</p>
+<p>it is a curious in a Chinese preface the translation of our fact that Sutra by Cwanagupta and Dharmagupta,</p>
+<p>6oi 2 meet with the</p>
+<p>'The following notice:</p>
+<p>omission of the Gathas in No. 134, chaps. 12 and 25 s</p>
+<p>, have since been filled in by some wise men, whose example I wish to follow V Here we have a direct proof that the Gathas of some</p>
+<p>Had we similar chapters have been added in later times. notices concerning all the chapters in which the Gathas are of a comparatively modern date, and could we prove that the prose of such chapters belongs to a later period, then the supposition of the ancient text of the Saddharma-pu/^arika having been in the main a metrical one would seem to lose</p>
+<p>For, reasoning by analogy, one might say strength.</p>
+<p>as some chapters have notoriously been that just later enriched with the metrical version times, later ancient parts also will have gradually received their Gathas. Still the fact remains that those chapters in which the metrical portion is wanting clearly belong to a later period, so is questionable whether their case that it entirely analogous to that of the more ancient part of the whole work.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">28</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">29</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">30</a></sup><sup id="fnref:p23-4"><a class="footnote-ref" href="#fn:p23-4">31</a></sup><sup id="fnref:p23-5"><a class="footnote-ref" href="#fn:p23-5">32</a></sup> At present we are far from the ultimate end which critical</p>
+<p>; we are not able to assign to each research has to reach its proper place in the development of part of our Sutra</p>
+<p>We may feel that compositions from Buddhist literature.</p>
+<p>times have been into a not very hardifferent collected</p>
+<p>; we may even be able to prove that some monious whole passages are as decidedly ancient as others are modern, but any attempt the compound and analyse lay bare its component parts would seem</p>
+<p>Under premature. these circumstances the inquiry after the date of the work at what time the book resolves the question into itself received its present shape. There it is well known, various Chinese transexist, as lations of the Saddharma-pu/^arika, or parts of it, the dates</p>
+<p>The above-mentioned Cataof which are well ascertained. logue by Mr. Bunyiu Nanjio affords some valuable informasubject, from which I borrow the following tion about the particulars 1 The translation, known by the</p>
+<p>Chinese oldest title of iTan-fa-hwa-^in, is from Kx Fa-hu (Dharmaraksha), of the Western Tsin dynasty, A.D. 265-316;</p>
+<p>in 38 chapters 2 Equally old is an incomplete translation entitled Sa-thanfan-the-li-/£in, of an unknown author. Next in time comes the Miao-fa-lien-hwa-^in, by Kumara£*iva, of the latter Tshin dynasty, A.D. 384-41 7 3</p>
+<p>It agrees with the Tibetan version, and contains 28 chapters.</p>
+<p>Of one</p>
+<p>Nepalese MSS. and</p>
+<p>(xxiv the the</p>
+<p>English chapter translation) Kumara^iva prose only translated the the rendered by G/mnagupta, Gathas were of the Northern Keu dynasty, A.D. 557-589. The last translation in order of time, entitled Thien-phin-</p>
+<p>Gwanagupta and Dharmafrom mi&amp;o-fa-lien-hw&amp;-£in, gupta, A.D. 601, of the Sui dynasty;</p>
+<p>in 27 chapters.</p>
+<p>see that the older translations—and, consequently, their originals—counted one chapter more than our MSS.<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">33</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">34</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">35</a></sup></p>
+<p>XXI The difference, however, does not affect the contents of the whole, because the matter divided over chapters n and 12 is contained of the older in chap, of our translations</p>
+<p>The texts and the latest Chinese version.</p>
+<p>order of the is the same texts, both original and chapters all the translated, up to chap. xx(=2i older division);</p>
+<p>the dis-</p>
+<p>The xxi, on begin chap,</p>
+<p>Dh4ra»ts. crepancies first subjoined comparative table, to begin with the chapter on Dhctrams, exhibits the order of the last seven chapters</p>
+<p>The first column refers to the Nepalese the various texts. MSS. and translation by GVi&amp;nagupta</p>
+<p>Chinese and the Dharmagupta;</p>
+<p>the second to the oldest Chinese transla-</p>
+<p>; the third to that of Kumara^iva. tion A glance at this table will suffice to convince us that if we bear chapters xxi-xxvi later growth, are in mind that the order of the chapters down to the Dhais the same</p>
+<p>This sources.</p>
+<p>is quite ra^is result all harmony with what we would have guessed upon internal</p>
+<p>The last chapter, entitled Dharmaparyatya, must, grounds. from its very nature, have been the close, the epilogue of of Kumar^iva</p>
+<p>In the Chinese translation the whole. occurs, as the table shows, immediately after chap, xx, by itself a clear indication that xxi-xxvi are later additions. is somewhat strange that the older translation Kw Fd-hu the Dharmaparyaya has already taken its place after the additional matter, but this may be explained on the supposition that Kumara^tva, though living in a later time, made</p>
+<p>However use of ancient manuscripts 1 that<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">36</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">37</a></sup></p>
+<p>saddharma-pujvdarIka. xxii</p>
+<p>I think that the following facts may be held to may be, be established, both from internal and external evidence i. The more of the Saddharma-pu^arika ancient text</p>
+<p>21 chapters and an epilogue, contained i.e. the matter of</p>
+<p>2. The i-xx and of chap, xxvii chaps, later additions, excepting probably some verses, had been connected with in the way or Addenda, about the work, of Paruish/as 250 A.D. or earlier. As the book, along with the ParLsishfes, already existed some time before 250 A.D., we may safely the more ancient conclude that text in 31 chapters, the included, dates some</p>
+<p>Greater epilogue centuries earlier. precision is for the present impossible. We know that a commentary on the Saddharma-pu^a-</p>
+<p>The rika was composed by Vasubandhu 1 date of that seems, must fall between 550 work, not yet recovered, and 600 A. D., or at least not much earlier, for Vasubandhu's pupil Gu^aprabha became the Guru of the famous</p>
+<p>&gt;Sri- Harsha, king</p>
+<p>Kanauj, the alias</p>
+<p>Siladitya, friend</p>
+<p>The Hiouen Thsang 2 latter often mentions Vasubandhu and some of that great doctor's writings, as well as Gu#a-</p>
+<p>. As both worthies at the time of Hiouen Thsang's prabha 3 visiting India had life, and Vasualready departed this bandhu must have been at least one generation older than Gu;zaprabha, we cannot be far amiss in assigning to Vasubandhu's commentary the date above specified.</p>
+<p>appears from the above-mentioned preface the Chinese translation of A.D. 601, that the text-differences in the MSS. current in those days were more important than in the Nepalese MSS. from 1000 A.D. such as we observe<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">38</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">39</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">40</a></sup><sup id="fnref:p26-4"><a class="footnote-ref" href="#fn:p26-4">41</a></sup><sup id="fnref:p26-5"><a class="footnote-ref" href="#fn:p26-5">42</a></sup></p>
+<p>XX111 copy a passage from it as quoted in the Catalogue of the Tripi/aka 1 'The translations of Kx Fa-hu, No. 138, and Kumara- £*iva, No. 134, are most probably made from two different</p>
+<p>In the repository of the Canon, I (the author of the texts. preface) have seen two texts (or copies of the text, of the Saddharma-pu^arika)</p>
+<p>; one is written on the palm leaves, and in the of Kwei-tsz', or Khara^ar, the other letters</p>
+<p>The former text exactly Kumafa^iva's maternal country. agrees with No. 138, and the latter with No. 134.</p>
+<p>No. 138</p>
+<p>Gathis</p>
+<p>Samantamukha-parivarta, omits only the of the</p>
+<p>But</p>
+<p>Oshadhichap.</p>
+<p>omits half the</p>
+<p>134 parivarta, chap. 5, the beginning of the Pa#/£abhikshu.rata-</p>
+<p>8, and</p>
+<p>Saddharchap.</p>
+<p>that of the vy&amp;kara/za-parivarta, and mabha^aka-parivarta,</p>
+<p>Gathas chap.</p>
+<p>the of the of the Saman- Devadatta-parivarta, chap. 12 2</p>
+<p>, and those</p>
+<p>Moreover, No. 134 puts the tamukha-parivarta, chap. 25. Dharmapary&amp;ya-parivarta last chapter of the Sutra)</p>
+<p>(the</p>
+<p>Nos. 138 before the Bhaisha^yara^a-parivarta, chap. 23. and both</p>
+<p>Dharam-parivarta next the</p>
+<p>134 place the chaps. 24 and Samantamukha-parivarta, respectively. Beside these, there are minor differences between the text</p>
+<p>The omission of the G&amp;thas in No. 134, and translation.</p>
+<p>filled in by some wise</p>
+<p>12, and</p>
+<p>25, have since been chaps. men, whose example</p>
+<p>I wish to</p>
+<p>In the first year follow. of the Zan-sheu period, A.D. 601,</p>
+<p>I, together with GVTanagupta and Dharmagupta, have examined the palm-leaf text, at the request of a 6rama7za, Shan-hhifi, and found that the beginning of two chapters, 8th and 10th, are also wanting in the text (though No. 138 contains them).</p>
+<p>Nevertheless we have increased a half of the 5th chapter, and put the</p>
+<p>Dharamthe nth, and the chapter restored 1 3th into their proper parivarta and</p>
+<p>Dharmaparyaya-parivarta</p>
+<p>There are also some words chaps. 21 and order, as and passages which have been</p>
+<p>(while the greater altered<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">43</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">44</a></sup> XXIV</p>
+<p>The reader part of No. 134 is retained).</p>
+<p>is requested not to have any suspicion about these differences.' According to the opinion of an eminent Chinese scholar, of Kumalra^iva the</p>
+<p>Julien, the translation late</p>
+<p>Stanislas</p>
+<p>He gives utterance to that widely differs from Burnoufs. opinion in a letter dated June 12, 1866, and addressed to Professor Max</p>
+<p>Miiller, to whose obliging kindness due that I am able to publish a specimen of Kumara^iva's</p>
+<p>The into French by Stanislas rendered version</p>
+<p>Julien. fragment answers to the stanzas 1-22 of chap.</p>
+<p>iii. is too long to be inserted it hereafter on here, give page comparing fragment with corresponding the the passages in Burnouf 's French translation and the English in this volume, the reader cannot version fail to perceive that the discrepancies between the two European versions are fewer and of less consequence than between each of them and Kumara^iva's work.</p>
+<p>It is hardly to be supposed that the text used by Kumira^iva can have differed much ours, and far more from it seems probable that he has taken the liberty, for clearness sake, to modify the construction of the verses, a rendering whereof, literal must be owned, is impossible in any language.</p>
+<p>It is a pity for his specimen a frag-</p>
+<p>Stanislas Julien has chosen that ment exclusively consisting of Gathas. A page in prose would have been far more useful as a test of the accuracy of the Chinese version. Proceeding to treat of the contents of our Sutra, I begin by quoting the passage where Burnouf, in his usual masterly way, describes the general character of the book and the</p>
+<p>The illusprominent features of the central figure trious French scholar writes 1<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">45</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">46</a></sup></p>
+<p>XXV declare qu'il y a longtemps qu'il remplit les devoirs d'un Buddha, et qu'il doit les remplir longtemps encore, malgre sa mort prochaine, laquelle ne detruit pas son</p>
+<p>£ternit£ represente errant son corps des quoiqu'enfin Buddhas qui sont comme les images et les reproductions part £akyamuni ideales de personne mortelle, nulle n'est nomm£ Dieu il ne le titre d'Adinulle part rejoit buddha.' To this I have nothing to object, only something to add. It is perfectly true that S&amp;kya does not receive the simple title of Deva</p>
+<p>; why?</p>
+<p>Because that title is far too poor for so exalted a personage who is the Devatideva, the paramount god of gods.</p>
+<p>So he is called in the Lotus, chap, vii, st. 31 and innumerable times in the whole range of Buddhist literature, both in Pali and Sanskrit 2 is further title of Adibuddha does not occur in undeniable that the is intimated that S&amp;kya the Lotus, but is identical with Adibuddha in the words</p>
+<p>\: 'From the very beginning (ddita ev a) have I roused, brought to maturity, fully developed them (the innumerable Bodhisattvas) to be fit for their Bodhisattva position V is only by accommodation that he is called Adibuddha, he properly being anadi, existing from</p>
+<p>The Buddha most solemnly eternity, having no beginning.</p>
+<p>an immense that he reached</p>
+<p>Bodhi declares (chap, xv)</p>
+<p>From the first at Gaya. time ago, not as people fancy, whole manner in which S&amp;kya speaks of his existence in it is perfectly clear that the author wished to former times, the Lord had convey meaning from the that existed eternity, or, what comes to the same, from the very beginning, from time immemorial, &amp;c. .Sakya has not only lived an infinite number of ^Eons in</p>
+<p>Common people fancy that the past, he is to live for ever. he enters Nirvana, but in reality he only makes a show of for the weakness of men.</p>
+<p>He, the Nirv&amp;;za out of regard<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">47</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">48</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">49</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">50</a></sup> XXvi</p>
+<p>TDARiKA.</p>
+<p>the Self-born One, the Chief and Father of the world 1 Saviour 2 of creatures, produces a semblance of Nirvi^a, whenever he sees them given to error and folly 3</p>
+<p>In reality it is only by his being is not subject to complete Nirvana a skilful device that he makes a show of it</p>
+<p>; and repeatedly he appears in the world of the living, though his real abode the summit of the Gr/dhraku/a 4</p>
+<p>All this other words, the teaching of Naraya^a in Bhagavad-gita IV,<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">51</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">52</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">53</a></sup><sup id="fnref:p30-4"><a class="footnote-ref" href="#fn:p30-4">54</a></sup><sup id="fnref:p30-5"><a class="footnote-ref" href="#fn:p30-5">55</a></sup><sup id="fnref:p30-6"><a class="footnote-ref" href="#fn:p30-6">56</a></sup><sup id="fnref:p30-7"><a class="footnote-ref" href="#fn:p30-7">57</a></sup></p>
+<p>XXVli Saddharma-pu^arika intends represent 5akya as the supreme being, as the god of gods, almighty and all-wise.</p>
+<p>' god But what have we to understand by the words</p>
+<p>' and</p>
+<p>To find the answer 'god of gods?' that is the question. let us recall to memory the theosophic notions prevailing in ancient India at certain periods. In general it may be said that the Upanishads recognise two supreme beings, which in a mystical way are somehow</p>
+<p>; one is the great illuminator of the macrocosm, identified and is sometimes called the Sun, at other times Ether</p>
+<p>; the other, the enlightener of the microcosm, is Mind or Reason As soon as the Sun ceased to be considered an animate being or to be represented as such, he might continue, for worship's sake, honoris causa, to be called the highest god;</p>
+<p>really remaining deity was the</p>
+<p>Reason, poetically is expressed by Nilatermed the inward light.</p>
+<p>This idea kantka, in his commentary on Bhagavad-gitd V, 14, in the</p>
+<p>Prabhui* £id&amp;tm&amp; surya iv&amp;smadafollowing terms: dinam praka^aka^, the Lord (is) the intelligent Self that</p>
+<p>. Now like a sun is the illuminator of ourselves and others 2 the same author, in his notes on Bhagavad-gita VI, 30, distinctly states that our inward consciousness, or as he puts it, the pratyagatman, the individual Self, otherwise called</p>
+<p>At IX, 28 he i.e. the supreme being. ^*iva, is N^riya^a, paraphrases N&amp;r&amp;ya^a by sarvesh&amp;m pratyagatman, the individual consciousness of all (sentient beings); at identifies Naraya^a with nirgu/zam b rah ma. XII, 14 he Just as here and there Nar&amp;ya^a is represented as clad in all the glory and majesty of a sovereign, as the illuminator, the vivifier of the world, in one word as the sun, so we find Sakyamuni grandeur and the invested with the all all</p>
+<p>Philosophically, both Nararesources of a ruler of nature. ya/za and his counterpart vS&amp;kyamuni are purushottama, param&amp;tman, the highest brahman, Mind.</p>
+<p>vS&amp;kyamuni<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">58</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">59</a></sup></p>
+<p>SADDHARMA-PlLtfDARIKA. XXV111 is, esoterically, the very same muni, the beholder of good and evil, the pu/zyap&amp;pekshita muni that is spoken of in Manu VIII, 91.</p>
+<p>It is acknowledged in Bhagavad-gitsl IX, 14 seqq. that the supreme being may be conceived and respected in different ways according to the degree of intelli-</p>
+<p>Some pay their worship by leading a gence of creatures.</p>
+<p>life, others by pious devotion, others by contemvirtuous plation, others by confessing a strictly monistic philosophy 1</p>
+<p>The Lord others by acknowledging a personal god 2 the Saddharma-pu^arika admits of being viewed all</p>
+<p>Whether the Buddha-theory, such these various aspects. as we it developed in the Sutra, not in plain words, find indeed, but by circumlocutions and ambiguities, should be is a matter of comparatively slight called atheistic or not, importance, about which opinions may differ.</p>
+<p>This much, however, may be asserted, that the Lotus and the Bhagavadgiti are, in this respect, exactly on a par. The conclusion is that the Sakyamuni of the arrived at Lotus is an ideal, a personification, and not a person.</p>
+<p>Traits borrowed, or rather surviving, from an older cosmological mythology, and traces of ancient nature-worship abound the Lotus and both the</p>
+<p>Bhagavad-gitd, but the highest sense of the word, paramarthatas, the Purushottama in both is the centre of mental life.</p>
+<p>It is just possible that the ancient doctors of the Mahay&amp;na have believed that such an ideal once walked in the flesh here on earth, left by the spirit and the letter of the but the impression whole work does not favour that supposition.</p>
+<p>later times fervent adherents of the MaMyana really held that belief, as we know from the example of the pious Hiouen Thsang, who was evidently as earnest in his belief that the Lord once trod the soil of India as he was convinced of Ma^u^ri,</p>
+<p>Maitreya, and</p>
+<p>Avalokitcrvara existing as animated beings.</p>
+<p>Whether the system of the Lotus can be<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">60</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">61</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">62</a></sup><sup id="fnref:p32-4"><a class="footnote-ref" href="#fn:p32-4">63</a></sup><sup id="fnref:p32-5"><a class="footnote-ref" href="#fn:p32-5">64</a></sup></p>
+<p>XXIX</p>
+<p>So far as the dhism, is not here the place to discuss. Northern Church is concerned, the book must be acknowledged as the very cream of orthodoxy;</p>
+<p>is the last, the supreme, the most sublime of the Sutras exposed by the Lord;</p>
+<p>is, so to say, the .riromam, the crown jewel, of all Sutras 1 The contents chapters into which the of the separate is divided may be described, summarily, as follows Sutra i. Prologue. 2. Awakening</p>
+<p>Lord the from mystic trance;</p>
+<p>his skilfulness, proved by the apdisplay of his transcendent trinity of vehicles, whereas is but parent reality there one vehicle. 3. Prophecy of the Lord regarding the future destiny of</p>
+<p>Second turn of the wheel of the S&amp;riputra, his eldest son. law on that occasion, with incidental commemoration</p>
+<p>Parable of the burning house, the first turn near Benares.</p>
+<p>of the good to exemplify the skill saving father his children from the burning pains of mundane existence. 4. Another parable, exemplifying the of the wise skill father in leading a child that has gone astray and lost all self-respect back to a feeling of his innate nobility and to happiness. 5. Parable of the plants and the rain, to exemplify the impartiality and equal care of the Lord for all creatures 2 Parable of the blind man, to intimate that the phenomena have but an apparent reality, and that the ultimate goal of all endeavours must be to reach all-knowingness, which in fact is identical with complete nescience. 6. Sundry predictions the power the proofs Sugata to look into the future. 7. He has an equal knowledge of the remotest past; his remembrance of the turning of the wheel by the Tathagata Mahabhi^a^an&amp;bhibhu.</p>
+<p>Edifying history of the sixteen sons of the said TatMgata.<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">65</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">66</a></sup> XXX 8. Prophecy regarding five hundred Arhats. 9. Prophecy concerning Ananda, Rahula, and the two thousand monks. 10. The Lord teaches how pious preachers of the law, who will come in after-times, ought to be duly honoured, and promises that he will always protect the ministers of religion. 1 1. Display of the miraculous power of Sakyamuni shown in the appearance of a Stupa, which, being opened by him, discloses to sight the frame of the expired Tathagata Prabhutaratna, who is desirous of hearing the exposition of the Lotus of the True Law. How Sakyamuni in a former birth</p>
+<p>His great obligations to Devastrove to acquire the Lotus.</p>
+<p>Episode of the wise daughter of the Ocean and her datta. change of sex.</p>
+<p>Prediction to Gautami, Ya^odhara, and the nuns</p>
+<p>Promise of the host of disciples and Bodhisattheir train.</p>
+<p>to take up the of preaching the holy tvas task difficult word in days to come, after the Lord's Nirvd^a. 13. Vocation of the ministers of religion, and practical in and out of society. rules for their conduct</p>
+<p>Parable of the king who the same rewards his valiant warriors; manner the Buddha will reward those who struggle for his sake, by bestowing upon them all kinds of favours, at last the most valuable of his boons—eternal rest. 14. Splendid phantasmagory of innumerable</p>
+<p>Bodhisattvas evoked by the</p>
+<p>Long creative power of the</p>
+<p>Lord. pause, during which the Tathagata and the four classes of</p>
+<p>Perplexity of Maitreya on hearing that hearers are silent. the innumerable Bodhisattvas have all been the pupils of the Lord. 15. The</p>
+<p>Buddha fact by revealing explains the the immense and duration the past the his lifetime, future. 16. Meritoriousness of the belief in the immense duration all those who have once become of the Tathagatas and Buddhas. 17. The Lord details the great merit attending a ready acceptance of the preaching of the law.</p>
+<p>XXXI 1 8. Exposition of the advantages, worldly and spiritual, enjoyed by the ministers of religion. 19. Story of Sadaparibhuta, exemplifying the superiority of simple-mindedness and worldly pure-heartedness wisdom and scepticism. 20. Grand show exhibited by the two Tathagatas 6akyamuni and</p>
+<p>Pause</p>
+<p>Prabhutaratna conjointly 1 the after</p>
+<p>After the pause a great stir amongst gods, performance.</p>
+<p>The TatMgata beings, men, &amp;c. 2 celestial and infernal extols the Sutra of the Lotus in which</p>
+<p>' all Buddha-laws are succinctly taught,' as well as the keepers of this most eminent of Sutras. Immediately after this chapter may have followed, in the entitled 'Period of the Law;' oldest version, the epilogue the reasons for this opinion have been already stated above. The supposed additional chapters contain the following topics, briefly indicated 21. Efficacy of talismanic spells (DMra?zis).</p>
+<p>Self-sacrifice of the Bodhisattva Sarvasattvapriyadarjana, otherwise called Bhaisha^*yar^*a.</p>
+<p>Glorification of the Lotus as the most eminent of Sutras. 33. Visit of the Bodhisattva Gadgadasvara to the Saha-</p>
+<p>Extraordinary qualities and achievements world.</p>
+<p>of this worthy, incidentally narrated by the Tathagata.</p>
+<p>Return of the Bodhisattva to whence he came. 34. Grandeur and ubiquitousness of Avalokitcrvara. 35. Wonderful and story of the conversion of edifying the king 6ubhavyuha through the instrumentality of his two sons Vimalagarbha and Vimalanetra, al. Bhaisha^yara^a and Bhaisha^yasamudgata. 2,6. The</p>
+<p>Samantabhadra</p>
+<p>Bodhisattva charges himself with of being protector to the preachers the task religion in after-times after the Lord's Nirvana 3<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">67</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">68</a></sup> xxxii This summary, however meagre, will be sufficient to showthat there is no lack of variety in our Sutra. We may, indeed, be satisfied that the compilers of it intended giving an exposition of the principal truths of their religion in general, and of the peculiar tenets of their own system 1 in particular, the whole with anxious care arranged in such a form exoterical and</p>
+<p>Sutra admitted of an that the esoterical of the interpretation.</p>
+<p>contains revelation state things in the present, as well as in the past and the future, a revelation derived from a virtually eternal source, so that the doctrine taught in it must be deemed valid not only for a certain spiritual brotherhood or church, but for the human</p>
+<p>The highest authority to whom the doctrine race at large. is referred, is not a certain individual having lived a short span of time somewhere in India, but the sublime being who has his constant abode on the GWdhraku/a, i.e. he who the terminology of other Indian creeds is called Ku/astha. As a general rule it may be said that in such works of ancient Indian literature as are anonymous, we must distinguish between the authority and the author.</p>
+<p>In the Lotus we meet after the invocation in some MSS. the following distich Vaipulyasutrar&amp;^am paramirthanayavataranirde^am Saddharmapu^arika;^ sattvdya mahapatha^ vakshye n<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">69</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">70</a></sup></p>
+<p>XXX111 fess that I am not so sure of</p>
+<p>As the Sutra, like other the solemn 'Thus compositions of the kind, begins with have</p>
+<p>I heard, &amp;c.,' it least possible that the distich</p>
+<p>I am not aware that the scribes belongs to the compiler.</p>
+<p>as va£ were the habit of using such expressions to write; and as we synonymous terms instead of likh, the Mahavastu as vakshye, find similar futures viz. udirayishya^ and upavar/zayishyami 1</p>
+<p>, where they can hardly be imputed to the safer to leave scribe, the question, whether the opening distich of the Lotus the work of a of a compiler copyist, undecided, the more so because the parallel phrase athato—vyakhyasy&amp;ma^, frequently found immediately after the invocation, in non-Buddhistic writings, must be held to refer to the author or authors, compilers. The Lotus being one of the standard works of the Mahacannot but be useful y&amp;na, the study of for the right appreciation of that remarkable system. A perusal of the book will convince the reader that a statement of Professor Wassiljew's 2 can only be accepted with some restrictions, when this scholar, so profoundly versed in the history and development of Northern Buddhism, says that the Buddha of the Mahayana<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">71</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">72</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">73</a></sup><sup id="fnref:p37-4"><a class="footnote-ref" href="#fn:p37-4">74</a></sup><sup id="fnref:p37-5"><a class="footnote-ref" href="#fn:p37-5">75</a></sup> XXXIV</p>
+<p>The Mahayana early Buddhism/ doctors said effect ' We grant you all you say about the of attaining bliss</p>
+<p>But Nirvana in this it produces advantage only to life 1</p>
+<p>; and according to your own theory there yourselves will be a necessity for Buddhas in the future as much as there has been for Buddhas in the past.</p>
+<p>Greater, better, nobler then, than the attainment of Arahatship must be the tainment of Bodisatship from a desire to save living all</p>
+<p>The teaching of the creatures in the ages that will come.'</p>
+<p>different, and comes to Lotus, however, is this, that every one should try to become a Buddha.</p>
+<p>It admits that from a practical point of view one may distinguish three means, so-called Vehicles, yanas, to attain the summum bonum, NirvciTza, although in a higher sense there is only one Vehicle. These means are, in plain language, piety, philosophy or rather Yogism, and striving for the enlightenment and weal</p>
+<p>; these means are designated by the of our fellow-creatures terms of Vehicle of (obedient) hearers or disciples, of Pratyekabuddhas, and of Bodhisattvas.</p>
+<p>Higher than piety is true and self-acquired knowledge of the eternal laws higher than knowledge is devoting oneself to the spiritual weal of</p>
+<p>The higher unity embracing the three separate others 2 Vehicles is the Buddha-vehicle. The title of Bodhisattva is not always used in the same</p>
+<p>Apart from a broad distinction we can draw acceptation. It may be observed that is nothing peculiarly Buddhistic there the searching for Nirvaraa in this life, except in the sound of the word.</p>
+<p>It is exactly the same as what other Indian enthusiasts or mystics called Givanmukti, the aim of Yogins in the fourth degree (answering to the Arhats of the Buddhists) and of the Brahmans or Dvig-as in the fourth Asrama.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">76</a></sup></p>
+<p>XXXV between human and superhuman Bodhisattvas 1—the latter are here left out of account—we find sometimes the word applied to those persons who in the passage of our Sutra</p>
+<p>This alluded are styled</p>
+<p>*Sravakas, hearers, learners. appears to be the case at least in Nepal, as we know from</p>
+<p>\: 'The Buddha the following passage 2 is the adept in the wisdom of Buddhism (Bodhijnana), whose first duty, so long as he remains on earth, is to communicate his wisdom to those who are willing to receive it. These willing learners called from their hearts being are the "Bodhisattvas," so inclined to the wisdom of Buddhism, and " Sanghas," from and companionship one with with another, their their Buddha vi haras in the or teacher, or ccenobitical esta-</p>
+<p>The Bodhisattva or Sangha continues to be blishments. such until he has surmounted the very last grade of that vast and laborious ascent by which he instructed that he can "scale the heavens," and pluck immortal wisdom from its resplendent source</p>
+<p>\: which achievement performed, he becomes a Buddha, that is, an Omniscient Being. Here the Bodhisattvas are plainly distinguished from the ccenobitical monks; they are so likewise in the Lotus 3 which we find them also in the function of learned or wise men (Pa^itas), of preachers or ministers of religion. Wasl.c. remarks about the Bodhisattva—the siljew terrestrial of course—that 'from one side, he seems to be the one substitute of the ancient Bhikshu;' from which we ought not to infer that the mendicant monks, as such, ceased to notoriously not the case, but that the for that exist, Bodhisattvas were charged with the of preaching.</p>
+<p>office They are persons who to be honoured both by deserve mendicant monks and lay devotees 4</p>
+<p>, and formed, it would seem, a kind of learned clergy, not to be confounded, however, with the modern Va^ra-A^aryas or married clergymen in Nepal.</p>
+<p>There is reason to suppose that one of the<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">77</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">78</a></sup><sup id="fnref:p39-3"><a class="footnote-ref" href="#fn:p39-3">79</a></sup><sup id="fnref:p39-4"><a class="footnote-ref" href="#fn:p39-4">80</a></sup> XXXVI honorific titles given to the preachers or interpreters of the for the word law was 'wise' or 'learned man,' Pa/^ita, applied to them that it looks more so often like title than a common epithet 1</p>
+<p>Taranatha knows Pa/zaflta to be<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">81</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">82</a></sup><sup id="fnref:p40-3"><a class="footnote-ref" href="#fn:p40-3">83</a></sup><sup id="fnref:p40-4"><a class="footnote-ref" href="#fn:p40-4">84</a></sup><sup id="fnref:p40-5"><a class="footnote-ref" href="#fn:p40-5">85</a></sup></p>
+<p>XXXV11 wise men of the present, most reverend worthies who should so, but who, however life and generally do live a saintly</p>
+<p>Of an antasanctimonious, are not acknowledged saints. gonism between Arhats and Bodhisattvas there is no trace in the book</p>
+<p>; the Arhats being dead, they cannot be active persons, can 1 the</p>
+<p>Bodhisattvas certain living respect, then, the remark of Professor Rhys Davids holds good</p>
+<p>Bodhisattvas represent the the ideal spiritual</p>
+<p>It must be admitted activity, the Arhats of inactivity.</p>
+<p>less monastic and that the Lotus, as a whole, breathes a ascetic 2 spirit it does not go the length to speak of ascetism and mortification in such scornful terms as the Bhagavadgita 3 does, but at the same time</p>
+<p>There it never extols are in the book many indications that the art of preaching it may be was made much of and highly developed, and supposed that a greater proficiency in hermeneutics combined with superior mental activity has enabled the Mahay&amp;na to supplant rival, the Htnayana, and to extend its its spiritual conquests once from the snows of Siberia to the luxuriant islands of the Indian Archipelago. After having touched upon such points in the text of</p>
+<p>Saddharma-pu^arika seemed more the require special notice, it behoves me to say a few words about the translation and place, I must</p>
+<p>In the resources.</p>
+<p>first its too warm declare</p>
+<p>I cannot speak terms of the that benefit I have derived from the French translation by the</p>
+<p>I have taken that work throughout</p>
+<p>Burnouf. illustrious for my model, having been without able reach its</p>
+<p>The material discrepancies between his transexcellency. lation are partly due to my having followed other MSS., partly to another interpretation, especially of frequently cor-</p>
+<p>If some reader not acquainted rupt and difficult Gathas.<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">86</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">87</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">88</a></sup> XXXVU1</p>
+<p>SADDHARMA-PlLtfDARlKA.</p>
+<p>G&amp;thas with the peculiar those should difficulties wonder of numerous occurrence the discrepancies, would the words of the preface the</p>
+<p>Chinese repeat version from A.D. 601, and request him *not to have any</p>
+<p>Let him compare the suspicion about these differences/ fragment from Kumara^iva's rendering on page xl with the French and corresponding passages</p>
+<p>English the and observe that the translations, difference will between the work of the learned Buddhist of the fourth century and the two European versions far more considerable than between the latter. The base of my translation has been an old manuscript on palm</p>
+<p>Dr. D. Wright's leaves, belonging collection,</p>
+<p>The manuscript in the University Library of Cambridge. is dated Newar, era 159 (= A, D. 1039), and was written in the reign of the king Kamadeva (?), in the bright half of the month Vauakha, on a Thursday 1 is one of the most ancient Sanskrit MSS. existing in Europe, and thereit was advisable to follow its readings fore I thought that as much as were except such passages possible* corrupt. A second</p>
+<p>MS., unfortunately incomevidently plete, from the same collection, is of unknown date, since the latter part of the codex</p>
+<p>; from the form of the is lost it may be not much more characters inferred that</p>
+<p>The difference between modern than the other codex 2</p>
+<p>; yet there can be no doubt that both not very great</p>
+<p>The varietas the second MS. belongs to another family.</p>
+<p>to what we lectionis in kind strikingly similar find the Va^ra^Medika, edited the different texts Professor Max M tiller. The former manuscript has much in common with the London codices, from which Burnouf in the notes on his numerous has derived various readings; translation</p>
+<p>Paris MS. that has formed off from the stands farther the base of Burnoufs version, but not so far as the second<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">89</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">90</a></sup></p>
+<p>XXXIX greatest number Cambridge</p>
+<p>MS., which shows the</p>
+<p>The text of chapter</p>
+<p>Professor peculiar readings. Foucaux's edition of the Parabole de l'enfant egare</p>
+<p>In general it may be said comparatively modern and bad. that all the known copies of the Saddharma-pu^arika are written with a want of care little in harmony with the holy character of the book.</p>
+<p>offer my sincere</p>
+<p>I beg Before preface closing this thanks to Professors William Wright and E. B. Cowell, at generous way Cambridge, which have the they for enabled me to use the MSS. I wanted for my translation. My thanks due of Cambridge the Council are also University and</p>
+<p>Mr. H. Bradshaw, readily comfor their plying with my wishes. To Professor Max Miiller I owe a in my task kindly assisting me debt of gratitude for his</p>
+<p>I am glad here in more than one respect, a debt which openly to acknowledge.</p>
+<p>H. Kern.</p>
+<p>Leiden. Kumaragiva's Translation of Saddharma-pu^darika iii, stanzas 1-2 2, rendered into french by Stanislas Julien. J'ai entendu le son de cette loi J'ai obtenu ce que je n'avais pas encore eu Dans mon cceur, j'en ai con9u une grande joie. Les filets des doutes ont tous disparu Jadis, j'ai recu les instructions du Buddha Je n'ai pas perdu le grand v^hicule. Le son (la voix) du Buddha existe (s'entend) tres rarement. Elle peut d&amp;ruire les tourments d'esprit de tous les mortels. Moi, j'ai obtenu Te'puisement (la delivrance complete) de mes fautes. L'ayant entendue, delivre' des chagrins et des tourments</p>
+<p>6t6 j'ai d'esprit Moi, lorsque je demeure sur les montagnes (ou dans) les valines, Ou bien au bas des arbres des forSts Soit que je sois assis ou que je marche Constamment, je pense a cette chose Helas, je m'adresse de severes reproches</p>
+<p>\: pourquoi me trompe'-je moi-m6me ? Je dis Nous autres, nous sommes aussi les fils du Bouddha Nous sommes entre's ensemble dans la loi exempts d'imperfections. Nous ne pourrons dans l'avenir Expliquer cette loi sans sup^rieure (anuttaradharma). Les trente deux couleur d'or (signes qui ont la couleur de Tor), Les dix forces, les moyens de delivrance, Se trouvent ensemble au sein de la loi unique Et cependant je n'ai pu obtenir ces choses Les quatre vingt signes de beaute Les dix huit lois non-communes (a tous), Les me'rites et les vertus de cette sorte Moi, je les ai tous perdus. Moi, lorsque je me promenais seui J'ai vu le Bouddha au milieu de la grande multitude Son nom, sa reputation remplissaient les dix contrdes II comblait d'avantages toutes les creatures xll Je pense en moi-m6me que j'ai perdu ce profit Moi, parce que je me suis trompe' moi-m6me, Constamment, jour et nuit Chaque fois, je songe a cette chose<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">91</a></sup> xlli Des bouddhas sans nombre, qui ont obtenu le Nirvana Reposaient en paix au milieu des moyens habiles Et que tous avaient explique' cette loi Que des bouddhas presents et futurs</p>
+<p><em>Scan pages 13–46 of the <a href="https://archive.org/details/wg921">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p13-1">
+<p>B. H. Hodgson, Essays on the Language, Literature, and Religion of Nepal and Tibet, p. 13</p>
+<p>cf. p, 49.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>As the Perfect Pragma is she who has produced all Tathagatas, the mother of all Bodhisattvas, Pratyekabuddhas, and Disciples (see Cowell and Eggeling,</p>
+<p>Sanskrit Manuscripts, Journal of the Royal Asiatic</p>
+<p>of Buddhist Catalogue Society, New Series, VIII, p. 3), we must infer that the work is chiefly intended</p>
+<p>It begins with chaos (pradhana or pragma) to set forth the principia rerum.</p>
+<p>We may, perhaps, best</p>
+<p>its place at the commencement of the list. and hence designate it as an abstract of mystic-natural or materialistic philosophy.&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Introduction kl'histoire du Buddhisme indien, pp. 103-128.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>Burnouf, Introd. p. 218 seq.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-3">
+<p>Burnouf, Introd. p. 423</p>
+<p>is made to speak</p>
+<p>cf. p. 431, where Pushyamitra</p>
+<p>; Max Miiller, History of Ancient Sanskrit Literature, p of Dinaras</p>
+<p>245.&#160;<a class="footnote-backref" href="#fnref:p14-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>See e.g. the foot-note, p. 413.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>An erroneous Sanskritisation of the present tense dakkhanti.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Obviously</p>
+<p>an unhappy attempt</p>
+<p>or Prakrit pati-</p>
+<p>Sanskritise</p>
+<p>Pali bharasu;</p>
+<p>it ought to have been pratyabhasish/am.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>The</p>
+<p>read vimalanu buddham,</p>
+<p>corrupt; we have</p>
+<p>either</p>
+<p>text Tatpurusha compound expressing the same as what the text exhibits, or vimalena buddham.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>Hi</p>
+<p>is meaningless, and only</p>
+<p>a clumsy</p>
+<p>device to</p>
+<p>satisfy the exigency Sanskrit phonetical rules, which are not applicable to Prakrit.&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-4">
+<p>Read irmvantu.&#160;<a class="footnote-backref" href="#fnref:p16-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-5">
+<p>Read dharmam vimalena.</p>
+<p>Vipula</p>
+<p>probably owes</p>
+<p>origin</p>
+<p>its dittography.</p>
+<p>I do not understand this pamujUantu,</p>
+<p>i. e. let them cast off, loose or emit. Perhaps we have to read payuilg-antu, let them practise.&#160;<a class="footnote-backref" href="#fnref:p16-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Read tesham, if not tesam, because a contraction of am and a following vowel into one syllable is as common as one of am is unheard of.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>These words do not suit the metre, and have undoubtedly been transposed from their original place, which they have kept in the Pali text.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-3">
+<p>Rather Upaka, a common Prakrit form of the vocative case.</p>
+<p>See Sukhavati-vyuha, p. xi, in Anecdota Oxoniensia, Aryan Series, vol.</p>
+<p>i, part&#160;<a class="footnote-backref" href="#fnref:p17-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-4">
+<p>Read aham evarahara (Sanskrit arhan).&#160;<a class="footnote-backref" href="#fnref:p17-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-5">
+<p>The Calc. ed. has wrongly °dharvo and °pungalaft.&#160;<a class="footnote-backref" href="#fnref:p17-5" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>The reading aham sadr/sim of the Calc. ed. is clearly a corrupt reading.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>This word, which</p>
+<p>has</p>
+<p>the</p>
+<p>metre,</p>
+<p>manifestly</p>
+<p>replaced</p>
+<p>an older</p>
+<p>spoils expression, not unlikely ahawhi, or a similar form of the future tense of ahan (Sansk. ahanishye).&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-3">
+<p>Lotus de la bonne Loi, p. 864.&#160;<a class="footnote-backref" href="#fnref:p18-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Written airapatha,</p>
+<p>for the Vrcdclhi vowel</p>
+<p>the sound</p>
+<p>of ai in</p>
+<p>denotes</p>
+<p>; from the same diphthong being used in the Asoka Sanskrit, at least originally edicts in thaira (Sansk. sthavira), we must infer that the diphthong was, in the then Prakrit, sounded ai, not ai.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>The able editor of this work, M. Senart, makes the following remarks on&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Nous sommes</p>
+<p>ici en presence d'une langue irreguliere its language</p>
+<p>(p. xii) et instable, melange singulier de formes diverses d'age et d'origine.'&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Ekabhibhava of the Calc, text is a clerical blunder.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>See Childers' Pali Diet. p. 134, where the Thero Subhuti's etymology eko u d e t i proves that he does not know the origin of the word ; nor is it likely that the writer of the Pali passage cited by Childers knew more, for had he recognised the word, he would have</p>
+<p>because a Prakrit d between two</p>
+<p>written ekoti, vowels, if answering to a Sanskrit</p>
+<p>t, usually requires a t in Pali.</p>
+<p>; XIV, 1, 3, 31.</p>
+<p>; VIII, 2, 6</p>
+<p>III, 5, 1, 31&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>Also in the inscriptions of Asoka.&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>As e.g. the word dinar a in the Asoka Avadana</p>
+<p>; the passage on the Greeks Yonas, in Assalayana Sutta (ed. Pischel), p. 10</p>
+<p>cf. the</p>
+<p>editor's remark, p. 6 the word karama</p>
+<p>for kalama, calamus</p>
+<p>Kararaia-vyuha</p>
+<p>write with, (Calc. ed.), p. 69.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Isolated stanzas, as</p>
+<p>xxii, xxv, and elsewhere, are wholly</p>
+<p>in chapters</p>
+<p>left out of question.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Catalogue of the Tripi/aka (Oxford), by Mr. Bunyiu Nanjio ; Sutra Pi/aka, col. 45.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>In the English translation chapters xi and xxiv.&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-4">
+<p>Another notice in the above-mentioned Catalogue, col. 44, runs thus.&#160;<a class="footnote-backref" href="#fnref:p23-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-5">
+<p>The portion of prose' (of chap, xxiv) 'was translated by Kumarag-iva, of the latter Tshin dynasty,</p>
+<p>A.D. 384-417;</p>
+<p>and that</p>
+<p>of Gathas by</p>
+<p>Gianagupta,</p>
+<p>of the Northern Ken dynasty, a.d. 557-589/</p>
+<p>So it seems that the Gathas have been added, and, not unlikely, been composed, between 417 and 557 a. d.&#160;<a class="footnote-backref" href="#fnref:p23-5" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Sutra Pi/aka, col. 44 seqq.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>In S. Beal, The Buddhist Tripi/aka, p. 14, the name of the author Kxx Fa-hu (Chu-fa-hu) is identified with Dharmagupta.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>Cf. Beal, Buddhist Tripi/aka, p. 15.&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>The preface to the Chinese translation of Gwanagupta and Dharmagupta&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>The translations of Kx Fa-hu and Kumara^iva are most probably made says from two different texts.' The downward, with which Tibetan the closely agree. Chinese preface is worth while to is so interesting that&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Wassiljew, Buddhismus, p. 222.</p>
+<p>This was written before the publication of my Cambridge Lectures,&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>India, what can it teach us ?' and affords valuable, because independent, confirmation</p>
+<p>of the chronological system contained</p>
+<p>281-366.—The Note&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>Renaissance</p>
+<p>Sanskrit</p>
+<p>Literature,'</p>
+<p>Editor, F. M. M.&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-4">
+<p>Wassiljew, Buddhismus, p. 78</p>
+<p>cf. pp. 64 and 219</p>
+<p>; Taranatha, Geschichte des Buddhismus (transl. Schiefher), p. 1 26.&#160;<a class="footnote-backref" href="#fnref:p26-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-5">
+<p>See especially Histoire de la vie de Hiouen Thsang, pp. 83, 93, 97, 1 14</p>
+<p>; 106.-&#160;<a class="footnote-backref" href="#fnref:p26-5" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Sutra Pifoka, col. 45.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>In the Nepalese [Skt.] and the European translations the</p>
+<p>latter part chap. xi.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>L&amp;, comme dans les Stitras simples, c'est £akya qui est le plus important, le premier des £tres</p>
+<p>et quoique l'imagination du compilateur</p>
+<p>l'ait done de toutes les perfections de science et de vertu admises chez les Buddhistes</p>
+<p>; quoique £akya</p>
+<p>revete deja un</p>
+<p>caract£re mythologique, quand&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Introduction, p. no,.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Burnoufs rendering is&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Deva superieur aux Devas.'&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>Less frequent</p>
+<p>is the synonymous dev&amp;dhideva,</p>
+<p>than devatideva</p>
+<p>; essentially the same is the term sarvadevottama, the Lalita-vistara, p. 131 highest of all gods, ib. p. 144.&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>See chap, xiv, p. 295.&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>seqq. Ago 'pi sann avyayitmi bhut&amp;nam isvaro 'pi san, prskritim svam adhish/Mya sambhav&amp;my atmamiyayi. yada-yadcl hi dharmasya gl&amp;nir bhavati, Bharata, abhyutthanam adharmasya tadatm&amp;na^ srig^my aham. paritra^aya sadhund^ vina^aya ka, dushkrztaim, dharmasa/^sthapanarthaya sambhavcimi yuge-yuge. The Buddha is anthropomorphic, of course ; what god is</p>
+<p>The Lotus, far from giving prominence to the unnot? avoidable human traits, endeavours as much as possible to represent the Lord and his audience as superhuman beings.</p>
+<p>in a drama, of no</p>
+<p>is a great pause, as</p>
+<p>chap, xiv there</p>
+<p>kalpas, during which 5akyaless than</p>
+<p>fifty intermediate</p>
+<p>. A second pause muni and all his hearers keep</p>
+<p>silence 5 of iooo, or according to a various reading, 100,000 years</p>
+<p>Now it is held</p>
+<p>in chap. xx.</p>
+<p>conceive that</p>
+<p>difficult to any author,</p>
+<p>wilfully and</p>
+<p>ostentatiously, would</p>
+<p>mention</p>
+<p>if he wished such</p>
+<p>impress</p>
+<p>the reader with</p>
+<p>the</p>
+<p>traits</p>
+<p>to human beings. notion that the narrative</p>
+<p>refers</p>
+<p>There</p>
+<p>will not be necessary to multiply examples. is, to my comprehension, not the</p>
+<p>slightest doubt that the</p>
+<p>Cf. Kr/shraa declaring of himself in Bhagavad-gita IX, 17: Pitaham g*agato</p>
+<p>The significant title ofPitamahais given mata dhata pitamahaft.</p>
+<p>Cf. XI, 43. to Buddha in an inscription found at Dooriya (Bitha)</p>
+<p>; Cunningham, Archseol. Survey, vol.</p>
+<p>iii, pi. xviii</p>
+<p>cf. p. 48.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Like Narayarca</p>
+<p>\: Tesham aham</p>
+<p>in Bhagavad-gita XII, 7</p>
+<p>samuddhartamr/tyusamsarasagarat.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Chap, xv,&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-4">
+<p>Chap, xv, st 6, 10.</p>
+<p>st. 21.&#160;<a class="footnote-backref" href="#fnref:p30-4" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-5">
+<p>One intermediate kalpa</p>
+<p>As 4 yugas</p>
+<p>is, in the system, equal to 8 yugas. number 4,320,000 years, it follows that the pause lasted 432 millions of years. Esoterically, kalpa has</p>
+<p>certainly denoted</p>
+<p>interval of time, but even</p>
+<p>short if we take the&#160;<a class="footnote-backref" href="#fnref:p30-5" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-6">
+<p>intermediate kalpa&#160;<a class="footnote-backref" href="#fnref:p30-6" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-7">
+<p>to mean, in reality, a lapse of time equal to a few hours, the pause would not refer to an historical event.&#160;<a class="footnote-backref" href="#fnref:p30-7" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>See e. g. -RTMndogya-upanishad III, 18 and 19;</p>
+<p>cf. Bhagavad-gita XV, 12.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>Cf. Bhagavad-gita XIII, 33 : yatha prakasayaty ekah krctsnam lokam imam</p>
+<p>kshetri tatha kntsnam prakasayati, Bharata.</p>
+<p>The kshetra raviA, kshetram is the body, the kshetrin</p>
+<p>is Mind* Reason, at man.</p>
+<p>Cf. Sankara on here .KMndogya-upanishad,</p>
+<p>1. c.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>genuine ' Budsaid to agree with what</p>
+<p>is supposed to be&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>The followers of the Upanishads, Aupanishadas, who say,' Myself am God/&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>Myself am the Lord Vasudeva.' or as NilakawMa puts it,&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-4">
+<p>According to Nilakara/Aa the common people, who think,&#160;<a class="footnote-backref" href="#fnref:p32-4" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-5">
+<p>He, the Lord, is my Master.'&#160;<a class="footnote-backref" href="#fnref:p32-5" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Chap, xiii, st. 53 seq.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>I am equal towards . Cf. Bhagavad-glta IX, 29, where Narayawa declares all creatures, none is hateful to me, none beloved;' saino 'ham sarvabhuteghu, na me dveshyo 'sti na priyaA.&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Both</p>
+<p>stretch their flaming tongues as far as the Brahma-world.</p>
+<p>In the Bhagavad-gita XI, 30 it is said of Narayawa, when at the request of Argtma he shows</p>
+<p>grandeur:</p>
+<p>lelihyase grasamanaA</p>
+<p>himself</p>
+<p>samantal</p>
+<p>lokan</p>
+<p>his</p>
+<p>full samagran vadanair ^valadbhi#, te^obhir apurya #agat samagram bhasas tavogr&amp;h prapatanti, Vishrao</p>
+<p>Cf. Bhagavad-gita XI, 15.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>There</p>
+<p>is some</p>
+<p>incongruity between</p>
+<p>this chapter and chapter x, because&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>I shall proclaim the king of the Vaipulya-sutras, that teacheth how one arrives at the (right) method of attaining</p>
+<p>; the Saddharma-pu^arika, the great road the highest truth</p>
+<p>The</p>
+<p>substantiality (being</p>
+<p>abstracto).' (leading)</p>
+<p>is not the Buddha, who person</p>
+<p>here speaking</p>
+<p>neither</p>
+<p>Have we then to the author nor the writer of the work. ascribe the distich to one of the ancient copyists ? Burnouf 2 decidedly thinks so, and his opinion is corroborated by the fact that the verses do not occur in all [Skt.]</p>
+<p>I must conin the latter it is the Lord himself who promises to be in future the protector of the preachers.</p>
+<p>of the MaMyslna,</p>
+<p>which according to</p>
+<p>Geschichte</p>
+<p>Taran&amp;tha,</p>
+<p>des Buddhismus, p. 274, stands above the division of the Bauddhas into various schools.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Lotus, p. 285.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>neither the</p>
+<p>creator nor the</p>
+<p>ruler of</p>
+<p>remains the same the world</p>
+<p>indifferent</p>
+<p>cold,</p>
+<p>egoist,</p>
+<p>The Tathagata of the Lotus absorbed</p>
+<p>Nothingness/ is passionless, indeed, but that does not involve his being</p>
+<p>it may be said that the spirit of the an egoist.</p>
+<p>In general Mah&amp;yana</p>
+<p>is more universal, its ideal less monastical than</p>
+<p>According to Professor Rhys Davids we the Hinay&amp;na's. must not seek the superior vital power which enabled the Great Vehicle to outlive the earlier teaching in certain meta-</p>
+<p>subtleties, but in the idea of a desire to save physical</p>
+<p>all</p>
+<p>c the idea/ to</p>
+<p>his own words 3</p>
+<p>quote living creatures; summarised</p>
+<p>in the</p>
+<p>theory of Bodisatship,</p>
+<p>is the key-note of the</p>
+<p>later school, just as Arahatship</p>
+<p>is the key-note of&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Mahavastu (ed. Senart), p.</p>
+<p>I, with the remarks of the editor, and p. 9.&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>In his Buddhismus, p.&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-4">
+<p>26.&#160;<a class="footnote-backref" href="#fnref:p37-4" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-5">
+<p>In Lectures on the Origin and Growth of Religion, p. 254.&#160;<a class="footnote-backref" href="#fnref:p37-5" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>See chap, iii, p. 80.</p>
+<p>Something similar in Bhagavad-gita XII,</p>
+<p>\: sreyo hi</p>
+<p>dhyanaw ^ilanam</p>
+<p>abhyasag-</p>
+<p>g-^anad</p>
+<p>dhyanat</p>
+<p>karmaphalatyagas</p>
+<p>visishyate, tyaga£ Mantir anantaram</p>
+<p>; and IV, 5</p>
+<p>\: labhante brahmanirvarcam nshayaA kshiwakalmashaA, £Mnnadvaidha yatatmanaA sarvabhutahite</p>
+<p>rataA.</p>
+<p>Neither</p>
+<p>of the Bhagavad-gita</p>
+<p>nor</p>
+<p>three Vehicles these</p>
+<p>passages</p>
+<p>the</p>
+<p>is there anything new; abhyasa, study, denotes the period of one's studying under a master, the Brahma&amp;ariship, which the Lotus calls the Vehicle of Disciples</p>
+<p>; the period of dhyana, alias the Vehicle of Pratyekabuddhas, coincides with the third Asrama,</p>
+<p>of V&amp;naprastha</p>
+<p>tyaga,</p>
+<p>that</p>
+<p>the</p>
+<p>Bodhisattvaship,</p>
+<p>alias</p>
+<p>Gwana virtually the same with the</p>
+<p>or Mukta.</p>
+<p>of a Sanny&amp;sin, Yati,</p>
+<p>life characterises the second Asrama;</p>
+<p>in the Lotus</p>
+<p>is merged</p>
+<p>in or combined with dhyana.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Cf. Wassiljew, Buddhismus, p. 124.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>B. H. Hodgson, Essays, p. 62.</p>
+<p>Cf. Stanislas Julien, Voyages des</p>
+<p>Pelerins bouddhistes, II, p. 436 note.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-3">
+<p>See especially the whole of chapter x.&#160;<a class="footnote-backref" href="#fnref:p39-3" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-4">
+<p>Lotus, chap, x, st. 27 seq. , and considers it to be the equivalent of the older a title 2&#160;<a class="footnote-backref" href="#fnref:p39-4" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Bodhisattvas' from 'com- Mahabhadanta</p>
+<p>; he distinguishes</p>
+<p>How does mon Pa/^itas' and 'Arhats.'</p>
+<p>agree with</p>
+<p>this</p>
+<p>in the Lotus? As</p>
+<p>has been the</p>
+<p>data</p>
+<p>intimated foregoing note, the three Vehicles are</p>
+<p>imitations of three A^ramas or stages in the model</p>
+<p>life of an Arya, in the first</p>
+<p>The stages are that of a student, of place of a Brahman. a hermit living in the forest, and of a Sanny&amp;sin, Yati, or Mukta, who has wholly given up the world.</p>
+<p>The second stage, that of a householder, does not</p>
+<p>exist, of course, for those who vow themselves to a monastic</p>
+<p>Our Sutra</p>
+<p>life.</p>
+<p>stages must be</p>
+<p>gone does</p>
+<p>not</p>
+<p>that</p>
+<p>the</p>
+<p>prescribe</p>
+<p>three through by the same persons, no more than the BhagavadgM I.e. requires that one should pass the stages of study, knowledge, and</p>
+<p>upon</p>
+<p>com-</p>
+<p>meditation</p>
+<p>before</p>
+<p>resolving plete renunciation (ty&amp;ga)</p>
+<p>; what follows from the context is only this, that the Vehicle of Bodhisattvas,</p>
+<p>alias those who strive</p>
+<p>for the weal of all</p>
+<p>creatures, is superior to the</p>
+<p>The Vehicle of the Bodhisattvas two preceding Vehicles. being the</p>
+<p>three, they themselves must be</p>
+<p>of the</p>
+<p>loftiest</p>
+<p>Now Taran&amp;tha considered as occupying the highest rank. places the Arhats above them, and with the Nepalese also</p>
+<p>The the first class of the monastic order is that of Arhat 3</p>
+<p>is, how are we to judge of the relation between question</p>
+<p>far as I am Arhats and Bodhisattvas</p>
+<p>in the Lotus? able to see, the compiler 4 of the Sutra describes</p>
+<p>facts, or</p>
+<p>facts, which he knew from oral or literary tradisupposed tion, as having</p>
+<p>occurred</p>
+<p>in the</p>
+<p>past, whereas the</p>
+<p>actual state of things in his own time and shortly before</p>
+<p>is repre-</p>
+<p>His Arhats are sages of the sented as that of the future.</p>
+<p>his human Bodhisattvas are past, canonized saints;</p>
+<p>sages,&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>E.g. Lotus, chap, x, st. 4, cf. 6;</p>
+<p>23, 33;</p>
+<p>xiii, 13, 16, 24, 26, 30, 32, 39,44.&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-3">
+<p>Geschichte des Buddhismus, p. 60.&#160;<a class="footnote-backref" href="#fnref:p40-3" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-4">
+<p>Hodgson, Essays, p. 52</p>
+<p>cf. p. 30.&#160;<a class="footnote-backref" href="#fnref:p40-4" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-5">
+<p>The reader should not lay stress upon this singular.&#160;<a class="footnote-backref" href="#fnref:p40-5" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Something of contempt for the Arhats is shown in the story communicated by Hiouen Thsang in Voyages des Pelerins bouddhistes, II, p. 176, where the editor inadvertently writes Vasubandhu instead of Vasumitra</p>
+<p>; his index affords the means of correcting the mistake;</p>
+<p>cf. Wassiljew in Taranatha, p. 298.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>See chap, xiii, 28, where the</p>
+<p>eighth commandment of the Dasasila,</p>
+<p>forbidding the use of ointment, is slighted.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>See there xvii, 5 seqq., and</p>
+<p>cf. 14 seqq., where we are taught what the true tapas should be.&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Samvat 159 Vaisakhasukle</p>
+<p>the Tithi) Gurudine, Kamadevasya</p>
+<p>(illegible</p>
+<p>be wanting two vig'ayaragye likhitam</p>
+<p>There seem</p>
+<p>before</p>
+<p>syllables</p>
+<p>iti. karaa.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>The two Cambridge [Skt.] are marked Add. 1682 and 1683.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>J'ai voulu demander a Thonorable du siecle Louant et glorifiant les b6dhisattvas C'est pourquoi jour et nuit J'examine murement une telle chose Exempte d'imperfections et difficile a concevoir Qui</p>
+<p>Tlntelligence (B6dhi-</p>
+<p>la multitude a l'estrade de</p>
+<p>arriver</p>
+<p>fait Moi, dans Torigine, j'e'tais attache* aux vues perverses (a Phe'r^sie) J'&amp;ais un mattre de Brahmatcharis L'honorable du siecle connaissait mon coeur Me tira de There'sie et me parla du Nirvana Je me ddbarrassai compl&amp;ement des vues perverses (de PheVe'sie) Dans la loi du vide, j'obtins des te'moignages, des preuves (J'obtins</p>
+<p>la preuve que je comprenais la loi du vide) Alors, je me dis a moi-m6me Que j'avais obtenu d'arriver au Nirvana. Mais maintenant je m'apercois Que ce n'est pas le vrai Nirvana Si, un jour, j'obtiens de devenir Bouddha Et que je sois pourvu des trente deux signes de beaut£ Les D6vas, les Yakchas Les dragons, les esprits etc. M'honoreront et me v6n£reront Dans ce temps la, je pourrai dire Que pour toujours j'ai obtenu la Nirvana complet. Le Bouddha, dans la grande assemble M'a dit que je devais devenir Bouddha Quand j'eus entendu le son de cette loi Mes doutes, mes regrets, comple'tement disparurent. Au commencement, lorsque j'eus entendu ce que disait le Bouddha, Au fond de mon cceur, je fus remplis d'&amp;onnement et de doutes. (Je me dis) Le de'mon n'aurait pas pris la figure du Bouddha Pour troubler mon cceur ? Le Bouddha ayant employs' toute sorte de moyens De comparaisons, de paroles et de discours habiles Mon cceur devint calme comme la mer. Quand je Teus entendu, le</p>
+<p>filet de mes doutes se d^chira Le Bouddha dit que dans les siecles passes Dont le nombre est infini A l'aide de toute sorte de moyens habiles Avaient explique' et de'veloppe' une telle loi Maintenant, Honorable du siecle Depuis que tu es n6 et que tu es sorti de la famille Tu as obtenu de tourner la roue de la loi Et de l'expliquer par des moyens habiles L'Honorable du siecle a expose' la vraie voie. Le Mara n'a pas fait cette chose (n'a pas pris la figure du Bouddha) C'est pourquoi je sais fermement Que le Mara ne de'guise' en Bouddha (litt. ne s'est pas s'est pas fait Bouddha). Moi, a cause du filet des doutes auxquels je m'e'tais abandonne* le Mara (c. a. d. que Je m'&amp;ais dit que c'e'tait une chose faite par le Mara avait pris la figure du Bouddha) Mais quand j'eus entendu sa voix douce et souple Profonde, dloign^e, extr6mement deli£e Expliquant la loi pure Mon cceur a 6t6 grandement rejoui. Mes doutes ont pour toujours disparu Je reside en paix au sein de la vraie science De'cid^ment, je dois devenir Bouddha. Je serai respect^ des Devas Je tournerai la roue de la loi sans-supeVieure J'instruirai et je convertirai les Bodhisattvas.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-lotus-of-the-true-law.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE LOTUS OF THE TRUE LAW">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE LOTUS OF THE TRUE LAW
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
