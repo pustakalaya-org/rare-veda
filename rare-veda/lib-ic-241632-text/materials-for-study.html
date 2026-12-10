@@ -1,0 +1,941 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-241632-text/materials-for-study.html">
+<link rel="prev" href="an-invidious-rule.html">
+<link rel="next" href="english-index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. MATERIALS FOR STUDY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191-materials-for-study" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. MATERIALS FOR STUDY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Contributions to the History of the Hindu Revenue System (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contributions-to-the-history-of-the-hindu-revenue-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTRIBUTIONS TO THE HISTORY OF THE HINDU REVENUE SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-period-of-the-vedic-sahkihitas-and-brahmanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE PERIOD OF THE VEDIC SAHKIHITAS AND BRAHMANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schemes-of-classification.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Schemes of classification
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="royal-farms.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ROYAL FARMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minor-charges-upon-land.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Minor charges upon land
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-charges-upon-land.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MISCELLANEOUS CHARGES UPON LAND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="village-registers.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VILLAGE REGISTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-modern-parallel.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. A MODERN PARALLEL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="taxes-upon-agricultural-and-industrial-products.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TAXES UPON AGRICULTURAL AND INDUSTRIAL PRODUCTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="income-from-sale-of-liquors.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. INCOME FROM SALE OF LIQUORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="profits-of-coinage.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PROFITS OF COINAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="revenue-from-mines.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. REVENUE FROM MINES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="property-of-persons-without-heirs.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PROPERTY OF PERSONS WITHOUT HEIRS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="local-administration.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LOCAL ADMINISTRATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajukas-and-pradesikas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. RAJUKAS AND PRADESIKAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contributions-from-villages.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CONTRIBUTIONS FROM VILLAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-curious-im-posts.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SOME CURIOUS IM POSTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="military-pensions.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. MILITARY PENSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-invidious-rule.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. AN INVIDIOUS RULE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. MATERIALS FOR STUDY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="materials-for-study.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. MATERIALS FOR STUDY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-materials-for-study" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 MATERIALS FOR STUDY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENGLISH INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-materials-for-study" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 MATERIALS FOR STUDY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19-materials-for-study">Chapter 19: MATERIALS FOR STUDY<a class="headerlink" href="#chapter-19-materials-for-study" title="Permanent link">&para;</a></h1>
+<h2 id="191-materials-for-study">19.1 MATERIALS FOR STUDY<a class="headerlink" href="#191-materials-for-study" title="Permanent link">&para;</a></h2>
+<p>and interpret them in the light of other systems both of indigenous and of foreign origin.</p>
+<p>It will be observed from a careful consideration of the foregoing pages that the available material in this case, though not as complete as could be desired, is far from being negligible either in the duration of time that it spans or the space that it covers or even the variety of its forms.</p>
+<p>In the oldest recorded period of Indian history, that of the Yedic Sambitas and the Bi’ahmanas, we can already discover the beginnings of a true system of public revenues, involving the payment of com­ pulsory contributions by the subjects and the rudiments of a revenue organisation.</p>
+<p>With the literature of the Arthasastra and the aphoristic Smrtis we enter upon the phase of con­ scious speculation into the various branches of State income und the methods and principles of their application.</p>
+<p>This phase is continued, though not in an unbroken chain, through the metrical Smrtis, the Epics and the Puranas, the Nlti treatises and the commentaries on the Smrtis far down into the mediaeval period.</p>
+<p>Meanwhile the historical data relating at any rate to the North-Tndian States and dynasties tend to become available from the Maurya period onwards, and we are enabled with their help to reconstruct, at least in a general outline, the revenue history of Northern India from the third century B.C. down to the close of the twelfth century after Christ.</p>
+<p>( afi )</p>
+<p>A general consideration of the outstanding features of the Hindu revenue system, such as we have attempted to set forth above, tends to show that the system, so far from being slight and primitive,1 may claim to have surpassed the achievements of classical antiquity as well as mediaeval Europe, and even {anticipated some of the characteristics of modern finance. With its purely primitive stage, that of patri­ monial organisation, which appears to have coincided with the peiiod or the Vedic Samhitas and the Brahmanas, we need have little or no concern.</p>
+<p>It is in the completed system, such as we find reflected in the Arthasastra and far less fully in the Smrtis and illustrated by the notices in the historical records, that we have to look for those characteristics which should be taken into account in forming a true estimate of its nature.</p>
+<p>Foremost among these characteristics the fact that the receipts from sources corresponding to the royal domain</p>
+<p>European countries in earlier times were of altogether minor fiscal significance.</p>
+<p>For the rest, direct taxes, instead being regarded as an exception, contributed along with indirect taxation and what are called the economic receipts of the king, to the sum total of the normal revenues of the State.</p>
+<p>Of the forms direct taxation, again, the poll-tax and the general property tax,</p>
+<p>For some typical views about the revenue systems of India in particular and the East in general, cf. the following:—“ [The] attempt to fix a just fraction of the annual produce to be paid as tithe or tax, is almost the only contribution to a theory of taxation that the ancient religious laws afford ” (Robert Jones, The Nature and First Principle of Taxation,</p>
+<p>London,</p>
+<p>1914, p. 48). “ Financial organisation made its earliest appearance in the great Eastern monarchies....But no Eastern State advanced beyond the condition generally characterised as patrimonial organisation, i.e., an organisation on the model of the household, the part played by money economy was small and it is noticeable that the revenues were collected by the monarch’s servants, the farming out of taxes being completely unknown” (Encycl.</p>
+<p>Britannica, 11th edn,, s.v. Finance). " the two great categories of receipts in early times,” 1 were almost conspicuous by their absence.</p>
+<p>The revenues, instead of being farmed out to the contractors, were contemplated as a rule to be collected by State officers receiving regular salaries for their services.</p>
+<p>We may, then, conclude that whatever might have been the case with other countries of ancient as well as mediaeval times, the modern system of taxation was not unknown to Ancient India.2 hot only in the variety of its items of taxation, but also in its whole treatment of the topics bearing upon public finance and its elaboration of principles connected therewith, does the Indian system show the evidence of a relatively advanced stage of development.</p>
+<p>The Indian teachers and schools of the Arthasastra, anticipating the German Cameralistic writers of the 17th and 18th centuries, sought to inculcate the lessons for “ maintenance, increase and expendi­ ture of the prince’s income,” and so largely did the concept of the State treasure loom in their eyes that it fixed itself in the fundamental categories of their thought such as those of ‘ the seven limbs’ and ‘the three powers.’ 3</p>
+<p>In the Smrtis we have a striking anticipation of the so-called fee-theory of taxation which was fashionable in Europe in the 17th and 18th centuries, together with its basic conception of</p>
+<p>Bastable, Public Finance, p. 465.</p>
+<p>On the absence of a true system of taxation in early times c/. the following :—“ Taxation, as we now use the term, as a self-controlled and periodic contribution exacted from the citizen for the support of the State, was then [i.e., in classical antiquity] practically non-existent ’ (W. M. Daniels, The Elements of Public Finance, New York, 1904, p. 15.) “ The present ideas regarding taxation are so essentially modern that little or no recognition of them can be found in, either ancient or mediaeval history.</p>
+<p>In fact, no taxes, in the present ordinary sense of the term, were needed in ancient times to carry on government or public institutions ” (D. A. Wells,]T/u Theory and Practice of Taxation New York, 1911, pp. 74-75).</p>
+<p>See above, pp. 15-16.</p>
+<p>HINDU, REVENUE SYSTEM ao original contract between the ruler and his subjects.1 Above all the empirical rules of taxation such as we meet with in the Manusmrti and the</p>
+<p>Mahabharata are not only based upon sound financial principles regarding the relation of national wealth to the public revenues, but they also involve maxims recalling some of those that have been made famous by Adam Smith and Sismondi.1 2</p>
+<p>The truth is that the structure of the Indian social and political organisation and the concepts connected therewith were remarkably free from those defects that prevented the evolution of a true system of public finance among other peoples of antiquity. 3</p>
+<p>Agriculture and industry, to begin with, instead of being regarded as unworthy of the freeman, formed in India the lawful occupation of the Vaisyas who were included in the list of upper classes of the Hindu social system.</p>
+<p>However much fighting and conquest might Le enjoined upon the Ksatriya, his principal duty was declared to be the protection of his subjects.</p>
+<p>.With this agrees the fact that the testimony of the foreign observers usually gi?es us the picture of a happy and numerous agricultural population.</p>
+<p>Among the recognised sources of revenue in the technical literature, and no doubt in actual practice as well, tribute seems to have played an altogether insignificant part in the public economy.</p>
+<p>Finally, the king representing the State in his own person was not conceived to be omnipotent, but was himself ruled by the Sacred Law which claimed to fix his principal duties and in particular to lay down the heads of revenue together with the rates leviable under each item during normal times.<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">1</a></sup></p>
+<p>Erom this general survey of the ancient Indian scheme of State revenues, let us turn to a consideration of its princi­ pal items.</p>
+<p>Beginning with the branch of land-revenue, we have to observe that judging from the evidence of the fore­ going pages it must have reached in its advanced phases a remarkably high level. 1</p>
+<p>Thus, in the first place, the principal branch of land-revenue consisting of the king’s grain-share is fixed implicitly in the Arthasastra, and expressly in the majo­ rity of the Srnrtis, not atamniform rate, but at different rates evidently corresponding to different degrees of fertility of the soil.2</p>
+<p>The Sukraniti not only mentions in the clearest terms different rates for different classes of soils, but it also refers to the net out-turn of crops as the standard of assessment of the land-revenue.3</p>
+<p>The same evidence of an improved system is indicated by the process of land-revenue assessment men­ tioned in the ancient records.</p>
+<p>The Arthasastra contemplates an elaborate survey of the village lands under specified officers accompanied with the preparation of comprehensive registers and census lists by them .4</p>
+<p>This bears a striking analogy to the system of cadastral survey in vogue in France and other countries, and that of land-revenue settle­ ment prevailing in British India in modern times. have also found from references in the general literature and specially in the land-grants how a system of land-survey based on the current standards of measurement</p>
+<p>The usual view prevailing till lately with regard to the nature of the Indian land-revenue system before Akbar’s time is well illustrated by the following authoritative q u o t a t i o n “ In its primitive form the land-revenue was that portion of the cultivator’s grain-heap which the state annexed for public use, and this crude method of realising the bulk of the State income appears to have been practically the only method in force through­ out the greater part of India until the 10th century of our era ” (Imperial Gazetteer of India, new edition, 1901, Vol. IV, p. 200).</p>
+<p>A truer, if very general, account of the Hindu system occurs in the preliminary chapter of W. H. Moreland, The Agrarian System of Moslem India, Cambridge, 1929.<sup id="fnref:p282-1"><a class="footnote-ref" href="#fn:p282-1">2</a></sup><sup id="fnref:p282-2"><a class="footnote-ref" href="#fn:p282-2">3</a></sup> I ^ ....fx276</p>
+<p>HINDU REVENUE SYSTEM was in vogue in various parts of Northern India during the pre-Muhammadan period.1</p>
+<p>While on this point we may notice one characteristic of the Indian land-revenue system in ancient times anticipating what was destined to be its peculiar feature during the Middle Ages and far down into the days of the East India Company. the classified list of the Arthasastra and the vaguer account of the Smrtis the king’s share of the produce is sought to be supplemented by various contributions of the nature of cesses.1 2 References in the inscriptions point to the prevalence of this evil system at different times onwards from the third century B.C. in different parts of the country.3 It is needless to point out the remarkable analogy which this system bears to the division of the land-revenue into asal and abwdb in Mughal times and later.</p>
+<p>Sometimes the ancient cesses like the Mughal abwabs of later times assumed so much of a perma­ nent character that when an increased revenue was called for, new cesses were added under the same names to make up the excess.4</p>
+<p>The above evidently points to the Arthasastra system as marking the standard which was imperfectly sought to be realised by the later authorities.</p>
+<p>The records of subsequent times, however, furnish indisputable evidence of development at least in two important directions. 5</p>
+<p>We have to mention,</p>
+<p>LATER DEVELOPMENTS of the older personal monarchies.1 The characteristic feature of this new type of polity, as we have shown elsewhere, was that the king occupying the central part of the kingdom levied the land-revenue entirely from his demesne, while the chiefs to whom were assigned the outlying portions contributed aids and fines alone to the royal exchequer.</p>
+<p>The second line of development is connected with the general substitution of cash payments of the land-revenue for the older payments in kind in certain parts of the country.</p>
+<p>Contributions in cash for certain special crops are mentioned side by side with the ordinary contributions in kind not only in the technical literature, but also from time to time in the historical inscriptions.</p>
+<p>But as yet cash payments appear to have been of an altogether exceptional character.1 2 With the 9th century, however, we are introduced to wholesale assessment of villages in cash in certain parts of Eastern India. 3</p>
+<p>The climax of this change appears to have been reached in Bengal under the rulers of the Sena dynasty in the twelfth century after Christ.4</p>
+<p>A word may be said in the present place regarding the general consequences of the ancient Indian land-revenues. It has been sometimes maintained5 that the land-revenue<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">4</a></sup></p>
+<p>HINDU REVENUE SYSTEM charges and cesses imposed by the ancient as well as mediae­ val governments were in practice so heavy as to leave the cul­ tivator a bare margin for subsistence.</p>
+<p>In so far as the ancient period is concerned, there is little, if any, positive evidence in favour of this statement.</p>
+<p>While it is probable that the government proportion of the agricultural produce in the Maurya Empire was J, it is expressly declared to be £ for the seventh century by the valuable testimony of Hiuen Tsang.1</p>
+<p>The nearest approach to the system of State rack-renting is found in the body of maxims attributed by the Kashmirian Kalhana to the king Lalitaditya, but the chro­ nicler’s authentic records of financial exactions by the rulers of his country in later times contain not a single example of oppres­ sive enhancement of the burden of land-revenue. On the other ha .d, the analogy of later times combined with the general policy of the law-books and the Niti treatises leads us to infer that the ancient Indian rulers like their successors were in general too much alive to their own interest to press the burdens upon the cultivators to the breaking-point.2</p>
+<p>Before leaving the subject of land-revenue, we may make</p>
+<p>ALIENATED LANDS</p>
+<p>279 some general observations regarding the class of lands alie» nated by the State.</p>
+<p>The Arthasastra, as we have seen,1 recommends the grant of lands by the king to certain classes of Brahmanas with complete exemption from taxes and fines. The numerous examples of land-grants in the ancient Indian historical records tend to show that land was frequently granted by the rulers for pious purposes, and that these grants were contemplated to be perpetual and heritable and not only revenue-free but often charged with assignment of the revenues.</p>
+<p>The evidence of those records, however, is enough to show that the ruling authority frequently main­ tained a strict supervision over the pious grants.</p>
+<p>We thus find that the grants made even in favour of the Brahmanas are sometimes expressly declared to be resumable for breach of certain specified conditions.1 2</p>
+<p>In other cases, again, the grantees were saddled with the obligation of excluding revenue­ paying tenants from the revenue-free villages.3</p>
+<p>Finally the recorded instances of the resumption of pious grants for loss or forgery of the royal charter4 would seem to point to an organised system for the periodical inspection of revenue-free tenures by the State authorities.</p>
+<p>With regard to other classes of alienated lauds the Arthasastra and the Smrtis mention lands granted as remuner­ ation for service to officials, such grants resembling in part (as said above) the Wafan and the Jaigir of Muhammadan times.5</p>
+<p>Concrete instances of such grants are also mentioned in the historical records, the holders usually being excluded from the right of alienation of their lands.0</p>
+<p>Grants of a more special character, which are likewise mentioned in the inscrip-</p>
+<p>Above, p. 43.</p>
+<p>Ibid, pp. 196, 234; cf. also Ep. Ind., Vol. VII, No. 25.</p>
+<p>See above, pp. 44-51. 280</p>
+<p>HINDU REVENUE SYSTEM tions, are those bestowed as fees for learning and as military pensions to the heirs of persons killed in battle.1</p>
+<p>Let us next consider a group of revenues which may properly be included under the class of taxes on incomes other than agricultural ones.</p>
+<p>The Arthasastra mentions a revenue item technically called the City Superintendent and based upon the census returns of specified officers called gopas. This we have suggested to mean a kind of general income-tax upon the inhabitants of the city.2</p>
+<p>Direct reference is made appa­ rently to this tax by Megasthenes in his account of the Maurya Empire.8</p>
+<p>Again, Manu refers to taxes upon merchants and artisans, and the rules for their levy indicate a remarkable attempt to shift the burden to the net profit.4</p>
+<p>Taxes on usurers and money-lenders are mentioned in the Sukranlti.® Of the taxes on wages a conspicuous example is the disrepu­ table levy on the wages of prostitutes mentioned in the Artha­ sastra,5 its parallel being found in the revenue system of Imperial Rome.</p>
+<p>The Arthasastra, and to less extent the Smrtis, mention certain charges which may be said properly to belong to the class of internal taxes on commodities, and other charges falling under the category of customs duties.7</p>
+<p>References in the inscriptions8 testify to the prevalence of charges of thi3 kind in different parts of Northern India at different times.</p>
+<p>A careful consideration of the rules connected with this class of taxes leads us to claim for it some marks of an advanced system.</p>
+<p>Such are the close correspondence between excise and import duties, the concentration of sales of mer­ chandise at the toll-house in the capital for facilitating the collection of the tf. , the prohibition<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">5</a></sup></p>
+<p>EXCISE AND ROYAL MONOPOLIES</p>
+<p>281 food-grains, cattle, and the like, and the facility of importation of agricultural seeds.1</p>
+<p>On the negative side it contains not a single instance of a duty on the sale or manufacture of all articles like the notorious alcavala and the holla of the Spanish Empire, while it betrays a very remarkable dread of un­ authorised tolls.2</p>
+<p>In connection with the present point, we may notice in some detail the charges levied upon two special articles.</p>
+<p>The Arthasastra, as mentioned above,3 contemplates a revenue from salt to be derived from a combined system of State monopoly, excise duties and customs.</p>
+<p>Reference to the royal monopoly of salt is to be found in the clause of the land-grants exempting the donees from fines for extracting salt as well as those bestowing the salt-mines upon them. the consequences of the tax on salt we have not much inform­ ation, but there is not the slightest evidence to show that its levy was attended with such evil consequences as those of the Trench gabelle.</p>
+<p>With regard to the revenue fiom liquors, the Arthasastra, as mentioned above,5 provides for its levy by means of State regulation of the manufacture and sale of the intoxicant.</p>
+<p>We, however, already observe in this work a tendency to limit the consumption of liquors in the interest of morality.</p>
+<p>This tendency must have been largely promoted by the teachings of the Buddhist and Jaina scriptures as well as the Brahminical Smrtis. In the twelfth century the history of Gujarat furnishes an authentic instance of a king’s deliberate sacrifice of the revenue from liquors under the inspiration of his Jaina preceptor.6</p>
+<p>We may mention in this connection another branch of revenue presenting an analogous history to that of the tax on</p>
+<p>Above, pp. 71-73, 84.<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">6</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">7</a></sup></p>
+<p>HINDU REVENUE SYSTEM liquors just mentioned.</p>
+<p>The Arthas'astra as well as a number of Srartis contemplates the king as deriving revenue from gambling through the provision of State gambling houses. On the other hand other Smrtis place gambling under a ban on moral grounds.1</p>
+<p>The history of Gujarat in the case just mentioned furnishes a concrete example of a king’s prohibition of gambling at a heavy sacrifice to the royal treasury under Jaina religious influences.</p>
+<p>We shall now consider a group of royal revenues belong­ ing to the class of what are called economic or quasi-private receipts of the State in the parlance of the modern science of Public Finance.</p>
+<p>As regards the category of State or public domain, the Arthasastra refers to royal farms which are either to be worked (as in the Frankish empire under Charlemagne) under the direct supervision of the State steward, or else let out to tenants of various grades,1 2</p>
+<p>Along with these it men­ tions State gardens and forests of which the former is to be worked wholly and the latter in part for the benefit of the king’s treasury, while other classes of forests are meant to provide for the king’s recreation or for recruitment of the royal force of elephants.3</p>
+<p>The records of the Maurya period apparently tend to show that the royal farms used to be let out on lease to tenants, while those of the Gupta Empire not only point to the State ownership of waste lands, but also illustrate the restrictions imposed even upon the possessors of those lands by right of sale.4</p>
+<p>With regard to the group corresponding to the category of industrial domain, we have to observe that the mines in ancient India as in other lands of antiquity as wed as modern times were held to belong to the State.</p>
+<p>But while the<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">8</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">9</a></sup><sup id="fnref:p289-3"><a class="footnote-ref" href="#fn:p289-3">10</a></sup></p>
+<p>283</p>
+<p>ROYAL MONOPOLIES AND STATE MANUFACTURES Arthasastra requires them to be worked by the State or let out on lease, one Smrti work recommends the State manage­ ment of all mines, while other authorities are content to lay down heavy rates of taxes upon their output.1</p>
+<p>Evidently the State administration of mines was in general thought to be less desirable than private management.</p>
+<p>The clause of the land grants assigning mines of base metals and salt deposits (lohalavanahara) in favour of the donees, together with pointed references in some specific records to the State income from mines,1 2 3 tend to prove that the State ownership contemplated in the theoretical works was observed in practice.</p>
+<p>Besides the royal monopoly of mines, the Arthasastra refers to or implies a number of State manufacturing concerns like spinning and weaving factories, factories for the manufacture of oils, clari­ fied butter and sugar, workshops for manufacture of forest products and ores from mines and so forth.3</p>
+<p>These may be compared to the karklianas of Mughal India, and still more to the State manufacturing establishments existing in many countries of Continental Europe down to our own times.</p>
+<p>Eor although they are counted among the recognised sources of the royal revenue, their purpose is frequently implied or stated to be other than financial gain, such, o.g., as the protection of the people against dishonest artisans, the provision for military defence and so forth.4</p>
+<p>In connection with the present point it may be mentioned that the proceeds of the royal lands, forests and mines and so forth furnish in the Arthasastra the occasion for an organised system of State trading, and the profits of these transactions form a distinct revenue item called the Superin­ tendent of Merchandise.</p>
+<p>The sale of the royal merchandise,</p>
+<p>HINDU liE VENUE SYSTEM according to the policy of the Arthasastra, was to he under­ taken either by the State officers concerned, or else by private vendors on payment of specified fees. 1</p>
+<p>The last-named item introduces us to the large body of receipts in the Hindu system corresponding to the class of what are called administrative revenues in modern times. The Arthasastra, as we have seen, mentions fines along with supplementary charges to which it refers with disapproval, in its general list of sources of revenue. 1 2</p>
+<p>Moreover, frequently mentions in connection with the different branches of the royal revenue fines to be imposed for breach of regulations connected with their administration ; as well as fees, hiring charges and so forth to be paid in return for various concessions. 3</p>
+<p>In the class of fees just mentioned may be included the charges for coinage consisting according to the Arthasastra of three items amounting to 13^ per cent, and sometimes also an additional charge of L6 per cent. 4 These may be compared with the revenue from seignorage exacted in mediaeval Europe by the feudal lord or chief, and still more with the charges for coinage prevailing in many European countries down to our own times.</p>
+<p>Let us next consider a class of receipts accruing to the king by virtue of the traditional laws of inheritance, ownership and the like.</p>
+<p>As we have seen, the Arthasastra and the Smrtis lay down the rule that the king is to inherit property (other than that of the Brahmanas) in the absence of all heirs. We have further observed how the references in the general literature as well as concrete instances from the inscriptions tend to show that the kings in practice frequently used to seize the property of persons dying sonless.6</p>
+<p>Other references point</p>
+<p>Above, pp, 80-81.</p>
+<p>Ib id , pp. 93-94.</p>
+<p>Ib id , pp- 26, 47, 74, 77-80, 92, 94, 105-106, 108, 181.</p>
+<p>Ib id , pp. 92-93.</p>
+<p>Ibid&gt; pp n 2.ii4 , 237, 257. to the practice of confiscation of unclaimed property by the king even in cases of its formerly belonging to the Brahmanas, although the act was regarded with disapproval.1 The instance of Kumarapala, king of Gujarat, which has been mentioned above, shows how this odious exaction was given up by the ruling authority under the influence of Jaina teachings. 1 2 Turning to another point we may state that the Arthasastra and the Smrtis permit the king to take the treasure trove in whole or in part according to circumstances.</p>
+<p>Corroborative evidence of the king’s title to treasures and deposits is furnished by the clauses of the land-grants including them in the list of privileges assigned to the donees. 3 * *</p>
+<p>We have reserved for consideration in the last place a group of revenues partaking of the primitive character of contributions in the form of service.</p>
+<p>Forced or unpaid labour, as we have seen, is contemplated by Kautilya to be included along with other contributions in the gopa’s census of houses and the revenue-roll of the samciharta.* The frequent references in the historical records prove that this burden was a familiar institution various parts of Northern India ancient times.6</p>
+<p>Its nature seems to have varied at different times and places.</p>
+<p>For while some references in the general literature and concrete examples from the history of the Himalayan States 8 would show it to have been apparently as fruitful a source of oppression as the French corvee in the eighteenth century, it appears from other evidence 7 to have been probably as<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">11</a></sup></p>
+<p>HINDU REVENUE SYSTEM mild in its operation as the English Statute labour in the sixteenth and early seventeenth centuries.</p>
+<p>It remains to notice the branch of the Hindu system concerned with the levy of emergency revenues.</p>
+<p>The rules under this head in the technical literature have the same crude character as that belonging to the financial systems of European countries before the development of public credit.</p>
+<p>They involve not only the arbitrary enhancement of the normal rates under specific heads, but in the Arthas'astra various ingenious methods of raising money by force and fraud, and in other authorities the wholesale spoliation of subjects with the exception of some favoured classes. 1 new note is sounded in the Sukranlti which mentions, besides the usual devices for raising the revenue, the levy of forced loans. 1 2 3</p>
+<p>The methods of raising the extraordinary revenue that are mentioned in the historical records, while partaking of the same primitive character as the foregoing ones, furnish some novel examples.</p>
+<p>Such are the sale of divine images and debasement of the coinage attributed by the records to the Maurya and the Gupta periods respectively. 8</p>
+<p>Such, again, was evidently the case at least at their first institution with the curious taxes called mallalcara and turushadanda, if we have to understand by them the taxes levied for meeting the attack of the Mallas and the Turks respectively.4</p>
+<p>Altogether distinct from the above but worthy of being mentioned in the same connection are the irregular exactions of tyrannical rulers that are referred to in some of the histori­ cal records.</p>
+<p>Among the examples of this class may be mentioned the tax on Jaina pilgrims and the more unusual tax upon the Brahmapas, which were subsequently abrogated</p>
+<p>See above, pp. 125-134.<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">12</a></sup></p>
+<p>287</p>
+<p>A CONCLUDING ESTIMATE by the rulers of the countries concerned.1 Of the same nature are the curious taxes and fines mentioned in some of the Nepal inscriptions, which were remitted in part by later rulers. 2</p>
+<p>The most complete account of such exactions, however, is furnished by Kalhana, the historian of Kashmir, who specifically mentions the spoliation of temples, the defilement and confiscation of the divine images, the institu­ tion of forced carriage of loads and so forth.3</p>
+<p>Let us conclude this chapter with an estimate of the influence exercised by the Ancient Indian revenue system upon subsequent times.</p>
+<p>We have already endeavoured in the course of the preceding pages to show how the institutions of •the Hindu rulers in early times anticipated at many points, and notably in the domain of land-revenue, the methods and arrangements of their Moslem successors.</p>
+<p>To suppose that these coincidences were accidental is contrary not only to the probabilities of the case, but also to what we know of the slowness with, which Moslem rule took root on the Indian soil. Indeed it seems risky to conclude, in view of the absence in Mediaeval India of distinctively Islamic features, such as the distinction between “ tithe-land” and “ tribute-land,” that the Moslem conquest thought with it a fusion of the indigenous. ' system with the nearly identical system of the conquerors 1 When therefore, we find in the revenue history . of Mediaeval India some striking features which had their parallels in the earlier period, such as the method o f land-survey and cash pay­ ments of the land-revenue, we .need have little hesitation in connecting them with a causal relation. With regard to the type of clan-monarchies which are so characteristic of the Rajput<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">13</a></sup> 2 8 8</p>
+<p>HINDU REVENUE SYSTEM States in modern times, we have already shown by the incon­ trovertible testimony of contemporary records that they can be traced back to the later Hindu period, it may, therefore, be stated with confidence that many of the revenue institutions of Ancient India, so far from being swept away by the shock of the Moslem conquest, received a new lease of life after that catastrophe.</p>
+<p>GLOSSARY OF FISCAL TERMS</p>
+<p>Agrahara— land granted to the Brahmanas for subsist­ ence. Devagrahara (Uchchakalpa in Bundelkhand; Maitrakas of Kathiawar)—land granted in favour of temples.</p>
+<p>Akasotpatti (feudatories of Chandels, Chedis)—‘produce of the sky,’ probably identical with bhutavatapratyaya (q, v.).</p>
+<p>AkinchUkarat var. akinchidgt'dhy a —free from tax.</p>
+<p>Aksayanlvi (Satavahanas of Deccan and later).</p>
+<p>Same as nividharma.</p>
+<p>Anyajata (Artha.)— ‘ accidental revenue.’</p>
+<p>(One of three specified kinds of revenue.)</p>
+<p>Apratikara (Guptas in Bengal)— without the right of alienation.</p>
+<p>Aputtriltaclliana (Gurjara-Pratiharas in Rajputana). Pro­ bably refers to the king’s claim to confiscate the property of all persons who died sonless.</p>
+<p>Atithya (Artha.)—lands assigned to government officers for public charities.</p>
+<p>Ativdhika (Artha.)—escorting-fee paid by the merchants.</p>
+<p>Attapatibhdga (Kashmir, 9th century and later)—office entrusted with the share of the lord of the market.</p>
+<p>Atyaya (Artha.)-r-prescribed fine.</p>
+<p>Aupaydnika (Artha.)—earnings from presents.</p>
+<p>Autkhetika, (Kamarupa, 10th century)—-officer charged with collection of the utkhetana impost.</p>
+<p>Avalayukat var. apalagana (Ohota Nagpore, 8th century). Probably, presents or supplies.</p>
+<p>Av&amp;taya (Uchchakalpa, etc,)—‘ the revenue derived from the elements.’ Probably identical with bhutavatapratyaya (q.v.fi ; * vs- 37</p>
+<p>( ass) "290</p>
+<p>HINDU REVENUE SYSTEM</p>
+<p>Aya (Artha., Smrtis, &#36;ukraniti, etc.)—revenue in general; (Uchckakalpa and later)—a special branch of revenue.</p>
+<p>Ayudhlya (Artha.)—lands supplying troops in lieu of tax.</p>
+<p>Bali (Vedic Samhitas and Brahmanas)—voluntary gift (afterwards, compulsory contribution) from the subjects, and tribute.</p>
+<p>Later, tax in general (the standard lexicons); king’s grain-share, identical with bhaga but different from ham (Smrtis, Epics, etc.) ; extra cess over and above the king’s grain-share of bhaga (Artha., Asoka and Budradaman).</p>
+<p>Bhaga (Vedic</p>
+<p>Samhitas and</p>
+<p>Brahmanas)—doubtful. Later tax in general, identical with ball and Icara (lexicons) king’s share of produce, distinguished from ball and kara (As'oka and Budradaman). Special forms in Artha. (t) lavanabhaga (king’s share of salt sold by private merchants), (2) udakabhaga (king’s grain-share levied as water-rate upon irri­ gated fields), (3) king’s share of the produce of mines leased out to private persons, (4) share paid to the king by merchants for selling the royal merchandise.</p>
+<p>Bhdgabhogakara (Uchchakalpa and later)— king’s grain-share, identical with bhaga of Artha., and bali of Smrtis. Distinguished from dhanya in a record of Maitrakas of Kathiawar, where it probably means fixed contribution in kind as distinguished from the contribution consisting of a share of the produce.</p>
+<p>Bhdnddgarika (Northern Satrapas of Mathura)—superin­ tendent of royal storehouse. Identical with bhandagaradhikrta (Kiimarupa, 7th century).</p>
+<p>B h ikhu hala parih dra (Satavahanas of Deccan)—immunity of land belonging to the Buddhist order.</p>
+<p>Bhoga (Gurjara-Pratiharas in Bajputana, etc.)—periodical supplies of fruits, firewood, flowers and the like which the villagers had to furnish to the king.</p>
+<p>GLOSSARY OF FISCAL TERMS</p>
+<p>2 9 1</p>
+<p>Bhumichchhidranyaya (Kamarupa at the end of 5th or beginning of 6 th century, Uchchakalpa, and frequently later)__‘-the maxim of the barren land,’ i. e., with such right of ownership as is acquired by a man making barren land cultivable for the first time.</p>
+<p>Bhutavatapratyaya (Traikutakas of Gujarat and frequent­ ly afterwards)— ‘ the revenue derived from the elements and the winds</p>
+<p>Brahmadeya (Artha., Maitrakas, etc.)— land suitable for being granted to the Brahmanas.</p>
+<p>Brahmaimvm&amp;ati (Maitrakas)— tithe upon villagers for the support of the Brahmanas.</p>
+<p>Bullagakara (Jaina text quoted in Abhidhanarajendra s. v., ham)— tax relating to the supervision of meals.</p>
+<p>Chauravarjjam (Parivrajakas in Central Provinces and later), var. choravarjjam, choradandavarjjam (Uchchakalpa, etc.),</p>
+<p>Ghorarajapathyctkarivarjjam (Traikutakas)</p>
+<p>with im­ munity from the police-tax.</p>
+<p>Chauroddharana (Palas of . Bengal, etc.). Identical with chauravarjjam.</p>
+<p>Chorarajju (Artha.)— rope for binding thieves.</p>
+<p>Probably the dues collected hv Superintendent of village boundaries.</p>
+<p>Dana (Maitrakas, etc.)—the so-called'voluntary gifts of subjects.</p>
+<p>’ Banda— fines. Distinguished from ahjaya (q.v.) in Artha.</p>
+<p>Bani (Chalukyas of Gujarat)—king’s dues.</p>
+<p>HINDU REVENUE SYSTEM</p>
+<p>Danibhoga, var. danibhogabhaga (Chalukyas)—periodical supplies of fruits, firewood and the like by villagers.</p>
+<p>Daradratiaka (Central Provinces, 8th century)—an agri­ cultural cess or a marriage-tax (Fleet).</p>
+<p>Deyameya (Satavahanas in Deccan)— king’s share in kind and in cash.</p>
+<p>Identical with dhanyahiranya (q. v.) of later records.</p>
+<p>Devadeya (Maitrakas)— grant made in favour of temples.</p>
+<p>Dhanyahiranya (Maitrakas, etc.)—revenue in kind and in cash.</p>
+<p>Dharmadeya (Maitrakas)—religious grant in general.</p>
+<p>Dhruvadhikaranika</p>
+<p>(Maitrakas)—officer in charge of persons entrusted with superintendence of collection of land-revenue by farmers.</p>
+<p>Ditya (Traikutakas)— tax.</p>
+<p>Dmradeya (Artha.)—‘ gate-dues,’ a surcharge over and above the tolls on goods imported into the city.</p>
+<p>Dyuta (Artha.).</p>
+<p>A technical term for the king’s dues collected by the Superintendent of gambling.</p>
+<p>Gahjddhikarin (Kashmir, 10th century)—treasury officer.</p>
+<p>Gahjavara (Northern Satraps of Mathura)— treasurer.</p>
+<p>Goya (Artha.)—(1) officer in charge of five or ten villages with revenue and police functions ; (2) officer in charge of ten, twenty or forty families in the city.</p>
+<p>Grhakrtya (Kashmir, 9th and later centuries)—office concerned with domestic affairs of the kingdom.</p>
+<p>Gulmadeya (Artha.)—dues paid at the military or the police stations.</p>
+<p>JJalikdkara (Uehchakalpa)—plough-tax.</p>
+<p>Hiranya (Artha.,</p>
+<p>Smrtis, Uehchakalpa and frequently later)—king’s share of certain crops paid in cash.</p>
+<p>Jariigha (Jat.)—forced service as messenger.</p>
+<p>■Jamghakarika (Amara.)—‘one who pays the royal dues by means of his legs,’ i.e., one who is liable to compulsory service as messenger.</p>
+<p>Jdmghika (Amara.. Smrti of Sankha-Likhita).</p>
+<p>Same as jamgha.</p>
+<p>Kalyanaclhana (Chandels and Chedis,</p>
+<p>Paramaras Malwa).</p>
+<p>Unexplained.</p>
+<p>Kara (Lexicons, occasionally</p>
+<p>Artha.,</p>
+<p>Maha.)—tax in general; (Artha.)— (1) periodical tax over and above the king’s customary grain-share, (2) emergency tax levied upon the villagers over and above the normal grain-share, (3) tax upon merchants’ profits.</p>
+<p>Karukara (Satavahanas). Probably identical with udrahga and uparikara (q.v.).</p>
+<p>Kaustheyaka (Artha.)—earnings from the king’s store­ house.</p>
+<p>Khalabhiksd (Gurjara-Pratiharas in Rajputana)—portion of crop over and above the usual grain-share collected from grain heaped upon threshing-floor.</p>
+<p>Khota (Abhidhanarajendra, s. v. parihara)—what is pay­ able to the king in the share of hiranya (q.v.) and so forth, comprising compulsory labour and the provision of food for the regular and irregular troops.</p>
+<p>Khotabhanga otherwise called ukkotabhahga and aksotabhahga (Abhidhanarajendra, loc. cit.).</p>
+<p>Applies to a person residing for one, two or three years, or as long as the king’s favour extends, without contributing the hiranya and so forth, and without providing food for the regular and irregular troops.</p>
+<p>Klpta (Artha.)—fixed tax (one of seven specified sources of revenue).</p>
+<p>Kosagrha (Artha., etc.)— treasury.</p>
+<p>filN O U REVENUE</p>
+<p>SYSTEM</p>
+<p>(Artha., Sohgaura inscription, etc.)—royal</p>
+<p>Kostliagara granary.</p>
+<p>KumaragadiaiMlka (Gaharwars of Kanouj).</p>
+<p>Unexplained. Probably a tax at the .rate of so much per gadyanaka (weight equivalent to 32 gunja berries mentioned in Yaj. I ll, 258) on behalf of the royal princes.</p>
+<p>Kupyagrha (Artha.)— storehouse for forest produce.</p>
+<p>KUtaka (Gftharwars of Kanouj).</p>
+<p>Unexplained.</p>
+<p>Laksanadhyaksa (Artha.)—a technical term for royal dues received by Superintendent of the Mint.</p>
+<p>Mallakara (Lichchavis of Nepal, 6th century)— tax levied as tribute to the Mallas or for defence against their attack.</p>
+<p>Mandapika (Gurjara-Pratiharas, etc.)—custom-house.</p>
+<p>Margganaka</p>
+<p>(Gurjara-Pratiharas</p>
+<p>Rajputana and Malwa; Chalukyas of Gujarat)— benevolences of a general character, as distinguished from the special forms called jirasthaka and skandhaka (q. v.).</p>
+<p>Mayuta (Gurjara-Pratiharas in Rajputana). Probably the contributions of fruits, firewood, etc., paid by villagers.</p>
+<p>Mrttukavrtti (Chaudels of Bundelkhand)— land granted by the king as military pension to the heir of person killed in battle.</p>
+<p>Mula (Artha.)—investment of capital (one of seven speci­ fied sources of revenue).</p>
+<p>Mulya (Artha.)—proceeds of sale of metal-ware manu­ factured in the State workshops.</p>
+<p>Meya (Satavahanas, etc.)— revenue from agricultural land paid in kind.</p>
+<p>Identical with bhdga and bhagaOhogakara.</p>
+<p>GLOSSARY OF FISCAL TERMS</p>
+<p>Nadlpala (Artha.)—a technical term for the fixed tax on villages situated upon the banks of rivers and lakes.</p>
+<p>A'agtatharcita, var. nastibharata (Gaharwars of Kanouj). Unexplained.</p>
+<p>Navah— a technical term for the hire of royal boats.</p>
+<p>ftidhana (Chalukyas of Gujarat, etc.)—a kind of cess im­ posed upon agricultural land.</p>
+<p>Nidhi (Artha., Smrtis and frequently in inscriptions)— treasure trove.</p>
+<p>Nihsepa (Artha., Smrtis, inscriptions)— deposits.</p>
+<p>Nividharma, (Satavahanas, Guptas and frequently later) the condition that the donee should not destroy the principal, but should only make use of the income arising from it.</p>
+<p>Panchakula (Gurjara-Pratiharas in Malwa; Chalukyas of Gujarat, etc.)— class of officers charged with control of the custom-house, with deposit of property of persons dying without heirs into the royal treasury, etc.</p>
+<p>Panchdparddha (Later Guptas of Magadha, Lichchavis °f Nepal, etc.)—privilege of remission of penalties for com­ mitting five offences.</p>
+<p>Panyamihstha (Artha.)</p>
+<p>A technical term for various dues collected for the king by the Superintendent of the Market and the Superintendent of Merchandise.</p>
+<p>JParigha</p>
+<p>(Artha.)—‘ Tormaut,’ one of seven specified sources of revenue.</p>
+<p>Parihariku (Artha.)—land exempted from revenue.</p>
+<p>Parihinika (Artha.)—damage-fee, a branch of ‘ accidental revenue</p>
+<p>Pankqika (Artha.)</p>
+<p>testing-charge for private minting of coins.</p>
+<p>HINDU REVENUE SYSTEM</p>
+<p>Pdrsva (Artha.)—extra charge upon land over and above the king's grain-share, a branch of ‘ accidental revenue</p>
+<p>Paryusita (Artha.)— ‘ outstanding revenue,5 one of three specified kinds of revenue.</p>
+<p>Pattanam (Artha.)</p>
+<p>A technical term for duties levied upon merchants at the ports.</p>
+<p>Pautavam (Artha.)</p>
+<p>A technical term for various dues of the king collected by the Superintendent of Weights and Measures.</p>
+<p>Pindaka (Palas of Bengal).</p>
+<p>Probably identical with hiranya (q. v.).</p>
+<p>Pindakara (A r th a .)— lu m p assessm ent upon villages.</p>
+<p>Prakraya (Artha.)—rent from mines and salt-works.</p>
+<p>Pranaya (Artha., Rudradaman inscription)—emergency tax or benevolence.</p>
+<p>Prasthaka (Gurjara-Pratiharas)— a cess on each prastha oE grain over and above the usual grain-share.</p>
+<p>Dasabandhuv is a t ia th upra s t h a, aksapatalaprastha, pratiharaprastha (Gaharwars of Kanouj)—contributions paid by the villagers at so much per prastha measure on account of the officers concerned.</p>
+<p>Pratibhaga, var. pratibhoga and pratibhoga, (Manu)— offer­ ings of fruits, firewood, roots and the like paid by villagers to the king.</p>
+<p>PraHkara</p>
+<p>(Kashmir, 9th century, etc.)— compensatory allowance paid by the State to dispossessed owners of temple lands.</p>
+<p>Prdtivedhmika</p>
+<p>(Artha.) —punching-fee collected from merchants at the time of inspection of weights and measures.</p>
+<p>Pratyaya (Uchcliakalpa and later)—revenue.</p>
+<p>Pravanikara (Gaharwars of Kanouj). Probably a tax levied upon certain classes of merchants.</p>
+<p>297 A - r - A</p>
+<p>GLOSSARY OP FISCAL TERMS</p>
+<p>Rajjti (Arfcha.)—a fiscal terra probably meaning the cost realised by the State in connection with the expenses of land-measurement.</p>
+<p>Ratnatrayasambhoga (Palas of Bengal). Probably a con­ tribution from the villages for support of the Buddhist faith.</p>
+<p>Rudhabharodi (Kashmir, 9th century and later)—sys­ tem of forced carriage of loads.</p>
+<p>Rupa (Artha.)— (1) a subsidiary charge in excess of the pres­ cribed fines ; (2) a charge upon mines and upon imported salt.</p>
+<p>Rupika (Artha.)—single tax, one of seven specified sources of revenue.</p>
+<p>Sakarukara</p>
+<p>(Satavahanas).</p>
+<p>Probably identical with sodrahga soparikara (‘ with the udranga and upcmkara taxes ’ q. v.).</p>
+<p>Sada§aparadha (Maitrakas of Valabhi and later), var. s ad and a d a sap a ra d h a and sada nda dogada sdpa ra dha ( Rastrakiitas in Gujarat and later), sahyadasaparadha</p>
+<p>(Palas of Bengal)— with the privilege of remission for the ten offences.</p>
+<p>S a m a h a rtd (Artha.)—‘Collector-general,’ officer in charge of collection of various branches of revenue.</p>
+<p>Samstha (Artha.)</p>
+<p>A technical term meaning the king’s dues derived from the market-place.</p>
+<p>Samuduyabahya (Guptas in Bengal)—revenue-free.</p>
+<p>Sauvarnika (Artha.).</p>
+<p>A technical term for the profits of the royal monopoly of manufacture gold and silver articles.</p>
+<p>Sannidhata (Artha.)—official charged with the receipt of various articles into the king’s treasury. 298</p>
+<p>HINDU REVENUE SYSTEM</p>
+<p>Senabhakta (Artha.)—contributions of oil, rice and so forth, which the villagers have to pay at the time of march of the royal army.</p>
+<p>Sit a (Artha.)—produce of the royal farms.</p>
+<p>Skandhaka (Gurjara-Pratiharas).</p>
+<p>Probably a cess at a certain rate per load.</p>
+<p>Sthdnika (Artha.)— (1) officer in charge of one-fourth of the kingdom, (2) officer in charge of one-fourth of the city.</p>
+<p>Sulka (Yedic Samhitas, Panini)—tax, probably identical with . ball.</p>
+<p>Later, (Smrtis, lexicons, Uchchakalpa and later inscriptions)—ferry dues, tolls and transit duties ; (Artha.) — duties levied upon articles imported into the city, portdues, duty upon the sale of liquors, customs collected by the ferrymen and boundary-officers, duty upon mining products, duty upon imported salt, duty upon animals intended for slaughter ; (&#36;ukra.)—tolls and duties, duty upon building-sites, etc.</p>
+<p>Siind (Artha.)— technical terra for royal dues collected by the Superintendent of slaughter-house.</p>
+<p>Sutra (Artha.)— technical title for royal receipts collec­ ted by the Superintendent of weaving.</p>
+<p>Talapada (Chiilukyas of Gujarat)—lands fully assessed for revenue, as distinguished from estates which were held on opndition of service or for a reduced lump assessment.</p>
+<p>Tara, taradeya</p>
+<p>(Artha.)—ferry-dues.</p>
+<p>Tanka, tdrya (Smrtis)—identical with tara.</p>
+<p>Tulyameya (Harsa and later)— ‘what is to be weighed and what is to be measured.’ Collective designation for the contri­ bution in kind,</p>
+<p>2 9 9t</p>
+<p>GLOSSARY OF FISCAL TERMS</p>
+<p>Turu§kadanda (Gaharwars of Kanouj).</p>
+<p>Probably a tax levied for meeting the attack of the Muhammadan Turks.</p>
+<p>Cf. Danegeld in Early English History.]</p>
+<p>Udrangu</p>
+<p>(Parivrajakas, Maitrakas,</p>
+<p>Later Guptas of Magadha and frequently later). Probably a tax on permanent tenants.</p>
+<p>Uparikara (Guptas, Parivrajakas and frequently later) — tax paid by temporary tenants.</p>
+<p>TJpaskara (Vaidyadeva of Kamarupa)—appurtenance of a tax (kara).</p>
+<p>Tjpasthana (Artha.)—a group of royal receipts arising from underhand methods of collection of the contributions in kind.</p>
+<p>TJtkhetana</p>
+<p>(Kamarupa, lOth-llth centuries)—impost levied upon the villagers on specified occasions.</p>
+<p>Utkhefayita (Kamarupa,</p>
+<p>7th century)—officer charged with collection of utkhetana impost.</p>
+<p>Identical with autkhetika (Kamarupa, lOth-llth centuries).</p>
+<p>Utsanga</p>
+<p>(Artha.)—extra cess levied upon villagers and citizens on occasions of festive events, such as the birth of a prince.</p>
+<p>Vaidharatia (Artha.)—compensation-fec levied upon the sale of liquors, royal merchandise, mining products and im­ ported salt.</p>
+<p>Valadi (Gaharwars of Kanouj).</p>
+<p>Unexplained.</p>
+<p>Varttanuina (Artha.)—‘running revenue.’</p>
+<p>Varttanl (Artha.)— transit duties collected by the ferry­ men, the Superintendent of tolls and the boundary officer.</p>
+<p>Vibhagct (Artha.)— king’s share of output of mines ; rent from mines and from private manufacturers of salt. 300</p>
+<p>HINDU REVENUE SYSTEM</p>
+<p>Vidyadhcma (Kathiawar, 10th century)—land assigned as a reward for learning.</p>
+<p>Visayadana (Gaharwars of Kanouj).</p>
+<p>Unexplained.</p>
+<p>Visti (Artha., Rudradaman inscription, Traikutakas, Maitrakas and later)—unpaid labour.</p>
+<p>Bhottavisti (Nepal, 6th or 7th century)—forced labour for Tibet service.</p>
+<p>Vittollakara (Maitrakas)— contribution of forced labour.</p>
+<p>Vivlta (Artha.).</p>
+<p>A technical term for royal dues col­ lected by the Superintendent of pastures.</p>
+<p>Vyajl (Artha.)— (1) compensation-fee levied upon the sale of liquors, royal merchandise, mining products, salt and sugar ; (2) charge paid for coinage; (3) subsidiary charge over and above the regular fines.</p>
+<p>Vyaya (Artha., Smrtis, Sukra.)— State expenditure.</p>
+<p>YamalikambaU, var. yavalikdmbali (Gaharwars of Kanouj). Unexplained. ADDITIONS AND COERECTIONS P a g e. L in e.</p>
+<p>F o r</p>
+<p>R e a d 1200 B.C.</p>
+<p>1200—800 B.C. foot-note 2 Maitr.</p>
+<p>Maifcr. „ foot-note 3 Astaka</p>
+<p>Astaka Omit 21 Nitivakyamritam Nltivakyamrtam sixty-seven sixty seven (or sixty-eight) Omit village and Sukranlti</p>
+<p>Sukraniti 68 foot-note 3 Bahyamabhayan-</p>
+<p>Bdhyamabhyantar an taram princes prices prostitates prostitutes 100 like unlike 106 Khanyadhyaksa</p>
+<p>Khanyadhyaksa 125 the pro quid pro quo 138 169 foot-note law land 187 After instance add in this part of India, 188 After arathasavinayika. add The same list of immunities occurs in the</p>
+<p>Kondamudi plates of Jayavarman</p>
+<p>(Ep. Ind., Vol.Vf, No. 31) belong­ ing to the period of Sivaskandavarman and the Satavahana kings. 212 foot-note 5 chordanda choradanda</p>
+<p>( 301 )<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">14</a></sup></p>
+<p>HINDU REVENUE SYSTEM Chauravarjjam, a technical term, explcl., 211; re/s., 209, 213, 246. Chauroddharana, a technical term, expld., 243a; refs., 243, 245, 246, 248. K a ly a m d h a n a , a revenue term, 254, 261. K a ra , a revenue term, 27-28, 36-37, 58?s, 64-65, 85, 128, 244. K aru&amp; ilpigaii,a, a technical term, 98. Pinpaka, a revenue term, 244-245. PindaJtara, a revenue term, 37. Pradestr, a class of magistrates, functions of, 147. Pranaya, a revenue term, 125-129, 189. Prasthaka, a kind of cess, 237.</p>
+<p>307</p>
+<p>SANSKRIT INDEX Taila, a technical term, 90. Talapada, a class of lands, 256-257. ENGLISH INDEX Cess. See under bali, bhoga, ddnl, ddradranaka khalabhiksd mdrgganaka, mayuta, nidhana, prasthaka, skandhaka, utsanga. Clan-monarchies, 236, 241, 259, 260. Classification of revenues, 25-27. Coinage, charges for. See under laksanadhyaksa.</p>
+<p>HINDU REVENUE SYSTEM Hiring charges, 79, 92, 181. Huan-chang, Chen, quoted, 227, 226ra, 228n. Hiuen Tsang, 2240. Liquors, revenue from, 181-182, 192, 227-228.</p>
+<p>See also under surd. Lost and ownerless property, king’s right to, 115-117. Lutz, Public Finance, quoted, 274». Ludwig, quoted, 4n. Property without ownership, king’s title to, 114-117. Prostitutes, tax on, 97. Punching-fee.</p>
+<p>See under prativedhanika. Punjab, 239.<sup id="fnref:p318-1"><a class="footnote-ref" href="#fn:p318-1">15</a></sup></p>
+<p><em>Scan pages 278–318 of the <a href="https://www.indianculture.gov.in/rare-books/title=Contributions_to_the_History_of_the_Hindu_Reven.../nid=241632">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p281-1">
+<p>Above, pp. 17-18.</p>
+<p>Ibid, pp.‘19-28.</p>
+<p>For the absence of a proper system of public finance among the Greeks and the Homans and the reasons thereof, see Bastable, Public Finance, 3rd od„ pp. 17-18; Daniels, pp. 12-15; Wells, pp. 95-96; Lutz Public Finance, pp. 12-15.&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-1">
+<p>Above, pp. 33*58.</p>
+<p>Ibid, p. 66.&#160;<a class="footnote-backref" href="#fnref:p282-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-2">
+<p>Ibid, p. 48 £f. firstly, the rise of monarchies organised on clan-lines in place Above, pp. 53-55, 171-173, 198-199, 262, etc. See above, pp. 36-38, 64-65. Ibid, pp. 170-171, 173. Ibid, p. 256. This point is overlooked by Bernhard Breloer, ,vho observes of the Maurya Empire (Kautaliya-S Indian I, p. 1 1 3 ) “ Essfcelltin der Indischeu Oeschiehte einen Hohepunkt dar, wie er kaum wieder erreicht worden ist Fur alio spiiteren Furstengeschlechter gab der Staat und der Glanz der Mauryas das unerreichte Vorbild ab.” See above, pp. 235-23G, 240-241, 256, 260.&#160;<a class="footnote-backref" href="#fnref:p282-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>Thus, not only is the cash contribution ignored in the classified list of revenues in the Arthasastra, but the Srnrtis fix for it the surprisingly low rate of</p>
+<p>Equally significant is the fact that it altogether escaped the notice of Hiuen Tsang, not to speak of the earlier foreign observers.</p>
+<p>See above, p. 247.</p>
+<p>Ibid, pp. 265-2G6.</p>
+<p>Cf. Vincent Smith, Oxford History of India, pp. 90-91:—“ Most native Indian Governments including those of the Muhammadan dynasties have taken in the shape of land-revenue and cesses so large a proportion of the produce that the actual cultivator was left at most a bare subsis­ tence. The Government’s share, it is true, was always limited theore­ tically, but in practice the State usually took all it could extort. In these circumstances no room was left for economic rent or for a landlord class receiving rent....The nominal percentage of land-revenue to the produce did not much matter, because the Government usually made up for any deficiency by exacting a multitude of extra periodical cesses, not to speak of occasional forced contributions.” See above, p. 225. Gf. in this connection the pertinent remarks of Baden-Powell, an eminent authority on Indian land-systems:—‘‘ All settled rulers, not mere marauders under the necessity of plundering while they could, have recognised that security to the cultivators means in the long run the best revenue.......... The harshness of native rule is usually inferred from the heavy revenue demand or the excessive share of the produce; but it is forgotten that the demand was not enforced except in the most elastic m a n n e r , and that pressure was r e l a x e d at once in a bad season. The E u r o p e a n principle is a low rent and punctual, inexorable payment. The Oriental rule is fhe largest possible claim and only take what you can for the season ” (The Indian Village Community, p. 209 n.).&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>the</p>
+<p>export</p>
+<p>Abovs, pp. 242, 253.</p>
+<p>Ibid, p. 84.</p>
+<p>Ibid, pp. 179-180.</p>
+<p>Ihidi pp 19j 84-85.</p>
+<p>Ibid, pp- 102-103.</p>
+<p>Ibid, p. 97.</p>
+<p>Ibid, pp, 68ft, 106 7,</p>
+<p>Ibid, pp. 179, 227, 235-230, 239, 252.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>Ibid, pp. 88-89.</p>
+<p>Ibid, p- 106 ff.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>Ibid, pp. 188, 194.</p>
+<p>Ibid, pp. 7248.</p>
+<p>e Ibid, p. 258„&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>See above, pp. 91-92, 100-101.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>Ibid, pp,. 29-34.</p>
+<p>Ibid, pp* 108.109,&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-3">
+<p>Ibid, pp. 169-170, 200. Above, pp. 104-108, 111. Ibid, pp. 248, 254, 261. Ibid, pp. 90-91, 106, 109. Ibid, pp. 91, 109,&#160;<a class="footnote-backref" href="#fnref:p289-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>Above pp. 117-118.</p>
+<p>Ibid,p. 257.</p>
+<p>Ibid, pp. 195, 242, 254.</p>
+<p>Ibid, p. 50.</p>
+<p>Ibid, pp. 189, 216, 227, 232-233, 238, 240, 251.</p>
+<p>Ibid, pp. 40, 232-233, 251.</p>
+<p>Ibid, pp. 225-227.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>Ibid, pp. 232-233, 262-263. Above, pp. 25&#36;, 2&amp;1. Ibid, pp. 232-233. Ibid, pp. 249 252.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>Contrast, W. H. Moreland. The A graria n Sy.sternof Moslcni.India, p. 16.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>SANSKRIT INDEX Adhistlidnadhikarana, ‘ office of the district head-quarters,’ 202-204.. Adhyaksas, functions of, 146-150. Aka&amp;otpatti, a revenue term, 254. Anutpannaddnasamudgrdhaka, an official title, 221-222. Aputrikddhana, a revenue term, 237. Arthdidstra, compared with Smrfcis, 45, 84, 121; compared with Megas-</p>
+<p>thenes, 70n, 181. Ativahika, a kind of fee, 77. Attapatibhdga, an official title, 250. Atyaya, a class of fines, 26, 108. Aupayanika, receipts from presents, 28, 38. Avalagaka (var. avalagana), a revenue term, 230-231. Avatdya, a revenue term, 214-215. Ayamukha, 26. Aya6anra, 25. Ayudhiya, a class of lands, 43, 46. BaZ?,.a revenue term. 3-8, 27-28, 36, 58 and n, 171, 173, 189. Bhadraohogu, a revenue term, 215. . Bhaga, a technical term, 26-27, 34-35, 171, 189. Bhagabhogakara, a technical term, expld., 214; refs., 213-214, 218, 223,</p>
+<p>227, 231, 238, 244, 246, 253, 255n, 256, 200, 261, 204n. Bhagadugha, an official title, 9. BMndagarddhikrta, an official title, 224. Bhoga, a technical term, 237. Bhogabkaga, a revenue term, 241-242. Bhumichohidranyaya, a technical term, expld., 212 n; refs., 196, 212, 244,</p>
+<p>249, 204n. Bhutavatapratygya, a revenue term, expld., 217; refs., 215-216, 218,</p>
+<p>220, 240. Brahmadeya, a class of lands, 187, 217-218. Choradandavarjyam, a technical term, 212a. Chorardjdpathyakdrivarjjam, a technical title, 215a. Chorarajju, a revenue term, 41-42. Choravarjjam . Same as chauravarjjam. Daa&lt;7, a technical term, 258. Danda, fines, 94-95, 108. Daydaddya, 253-254. Ddy,l, a revenue term, 242. Dambhaga, 256. Ddradranaka, a revenue term, 242. DaSaparddha, a technical term, expld., 219-220; refs., 218, 230, 233, 236, 236-237, 238, 240-243, 245-246, 261, 263-264. Devdgrahdra, a class of lands, 212, 217 and n, 218. Devadhyakaa, an official title, 99. Devavihara, a class of lands, 217. Dhruvadhikaranika, an official title, 221. D itya , a revenue term, 216. D urga, a technical title, 1680., 90fi. Dustasadhyaddya, a revenue term, 254a. Dvdrddeya, a revenue term, 60a. O aulm ika, an official title, 246. Gopas, functions of, 49-50, 146-147; compared with patwariea 51. Grhakrtya, a technical title, 250 and a. Gidmadeya, a class of fees, 78, 227 Halikdlcara, a revenue term, 213-214. Hiranya, a revenue term, expld., 00-62; refs., 39, 59,190,215 216, 218, 220, 223, 231, 238, 240, 244,245a, 246, 252, 255a, 256,260-263, 264a. K h a la b h ik sa , a kind of cess, 237. K o s a , 16-18. L a k s a n a d h y a k s a , a technical title, 92-93. M a lla k a ra , a revenue term, 232-233. M a n d a p ik a , custom-house, 238-239. Mdrgganaka, a kind of cess, 235-238, 254m, 2j6. Mayiita, a revenue term, 237. M e y a , a revenue term, 190, 215, 216m. M u d ra d h y a k sa , a technical term, 96. M u la . a revenue term, 26. N a d lp a la , 76S. Nagarika, a revenue term, 95-96, Ndvah, a revenue term, 76S. N ib a n d h a , 49. N id h a n a , a kind of cess, 256. N id h i, 118-121. P a ilch a k u la , an official title, 238, 255, 257-258. Panchakulika, 242. Panyasamstha, a revenue term, 76. P a rig h a, a revenue term, 26. Pdriharika, a class of lands, 43-44. Parihhiika, a kind of cess, 28. P a rtk sik a , a kind of fee, 43. Pdriva, a kind of cess, 28, 38. P a tta n a m , a revenue term, 76. P a u ta v a m , a revenue term, 74-75. Pratibhaga, a revenue term, 65. Pratikara, 49. Prativedhanika, a class of fees, 75, 85. Ptavanikara, a revenue term, explcl., 263n; refs., 254, 26J, Rajju, a revenue term, 53. Rastra, a technical term, 27-29, 41, 76. Rudhabharodi, a technical term, 251. Rupa, a class of fees, 94, 106. Rupika, a class of fees, 26, 92, 106. Baivara, a revenue term, 220. Samahartd, a class of officers, functions of, 43, 48-49, 129, 143-145; compared with kanungos, 52. Sannidhata, a class of officers, functions of, 145-146. Samgrahitr, an official title, 9. Hasthadhikrta, an official title, 246. Baulkika, an official title, 246. Sauvarnika, 90-91. Senabhakta, a revenue term, 28, 37. Setu, a technical term, 108-109. Simliakara, a revenue term, 28, Slta, a revenue term, 29, 34. Skandhaka, a kind of cess, 237-238. Sraddhalcara, 247n. Sthanika, a class of officers, functions of, 50ff, 146-147. Bulkt. a revenue term, 6 and n, 69-72, 74, 77-79, 81-84, 86-8 3, 96, 103, 106, 189, 214, 239, 253. Sana, a technical term, 96-97. Sura, a technical term, 73. Sutra, a technical title, 90. Taradeya, a class of fees, 78, 227. Tanka (var. tarya), 86. Tulyameya, a revenue term, 223. Turugkadanda, a revenue term, expld., 263 ; ref., 262. Udraiiga, a revenue term, expld., 210-211, refs., 189, 209, 213, 216, 218, 223, 230, 236, 238, 240-241. Uparikara, a revenue term, expld., 210-211, refs., 189-190, 209, 213, 216, 218, 230, 238, 240, 243, 248, 260. Upasthdna, a technical title, 28, 47. Utkara, a technical term, 47. Utkhetana, a revenue term, 248. Utkhetayitd, an official title, 274. JJtsanga, a kind of cess, 28, 37. Vaidharana, a class of fees, 74, 80, 106 Vana, a technical term, 109-110. Vanikpatha, a technical term, 79-80. Varttani, a revenue term, 77-78. Vdstukam, a technical term, 97-98. Vidyadhana, a class of lands, 242. Visti, 189, 216. See also under unpaid labour. Vivita, a technical term, 41-42. Vraja, a technical term, 110. Vydjl, a class of fees, 26, 47, 74-75, 80, 92, 94, 105-106, Agoranomi, 171. Ain-i-Akbari, quoted, 53a, 60, 62 a. Aiyangar, S. Krisbnaswami, quoted, 208. Allen, Catalogue of Coins of Gupta Dynasties, quoted, 193 n. Artisans and craftsmen, contributions from, 98-99, 101-102, 175-177. Assam. See under Kamarupa. Astynomi, 171, 177. Baden-Powell, Land-systems of British India, quoted, 32a, 33a, 44a, 45a, 51a, 62a, 168a, 236a, 257a, 278a. Bandyopadhyaya, N. C., Kautilya, quoted, 6 La. Banerjee, R. D., quoted, 60a, 197a, 214a, 243a. Basak, R. G., quoted, 192a, 199a, 200a, 201a, 202a, 204a, 205n, 206-209. Bastable, Public Finance, quoted, 17a, 19a, 22a, 23a, 273a. Bengal, 196-209, 242-247, 263-267. Betelnut plantations, revenue from, 267. Bhandarkar, D. R., quoted, 60a, 266a. Bloch, Theodore, quoted, 202a. Brahmanas, immunity of, from taxation, 7, 136-138; grant of lands to, 43, 157, 159, 160, 195; immunity of property of, from confiscation, 112- 113, 117; right of, to treasure trove, 177fi.; taxation of, 261. Breloer, Kautaliya-Studien, quoted, 31a, 168£f., 276a. Buddhist Order, grant of lands to, 187-188. Buildings, tax upon, 97-98. Building-sites, tax upon, 103. JUndelkhand, 209-215, 252-254. Burgess, James, quoted, 188. Cattle, tax on, 39, 60, 66, 175, 253, 263. Central Provinces, 215, 242, 254. Customs, 252. See also under mandapikd, &amp;ulka. Daniels, W. M. The Elements of Public Finance, quoted, 273m Deccan, 187-188, 103-195. Donations, revenue from public, 129. Embanked reservoirs, king’s ownership of, 64. Expenditure, classification of State, 152-153. FaHien, 191-192. Famine-relief, 84n, 158, 160. Fees. See under ativdhika, gulmadeya, taradeya, vaidharana, vydjl. Ferry charges, 77, 86, 252. See also under taradeya. Fisk, Eichard, quoted, 38m Finance, relation of, to Politics, 14; to Economics, 15. Fines. See under atyaya, danda. Five oSences, 230, 233. Fleet, J. F., quoted, 194, 210m 214, 219, 245m Forbes, D., Rds Mala, quoted, 62n, 257m Forced labour. See under unpaid labour, visti. Forced loans, 135. Forests, revenue from, 109-110. Gambling dues, 91-92, 100-101, 258. Gras, N.S.B., quoted. 81m Grassmann, quoted, 9m Gujarat, 215, 224, 238, 240-242, 255-259. Gurjara-Pratiharas, 234. Gwalior, 259. Hopkins, E.YV., quoted, 168a. Incomes, tax upon, 180. See also under ndgarika. Indraji, Bhagavanlal, quoted, 231n, 233». Internal taxes on commodities. See under pattanam, pravanikara, Sulka, vanik. Irrigation-dues, 33-34. Jones, Robert, The Nature and First Principle of Taxation, quoted, 272n. Johnston, E.H., quoted, 30&gt;i, 31w. Jolly, Julius, quoted, 13n, 121a, 168», 212?i, 219. Kamarupa, 196, 224, 247-249. Kashmir, 249-252. Kielhorn, F., quoted, 60a, 244. King’s establishment, expenditure on, 154-157. King’s farms, 187. See also under slta. King’s grain-share, 192, 218-219. See also under bhugabhogakara, meya. Konow, Sten, quoted, 263n. Ksatriya, right of, to treasure trove, 120. Kumayun, 239. Land, grant of, for public charities, 43; as remuneration for service, 44-45, 229, 260; as fee for learning, 229, 242; as military pension, 253. See also under Brahmanas, brahmadeya, devagrahara, vidyadhana. Land revenue, 270., 460., 54-55, 57-58, 66-67, 166-175, 247-248, 265-266, 266». See also under hiranya, Icing’s grain-share. Lawrence, The Valley of Kashmir, quoted, 60n, 62n, 97n, 251 n. Lee, M.P., quoted, 225n, 226». Leumann, E., quoted, 268n. L6vi, Sylvain, 231 n, 233. Magadha, 230. Majumdar, N.G., Inscriptions of Bengal, quoted, 60n, 243n, 245 and n, 265n. Majumdar, E.C., quoted. 202a, 243?t, 244n, 245, 266«, 267a. Malwa, 238, 259-274. Market dues, 235-236, 259. See also under attapatibhdga, pariyasamsthd. M’Crindle, quoted, 180a, 18t?r. Measurement of land, 199, 239, 253. Megasthenes, quoted, 167, 171, 174, ,176-177, 180-181, 183; compared with Kautilya, 170, 172, 174-180, 182-185; compared with Smrtis, 177', 182, Merchants, tax upon. See under kara. Mines, revenue from, 104£f., Ill, 248,254, 261. Moreland, W. H., The Agrrarian System of Moslem India, quoted, 275n, 287w. Muir, Old Sanskrit Texts, quoted, 6». Nepal, 231. Official land-holding, 45. Oppressions upon villeges, 248. Orissa, 247. Pargiter, F.E., quoted 198a, 199a, 204a, 205n, 207. Pilgrims, tax on, 258. Plehn, Introduction to Public Finance, quoted, 23n, Plunder of foreign States, 123-124. Police-tax. See under chaurbddharana. Prasad, Beni. The State in Ancient India, quoted. 61n, 191,; . 219. Presents, earnings from, 38, 181. See also under aupdyanika. Property without heirs, lapse of, to the king, 112-114, 257. See also under aputtrikadhana. Ray, Sarat Chandra, The Mundas and their countnj, quoted, 32n. Registers, village, 49S. Regular and irregular troops, exemption from, 188, 194, 216, 232, 238-240, 242-243, 245, 249. Revenues, classification of, 25-27. Revenue-free lands, 43-44, 65, 196. Salt, tax on, 106-107, 188. Sarkar, J. N., quoted, 40a, 45n, 52n, 75n. Seditious persons, fleecing of, 130-131. Seligman, Essays in Taxation, quoted, 4n. Senart, quoted, 160a, 188-189. Service lands, 448. Smith, Vincent, quoted, 69«, 96n, 185n, 191, 192, 263n-, 277». State agricultural policy, 55-57, 67. State monopoly of mines, 1073.; of salt, 188. State ownership of land, 169-170, 192, 226-227. Stein, Sir Aurel, quoted, 250a. Stein, Otto, quoted, 31rc, 32n, 3fj, ;4Gn, 171 and n, 172, 173a, 176, 178 and n, 180, 181n, 182«, 183, 184 and n. Sudra, right of, to treasure-trove, 120. Takakusu, quoted, 229a. TariS policy. 72-73. Taxation,, relation of, to protection, 17-18; principles of, 198.; maxims of, 22-23. Temples, plunder of, 129-130, 251-252. Thomas,'F. W., quoted, 60n, lOlw. Tod, James, quoted, 221 n, 258n. Tolls, 177-179, 247. Sec also under &amp;ulka. Transit duties. See under vartta.nl. Treasure-trove,&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-1">
+<p>title to, 118-122. Treasures and deposits, king’s share of, 195, 242, 254.&#160;<a class="footnote-backref" href="#fnref:p318-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="an-invidious-rule.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. AN INVIDIOUS RULE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. AN INVIDIOUS RULE
+</div>
+</div>
+</a>
+<a href="english-index.html" class="md-footer__link md-footer__link--next" aria-label="Next: ENGLISH INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ENGLISH INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

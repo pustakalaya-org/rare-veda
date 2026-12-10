@@ -1,0 +1,809 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-ic-242371-text/the-rigveda.html">
+<link rel="prev" href="the-rig-veda-3.html">
+<link rel="next" href="the-r1gveda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. THE RIGVEDA. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-the-rigveda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. THE RIGVEDA.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Hymns of the Rigveda: Translated With a Popular Commentary Vol. IV (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RIG VEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-veda-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE RIG VEDA. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE BIGVEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE EIGVEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tiie-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TIIE RIGVEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tile-rtgveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TILE RTGVEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-veda-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE RIG VEDA:
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. THE RIGVEDA.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-rigveda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. THE RIGVEDA.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-the-rigveda" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 THE RIGVEDA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-r1gveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE R1GVEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hymn-113.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. HYMN 113.]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-veda-3-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE RIG VEDA. (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hymn-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. HYMN 8.]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rigveda-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE RIGVEDA. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-veda-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE RIG VEDA. (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hymn-20-j.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. HYMN 20.J
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hymns-of-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE HYMNS OF / [BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rigveda-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE RIGVEDA. (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hymns-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE HYMNS OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-veda-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE RIG VEDA. (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tiie-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TIIE RIG VEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hymns-of-7-0-a-i-t-l.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE HYMNS OF / [ 7 ? 0 a i T ^ L
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hymns-of-j-s-o-o-z-l.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE HYMNS OF / [J S O O Z ^ L
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tee-rjgveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. TEE RJGVEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rigveda-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE RIGVEDA. (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE UYMNS OF / [BOOK I ^
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE UYMNS OF / [BOOK I ^ · THE RIG VEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="th-e-h-y-m-n-s-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. TH E H Y M N S OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-ye-da.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE RIG YE DA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-the-hymns-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE UYMNS OF / [BOOK I ^ · THE HYMNS OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-t-h-e-hymns-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE UYMNS OF / [BOOK I ^ · t h e HYMNS OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE UYMNS OF / [BOOK I ^ · THE RIGVEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-the-hymns-of-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE UYMNS OF / [BOOK I ^ · THE HYMNS OF (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-the-hymns-of-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE UYMNS OF / [BOOK I ^ · THE HYMNS OF (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-t-h-e-hymns-of-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE UYMNS OF / [BOOK I ^ · t h e HYMNS OF (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="g-the-hym-ns-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. ’ G<^% / THE HYM NS OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-t-h-e-h-y-m-n-s-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE UYMNS OF / [BOOK I ^ · T H E H Y M N S OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="0-the-hymns-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. /0 / THE HYMNS' OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="t-h-e-h-y-m-n-s-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. ' / T H E H Y M N S OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="g0lv-the-hymns-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. ’ G0lv / THE HYMNS OF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-uymns-of-book-i-t-h-e-h-y-m-n-s-of-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE UYMNS OF / [BOOK I ^ · T H E H Y M N S OF (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-the-rigveda" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 THE RIGVEDA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-the-rigveda">Chapter 8: THE RIGVEDA.<a class="headerlink" href="#chapter-8-the-rigveda" title="Permanent link">&para;</a></h1>
+<h2 id="81-the-rigveda">8.1 THE RIGVEDA.<a class="headerlink" href="#81-the-rigveda" title="Permanent link">&para;</a></h2>
+<p>generated, fair to see,</p>
+<p>Much longed for at the sacrifice, most liberal sage,— 7 To him, united, of themselves, come the young parents of the rite,</p>
+<p>When they adorn him, duly weaving sacrifice. 8 With wisdom and with radiant eyes unbar to us the stall of heaven, Speeding at solemn rite the plan of holy law.</p>
+<p>H Y M N C I I I.</p>
+<p>Soma Pavamana.</p>
+<p>To Soma who is purified as ordering priest the song is raised Bring meed, as ’twere, to one who makes thee glad with hymns. 2 Blended with milk and curds he flows on through the long wool of the sheep. The guld-hued, purified, makes him three seats for rest. 3 On through the long wool of the sheep to the meath-dropping vat he flows The Rishis’ sevenfold quire hath sung aloud to him.<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">1</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">2</a></sup><sup id="fnref:p92-3"><a class="footnote-ref" href="#fn:p92-3">3</a></sup><sup id="fnref:p92-4"><a class="footnote-ref" href="#fn:p92-4">4</a></sup><sup id="fnref:p92-5"><a class="footnote-ref" href="#fn:p92-5">5</a></sup></p>
+<p>[BOOK IX. 4 Shared by all gods, infallible, the leader of our holy hymns, Golden-hued Soma, being cleansed, hath reached the bowls. 5 After thy godlike qualities, associate with Indra, go, As a priest purified by priests, immortal one. 6 Like a car-horse who shows his strength, a god effused for deities, The penetrating Pavam&amp;na flows along.</p>
+<p>Soma Pavamiua.</p>
+<p>H Y M N C I V. S it down, Q friends, and sing aloud to him who purifies himself: Deck him for glory, like a child, with holy rites. 2 Loose him who bringeth household wealth, even as a calf with mother kine, Him who hath double strength, thegod-delightingjuice. 3 Purify him who gives us power, that he, most blessed one, may be A banquet for the troop, Mitra, and Varuna. 4 Voices have sung aloud to thee as finder-out of wealth for u s: We clothe the hue thou wearest with a robe of milk. 5 Thou, Indu, art the food of gods, O sovran of all gladdening drinks<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">6</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">7</a></sup> 6 Drive utterly away from us each demon, each vora­ cious fiend,</p>
+<p>The godless and the false : keep sorrow far away.</p>
+<p>Soma Pavamana.</p>
+<p>H Y M N C V. S ing ye aloud, O friends, to him who makes him pure for gladdening drink: They shall make sweet the child with sacrifice and laud. 2 Like as a calf with mother cows, so Indu is urged forth and sent, C+lorified by our hymns, the god-delighting juice. 3 Effectual means of power is he, he .s a banquet for the troop, H e who hath been effused, most rich in meath, for gods. 4 Flow to us, Indu, passing strong, effused, with wealth of kine and steeds I will spread forth above the milk thy radiant hue. 5 Lord of the tawny, Indu, thou who art the gods’</p>
+<p>most special food, A s friend to friend, for splendour be thou good to men, 6 Drive utterly, far away from us each godless, each voracious foe O Indu, overcome and drive the false afar.</p>
+<p>H it M N C Y I.</p>
+<p>Soma Pavamana. To Indra, to the mighty steer, may these gold-coloured juices go, Drops rapidly produced, that find the light of heaven.</p>
+<p>77/# I1YMNS OF</p>
+<p>[BOOK IN. 2 Effused, this juice victorious flows for Indra, for his maintenance.</p>
+<p>Soma bethinks him of the conqueror, as he knows, 3 May Indra in his raptures gain from him the grasp that gathers spoil,</p>
+<p>And, winning waters, wield the steer-strong thunder­ bolt. 4 Flow vigilant for Indra, thou Soma, yea, Indu, run thou o n Bring hither splendid strength that finds the light of heaven. 5 Do thou, all-beautiful, purify for Indra’s sake the mighty juice,</p>
+<p>Path-maker thou, far-seeing, with a thousand ways. 6 Best finder of prosperity for us, most rich in sweets for gods,</p>
+<p>Proceed thou loudly roaring on a thousand paths. 7 O Indu, with thy streams, in might, flow for the banquet of the gods Rioh in meath, Soma, in our beaker take thy place. 8 Thy drops that swim in water have exalted Indra to delight: The gods have drunk thee up for immortality, q Stream opulence to us, ye drops of Soma, pressed and purified, Pouring down rain from heaven in floods, and finding light. 10 Soma, while filtered, with his wave flows through the long wool of the sheep, Shouting while purified before the voice of song. 11 With songs they send the mighty forth, sporting in wood, above the fleece: Our psalms have glorified him of the triple height.<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">8</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">9</a></sup> 12 Into the jars hath he been loosed, like an impetuous steed for war,</p>
+<p>And lifting- up his voice, while filtered, glided on. 13 Gold-hued and lovely in his course, through tangles of the wool he flows,</p>
+<p>And pours heroic fame upon the worshippers. 14 Flow thu3, a faithful votary : the streams of meath have been effused.</p>
+<p>Thou comest to the filter, singing, from each side.</p>
+<p>HA AIN" C V II.</p>
+<p>Soma Pavamana.</p>
+<p>H ence sprinkle forth the juice effused, Soma, the best of sacred gifts,</p>
+<p>AA ho, friend of man, hath run amid the water-streams.</p>
+<p>H e hath pressed Soma out with stones. 2 Now, being purified, flow hither through the fleece inviolate and most odorous.</p>
+<p>TV e gladden thee in waters when thou art effused, blending thee still with juice and milk. 3 Pressed out for all to see, delighting gods, Indu, far-sighted one, is mental power. 4 Cleansing thee, Soma, in thy stream, thou flowest in a watery robe Giver of wealth, thou sittest in the place of Law,</p>
+<p>O god, a fountain made of gold. o Milking the heavenly udder for dear meath, he hath sat in the ancient gathering-place. Washed by the men, the strong, far-seeing one streams forth nutritious food that all desire.</p>
+<p>the ?eVet! ^ shi8’ BharadvAja, Kasyapa, etc.</p>
+<p>See li I T 2' , bhlnz8S 3 *nd 16 are in Dvipada Viraj metro (10+10 BylJables), stanzas 8—lO are in Brihatf, and the rest of the hymn in<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">10</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">11</a></sup><sup id="fnref:p96-3"><a class="footnote-ref" href="#fn:p96-3">12</a></sup><sup id="fnref:p96-4"><a class="footnote-ref" href="#fn:p96-4">13</a></sup></p>
+<p>TEE HYMNS OF</p>
+<p>[BOOK IX. 6 O Soma, while they cleanse thee, dear and watchful in the sheep’s long wool,</p>
+<p>Thou hast become a singer most like Angiras : thou madest Surya mount to heaven. 7 Bountiful, best of furtherers, Soma floweth on, Ttishi and singer, keen of sight.</p>
+<p>Thou hast become a sage most welcome to the gods:</p>
+<p>thou madest Shrya mount to heaven. 8 Pressed out by pressers, Soma goes over the fleecy backs of sheep,</p>
+<p>Goes, even as with a mare, in tawny-coloured stream, goes in exhilarating stream. 9 Down to the water Soma, rich in kine, hath flowed with cows, with cows that have been milked.</p>
+<p>They have approached the mixing-vessels as a sea the cheerer streams for the carouse. 10 Effused by stones, O Soma, and urged through the long wool of the sheep,</p>
+<p>Thou, entering the saucers as a man the fort, gold-hued hast settled in the wood. 11 He beautifies himself through the sheep’s long fine wool, like an impetuous steed in war,</p>
+<p>Even Soma Pavant&amp;na who shall be the joy of sages and of holy bards. 12 0 Soma,—for the feast of gods, river-like he hath swelled with surge,</p>
+<p>With the stalk’s juice, exhilarating, resting not, into the vat that drops with meath.<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">14</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">15</a></sup> JIIWN 107.]</p>
+<p>THE RIGYEDA. 13 Like a dear son who must be decked, the lovely one hath clad him in a shining robe.</p>
+<p>Men skilful at their work drive him forth, like a car, into the rivers from their hands. 14 The living drops of Soma-juice pour, as they flow, the gladdening drink,</p>
+<p>Intelligent drops above the station of the sea, ex­ hilarating, finding light. 15 May Pavamdna, king and god, speed with his wave over the sea the lofty rite</p>
+<p>May he by Mitra’s and by Varuna’s decree flow furthering the lofty rite. 16 Par-seeing, lovely, guided by the men, the god whose home is in the sea—- 17 Soma, the gladdening juice, flows pressed for Indra with his Marut host:</p>
+<p>H e hastens o’er the fleece with all his thousand streams: men make him bright and beautiful. 18 Purified in the bowls and gendering the hymn, wise</p>
+<p>Soma joys among the gods.</p>
+<p>Kobed in the flood, the mighty one hath clad him­ self with milk and settled in "the vats. 19 0 Soma, Indu, every day thy friendship hath been my delight.</p>
+<p>Many fiends follow me ; help me, thou tawny-hued;</p>
+<p>pass on beyond these barriers. 20 Close to thy bosom am I, Soma, day and night,</p>
+<p>O tawny-hued, for friendship sake.</p>
+<p>Snrya himself refulgent with his glow have we o’ertaken in his course like birds.<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">16</a></sup> 21 Deft-handed! thou when purified liftest thy voice amid the sea.</p>
+<p>Thou, Pavam&amp;na, makest riches flow to us, yellow,, abundant, much-desired. 22 Making thee pure and bright in the sheep’s long wool, thou hast bellowed, steer-like, in the wood.</p>
+<p>Thou flowest, Soma Pavam&amp;na, balmed with milk unto the meeting-place of gods. 23 Flow on to win us strength, flow on to lofty lore of every kind.</p>
+<p>Thou, Soma, as exhilarator wast the first to spread the sea abroad for gods. 24 Flow to the realm of earth, flow to the realm of heaven, O Soma, in thy righteous ways.</p>
+<p>Fair art thou whom the sages, O far-seeing one, urge onward with their songs and hymns. 25 Over the cleansing sieve have flowed the Pavamftnas in a stream,</p>
+<p>Girt by the Maruts, gladdening, steeds with Indra’s strength, for wisdom and for dainty food. 26 Urged onward by the pressers, clad in watsry robes,</p>
+<p>Indu is speeding to the vat.</p>
+<p>H e gendering light, hath made the glad cows low, the while he takes them as his state.</p>
+<p>H M N C V III.</p>
+<p>Soma Piivamana.</p>
+<p>F o r Indra, flow thou Soma on, as gladdening juice most sweet, intelligent,</p>
+<p>Great, cheering, dwelling most in heaven.<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">17</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">18</a></sup> HYMN 108.]</p>
+<p>RTOVZDA. 2 Thou, of whom having clrunk the steer acts like a steer : drinking of this that finds the light, H e excellently wise is come to strengthening food and deeds of might like Etasa. 3 For, verily, Pavam&amp;na, thou hast, splendidest, called all the generations of The gods to immortality;. 4 By whom Dadhyach Navagva opened fastened doors, by whom the sages gained their wish, u B y whom they won the fame of lovely Amrita in the felicity of gods. . 5 Effused, he floweth in a stream, best rapture-giver, in the long wool of the sheep,</p>
+<p>Sporting, as ’twere the waters’ wave. f&gt; H e who from out the rocky cavern took with might the red-refulgent watery cows,—</p>
+<p>Thou masteredst the stable full of kine and steeds burst it, brave lord, like one in mail. 7 Press ye and. pour him, like a steed, laud-worthy, speeding through the region and the flood,</p>
+<p>Who swims in water, roars in wood; 8 Increaser of the water, steer with thousand streams, dear to the race of deities;</p>
+<p>Who born in Law hath waxen mighty by the Law, king, god, and lofty ordinance. 9 Make splendid glory shine on us, thou lord of strength­ ening food, god, as the friend of gods:</p>
+<p>Unclose the fount of middle air.<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">19</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">20</a></sup> 10 Roll onward to the bowls, O mighty one, effused, as prince supporter of the tribes.</p>
+<p>Pour on us rain from heaven, send us the waters’</p>
+<p>flow : incite our thoughts to win the spoil. 11 They have drained him the steer of heaven, him with a thousand streams, distilling rapturous joy,</p>
+<p>Him who brings all things excellent. 12 The mighty one was born immortal, giving life, lightening darkness with his shine.</p>
+<p>'Veil-praised by sages he hath by his wondrous power assumed the threefold as his robe. 13 Effused is he who brings good things, who brings us bounteous gifts and sweet refreshing food,</p>
+<p>Soma who brings us quiet homes: 14 He whom our Indra and the Marut host shall drink,</p>
+<p>Bhaga shall drink with Aryaruan,</p>
+<p>By whom we bring to us Mitra and Varuna and</p>
+<p>Indra for our great defence. 15 Soma, for Indra’s drink do thou,.led by the men, well-weaponed and most gladdening,</p>
+<p>Flow on with greatest store of sweets. 16 Enter the Soma-holder, even Indra’s heart, as rivers pass into the sea,</p>
+<p>Acceptable to Mitra, V&amp;yu, Varuna, most excellent pillar of the heavens.</p>
+<p>HYMN CIX.</p>
+<p>Soma- Pavsmana.</p>
+<p>P leasant to Indra’s, Mitra’s, P(khan’s, Bhaga’s taste, speed onward, Soma, with thy flowing stream.<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">21</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">22</a></sup></p>
+<p>109.] 2 Let Indra drink, O Soma, of thy juice for wisdom, and all deities for strength. 3 So flow thou on as bright celestial juice, flow to the vast, immortal dwelling-place. 4 Flow onward, Soma, as a mighty sea, as father of the gods, to every form. 5 Flow on, O Soma, radiant for the gods and Heaven and Earth, and bless our progeny. 6 Thou, bright juice, art sustainer of the sky : flow, mighty, in accordance with true law. 7 Soma, flow splendid with thy copious stream through the great fleece as in the olden time. 8 Born, led by men, joyous, and purified, let the lightfinder make all blessings flow. 9 Indu, while cleansed, desiring progeny, shall give us all possessions for our own. 10 Flow on for wisdom, Soma, and for power, as a strong courser, bathed, to win the prize. 11 The pressers purify this juice of thine, the Soma, for delight and lofty fame. 12 They deck the gold-hued infant, newly-born, even</p>
+<p>Soma, Indu, in the sieve, for gods. 13 Fair Indu hath flowed on for rapturous joy, sage for good fortune in the waters’ lap. 14 H e bears the beauteous name of Indra, that where­ with he overcame all demon foes. 15 All deities are wont to drink of him, pressed by the men and blent With milk and curds.<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">23</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">24</a></sup><sup id="fnref:p102-3"><a class="footnote-ref" href="#fn:p102-3">25</a></sup> 100</p>
+<p>[BOOK IN 16 He hath flowed forth with thousand streams effused, flowed through the filter and the sheep’s long wool. 17 With endless genial flow the strong hath run, puri­ fied by the waters, blent with milk. 18 Pressed out with stones, directed by the men, go forth, O Soma, into Indra’s throat. 19 The mighty Soma with a thousand streams is poured to Indra through the cleansing sieve. 20 Indu they balm -with pleasant milky juice for Indra, for the steer, for his delight. 21 Lightly, for strength, they cleanse thee for the gods, gold-coloured, wearing water as thy robe. 22 Indu to Indra streams, yea, downward streams, strong, flowing to the floods, and mingling there.</p>
+<p>H Y M N C X.</p>
+<p>Soma Pavamana.</p>
+<p>O’erpowerino Vritras, forward run to win great strength</p>
+<p>Thou speedest to subdue like one exacting debts. 2 In thee, effused, O Soma, we rejoice ourselves for great supremacy in fight:</p>
+<p>Thou, Pavamana, enterest into mighty deeds. 3 O Pavam&amp;na, thou didst generate the Sun, and spread the moisture out with power,</p>
+<p>Hasting to us with plenty vivified with milk. 4 Thou didst produce him, deathless god ! ’mid mortal men, for maintenance of Law and lovely Amrita</p>
+<p>Thou evermore hast moved making strength flow<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">26</a></sup> 5 A ll round about hast thou with glory pierced for us as ’twere a never-failing well for men to drink, Borne on thy way in fragments from the pressers arms.</p>
+<p><em>Scan pages 92–103 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Hymns_of_the_Rigveda:_Translated_With_a_Pop.../nid=242371">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p92-1">
+<p>Warriors to be envied: the meaning of the line is uncertain.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>They who strengthen Law: according to Sayana, the vasativarS waters.&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-3">
+<p>The young parents of the rite: ever-young, fresh and strong Heaven and Earth. The Rishi is Dvita Aptya.</p>
+<p>The metre is Ushpih.&#160;<a class="footnote-backref" href="#fnref:p92-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-4">
+<p>Three seats for rest: three reservoirs in which he m&amp;y settle. The dronakalam, the ddkavaniya, and the pxUabhrit.&#160;<a class="footnote-backref" href="#fnref:p92-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-5">
+<p>Tki. ftisk&gt;s’ sevenfold quire : ‘ the seven metres of the JRishis.’— Wilson. As friend for friend, be thou best finder of success. After thy godlike qualities: according to Sayana, ‘ to the hosts of the gods.’ t, Penetrating: vydnasih: ‘spreading widely into the vessels.’— Wilson. The Rishifi are Parvata and Narada of the family of K.'iiva; or the been; may he the two Rikhandims, Apsarasas, daughters of Knsyapa. The metre is Ushnih.&#160;<a class="footnote-backref" href="#fnref:p92-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Loose him : ‘ Associate him the support of the mansion with the maternal (waters) as I ho «»lf (with the mother),’- Wilson&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>The troop: the banded Maruts. The Rishia are Parvata and Narada. The metre is Ushnih. The hymn is a aort of rifaccimento of CIV. o Lori oj the iaieny : harindm.: Sayana supplies pnsutuim, cattle. J M - M i a M A g u i sou o f Chakshush, Chakshush sou of M aun, and M anu son oi Apku. The metre is Ushnih,&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>For h is maintendnee. bhardya or, for battle. The conqueror: indra.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>//,,;) nf the triple height: tnptish{ham : the three heights are wJbahfv tlw firmament, the mountain, and the altar.</p>
+<p>‘Abiding in the three receptacles.’—Wilson.&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>ragatha, t. e., Brihati and Satobrihat! alternately,&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>He: the priest.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-3">
+<p>In the place of Law : in the place of Law-ordained sacrifice.&#160;<a class="footnote-backref" href="#fnref:p96-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-4">
+<p>Milking the heavenly udder for dear meath: extracting the sweet pieuious juice from the stalk and tendrils of the Soma plant,&#160;<a class="footnote-backref" href="#fnref:p96-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>They have approached the mixing-vessels like a sea : samvarandni, from samvri, to cover, enclose, surround, must, apparently, mean the vesBols that contain the juices and not the juices themselves as S&amp;yana explains :— ‘ his enjoyable juices go (to the pitcher as waters) to the ocean.’— Wilson.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>0 Soma...... he, is a sort of periphrasis for Soma in the nominatiye case.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Of the sea: of the firmament, or sea of air. 1.' 3fany fiends: the text has only purdni, many, in the neuter P uiid.</p>
+<p>Sayana supplies rakshdUsi Rakshasas or fiends.</p>
+<p>Pass on bel&gt;oiu these barriers: ‘overcome those who surround mo.’—Wilson.</p>
+<p>(Jose to thy bosom, am I: ‘I (delight) in thy presence.'—Wilson.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>Amid the sea: untat ikshe kalase vd, in the firmament or io the beaker, says &#36;;ivana.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>The Favamdnas : * thy purified juices.’—Wilson. 'The Rishis ate GaurivJti and others whose names are given in the Index of Hymns.</p>
+<p>The metre in stanzas 1 —12 is Kakup and Satobrihati alternately; in 13 Gftyatr! Yavnmadh)i (8 + 12 + 8); in 14, lb ja&tohrihuti; and in 15 Kakup.&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>he steer acts like a steer: vrishabho vrishilyatc • ‘ the showerei'</p>
+<p>Etasa : one of the horses of the Sun; hidra is invigorated.’—Wilson. or a horse in general;—‘as a horse comes to the battle.’—Sayaua,&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>Dadhyach Navagva • Dadhyach was the son of Atbarvan the priest who first obtained fire and offered Soma and prayer to the god,?, Here he is called a Navagva and consequently one of the Atigirasas. See both names in Vol, I., Index.</p>
+<p>Wan the fame of lovely 4m, :ta oh.awed the sustenance of the delicious (ambrosial) water.V-Wduen.&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>The threefold; the morning, noon, and evening libation.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>The metre of this stanza is G&amp;yatri Yavaruadhyil, that is ( avatri having the middle like a barley corn, thick in the middle and tapering at both ends : first a Pada of eight syllables, then one of twelve, and lastly another of eight. The IJisbia are l*ie ASn»y° Dhishnytih, sa&lt; rifioial Agnis or Fires, KUid to be sons of isvara the Supreme Deity of post-Vedic times, The metre is DvipadA Virftj.&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Flow to the vast immortal dwelling-place: ‘ flow for immortality and spacious abode.’— Wilson.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>To every form: to all the forms or essences of the gods into</p>
+<p>See Borgaigne, La, Religion Vddiqve, III. p. 212. which lie enters.&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-3">
+<p>Desiring progeny: loving his own people, according to Prof. Grasamann. H He bears: according to S&amp;yaria, the translation of the first half-lino would be: Indra’s fair body he supports, wherewith, etc. to us. The Eishis ave the princes Tryarupa and Trasadasyu. The metre of stanzas 1_13 is Pipilikamadhya Anushtup (having the middle F&amp;da of the first three shorter than the first and third, oi 8 + 4 + 8); of 4—9 Urdhvabyihatt, a variety of Bfihati; and of 10, 11, 12 Viraj (11 x 3).&#160;<a class="footnote-backref" href="#fnref:p102-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>iv th nlriitv vivified with, milk: ‘with abundant wisdom that</p>
+<p>(for th^Vor«hipp«r»&gt;.'-Wilw».&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-rig-veda-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. THE RIG VEDA:">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. THE RIG VEDA:
+</div>
+</div>
+</a>
+<a href="the-r1gveda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. THE R1GVEDA.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. THE R1GVEDA.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
