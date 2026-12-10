@@ -1,0 +1,1006 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-satapathabrahmana00egge-text/fifth-brahmana.html">
+<link rel="prev" href="fifth-brahmajva.html">
+<link rel="next" href="seventh-adhyaya-first-brahmaata.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Fifth BRAHMANA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-fifth-brahmana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Fifth BRAHMANA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Satapatha-brahmana, according to the text of the Madhyandina school (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Second BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-brahmajva.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Fifth Brahmajva
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Fifth BRAHMANA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fifth-brahmana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Fifth BRAHMANA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-fifth-brahmana" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Fifth BRAHMANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="seventh-adhyaya-first-brahmaata.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Seventh Adhyaya. First Brahmaata
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-adhyaya-first-brahmajva.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Eighth Adhyaya. First Brahmajva
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECOND KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-braiimana.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Second Braiimana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Third BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmaa-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Second Brahmaa^a
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-kanda-4-adhyaya-3-brahmaata.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. II KANDA, 4 ADHYAYA, 3 BRAHMAATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Third BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-fifth-brahmana" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Fifth BRAHMANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-fifth-brahmana">Chapter 4: Fifth BRAHMANA<a class="headerlink" href="#chapter-4-fifth-brahmana" title="Permanent link">&para;</a></h1>
+<h2 id="41-fifth-brahmana">4.1 Fifth BRAHMANA<a class="headerlink" href="#41-fifth-brahmana" title="Permanent link">&para;</a></h2>
+<p>Fifth BRAHMAivA.</p>
+<p>The Kindling of the Fire, the Pravara, and the Two</p>
+<p>Libations (Aghara) of Butter.</p>
+<p>1. With the fire-wood {id h ma, lighting material) the Adhvaryu Hghts (indh) the fire : hence it is called fire-wood. And with the kindling verses (samidheni) the Hotr^ kindles (sam-indh, to make blaze): hence they are called kindling verses.</p>
+<p>2. He (the Adhvaryu ^) says (to the Hotrz): ' Recite to the fire as it is being kindled !' for it is to the fire, when it is being kindled, that he recites.</p>
+<p>3. Here now some people say, ' O Hotar, recite to the fire as it is being kindled ! ' But let him not say so ; fiDr that (priest) is not a Hotr/' as yet; only when he (the sacrificer) elects him ^, does he ^ The Adhvaryu, in the first place, prepares a seat for the Hotn', either west of the altar or north of its left hip ; and covers it with dry Kuja grass. [He then calls, ' O Hotr/, come!'] The Hotri, having rinsed his mouth north-east of the Ahavaniya, with his face to the east, turns round froni left to right and betakes himself to the sacrificial ground, always keeping his right foot before the left. He finally takes up his position so as to have the heel of the right foot in a line with the north hip of the altar, and the toes on the barhis; whilst he keeps the hands on a level with the heart, spread open and joined together, and looks towards the junction of the earth and sky. The Adhvaryu then takes a samidh (kindling-stick) and calls on him as above. The Hotrz' now mutters the formulas 'Adoration to the teacher! Adoration to the observer! Adoration to the promulgator !' &amp;c. {Asv. -Srautas I, 2, i). The sacrificer then takes the wooden sword and says, ' Recite for me, as it were, stretching along (i. e. continuously)!' whereupon the Hotrz', having asked and received the permission of the Brahman, proceeds to recite the kindling verses. Katy. Ill, i, i seq. ; A^v. I, i, 4 seq.<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">1</a></sup> become a Hotrz. Let him therefore say, ' Recite to the fire as it is being kindled!' 4. He recites (verses) addressed to Agni : he accordingly kindles it (the fire) with the aid of its own deity. In the gayatri metre (are the verses which) he recites ; for the gayatri is Agni's metre by means of its own metre he thereby kindles it. The gayatri is vigour, the gayatri is the brahman^ (the priestly order) : with vigour he thereby kindles it.</p>
+<p>5. Eleven (verses) he recites ; for of eleven syllables consists the trish^ubh metre. The gayatri is the brahman and the trish/ubh is the kshatra (or military order) ^ With the aid of these two energies he thus kindles it: for this reason he recites eleven (verses).</p>
+<p>6. Thrice he recites the first verse, and thrice the last one ; for of threefold beginning are sacrifices, and of threefold termination : therefore he recites thrice the first and the last (verses).</p>
+<p>7. Fifteen samidheni verses result (from this repetition of the first and last of the eleven verses). The fifteen-versed chant ^ doubtless, is the thunderbolt, gods to the sacrifice, cf. Sayawa and ^at. Br. I, 5, i, i seq. According to some authorities, however, the choosing of the Hotri seems to take place at this particular time, or even before, at the time of the agnyanvadhana ; cf. Hillebrandt, p. 73. ^ The gayatri (though it is not the most frequent metre) is considered as the first, as it is the shortest, of Vedic metres. The hymns addressed to Agni are mostly in the gayatri metre.</p>
+<p>^ The hymns celebrating the heroic deeds of Indra and his associates, the wind -gods, are almost entirely composed in the trish/ubh, the most frequent of Vedic metres.<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">2</a></sup> and the thunderbolt means strength ; so that he thereby converts the samidhenis into strength: hence, if he should hate any one, he may crush him with his great toes ^ at the time when those (verses) are recited. By saying, 'I here crush so and so!' he crushes him with that thunderbolt.</p>
+<p>8. Fifteen nights indeed there are in a half-moon ; and growing by half-moons the year passes: hence he thereby obtains the nights.</p>
+<p>g. Now in the fifteen gayatri verses there are indeed three hundred and sixty syllables ^ ; and three hundred and sixty days there are in a year hence he thereby obtains the days, he thereby obtains the year.</p>
+<p>lo. For an ish/i (which is performed in order to obtain the fulfilment of a special wish)^ let him recite seventeen samidheni verses; for in a low voice he sacrifices to the deity to which he offers an ish/i. ^ Or, with his thumbs (angushZ/^abhyam). The Ka«va text has 'padyabhyam ahgush/Mbhyam ; ' but Katy. Ill, i, 7 has 'ahgushZ/^abhyaw padyabhyaw va/ which would seem to leave a choice between the thumbs and the great toes ; the commentator, however, takes va in a restrictive sense. The sacrificer is to press down the earth with his great toes (or thumbs) each time when a kindling verse is recited.<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">3</a></sup><sup id="fnref:p149-2"><a class="footnote-ref" href="#fn:p149-2">4</a></sup> Twelve months, namely, there are in a year, and five seasons ' : this (makes) the seventeenfold Pra- ^apati. For verily Pra^apati is all : hence for what wish he performs the ish/i, that wish he thus accomplishes by means of the All. In a low voice he sacrifices to the deity ; for what is spoken in a low voice is undefined (indistinct), and undefined is the 'All :' hence for whatever wish he performs the ish/i, that wish he thus accomplishes by means of the All. This is the practice in regard to an ish^i.</p>
+<p>J I. Some people say : ' Let him recite twenty-one samidheni verses also at the full and new-moon sacrifice.' Twelve, doubtless, are the months of the year, five the seasons, and three these worlds this (makes) twenty ; and the twenty-first is this very (sun) that here shines : he is the resort, he the stay ; thereby he (the sacrificer) obtains this resort, this stay. He may therefore recite twenty-one.</p>
+<p>1 2. Let him recite them only for one of established prosperity (gatai-ri), who would not wish to become either better or worse. For, what he for whom they recite is like, like that he will either be or worse 2, for whom, that knows this, they recite ^ In other passages, and in later times generally, six seasons, comprising two months each, are counted, but the transitional season between winter and spring, jijira, is not unTrequently, as in our passage, combined with the winter season (hemanta), or partially with that and the spring (vasanta). On the ideniification of Pra^apati with the year, cf. note on I, 2, 5, 12. "^ The condition of one who is gata^ri cannot be improved, but only impaired. The construction of this paragraph is somewhat doubtful to me. It runs thus : Ta haita gatajrer evanubrOyad ya ikkh^n na jreyant syam na papiyan iti yadr/jaya haiva sate 'nvahus tadr/h va haiva bhavati papiyan va yasyaivaw; vidusha eta those (twenty-one verses). This, however, is mere speculation, for those (twenty-one verses) are not recited ^</p>
+<p>13. Thrice he should recite the first and thrice the last (verse), without drawing breath ; for three are these worlds, so that he thereby spreads (santan) these worlds, gains these worlds. Also three breaths there are in man : this recitation thereby causes him (the sacrificer) to be extended (santata), not cut short (by death).</p>
+<p>14. He (the Hot?'/) should endeavour to recite thus (uninterruptedly) as long as his strength lasts. If, on the other hand, he were to take breath in the middle (of the verse), it would be a slight on this very (sacrifice)^: by reciting this (holy) comanvahu/i so esha mimawzsaiva na tv evaita anu/^yante. Saya«a seems to take it thus: — 'He should recite them only for a gataj-ri. A householder who desires neither an improvement nor a lowering of his position, is just such a one or whom the Hotr/s recite the samidhenis in the appointed (niyatena) way. Further, for whomsoever, that thus knows the irregular ? aniyata, not regulated) way of recitation, they recite those twenty-one samidhenis, he becomes either worse or better. What is set forth in the words from "A householder who desires neither an improvement" &amp;c. is mere speculation ; the recitation is not to be performed in this way.' The corresponding paragraph of the Ka/zva recension is much briefer and clearer: — Tad etad gatamr eva kurvita na ha ^■reyan na papiyan bhavati yasyaivam anvahu/^ saisha mima/;/saiva na tv anu^yante, 'only a gatai'ri, however, should do this; for neither better nor worse becomes he for whom they recite thus. This is indeed speculation, but they (the twenty-one samidhenis) are not recited.' ^ In the Taitt. S. II, 5, 10, the number of verses (effected by the repetition) is given as varying, according to the special object in view, between fifteen and forty-eight. ^ ? Or, it would be an act of neglect on his, the sacrificer's, part by (the Hotn) reciting without fetching breath, that act, that neglect would be avoided. position without taking breath, that sHght will be avoided.</p>
+<p>15. If, however, he do not care to undertake this, he may also recite one (verse) at a time without drawing breath : he thereby spreads those worlds one by one, gains those worlds one by one. The reason why he takes breath, is that the gayatri is indeed breath ; and that by reciting a complete gayatri verse, he accordingly bestows complete breathing (on the sacrificer) : let him therefore recite one (verse) at a time without breathing.</p>
+<p>16. He recites them in a continuous, uninterrupted way : thereby he makes the days and nights of the year continuous, and in a continuous, uninterrupted way revolve those days and nights of the year. And in this way he gives no access to the spiteful enemy; but access he would indeed give, if he were to recite them discontinuously : he therefore recites in a continuous, uninterrupted way.</p>
+<p>Fourth Adhyaya. First BRAHMAivA.</p>
+<p>I. He recites after uttering (the syllable) ' Hiii !' Sacrifice, they say, is not (performed) without the Saman; and neither is the Saman chanted without ' Hin ' having been uttered. By his uttering ' Hiii ! the peculiar nature (rilpam) of the word 'Hih' is produced (in the sacrifice) ; and by the sacred syllable (om) it assumes the nature of the Saman. By uttering 'Om ! Om ^ !' this his entire sacrifice becomes<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">5</a></sup> 2. And (another reason) why he utters ' Hiii !' is this. The word 'Hiii' means breath, for the word 'Hin' does indeed mean breath: he cannot therefore pronounce the word 'Hin,' when he closes his nostrils. The ri'/^ (verse) he recites with his voice. Now, voice and breath are a pair, so that a producfive union of the samidhenis is thereby effected at the outset : for this reason he recites, after uttering ' H iii ! '</p>
+<p>3. He utters the word 'Hiii' in a low voice. Were he, on the contrary, to pronounce 'Hiri' aloud, he would make 'voice' of both the one and the other for this reason he utters the word 'Hin' in a low voice. 4. He recites with 'a (hither) ! ' and ' pra (forth or thither) M' He thereby joins a gayatri verse directed hitherward to one directed away from here the one which tends from hence carries the sacrifice to the gods, and the one which tends hitherward pleases the men. For this reason he recites with 'a' and 'pra.'</p>
+<p>5. And (another reason) why he recites with 'a' and 'pra,' is this. 'Pra (forth)' clearly means out-breathing, and ' a (hither)' means in-breathing: hence he thereby obtains out-breathing and in-breathing (for the sacrificer). For this reason he recites with 'a' and 'pra.'<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">6</a></sup></p>
+<p>6. Yet (other reasons) why he recites with ' hither (a)' and 'thither (pra),' are these. 'Thither' the seed is cast, and ' hither' birth takes place. ' Thither' the cattle disperse (for grazing), 'hither' they return. Indeed, everything here (moves) 'hither' and 'thither:' for this reason he recites with 'a' and 'pra.'</p>
+<p>7. He recites ' Forth go your viands, heaven- ^ The following is a connected translation (as literal as possible, if not elegant) of the eleven samidhenis, or kindling verses, in the same octosyllabic metre as the original. The first and eleventh verses are recited three times ; and when at the end of each verse the Hotr/ pronounces the syllable om, the Adhvaryu throws a stick (samidh) into the fire, — up to the eighth verse, at the end of which the tenth stick is thrown in. At the end of the ninth verse five of the remaining six sticks are thrown into the fire. The th -owing of the first stick is accompanied by the sacrificer pronouncing the dedicatory formula (tyaga), 'For Agni this, not for me !'</p>
+<p>1. Forth go your viands, heavenward.</p>
+<p>In havis rich ; with buttered (spoon)</p>
+<p>He nears the gods, wishful of bliss.</p>
+<p>2. Come hither, Agni, to the feast;</p>
+<p>Invoked for the offering-gift,</p>
+<p>As Hot;7 on the barhis tit!</p>
+<p>3. With samidhs thee, O Ahgiras,</p>
+<p>With butter we exhilarate</p>
+<p>Shine forth, O youngest, brilliantly !</p>
+<p>4. Agni, do thou obtain for us</p>
+<p>That region wide and glorious,</p>
+<p>That great and mighty one, O God !</p>
+<p>5. Praiseworthy he, adorable.</p>
+<p>Visible through the veil of gloom,</p>
+<p>Agni, the mighty one, is lit.</p>
+<p>6. The mighty Agni is lit up.</p>
+<p>Yea, as a horse that bears the gods</p>
+<p>With offerings him they glorify.</p>
+<p>7. O mighty one! we mighty men</p>
+<p>Do kindle thee, the mighty one, —</p>
+<p>O Agni, thee that brightly shines. ward !' — hereby, then, the ' thither' is (realised). And (in the second verse), ' Come hither, Agni, to expand ^ ! ' — by this, on the other hand, the ' hither ' is (realised).</p>
+<p>8. Now, in reference to this point, some people say, 'Both these (texts) surely result in a "thither 2."' This, however, is beyond the ordinary understanding: the text, ' forth go your viands, heavenward !' is clearly (directed) away from (the sacrificer); and the text, ' Come hither, Agni, to expand ! ' is (directed) towards (him).</p>
+<p>9. He recites (the first kindling verse), 'Forth go your viands, heavenward ! ' this, then, tends in a forward direction. 'Viands' (va^a)^ he says, because viands mean food : hence food is obtained (for the sacrificer) by this recitation. ' Heavenward ' he says, because those that tend heavenward are the half-</p>
+<p>8. Agni we choose as messenger,<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">7</a></sup> moons : it is, therefore, the half-moons which he obtains by this recitation. ' In havis rich ' he further says, because those that are rich in havis (milk, butter) are the cattle ; it is cattle, therefore, that he thereby obtains through the recitation.</p>
+<p>10. 'With buttered (spoon) — ' he adds. Now Mathava, the (king of) Videgha carried Agni Vai^vanara in his mouth. The AVshi Gotama Rahuga.713. was his family priest. When addressed (by the latter), he made no answer to him, fearing lest Agni might fall* from his mouth.</p>
+<p>1 1. He (the priest) began to invoke the latter with verses of the Rig-veda, ' We kindle thee at the sacrifice, O wise Agni, thee the radiant, the mighty caller to the sacrificial feast (Rig-veda V, 26, 3)! — OVidegha!'</p>
+<p>12. He (the king) did not answer. (The priest went on), ' Upwards, O Agni, dart thy brilliant, shining rays, thy flames, thy beams (Rig-veda VIII, 44, 16) ! — O Videgha-a-a !'</p>
+<p>1 3. Still he did not answer. (The priest continued), ' Thee, O butter-sprinkled one, we invoke! (Rig-veda V, 26, 2);' so much he uttered, when at the very mentioning of butter, Agni Vaii'vanara flashed forth from the (king's) mouth : he was unable to hold him back ; he issued from his mouth, and fell down on this earth.</p>
+<p>14. Mathava, the Videgha, was at that time on the (river) Sarasvati^ He (Agni) thence went burninof alongf this earth towards the east ; and Gotama Rahugra/^a and the Videorha Mathava followed after him as he was burning along. He burnt over (dried up) all these rivers. Now that (river), which is called ' Sadanira,' flows from the northern (Himalaya) mountain : that one he did not burn over. That one the Brahmans did not cross in former times, thinking, ' it has not been burnt over by Agni Vai^vanara.'</p>
+<p>15. Now-a-days, however, there are many Brahmans to the east of it. At that time it (the land east of the Sadanira) was very uncultivated, very marshy, because it had not been tasted by Agni Vai^vanara.</p>
+<p>16. Now-a-days, however, it is very cultivated, for the Brahmans have caused (Agni) to taste it through</p>
+<p>^ Or, according to Sayawa, he was then in the Sarasvail, plunged into the river in order to quench the heat produced by Agni. sacrifices. Even in late summer that (river), as it were, rages along- ^ : so cold is it, not having been burnt over by Agni Vai^vanara.</p>
+<p>17. Mathava, the Videgha, then said (to Agni), 'Where am I to abide ?' 'To the east of this (river) be thy abode ! ' said he. Even now this (river) forms the boundary of the Kosalas and Yidehas ; for these are the Mathavas (or descendants of Mathava).</p>
+<p>18. Gotama Rahuga//a then said (to Mathava), 'Why didst thou not answer when addressed by us?' He replied, 'Agni Vaii-vanara was in my mouth; I did not reply, lest he should escape from my mouth.'</p>
+<p>19. ' How then did this happen ?' — 'At the moment when thou didst utter the words, " (Thee), O butter-sprinkled one, we invoke!" just then, at the mention of butter, Agni Vaii"vanara flashed forth from my mouth ; I was unable to hold him back, he issued from my mouth.'</p>
+<p>20. That (word) in the samidhenis, therefore, which contains butter (ghr/ta) is especially suitable for kindling (sam-indh); and by it he accordingly kindles him (Agni, the fire) and bestows vigour on this (sacrificer).</p>
+<p>21. Now that (word) is ghrita/cya, 'with the buttered (spoon).' — ' He nears- the gods, wishful of bliss.' Wishful of bliss, truly, is the sacrificer, since he wishes to approach the gods, to go to^<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">8</a></sup> the gods : therefore he says, ' he nears the gods, wishful of bliss.' This (verse), which is addressed to Agni, is undefined (vague) ; and undefined, doubtless, is the 'All:' he thus commences (this holy work) with the All,</p>
+<p>22. [He recites the second samidheni] : ' Come hither, Agni, to expand!' — 'To expand' he says, because at the beginning these worlds were well-nigh contiguous to one another : at that time one could touch the sky thus^</p>
+<p>23. The gods desired, ' How could these worlds of ours become farther apart from one another ? How could there be more space for us ?' They breathed through them (the worlds) with these three syllables (forming the word) 'vitaye-,' and these worlds became far apart from one another; and there was then ampler space for the gods ample space, therefore, he will have for whom, knowing this, they recite this (verse) containing (the word) ' vitaye.'</p>
+<p>24. He proceeds, ' Invoked for the giver of oblasacrificer : hence ' invoked for the sacrificer' is what he thereby means to say. — ' As Hotri on the barhis sit!' Agni, indeed, is the Hotr/, and the barhis (the covering of sacrificial grass on the akar) is this world : hence he thereby establishes Agni (the fire) in this world, as this fire is established (or, beneficial, hita) in this world. This (verse), then, is recited with reference to this world (the earth) : through it this world is conquered by him for whom, knowing this, they recite this (verse).</p>
+<p>25. [He recites the third simidheni]: 'With samidhs thee, O Ahgiras !' — with samidhs (kindling-sticks), indeed, the Aiigiras kindled him. ' O Arigiras !' he says, for Agni is indeed Aiigiras ^ — 'With butter we exhilarate!' This (viz. ghr/tena, 'with butter') is a word which is especially suitable for the kindling of Agni : by it he kindles him, and bestows vigour on this (sacrificer).</p>
+<p>26. 'Shine forth, O youngest, brilliantly!' he adds ; for brilliantly he shines, when kindled ; and ' O youngest !' he says, because he is really the youngest Agni-: therefore he says, 'O youngest!' This (verse) is recited with reference to yonder world, to wit, the aerial world ; hence this (verse), which is addressed to Agni, is undefined, for undefined is yonder world : that world he thereby gains, for whom, knowing this, they recite this verse.</p>
+<p>27. [He recites the fourth samidheni]: 'Agni, do thou obtain for us that (region) wide and<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">9</a></sup> glorious!' For wide, indeed, is yonder (region) wherein the gods (dwell), and glorious is that (region) wherein the gods (dwell). When he says, ' Do thou obtain for us ' he means to say, ' make us go to it !'</p>
+<p>28. 'That great and mighty one, O God!' For great, indeed, is yonder (region) wherein the gods (dwell), and mighty^ is that wherein the gods (dwell). This (verse), then, is recited with reference to yonder world : that heavenly world he thereby gains, for whom, knowing this, they recite this (verse).</p>
+<p>29. He recites (the fifth samidheni): 'Praiseworthy he, adorable,' for worthy of praise he is, and worthy of adoration ; — ' visible through the veil of gloom,' for when kindled he is seen right through the gloom ; — ' Agni, the mighty one (bull), is lit,' for he is indeed lit up, the mighty one.</p>
+<p>[He recites the sixth samidheni]: 'The mighty Agni is lit up,' for he is indeed lit up.</p>
+<p>30. 'Yea^ as a horse that bears the gods,' for having become a horse he does indeed carry the sacrifice to the gods: the (word) 'na' which occurs in this verse has the meaning of 'om' (verily); hence he says, ' Yea, as a horse that bears to the gods.'<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">10</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">11</a></sup><sup id="fnref:p161-3"><a class="footnote-ref" href="#fn:p161-3">12</a></sup></p>
+<p>31. 'With offerings him they glorify,' for with offerings men indeed glorify him ; therefore he says, 'with offerings him they glorify.'</p>
+<p>32. [He recites the seventh samidheni]: 'O mighty one M we mighty men do kindle thee, the mighty one!' for they indeed kindle him; — 'O Agni. thee that brightly shines!' for he indeed shone brightly when he was kindled.</p>
+<p>33. He recites this tristich which contains the word (vrzshan), 'mighty.' All these kindling verses, it is true, are addressed to Agni; Indra, however, is the deity of sacrifice, Indra is the mighty (hero) ; hence these his (the sacrificer's) kindling verses thereby become possessed of Indra this is the reason why he recites the tristich containing the word ' mighty.'</p>
+<p>34. He recites [the eighth samidheni]: 'Agni we choose as messenger!' Now the gods and the A suras, both of them sprang from Pra^apati, were contending for superiority. When they were thus contending, the gayatri stood between them. That gayatri was the same as this earth, and this earth indeed lay between them 2. Now both of them knew that whichever she would side with, they would be victorious and the others would be defeated. Both parties then invited her secretly to come to them. Agni acted as messenger for the gods ; and an Asura-Rakshas, named Sa-<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">13</a></sup> harakshas^ for the Asuras. She then followed Agni : he therefore recites, ' Agni we choose for messenger,' because he was the messenger of the gods. — 'As Hot;/ the all-knowing, him!' 35. Here now some people recite, ' He who is the Hotr^ of the all-knowing^;' lest (in saying 'for Hotri, the all-knowing, him') one should say to oneself 'enough (i.e. have done)!' This, however, he should not do ; for by (doing) so they do at the sacrifice what is human ; and what is human, is inauspicious at a sacrifice. Therefore, lest he should do what is inauspicious at the sacrifice, he should recite, just as it is recited by the 7?/k, 'for Hot/7, the all-knowing, him!' [He continues], 'Performing well this sacrifice!' for he, Agni, is indeed a good performer of the sacrifice : for this reason he says, ' performing well this sacrifice.' She (gayatri, or the earth) sided with the gods, and the gods thereupon were victorious and the Asuras were defeated : and verily he for whom, knowing this, they recite this (verse), is himself victorious and his adversaries are defeated.</p>
+<p>36. He therefore recites this, the eighth (samidheni). This, indeed. Is peculiarly a gayatri verse, since it is of eight syllables that the gayatri (metre) consists : for this reason he recites the eighth (samldheni).</p>
+<p>^ Cf. the corresponding passage in Taitt. S. II, 5, 11, 8, where Daivya is given as the name of the messenger of the Asuras.</p>
+<p>^ That is to say, instead of 'Hotarawz vijvavedasam,' they recite 'Hota yo vijvavedasa// ;' for the reason that Hotaram (accusative of hotn) might be understood to be 'hota aram,' aram, 'enough,' being a particle implying a prohibition. Our author, however, promptly sets his face against this application of human reasoning to an inspired text.</p>
+<p>Tf^. Here now some people place the two (dhayyas) additional kindling verses before (the eighth samidheni), arguing, 'The two dhayyas^ mean food: this edible food we place in front (or, in the mouth, mukhata//).' But let him not do this: for with him who inserts the additional verses before (the eighth), the latter (the eighth) is clearly out of its place-, since in that case it (and the succeeding verse) become the tenth and eleventh verses. With him, on the other hand, for whom they recite this as the eighth (kindling verse), it is indeed in its proper place : let him therefore insert the two additional verses after (the ninth).</p>
+<p>38. [He recites the ninth kindling verse]: 'He who is kindled at the cult' — the cult (adhvara), doubtless, is the sacrifice : ' he who is kindled at the sacrifice' he thereby says; — 'Agni, the bright, the laudable,' for he is both bright and laudable ; — ' the flamine-locked, him we adore!' for when he is kindled, his locks, as it were, flame. Previously to (the beginning of the tenth verse), ' O Agni, worshipped, thou art lit !' let him (the Adhvaryu) put on ^ Whenever thirteen kindling verses are recited instead of eleven (or counting the repetitions of the first and last verses, seventeen instead of fifteen), the two verses Rig-veda III, 27, 5 and 6 are inserted according to our author after the ninth, and according to others before the eighth, samidheni. They are called dhayya, probably derived from dha,'to put, add,' whilst those ritualists whose practice is here rejected apparently connect the word with the root dha (dhe), 'to suck.'<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">14</a></sup> all the kindling-sticks with the exception of the one stick (which is to be put on at the after-offerings i); for it is now that the Hotri completes (the kindling); and what then is left of the kindling-sticks, other than the one stick, that is left (unused altogether) ; and what is left (unused) of the sacrifice, that is left for his (the sacrificer's) spiteful enemy: let him, therefore, previously to this (verse), put on all the samidhs, save one.</p>
+<p>39. [He continues] : ' Adore, good worshipper, the gods!' worship (adhvara) doubtless means sacrifice : ' adore the gods, good sacrificer' he thereby says; — 'Oblation-bearer, sure, art thou!' for he, Agni, Is indeed the bearer of oblations : for this reason he says ' oblation-bearer, sure, art thou.'</p>
+<p>[He recites the last samidheni]: 'Make offerings ! do reverence ! Him, Agni, while the cult proceeds, for your oblation-bearer choose !' by this (verse) he urges them on : ' make offerings and worship ! do this for (the accomplishment) of whatever desire you kindled him ! ' this is what he thereby means to say. ' Him, Agni, while the cult proceeds,' he says, because cult means sacrifice : hence he thereby says, ' him, Agni, whilst the sacrifice proceeds ;'-r— ' for your oblation-bearer choose!' for he, Agni, is indeed the oblation-bearer, and for this reason he says 'for your oblation-bearer choose (him)!' 40. This tristich, containing (the word) 'cult (adhvara),' he thus recites. For once when the gods were engaged in sacrificing, their rivals, the Asuras, wished to injure (dhurv, dhvar) them; but, though desirous of injuring them, they were<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">15</a></sup> unable to injure them and were foiled : for this reason the sacrifice is called adhvara ('not damaged, uninterrupted') ; and for whomsoever, that knows this, they recite this tristich containing (the word) adhvara ('cult, sacrifice'), his rival, though desirous of injuring him, is foiled ; and he (the sacrificer), moreover, gains as much as one gains by offering a Soma-sacrifice ^</p>
+<p>Second BRAHMAiVA.</p>
+<p>1. Now in former times the gods appointed Agni to the chief (office), namely, that of Hot/V; and having appointed him to the chief (office) saying ' do thou carry this our oblation!' they cheered him up, saying, ' Surely, thou art vigorous ; surely, thou art equal to this!' thereby endowing him with vigour, even as in our own days, when they appoint any one from among their kinsmen to the chief (office), they cheer him up saying ' surely, thou art vigorous; surely, thou art equal to this !' thereby endowing him with vigour. By what, therefore, he recites after this, he eulogizes him, puts vigour into him^.</p>
+<p>2. 'O Agni, thou art great! O priest (brahma;^a), O Bharata!' for Agni, indeed, is the brahman (sacerdotium) : therefore he says ' O Brahma/2a !' — ' O Bharata' he says, because he (Agni) bears (bhar) the oblation to the gods : therefore they say ' Agni is bharata (the bearer).' Or, he, being the breath, sustains (bhar) these creatures: therefore he says 'O Bharata (sustainer) !'</p>
+<p>3. He now calls on (Agni as) the ancestral (Hotrz priest) ^ He thereby introduces him both to the J^ishis and to the gods (as if he were to say), ' Of great vigour Is he who has obtained the sacrifice!' This is the reason why he calls on (Agni as) the ancestral (Hotr/).</p>
+<p>4. He calls from the remote end (of the sacri-</p>
+<p>^ Arsheyam pravr/nite, literally 'he chooses the ancestral' (r/shi). I take 'arsheyam' as a masculine adjective qualifying a supplied '(Agni/?/) hotaram.' In this way the formula is explained by Saya/zaon I, 5, i, 9 (r/shi;/aw sambandhinam adhvaryur hotara»z vn«ite), and this seems to me the most natural interpretation. It is true, however, that, as the formula ('he chooses the ancestral') became stereotyped, its exact import became forgotten, and arsheya was generally taken as a neuter, either adjective (viz. 'namadheyam,' 'apatyam') or noun (ancestral lineage). Agni is invoked as the one who has of old officiated as the Hotn of the sacrificer's ancestors, three or five ancestral names being usually mentioned thus, in the case of a sacrificer belonging to the (?amadagna Vatsa family, claiming Bhngu,Aryavana,Apnavana,Aurva, and G^amadagni as its founders, Agni is invoked, on the present occasion, as 'Bhargava A'yavana Apnavana Aurva G^amadagna ! ' (Ajval. St. 12, 10, 6; Sayawa on Taitt. S. II, 5, 8). If the sacrificer belongs to the Kshatriya or Vaijya castes, the priest substitutes for the sacrificer's ancestors those of his family priest (purohita) or his spiritual guide (guru); and in the case of kings the same course was adopted, or the names of their royal r/shi ancestors (ra^arshi) were chosen. As to the second pravara, or the election of the human Hotr/, for the present sacrifice, see I, 5, i, i. Cf. Max Miiller, History of Ancient Sanskrit Literature, p. 386 seq.; A.Weber, Ind. Stud. IX, 321 seq.; X, 78 seq. ; M. Haug, Aitar. Br,, Translation, p. 479. fleer's ancestral line) downwards ; for it is from the remote end downwards that a race is propagated. He (the Hotrz) also thereby propitiates the lord of seniority for him (the Sacrificer) ; for here among men the father comes first, then the son, and then the grandson : this is the reason why he calls from the remote end downwards.</p>
+<p>5. Having named (him as) the ancestral one, he says, ' (thou wert) kindled by the gods, kindled by Manu ;' for in olden times the gods did kindle him for this reason he says 'kindled by the gods;' and 'kindled by Manu' he says, because in olden times Manu did kindle him : for this reason he says ' kindled by Manu.' 6. He continues, ' Praised by the It/shis (wert thou) ;* for in olden times the Tv/shis did praise him for this reason he says ' praised by the T^/shis.'</p>
+<p>7. Further, 'Gladdened by bards (vipra);' for those bards, the J^ishis, indeed gladdened him : for this reason he says ' gladdened by bards.'</p>
+<p>8. Further, 'Celebrated by sages (kavi);' for those sages, the y?/shis, indeed celebrated him : this is why he says ' celebrated by sages.'</p>
+<p>9. Further, ' Sharpened by the brahman (the Veda or vedic formulas),' for he is indeed sharpened by the brahman; — -'the receiver of butter-offerings,' for he is indeed the receiver of butter-offerines.</p>
+<p>10. Further, 'The leader of oblations (ya^/7a), the carrier of (Soma-)sacrifices (adhvara),' for through him they lead forward all oblations, both the domestic oblations and the others : this is why he says ' the leader of oblations.'</p>
+<p>11. 'The carrier (rathi) of sacrifices;' for being a cart (as it were) he conveys the sacrifice to the" gods : this is the reason why he says ' the carrier of sacrifices.'</p>
+<p>12. Further, 'The unsurpassed Hotrz, the surpassing bearer of oblations ;' for him the Rakshas do not surpass (tar): for this reason he says 'the unsurpassed (attarta) Hot/^zV 'The surpassing (thrjil, rather 'swift') bearer of oblations,' for he overcomes (tar) every evil : therefore he says ' the surpassing bearer of oblations^'</p>
+<p>13. Further, 'The mouth-vessel", the offering-spoon of the gods;' for he, Agni, is indeed the vessel of the gods : therefore they make offerings in Agni to all the gods, he being the vessel of the gods. And, verily, whosoever knows this, obtains the vessel of him whose vessel he desires to obtain^.</p>
+<p>14. Further, 'The cup from which the gods drink;' for from him, being (as it were) a cup, the gods drink (the Soma-libations) : for this reason he says ' the cup from which the gods drink.'</p>
+<p>15. Further, 'Thou, O Agni! dost encompass the gods, as the felly the spokes ;' 'in the same way in which the felly on all sides encompasses the spokes, so dost thou on all sides encompass the gods,' this is what he thereby says.</p>
+<p>16. ' Bring hither the gods for the sacrificer!' this he says in order that he (Agni) may bring the gods<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">16</a></sup> to this sacrificed — ' Bring Agni hither, O Agni !' this he says in order that he may bring Agni to the butter-portion intended for Agni. — ' Bring Soma hither!' this he says in order that he may bring Soma to the butter-portion intended for Soma. — 'Bring Agni hither!' this he says in order that he (Agni) may bring Agni hither to that indispensable- cake which is offered to Agni on both occasions (at the new and the full-moon sacrifices).</p>
+<p>1 7. And (in the same way) according to the respective deities^ He then continues, ' Bring hither the butter-drinking gods!' this he says in order that he may bring hither the prayagas and anuyagas (fore and after-offerings), for the prayagas and anuyigas (represent) indeed the butter-drinking gods. — ' Bring Agni hither for the Hot;7ship!' this he says in order that he may bring Agni hither for the office of Hot;'/. — ' Your own greatness bring hither!' this he says in order that he (Agni) may<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">17</a></sup> bring hither his own greatness ; his own greatness, in truth, is his voice : hence he says it in order that he may bring hither his voiced — ' Bring thou hither (the gods), O G^atavedas-, and offer up a good offering!' what deities he bids him bring hither, with regard to those (deities) he thereby says * bring them hither!' When he says, 'offer up a good offering!' he means to say, 'sacrifice in the proper order!'</p>
+<p>18. He recites (the invitatory prayer)^ while standing, since it is yonder (sky) which he thereby recites ; for, indeed, the invitator}' prayer (signifies) yonder (sky), and by it he recites that which is yonder (sky). This is the reason why he recites standing.</p>
+<p>19. The offering-prayer 3 he pronounces while sitting, since the offering-prayer (represents) this (earth) : hence no one pronounces the offering-prayer while standing ; for the offering-pra}er is<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">18</a></sup><sup id="fnref:p171-2"><a class="footnote-ref" href="#fn:p171-2">19</a></sup><sup id="fnref:p171-3"><a class="footnote-ref" href="#fn:p171-3">20</a></sup> this earth, and by it he pronounces that which is this (earth). This is the reason why he pronounces the offering-prayer while sitting.</p>
+<p>Third BRAHMAisrA.</p>
+<p>1. The fire that has been kindled by means of the kindling verses, assuredly, blazes more brightly than any other fire ; for, indeed, it is unassailable, unapproachable.</p>
+<p>2. And in like manner as the fire blazes when kindled by means of the kindling verses, so also blazes the priest (brahma;^a) that knows and recites the kindling verses ; for, indeed, he is unassailable, unapproachable.</p>
+<p>3. He recites, 'Pra va//^;' for the (word) pri;2a contains the syllable pra ('forwards;' or, is directed forwards): hence it is the pra;/a (out-breathing) which he kindles by this (the first s^midheni). [He further recites the second verse], ' Come hidier, Agni, to expand!' the backward breathing (apana)-, doubtless, is of this nature: the backward breathing he accordingly kindles with this (verse). Further (in the third verse), ' Shine forth, O youngest, brilliantly!' the high-flaming one^, indeed, is the upward breathing (udana): the upward ^ The first two words of the first samidheni, cf. p. loi note. A mystic meaning is obtained for them by our author combining them and identifying the form obtained with the adjective pravant, meaning both ' containing the syllable pra' and 'directed forwards,' both of which meanings apply to the breathing-forlh or expiration (pra«a, cf. I, i, 3, 2). ''■ Bahir nirgatasya vayor atmabhimukhi vr/ttir by apana//, udanavayur dehasyotkshepawad adhikate^j^oyukia//. Sayawa. ^ The author apparently takes br /ha X-XV^o /(•;!(//) as a compound. breathing he accordingly kindles with this (the third verse). 4. Further, * Sa na/i prithu i-ravayyam^,' the ' far-hearing one,' indeed, is the ear, for it is with the ear that one hears here far or widely : the ear he accordingly kindles with this (the fourth verse).</p>
+<p>5. Further, 'Praiseworthy he, adorable;' the praiseworthy^ one, doubtless, is the voice ; for it is the voice which praises everything here ; by the voice everything is praised here : he accordingly kindles the voice with this (the fifth verse). 6. Further, ' Yea, as a horse that bears (to) the gods ; ' that which conveys to the gods is indeed the mind, for it is the mind which chiefly conveys the wise man (to the gods) : the mind he accordingly kindles with this (the sixth verse).</p>
+<p>7. Further, 'O Agni, thee, that brightly shines!' the eye, assuredly, shines : the eye he accordingly kindles by this (the seventh verse). 8. Further, ' Agni we choose for messenger,^ — what central breath there is (in the body), that he kindles with this (the eighth verse) : that one indeed is the internal motive force of the breathings; from it (two) others tend upwards, and from it (two) others tend downwards, for it is indeed the internal motive force. And whosoever knows that internal motive force of the breathings, him they regard- as the internal motive force.' ^ ' That (region) ^vide and glorious ' (do thou obtain for us); but the author takes prahu jravayyam as ' that widely hearing one' or ' the wide hearing.' Sayawa, on Taitt. S. II, 5, 8, interprets it by ' that (holy work) which is extended and worthy of being heard by the gods.' - He apparently takes idenya in an active sense. 9. Further, 'The flaming-locked, him we adore!' the flaming-locked, doubtless, is the ^ii^na, for it is that organ which chiefly burns (torments) him who is endowed with it : the ^i^na he accordingly kindles by this (the ninth verse).</p>
+<p>10. Further, 'O Agni, worshipped, thou art lit!' what downward breathing there is that he kindles with this (the tenth verse) ; ' make offerings, do reverence!' with this (the eleventh verse) he kindles the entire body from the nails to the hair.</p>
+<p>11. And if anyone were to curse this one (the Hotri) at the (recitation of the) first kindling verse, then he (the Hotri) should say to him, ' Thereby thou hast put thine own out-breathing into the fire by that out-breathing of thine shalt thou undergo suffering!' for this is what would take place.</p>
+<p>12. If any one were to curse him at the second (verse), he should say to him, ' Thereby thou hast put thine own in-breathing into the fire : by that in-breathing of thine shalt thou undergo suffering!' for this is what would take place.</p>
+<p>13. If any one were to curse him at the third (verse), he should say to him, ' Thereby thou hast put thine own up-breathing into the fire : by that up-breathing of thine shalt thou undergo suffering!' for this is what would take place.</p>
+<p>14. If any one were to curse him at the fourth (verse), he should say to him, ' Thereby thou hast put thine own ear into the fire : by that ear of thine shalt thou undergo suffering, thou shalt become deaf!' for this is what would take place.</p>
+<p>15. If any one were to curse him at the fifth (verse), he should say to him, ' Thereby thou hast put thine own voice into the fire : by that voice of thine shalt thou undergo suffering, thou shalt become dumb !' for this is what would take place.</p>
+<p>16. If any one were to curse him at the sixth (verse), he should say to him, ' Thereby thou hast put thine own mind into the fire : by that mind of thine shalt thou undergo suffering, thou shalt move about as one possessed with the (demon) " mind-stealer," as one deranged in mind!' for this is what would take place.</p>
+<p>17. If any one were to curse him at the seventh (verse), he should say to him, ' Thereby thou hast put thine own eye into the fire : by that eye of thine shalt thou undergo suffering, thou shalt become blind!' for this is what would take place.</p>
+<p>18. If any one were to curse him at the eighth (verse), he should say to him, ' Thereby thou hast put thine own central breath into the fire : by that central breath of thine shalt thou undergo suffering, thou shalt expire and die!' for this is what would take place.</p>
+<p>19. If any one were to curse him at the ninth (verse), he should say to him, ' Thereby thou hast put thine own organ into the fire : by that organ of thine shalt thou undergo suffering, thou shalt become emasculate !' for this is what would take place.</p>
+<p>20. If any one were to curse him at the tenth (verse), he should say to him, ' Thereby thou hast put thine own down-breathing into the fire : by that down-breathing of thine shalt thou undergo suffering, thou shalt die from constipation!' for this is what would take place.</p>
+<p>21. If any one were to curse him at the eleventh (verse), he should say to him, ' Thereby thou hast put thine entire body into the fire : with that entire body of thine shalt thou undergo suffering, thou shalt swiftly pass to }'onder world !' for this is what would take place.</p>
+<p>2 2. For in like manner as one undero-oes sufferinir on approaching the fire that has been kindled by means of the kindling verses, so also does one undergo suffering for cursing a priest (brahma;^a) who knows and recites the kindling verses.</p>
+<p>Fourth BRAHMAivA.</p>
+<p>1. That same fire, then, they have kindled, (thinking), 'In it, when kindled, we will sacrifice to the gods.' In it, indeed, he makes these two first oblations ^ to Mind and Speech (or, Voice) ; for mind and speech, when yoked together, convey the sacrifice to the gods.</p>
+<p>2. Now, what is performed (with formulas, pronounced) in a low voice, by that the mind conveys the sacrifice to the gods ; and what is performed (with formulas) distinctly uttered by speech, by that the speech conveys the sacrifice to the gods. And thus takes place here a twofold performance, w^iereby<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">21</a></sup> he gratifies these two, thinking, 'gratified and pleased, these two shall convey the sacrifice to the gods.'</p>
+<p>3. With the dipping-spoon (sruva, m.) he makes that libation (of clarified butter) which he makes for the mind; for the mind (manas, n. !) is male, and male is the sruva.</p>
+<p>4. With the offering-spoon (sru/&amp;, f.) he makes that libation which he makes for speech (va/&amp;, f.); for speech is female, and female is the sru/^.</p>
+<p>5. Silently (without a formula) and even without 'svaha (hail) !' he makes that libation which he makes for the mind ; for undefined (or indistinct) is the mind, and undefined is what takes place silently.</p>
+<p>6. With a mantra he makes that libation which he makes for speech ; for distinct is speech, and distinct is the formula.</p>
+<p>7. Sitting he makes that libation which he makes for the mind, and standing that which he makes for speech. Mind and speech, when yoked together, assuredly convey the sacrifice to the gods. But when one of two yoke-fellows is smaller (than the other) they give him a shoulder-piece ^ Now speech is indeed smaller than mind ; for mind is by far the more unlimited, and speech is by far the more limited (of the two); hence he thereby (by standing) gives a shoulder-piece to speech, and as well-matched yoke-fellows these two now convey the sacrifice to the gods : for speech, therefore, he sprinkles while standing.</p>
+<p>8. Now the gods, when they were performing sacrifice, were afraid of a disturbance on the part</p>
+<p>^ Upavaha (m.; upavahas, n., Kawva rec), explained by Sayawa as a piece of wood inserted under the yoke (and on the neck of an ox) in order to make it level with the height of the yoke-fellow. of the Asuras and Rakshas. They, therefore, stood up erect against them on the south side (of the sacrificial ground) ; for strength is, as it were, erect; hence he makes the (second) Hbation while standing to the south (of the fire). When he makes a libation on each side (of the fire, north and south), this (pair), mind and speech, though indeed joined together, become separate : for one of the two libations is the head of the sacrifice and the other is its root. 9. With the dipping-spoon (sru va) he makes that libation which is the root of the sacrifice, and with the offering-spoon (sru/6) that which is the head of the sacrifice.</p>
+<p>10. Silently he makes that libation which is the root of the sacrifice ; for silent, as it were, is this root (of trees &amp;c.), and in it the voice does not sound.</p>
+<p>11. With a formula he makes that libation which is the head of the sacrifice; for the formula is speech, and from the head this speech sounds.</p>
+<p>12. Sitting he makes that libation which is the root of the sacrifice ; for seated, as it were, is this root. Standing he makes that libation which is the head of the sacrifice ; for this head stands, as it were.</p>
+<p>13. When he has made the first libation with the dipping-spoon, he says, * Agnidh, sweep (touch over) the fire'!'' In like manner as one would lay the yoke on (the shoulders of the team), so also he makes that first libation ; for after laying on the yoke they fasten (the team to it).</p>
+<p>14. He (the Agnidhra) then sweeps (the fire with</p>
+<p>^ See I, 4, 2, 12, with note. the band of the fire-wood) : he thereby harnesses it, thinking, ' Now that it has been harnessed, mayit convey the sacrifice to the gods !' for this reason he sweeps it. While sweeping it he moves around, since in harnessing they move around the team. He sweeps thrice each time (i.e. thrice along each of the three enclosing-sticks): threefold is the sacrifice.</p>
+<p>15. He sweeps (once), with the text(Va^. S. H,7a), * O Agni, food-gainer ! I cleanse thee, the food-gainer, who art about to hasten to the food!' Whereby he says, ' I cleanse thee who art going to convey the sacrifice (to the gods), thee fit for the sacrifice ! ' He then sweeps thrice over (the fire) silently: for just as, after harnessing (the animal), one urges it on, saying, 'Go on! pull!' so does he thereby strike it with the lash thinking, * Go on and convey the sacrifice to the gods ! ' That is why he (sweeps) thrice over it silently; and in like manner as this act is performed between (the two sprinklings of butter), so this mind and speech, though forming one, thereby become, as it were, Separate.</p>
+<p>Fifth BRAHMAivA.</p>
+<p>I. When he (the Adhvaryu) is about to make the second libation with the offering-spoon (sru/^), he (twice) lays his joined hands (a^l^ali) on the ground before the two offering-spoons (^uhu and upabhrn),with the formulas (Vaf. S. H, 7b), 'Adoration to the gods!' ' Svadha to the fathers!' Thereby he propitiates the gods and the fathers, now that<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">22</a></sup> he is about to perform the duties of the sacrificial priest. With the formula, ' May ye two be easy to manage for me!' he takes the two offering-spoons : he thereby means to say, ' May ye two be easy to handle for me ; may I be able to handle ypu!' — He further says (Vaf. S. II, 8), 'May I this day offer up the butter to the gods unspilt!' whereby he means to say, ' May I to-day perform an undisturbed sacrifice to the gods!'</p>
+<p>2. And again, ' May I not sin against thee with my foot, O Vish;/u!' Vish;m, indeed, is the sacrifice : it is the latter therefore that he propitiates by saying, 'may I not sin against thee!' Further, 'May I step into thy wealth-abounding shade, O Agni!' whereby he says, ' may I step into thy auspicious shade, O Agni ^ !'</p>
+<p>3. Further, 'Thou art the abode of Vish;^u !' Vish;^u, indeed, is the sacrifice, and near to this he now stands : this is why he says, ' thou art the abode of Vish;^u!' — 'Here Indra performed his heroic deed-;' for it was while standing in this place that Indra drove off towards the south the evil spirits, the Rakshas: for this reason he says, ' here Indra per-<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">23</a></sup> namely, means sacrifice, hence he thereby says ' erect stood the sacrifice/</p>
+<p>4. Further (Vaf. S. II, 9): 'O Agni, take thou upon thyself the office of Hot;'/, take thou upon thyself the part of messenger!' for Agni is both Hot;'/ and messenger to the gods : hence he thereby says, ' know thou ^ both (offices) which thou art (holding) for the gods !</p>
+<p>' — ' May earth and heaven guard thee! Guard thou earth and heaven!' there is nothing obscure in this. — ' Indra, by this butter-oblation, may be the maker of good offering (svish/ak;'/t) for the gods! Svaha!' Indra, indeed, is the deity of sacrifice ; therefore he says ' Indra, by this butter-oblation. . / ' It is for speech that he makes this sprinkling, and Indra is speech ' so say some; and for this reason also he says 'Indra, by this butter-oblation. , .'</p>
+<p>5. Having then returned (to his former position behind the altar), without letting the two offering-spoons touch each other, he mixes (some of the butter left in the i^uhu) with (that in) the dhruva. Now the second libation (which he has just offered) is the head of the sacrifice, and the dhruva is its body 2; hence he thereby replaces the head on the body. And the second libation, moreover, is the head of the sacrifice, and the head (.-riras) represents excellence (sri), for the head does indeed represent excellence : hence, of one who is the most excellent (^resh///a) of a community, people say that he is ' the head of that community.' 6. The sacrificer, assuredly, stands behind the dhruva, and he who means evil to him stands behind the upabhrzt Hence if he were to mix (the butter remaining in the ^uhti) with (that in) the upabhrzt, he would bestow excellence on him who means evil to the sacrificer; but in this way he bestows that excellence on the sacrificer himself : for this reason he mixes (the butter in the^uliQ) with (that in) the dhruva.</p>
+<p>7. He mixes it, with the text (Va^. S. H, 9 h), 'Light with light!' for light (lustre), indeed, is the butter in the one (spoon) and light also is that in the other. Thereby these two lights unite with each other, and for this reason he mixes (the butter) in this manner.</p>
+<p>8. Now a dispute once took place between Mind and Speech as to^ which was the better of the two. Both Mind and Speech said, ' I am excellent!'</p>
+<p>9. Mind said, ' Surely I am better than thou, for thou dost not speak anything that is not understood by me ; and since thou art only an imitator of what is done by me and a follower in my wake, I am surely better than thou !'</p>
+<p>10. Speech said, 'Surely I am better than thou, for what thou knowest I make known, I communicate.'<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">24</a></sup><sup id="fnref:p182-2"><a class="footnote-ref" href="#fn:p182-2">25</a></sup></p>
+<p>11. They went to appeal to Pra^apati for his decision. He, Pra^apati, decided in favour of Mind, saying (to Speech), ' Mind is indeed better than thou, for thou art an imitator of its deeds and a follower in its wake ; and inferior, surely, is he who imitates his better's deeds and follows in his wake.'</p>
+<p>12. Then Speech (va/&amp;, fern.) being thus gainsaid, was dismayed and miscarried. She, Speech, then said to Pra^apati, ' May I never be thy oblation-bearer, I whom thou hast gainsaid!' Hence whatever at the sacrifice is performed for Pra^apati, that is performed in a low voice ; for speech would not act as oblation-bearer for Pra^apati.</p>
+<p>13. That germ (retas) the gods then brought away in a skin or in some (vessel). They asked: 'Is it here (atra) ?' and therefore it developed into Atri. For the same reason one becomes guilty by (intercourse) with a woman who has just miscarried (atreyi); for it is from that woman, from the goddess Speech, that these (germs) originated</p>
+<p>Fifth Adhyaya. First BRAHMAiVA.</p>
+<p>I. He (the Adhvaryu) now utters his call for the Pravara (choosing of the Hotri)'^. The reason why he utters his call, is that the (Adhvaryu's) call is<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">26</a></sup> the sacrifice : ' having bespoke the sacrifice, I will choose the Hotrz,' thus (he thinks, and) for this reason he utters his call for the Pravara.</p>
+<p>2. He utters his call after taking the fuel-band; for if the Adhvaryu were to utter his call without taking hold of the sacrifice, he would either be unsteady or meet with some other ailment.</p>
+<p>3. Here now some utter the call after taking sacrificial grass (barhis) from the covered altar, or they utter the call after cutting off and taking a chip of fire-wood, arguing, ' this, surely, is something belonging to the sacrifice ; after taking hold of this, the sacrifice, we will utter the call.' Let him, however, not do this ; for that also wherewith the firewood was tied together and wherewith they sweep the fire^ is, doubtless, something belonging to the sacrifice ; and thus indeed he utters his call after taking hold of the sacrifice : for this reason let him utter the call after taking the fuel-band. 4. Having uttered the call, he in the first place chooses him who is the Hotrz of the gods, that is, Agni. Thereby he propitiates both Agni and the gods : for by first choosing Agni, he propitiates Agni; Agni, the god, the deity ; with the threefold chant, with the rathantara-saman, with the gayatri metre, with the agnish/oma sacrifice, with the vashaZ-call, the thunderbolt, — I here kill him who hates us, and whom we hate!' The Adhvaryu having thereupon walked round the Hotri from left to right, steps behind the utkara (heap of rubbish) with his face to the east and the fuel-band in his hand, and calls on (a^ravayati) the Agnidhra, with O jravaya (or 0;« jravaya, i.e. a iravaya; or simply jravaya;' cf. Saya«a on Taitt. S. I, 6, 11). The Agnidhra (whilst standing north of the Adhvaryu, wiih his face to the south, and taking the wooden sword and the fuel-band from the Adhvaryu) responds (pratyajravayati) by 'astu .yrausha/.'<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">27</a></sup> and by first choosing him who is the Hotr/ of the gods, he propitiates the gods.</p>
+<p>5. He says, 'Agni, the god, the divine Hotr/ — ,' for Agni is indeed the Hotrz of the gods, therefore he says 'Agni, the god, the divine Hot;V :' thereby he propitiates both Agni and the gods ; for by his first mentioning Agni he propitiates Agni ; and by his first mentioning him who is the Hoiri of the gods, he propitiates the gods.</p>
+<p>6. 'May he worship, knowing the gods he the thoughtful one,' — for he, Agni, indeed, knows the gods well : hence he thereby says ' may he who knows them well worship (them) in due form !'</p>
+<p>7. ' Like as Manu (did), like as Bharata;' — Mann, indeed, worshipped with sacrifice in olden times, and doing as he did these descendants of his now sacrifice : therefore he says ' like as Manu.' Or, say they, (it means) ' at the sacrifice of Manu,' and therefore he says ' as (he did) with Manu.'</p>
+<p>8. ' Like as (with) Bharata,'— for, say they, he bears (bhar) the oblation to the gods, hence Bharata (the bearer) is Agni ; or, say they, he, having become the breath, supports (bhar) these creatures, and therefore he says ' like as Bharata.'</p>
+<p>9. He then chooses (Agni as) the ancestral (Hot/V). He thus introduces him both to the (ancestral) r/shis and to the gods (as if he were saying), 'he is of mighty strength who obtained the sacrifice !' for this reason he chooses (him as) the ancestral one.</p>
+<p>10. He chooses from the remote end (of the sacrificer's ancestral line)^ downwards; for it is from the remote end downwards that a race is propagated. Thereby he also propitiates the lord of seniority; for here among men the father comes first, then the son, and then the grandson : this is the reason why he chooses from the remote end downwards.</p>
+<p>11. Having named the ancestral, he says, 'Like as Brahman;' — for Agni is the Brahman (the Veda, or the sacerdotium), and therefore he says ' like as Brahman ;' — ' may he bring (the gods) hither!' what deities he bids him bring hither, those he refers to in saying ' may he bring (them) hither.'</p>
+<p>12. 'The Brahma;2as (priests) are the guardians of this sacrifice ;' for guardians of the sacrifice, indeed, are those Brahma;^as who are versed in the sacred writ, because they spread it, they originate it : these he thereby propitiates ; and for this reason he says, ' the Brahma;^as are the guardians of the sacrifice.'</p>
+<p>13. ' N. N. is the man,' thereby he chooses this man for his Hotri ; heretofore he was not a Hotn, but now he is a Hot;x</p>
+<p>14. The chosen Hot?'?* mutters, — has recourse to the deities : in order that he may give the vasha/- call to the gods in its proper order, that he may convey the oblation to the gods in its proper order, that he may not stumble, he has thus recourse to the deities.</p>
+<p>15. He mutters on this occasion', 'Thee, O divine Savit;?', they now choose,' — thereby he has recourse to Savitrz for his impulsion (prasava), for Savitr/ is the impeller (prasavitr/) of the gods ; — '(thee who art) Agni, for the Hotr^'ship,' thereby he<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">28</a></sup> propitiates both Agni and the gods ; for by first naming Agni, he propitiates Agni ; and by first naming him who is the Hotrz of the gods, he propitiates the gods.</p>
+<p>16. 'Together with father Vaijvanara,' — for the father Vaijvanara ('common to all men'), doubtless, is the year, is Pra^apati (lord of creatures) ; hence he thereby propitiates the year and thus Pra^apati. — ' O Agni ! O Pushan ! O Brzhaspati ! speak forth and offer up sacrifice (pra-ya^)!' — he (the Hotri), namely, will have to recite the anuvakyas and the yi^yas^ ; he therefore now propitiates those gods: *do ye recite, do ye offer!' thus (he thereby says).</p>
+<p>1 7. ' May we partake of the bounty of the Vasus, of the wide sway of the Rudras ! may we be beloved of the Adityas for the sake of (aditi) security from injury, free from obstruction !' — these, to wit, the Vasus, Rudras, and Adityas, namely, are three (classes of) gods ' may we enjoy their protection' he thereby says.</p>
+<p>18. ' May I this day utter speech that is agreeable to the gods ; ' — by this he means to say 'may I this day recite what is agreeable to the gods,' for auspicious it is when one recites what is agreeable to the gods.</p>
+<p>19. 'Agreeable to the Brahmans,' — by this he means to say ' may I this day recite what is agreeable to the Brahma;2as (priests);' for auspicious it is when one recites what is agreeable to the Brahma;/as.</p>
+<p>20. 'Agreeable to Nara^awsa ^' — man (nara), namely, is a creature ; hence he says this for all the creatures ; thereby it is auspicious, and whether or not he knows (forms of speech that are agreeable), they are uttered (and received with applause), ' well he has recited ! well he has recited !' — ' What at the Hotr/ choice may escape the crooked eye this day, that may Agni bring back here, he, the knower of beings (^atavedas), the nimble one (vi/t'arsha;n)!' — by this he means to say, * even as those (three) Agnis, whom they first chose for the Hotr/ship, passed away'^, (but thou, the fourth Agni, Avast then obtained,) so do thou make good for me whatever mistake may have been committed at my election!' and it is accordingly made good for him.</p>
+<p>21. He now touches the Adhvaryu and the AgnJdhra ; for the Adhvaryu is the mind, and the Hotri is speech : thus he thereby brings mind and speech together.</p>
+<p>22. At the same time he mutters^, ' From anguish may the six spaces protect me, fire, earth, water, wind, day, and night*!' — 'may these deities protect<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">29</a></sup><sup id="fnref:p188-2"><a class="footnote-ref" href="#fn:p188-2">30</a></sup><sup id="fnref:p188-3"><a class="footnote-ref" href="#fn:p188-3">31</a></sup> me from disease!' thus he thereby says; for he whom these deities protect from disease, will not stumble (or fail).</p>
+<p>23. He steps beside the Hotr/'s seat, takes one stalk of (reed) grass from the Hotrz's seat and casts it outside (the sacrificial ground), with the formula, 'Ejected is the wealth-clutcher (paravasu, lit. "offwealth") !' Formerly, namely, the Hotrz of the Asuras was one Paravasu by name : him he thereby ejects from the Hotr/'s seat.</p>
+<p>24. He then sits down on the Hotrz's seat, with the formula, ' I here sit down on the seat of the wealth-bestower (arvavasu, lit. "hither-wealth")!' for one Arvavasu by name was the hiotri of the gods^, and on his seat he accordingly sits down.</p>
+<p>25. At the same time he mutters, 'O All-maker, thou art the protector of lives ! do not ye two (fires) scorch me away (from this)-, injure me not! this is your sphere;' with this he moves slightly northwards : by this (mantra, he indicates that) he sits midway between the Ahavaniya and the Garhapatya, and thus he propitiates these two ; and in accordance with what he sa}'3, ' do not scorch me away from this ! injure me not !' they do not injure him.</p>
+<p>26. He then mutters whilst looking at the (Ahavaniya) fire, 'All ye gods, instruct me, how and what I am to mind while seated here as the chosen Hotrtl declare my share (of the sacrificial duties), how and by what road I am to convey the oblation to you !' — for as one says to those for whom food has been cooked, ' order me how I am to bring it you, how I am to serve it up for you !' in like manner he is desirous of directions recrardinsf the sfods, and for this reason he mutters thus, ' instruct me how I may utter the Vasha/-call for you in its proper order, how I may bring you the oblation in its proper order !</p>
+<p>Second BRAHMAiVA.</p>
+<p>The Fore-offerings (Prayacas).</p>
+<p>I. [The Hotrz continues], ' May Agnl, the priest (hotrz), know (undertake) Agni's priestly duty (hautram),' — thereby he says 'may Agni, as Hotr?', know this!' 'Agni's priestly duty' he says, because it is his duty that he must know ; — ' that means of salvation ' — the means of salvation, assuredl)-, is the sacrifice: 'may he know the sacrifice' is what he thereby says. — ' Favourable to thee, O Sacrificer, is ^ Pravitram, literally ' that which promotes, protects '(' unser Hort '). Sayawa on Taitt. S. II, 5, 9, 5 explains it by ' prakr/sh- /am avitram phaladanarupam asmadrakshawam yasmin homanushMane tad idam pravitram.' For this and the succeeding formulas, see Asv. I, 4, lo-ii. the deity!' by this he says 'favourable is the deity to thee, O Sacrificer, whose Hotrz is AgniM' — ■ 'Take up'^ the spoon, O Adhvaryu, full of butter!' thereby he urges on the Adhvaryu. The reason why he mentions one (spoon) only (is this).</p>
+<p>2. The Sacrificer, doubtless, stands behind the ^uhu, and he, who means evil to him, stands behind the upabhrzt; and if he were to speak of two (spoons), he would cause the spiteful enemy to countervail the Sacrificer. Behind the ^uhu stands the eater, and behind the upabhr^t the one to be eaten ; and if he were to speak of two (spoons), he would make the one to be eaten countervail the eater. For these reasons he speaks of one (spoon) only.</p>
+<p>3. [He continues], ' — (the spoon which is) devoted to the gods, possessed of all boons,' he praises, he magnifies it when he says 'devoted to the gods, possessed of all boons.' — ' Let us praise the gods, the praiseworthy ! let us adore the adorable! let us worship the worshipful!' that is, 'let us praise those gods who are praiseworthy ! let us adore those who are adorable ! let us worship those who are worthy of worship!' the praisewordiy, to wit, are the men, the adorable the fathers, and the worshipful the gods.</p>
+<p>4. For, indeed, the creatures that are not allowed to take part in the sacrifice are forlorn ; and therefore<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">32</a></sup> he makes those creatures here on earth that are not forlorn, take part in the sacrifice : behind the men are the beasts, and behind the gods are the birds, the plants, and the trees ; and thus all that here exists is made to take part in the sacrifice.</p>
+<p>5. These same (preceding formulas) are nine utterances ; for nine, in number, are those breaths (or vital airs) in man^ and these he thereby puts into him (the sacrificer) : for this reason there are nine utterances.</p>
+<p>6. The sacrifice fled away from the gods. The gods called out after it, 'Listen (a-^ru) to us^ ! come back to us!' It replied, 'So be it!' and returned to the gods ; and with what had thus returned to them, the gods w^orshipped ; and by worshipping with it they became the gods they now are.</p>
+<p>7. Now when he (the Adhvaryu) calls (on the Agnidhra), he thereby calls after the sacrifice, ' Listen to us ! come back to us ! ' and when he (the Agnidhra) responds, then the sacrifice comes back, saying 'so be it!' and with it, thus passing over to them, as with seed^ the priests carry on the tradition, imperceptibly to the sacrificer ; for even as people hand on from one to the other a full vessel ^ in<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">33</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">34</a></sup><sup id="fnref:p192-3"><a class="footnote-ref" href="#fn:p192-3">35</a></sup> the same way they (the priests) hand down that (sacrifice) from one to the other. They hand it down by means of speech, for the sacrifice is speech (prayer), and speech is seed : therefore they keep up the tradition by means of it.</p>
+<p>8. After he has said (to the Hotri), ' Recite!' the Adhvaryu must utter nothing improper (worldly); neither must the Hotri utter anything improper. The Adhvaryu^ utters his call: thereby the sacrifice passes on to the Agnidhra.</p>
+<p>9. The Agnidhra must utter nothing improper until his response. The Agnidhra responds : thereby the sacrifice passes back to the Adhvaryu.</p>
+<p>10. The Adhvaryu must utter nothing improper until he pronounces (the word) ' ya^a (recite the offering-prayer):' in saying 'ya^a' the Adhvaryu hands the sacrifice on to the Hotri.</p>
+<p>11. The Hotri must utter nothing improper until his vasha/-call. By the vasha/-call he pours it (the sacrifice) into the fire, as seed into the womb; for the fire is indeed the womb of the sacrifice, from thence it is brouijht forth. So now at the havissacrifice. And at the Soma-cult, —</p>
+<p>1 2. When he has drawn (the Soma), the Adhvaryu must not utter anything improper until his summons ^ As soon as the Hotn'has pronounced the formula 'O Adhvaryu, take up the spoon full of butter ! ' (par. 2 above), the Adhvaryu takes the two offering-spoons (^uhu and upabhra) and steps back (from the west side along the north side of the altar and the west side of the fire) to the south side of the altar and the fire (the ya^ati-sthana), and (with his face to north-east) utters his call, and (having been responded to by the Agnidhra) calls on the Hoiri<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">36</a></sup> (for the chanting of the stotra^) : with the call 'draw near!' the Adhvaryu hands the sacrifice on to the Udgatr/s (chanters).</p>
+<p>13. The Udgat7^/s must not utter anything improper until the last (stotra-verse) : ' this is the last one,' thus thinking, the Udgatrzs hand on the sacrifice to the Hotr/.</p>
+<p>14. The Hotrz must utter nothing improper until the vasha/-call. With the vasha/-call he pours it (the sacrifice) into the fire, as seed into the womb; for the fire is indeed the womb of the sacrifice, since from thence it is brought forth.</p>
+<p>15. If he whom the sacrifice approaches were to utter anything improper, he would waste the sacrifice, even as he might waste (water by spilling from) a full vessel. And where the officiating priests thus practice sacrifice with a perfect mutual understanding between them, there everything works regularly and no hitch occurs : therefore it is in this way that the sacrifice must be nursed,</p>
+<p>16. Now there are here five utterances, viz. (i) ' Bid (him, Agni, or them) hear!' (2) 'Yea, may he (or, one) hear!' (3) ' Pronounce the prayer to the kindling-sticks!' (4) 'We who pronounce the prayer . . .' (5) ' May he bear (the sacrifice to the gods)-!' fivefold is the sacrifice, fivefold the animal victim, five are the seasons of the year : this is the one measure of the sacrifice, this its consummation.<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">37</a></sup><sup id="fnref:p194-2"><a class="footnote-ref" href="#fn:p194-2">38</a></sup></p>
+<p>17. These (five formulas) consist of seventeen syllables; — seventeenfold, indeed, is Pra^apati, and Pra^apati is the sacrifice : this is the one measure of the sacrifice, this its consummation.</p>
+<p>18. With 'O i-ravayaM' the gods sent forth the east wind; with 'Astu i"rausha/M' they caused the clouds to flow together; with ' Ya^a (pronounce the ya^ya)!' (they sent forth) the lightning; with ' Ye ya^amahe (we who pray),' the thunder; with the vasha/-call they caused it to rain'-.</p>
+<p>19. Should he (the sacrificer) be desirous of rain, or should he perform a special offering^ or even at the new- and full-moon sacrifice itself, he may say, 'Verily, I am desirous of rain!' — and he may also say to the Adhvaryu, ' Ponder thou in thy mind the east wind and the lightning!' — to the Agnidhra, 'Ponder thou the clouds in thy mind!' — to the Hotrz, ' Ponder thou in thy mind the thunder and rain!' — to the Brahman, 'Ponder thou all these in thy mind!' — for where the officiating priests thus practice sacrifice with a perfect mutual understanding between them, there it will indeed rain.</p>
+<p>20. With ' O i-ravaya !' the gods called the shining one (vira^, viz. cow) ; with 'Astu ^rausha/!' they untied the calf and let it go to her; with 'Ya^^a!' they raised (its head to the udder of the cow)* ; with<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">39</a></sup><sup id="fnref:p195-2"><a class="footnote-ref" href="#fn:p195-2">40</a></sup> 'Ye yaj^dmahe!' they sat down by her (for milking); with the vasha/-call they milked her. The shining one, doubtless, is this (earth), and of her this is the milkinof : and for him who knows this to be the milking of the shining one, this shining (earthcow) thus milks out all his desires.</p>
+<p>Third BRAHMAiVA.</p>
+<p>1. The fore-offerings (praya^a), assuredly, are the seasons : hence there are five of them, for there are five seasons.</p>
+<p>2. The gods and the Asuras, both of them sprang from Pra^apati, were once contending for this sacrifice, (which is) their father Pra^apati, the year 'Ours it (he) shall be!' 'Ours it (he) shall be!' they said.</p>
+<p>3. Then the gods went on praising and toiling. They saw these fore-offerings and worshipped with them. By means of them they gained (pra-^i) the seasons, the year ; they deprived their rivals of the seasons, of the year : hence (the fore-offerings are) victories (pra^aya), for, assuredly, pra^aya is the very same term as praya^a (fore-offering) ^ And in the same way this one (the sacrificer) wins by means of them the seasons, the year ; deprives his rivals of the seasons, of the year. This is the reason why he performs the fore-offerings. 4. The sacrificial food at these offerings consists of clarified butter. Now the butter, indeed, is a thunderbolt, and with that thunderbolt, the butter, the gods gained the seasons, the year, and deprived their rivals of the seasons, of the year. And with that thunderbolt, the butter, he now, in the same way, gains the seasons, the year, and deprives his enemies of the seasons, of the year. For this reason clarified butter forms the sacrificial food at these (offerings).</p>
+<p>5. Now this butter is the year's own liquor: hence the gods gained it (the year) by means of its own liquor ; and in the same way he also now gains it by means of its own liquor. This is the reason why clarified butter forms the sacrificial food at these (fore-offerings).</p>
+<p>6. Let him (the Adhvaryu) not move from that same spot where he may be standing when he calls for the fore-offerings. A battle, it is true, is witnessed whenever any one performs the fore-offerings, and whichever of the two combatants is worsted, that one, no doubt, retreats; and he who obtains the victory, advances still nearer : he (the Adhvaryu) might therefore (feel inclined to) step nearer and nearer (to the fire), and offer the oblations (while moving) nearer and nearer^</p>
+<p>7. This, however, he should not do ; he should not move from that same spot where he may be standing when he calls for the fore-offerings. Let ^ Though the author does not state expressly that this change of position in performing the five fore-offerings is advocated by some other ritualists, he apparently argues in this passage against an actually adopted theory and practice, which the Siitras also mention as optional. In the case of the Adhvaryu changing his position, he is at each successive fore-offering to pour the butter on a part of the fire east of the preceding one. Katy. Ill, 2, 18-21.</p>
+<p>[I2] L him rather offer the (five) oblations in that part (of the fire) where he thinks there is the fiercest blaze; for only by being offered in blazing (fire), oblations are successful.</p>
+<p>8. He (the Adhvaryu), having called (on, and having been responded to by, the Agnidhra), says (to the Hotr^), * Pronounce the offering-prayer (ya^ya) to the Samidhs (kindling-sticks)!' Thereby he kindles the spring ; the spring, when kindled, kindles the other seasons ; the seasons, when kindled, generate the creatures and ripen the plants. In the same (formula) he also implies the (four) remaining seasons, and in order to avoid sameness, he introduces the others by merely saying each time, ' Pronounce the offering-prayer ! ' For were he to say, ' Pronounce the offering-prayer to Tantanapat!' ' Pronounce the offering-prayer to the IdsV and so on, he would commit (the fault of) repetition : hence he introduces the remaining (seasons or fore-offerings) by merely saying each time, ' Pronounce the offering-prayer' !'</p>
+<p>9. He (the Hotrz) now pronounces the offering-prayer (ya^ya) to the Samidhs. The samidh (kindler), doubtless, is the spring. The gods, at that time, appropriated the spring, and deprived their rivals of the spring ; and now this one (the ^ On the necessity of avoiding sameness of ritualistic practices cf. note on I, 3, 2, 8. The five fore-offerings (praya^a, here identified with the five seasons) are addressed respectively to the kindling-sticks (samidh), to Tanfinapat (or Narajaz«sa, both mystical forms of Agni), to the L/s (personifications of the forms of devoiional feeling), to the sacrificial grass-covering of the altar (bar his), and to Agni and Soma (or other deities). Since, in introducing the first fore-offering, the Adhvaryu has mentioned its recipient, he is not to do so in the case of the remaining four. sacrificer) also appropriates the spring, and deprives his rivals of the spring: this is the reason why he pronounces the offering-prayer to the Samidhs.</p>
+<p>10. After that he pronounces the offering-prayer to Tanunapat. Tanunapat, doubtless, is the summer; for the summer burns the bodies (tanun tapati) of these creatures. The gods, at that time, appropriated the summer, and deprived their rivals of the summer; and now this one also appropriates the summer, and deprives his rivals of the summer: this is the reason why he pronounces the offering-prayer to Tantjinapat.</p>
+<p>11. He then pronounces the offering-prayer to the I^s. The I^s (praises), doubtless, are the rains; they are the rains, inasmuch as the vile, crawling (vermin)^ which shrink during the summer and winter, then (in the rainy season) move about in quest of food, as it were, praising (i^) the rains therefore the Ids are the rains. The gods, at that time, appropriated the rains, and deprived their rivals of the rains ; and now this one also appropriates the rains, and deprives his rivals of the rains : this is the reason why he pronounces the offering-prayer to the I^s.</p>
+<p>12. He then pronounces the offering-prayer to the Barhis (covering of sacrificial grass on the altar). The barhis, doubtless, is the autumn; the barhis is the autumn, inasmuch as these plants which shrink during the summer and winter grow by the rains, and in autumn lie spread open after the fashion of barhis : for this reason the barhis is the autumn. The gods, at that time, appropriated the autumn, and deprived their rivals of the autumn;</p>
+<p>^ Such as lizards, alligators. Sayawa. and now this one also appropriates the autumn, and deprives his rivals of the autumn : this is why he pronounces the prayer to the bar his.</p>
+<p>13. He then pronounces the offering-prayer with * Svahi ! Svaha'' The Svaha-call, namely, marks the end of the sacrifice, and the end of the year is the winter, since the winter is on the other (remoter) side of the spring. By the end (of the sacrifice) the gods, at that time, appropriated the end (of the year); by the end they deprived their rivals of the end; and by the end this one also now appropriates the end ; by the end he deprives his rivals of the end this is why he pronounces the offering-prayers with ' Svaha! Svaha!'</p>
+<p>14. Now the spring, assuredly, comes into life again out of the winter, for out of the one the other is born again : therefore he who knows this, is indeed born again in this world.</p>
+<p>15. In order to avoid sameness he prays (alternately) with ' may they accept ! ' and ' may he (or it) accept^!' for he w^ould commit (the fault) of repe- ^ See further on, par. 22. As to Svaha! marking the conclusion of the sacrifice, see the Samish/aya^us I, 9, 2, 25-28. "^ The first offering-prayer (to the logs) is 'y§ yag'amahe samidha&gt;%, samidho agna a^i^yasya vyantu vausha/!' i.e. 'we who pronounce the offering-prayer to the Samidhs, — the Samidhs, O Agni, may accept the butter ! vausha/ !' Similarly at the other fore-offerings; but at the second and fourth, where the object of worship is a single one (viz. TanQnapat and the Barhis respectively), * may he (or it) accept (vetu) !' has to be substituted for ' may they accept (vyantu) !' The difference of number in these verbal forms is symbolically explained as implying a distinction of se.K, for the reason that there may be more wives to one man, but only one husband to a woman. The elliptic expression ye ya^i?-amahe is thus explained by Sayawa on Taitt. S. I, 6, 1 1 : ' All we Hot// priests that are urged on by the Adhvaryu calling "Recite (thou)!" we do recite, we do pronounce tition, if he were to pray with 'may they accept!* each time, or with ' may he accept !' each time. By 'may they accept!' doubtless, females (are implied); and by 'may he accept!' a male (is implied): thereby a productive union is effected, and for this reason he prays (alternately) with 'may they accept!' and 'may he (or it) accept V</p>
+<p>16. Now at the fourth fore-offering, to the barhis, he pours (butter) together (into the ^uhtl^). The barhis, namely, represents descendants, and the butter seed : hence seed is thereby infused into the descendants, and by that infused seed descendants are generated again and again. For this reason he pours together (butter) at the fourth fore-offering, that to the barhis.</p>
+<p>17. Now, a battle, as it were, is going on here when any one performs the fore-offerings; and whichever of the two combatants a friend (an ally) joins, he obtains the victory : hence a friend thereby joins the^uhu from out of the upabhret, and by him it (or he) obtains the victory. This is why he pours together (butter) at the fourth fore-offering, that to the barhis.</p>
+<p>18. The sacrificer, doubtless, (stands) behind the ^uhu, and he who means evil to him, (stands) the y a^y a.' This introductory part of the offering-formula is called agur, 'acclamation, assent' (Ajv. I, 5, 4); it is alluded to in Mahabhar.Vanap. 12480 (cf. Muir, O. S. T. I, p. 135), and apparently by Paw.VIII, 2, 88 (cf. Haug, Ait. Br. II, p. 133 n.). ^ In making the oblation, the Adhvaryu holds the ^uhu over the upabhrz't and pours some of the butter from the ^uhii over the spout of the upabhr/t into the fire. At the third praya^^a he empties all the butter remaining in the ^uhii into the fire, and thereupon, for the fourth oblation, replenishes the empty spoon with half the contents of the upabhr/t, after which he proceeds as before. behind the upabhrz't : hence he thereby makes the spiteful enemy pay tribute to the sacrificer. The consumer, doubtless, (stands) behind the ^uhfi, and the one to be consumed behind the upabhrz't: hence he thereby makes the one that is to be consumed pay tribute to the consumer. This is the reason why he pours (butter) together at the fourth fore-offering, that to the barhis.</p>
+<p>19. He pours (the butter) together without (the two spoons) touching (each other). If he Avere to touch (the one spoon with the other) he would touch the sacrificer with his spiteful enemy, he would touch the consumer with the one to be consumed : for this reason he pours (the butter) together without touchino-.</p>
+<p>20. He holds the ^uhu over (the upabhr/t). Thereby he keeps the sacrificer above his spiteful enemy, he keeps the consumer above the one to be consumed: for this reason he holds the ^uhii over (the upabhr/t).</p>
+<p>21. The gods once said, 'Well then, now that the battle has been won, let us establish the entire sacrifice on a firm basis ; and should the Asuras and Rakshas (again) trouble us, our sacrifice will then be firmly established!'</p>
+<p>22. At the last fore-offering they established the entire sacrifice by means of the Svaha ('hail!'). Widi ' Svaha Agni !' they established the butter-portion for Agni ; with ' Svaha Soma !' they established the butter-portion for Soma ; and with (the second) 'Svaha Agni!' they established that indispensable sacrificial cake which there is on both occasions (i.e. at the new and full-moon sacrifices). 23. And so with the (other) deities respectively^ With'Svaha the butter-drinking gods!' they established the fore-offerings and the after-offerinors (anuya^as), for the fore-offerings and after-offerings, doubtless, represent the butter-drinking gods. With the formula ' May Agni graciously accept of the butter!' they established Agni as Svish/akret (' maker of good offering '), for Agni is Indeed the maker of good offering. And till this day that sacrifice stands as firm as the gods established it. This is the reason why at the last fore-offering he prays with ' Svaha! Svaha!' according to the number of oblations (there are at the chief sacrifice). After he (the sacrificer) has won his battle, he establishes the entire sacrifice on a firm basis, so that, if after this he should violate the proper order of the sacrifice, he need not heed it ; for he will know that his sacrifice is firmly established. Now what with exclaiming ' Vashat,' with offering, and with calling out 'Svaha,' this same sacrifice was well-nig^h exhausted.</p>
+<p>24. The gods were anxious as to how they might replenish it, how they might again render it efficient and practise (worshipping) with it, when efficient.</p>
+<p>25. Now what was left in the ^uhu of the butter wherewith they had established the sacrifice, with that they sprinkled the havis (dishes, or kinds, of sacrificial food) one after another, and thereby replenished them and again rendered them efficient, because the butter is indeed efficient. Hence after offering the last fore-offering, he sprinkles the havis one after another, and thereby replenishes them and again renders them efficient, because the butter is indeed efficient -. H ence also from whatever sacrificial<sup id="fnref:p203-1"><a class="footnote-ref" href="#fn:p203-1">41</a></sup> food he (afterwards at the principal oblations) cuts off (a portion for a deity), that he again sprinkles (with butter), that he replenishes and renders efficient for the (Svish/akr/t) maker of good offering. But when he cuts off the portion for the maker of good offering, then he does not again sprinkle (the sacrificial food out of which the portion has been cut), since after that he will not make any other oblation in the fire from the sacrificial food^.</p>
+<p>Fourth Brahmaata.</p>
+<p>1. He (accordingly) pronounces the offering-prayer to the Samidhs (kindling-sticks). The Samidhs (kindlers), doubtless, are the breaths (vital airs), and he thereby kindles the breaths ; for this man (the sacrificer) is kindled (animated) by his breaths hence if he (the sacrificer) be burning (with fever, &amp;c.), he (the Adhvaryu) will say, 'Stroke (thyself)!' If he be hot, then one may feel confident, for then he is kindled ; and if he be cold, then one need hope no longer. Thus he thereby puts the breaths into him : this is the reason why he pronounces the prayer to the Samidhs.</p>
+<p>2. He then pronounces the offering-prayer to Tantinapat. Tanunapat, doubtless, is seed; hence he thereby casts seed : this is why he pronounces the prayer to TanCuiapat. steps back behind the altar and sitting down beside the dishes of sacrificial food, anoints, with the butter remaining in the guhd, first the (butter in the) dhruva, then the several sacrificial dishes, and finally the (butter in the) upabhr/t. Katy. Ill, 3, 9. ^ What remains of the dish of sacrificial food, after the oblation to Agni Svish/akr/'t (I, 7, 3, i seq.) has been made, is eaten by the priests and the sacrificer, and in their case the several portions are basted with butter, as they are cut oflf, but not the dish of food from which the portions have been taken.</p>
+<p>3. He then pronounces the offering-prayer to the I ds. The I ^s, doubtless, are offspring ; when the seed thus cast springs into life, then it moves about in quest of food, as it were, praising (id). Hence he thereby makes him (the sacrificer) propagate offspring : this is the reason why he pronounces the prayer to the I^s. 4. He then pronounces the offering-prayer to the Barhis. The barhis, doubtless, means abundance, hence he thereby produces an abundance : this is why he pronounces the prayer to the barhis.</p>
+<p>5. He then pronounces the offering-prayer with * Svaha ! Svaha!' The Svaha-call, indeed, is what the winter is among the seasons ; for the winter subjects these creatures to its will : hence in winter the plants wither, and the leaves fall off the trees; the birds retire more and more, and fly lower and lower ; and the wicked man has his hair, as it were, falling off^; for the winter subjects these creatures to its will. And, verily, he who knows this, makes that locality wherein he lives, his own, for his own happiness and supply of food.</p>
+<p>6. The gods and the Asuras, both of them sprung from Pra^^^pati, were once contending for superiority. With staves and bows neither party were able to overcome the other. Neither of them having gained the victory, they (the Asuras) said, ' Well then, let us try to overcome one another by speech, by sacred writ (brahman)! He who cannot follow up our uttered speech by (making up) a pair, shall be defeated and lose everything, and the other party ^ The Kawva recension has, ' the beasts retire more and more, and the birds fly lower and lower ; and the vile-caste man (papavar«a&gt;^ purusha/^) has his hair, as it were, falling off.' shall win everything!' The gods replied, 'So be it !' The gods said to Indra, ' Speak thou ! '</p>
+<p>7. Indra said, 'One (eka, m., unus) for me!' The others then said, 'One (eka, f., una) for us!' and thus found that (desired) pair, for eka (unus) and eka (una) make a pair.</p>
+<p>8. Indra said, 'Two (dvau, m., duo) for me!' The others then said, 'Two (dve, f., duae) for us!' and thus found that pair, for dvau (duo) and dve (duae) make a pair.</p>
+<p>9. Indra said, 'Three (traya/^, m.) for me!' The others then said, 'Three (tisra//, f.) for us!' and thus found that pair, for traya/^ and tisra/^ make a pair.</p>
+<p>10. Indra said, 'Four (/C'atvara//, m.) for me!' The others then said, 'Four (Z-atasra//, f.) for us!' and thus found that pair, for /C-atvara/^ and ^atasra/5 make a pair.</p>
+<p>11. Indra said, 'Five (pa/H-a, m. f., quinque) for me!' Then the others found no pair, for after that (numeral four) there is no pair, for then both (masculine and feminine) are pa;}yi'a. Thereupon the Asuras were defeated and lost everything, and the gods won everything from the Asuras, and stripped their rivals, the Asuras, of everything.</p>
+<p>12. For this reason let him (the sacrificer) say when the first fore-offering has been performed, ' One (eka) for me!' and ' One (eka) for him whom<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">42</a></sup><sup id="fnref:p206-2"><a class="footnote-ref" href="#fn:p206-2">43</a></sup> we hate ! ' And if he should not hate any one, let him say, 'who hates us and whom we hate !'</p>
+<p>13. With the second fore-offering, 'Two (dvau) for me !' and ' Two (dve) for him who hates us and whom we hate !</p>
+<p>14. With the third fore-offering, 'Three (traya/^) for me!' and 'Three (tisra/^) for him who hates us and whom we hate ! '</p>
+<p>15. With the fourth fore-offering, 'Four (Z'atvara/^) for me!' and 'Four (iatasra/^) for him who hates us and whom we hate !'</p>
+<p>16. With the fifth fore-offering, 'Five {pa.n^a.) for me!' and 'Nothing for him who hates us and whom we hate!' For, there being 'five' to 'five,' he (the enemy) is defeated, and whoever knows this, appropriates to himself everything that belongs to that (enemy of his), strips his enemies of everything.</p>
+<p>Sixth Adhyaya. First BRAHMAivA.</p>
+<p>1. Now the Seasons were desirous to have a share in the sacrifice among the gods, and said, ' Let us share in the sacrifice ! Do not exclude us from the sacrifice ! Let us have a share in the sacrifice ! '</p>
+<p>2. The gods, however, did not approve of this. The gods not approving, the Seasons went to the Asuras, the malignant, spiteful enemies of the gods.</p>
+<p>3. Those (Asuras) then throve in such a manner that they (the gods) heard of it; for even while the foremost (of the Asuras) were still ploughing and sowing, those behind them were already engaged in reaping and threshing: indeed even without tilling the plants ripened forthwith for them. 4. This now caused anxiety to the gods : ' That owing to that (desertion of the Seasons), enemy (viz. the Asuras) seeks to injure enemy (viz. us) is of little consequence ; but this indeed goes too far : tryto find out how henceforth this may be different^'</p>
+<p>5. They then said, 'Let us invite the Seasons!' — 'How.'*' — 'Let us offer prayer to them first of all at the sacrifice !'</p>
+<p>6. Agni then said, ' But whereas hitherto you used to offer prayer to me in the first place, what is now to become of me ? ' ' We will not remove you from your place ! ' said they. And since, in inviting the Seasons, they did not remove Agni from his place, for that reason Agni is immutable 2; and verily, he who knows that Agni to be immutable, does not move from the place where he bides.</p>
+<p>7. The gods said to Agni, ' Go and invite them hither!' Agni went to them and said, 'O Seasons, I have obtained for you a share in the sacrifice among the gods.' They said, 'In what form hast thou obtained it for us?' He replied, 'They will offer prayer to you first at the sacrifice.'</p>
+<p>8. The Seasons said to Agni, ' We will let thee share along with us in the sacrifice who hast obtained for us a share in the sacrifice among the gods ! ' And because Agni has been allowed a share along with the Seasons (the offering-prayers are) : ' The Samidhs, O Agni, (may accept the butter) ^ . . .!'<sup id="fnref:p208-1"><a class="footnote-ref" href="#fn:p208-1">44</a></sup><sup id="fnref:p208-2"><a class="footnote-ref" href="#fn:p208-2">45</a></sup> ' Tantinapdt, O Agni . . . !' ' The I^s, O Agni . . . !' ' The Barh i s, O Agni ...!'' Svaha Agni ! ' And verily, whosoever knows that Agni is thus allowed to share (in the sacrifice) along with the Seasons, he is allowed to participate in whatever auspicious rite is performed by one who professes to be equal (in that knowledge) to him ; — for him, being possessed of Agni, the Seasons, themselves possessed of Agni, ripen the plants and everything here.</p>
+<p>9. Now, as to this point, some raise the objection, * But since they invite the fore-offerings last of all (at the two libations of butter) ^ why do they offer prayer to them first of all?' — Because they established them last of all in the sacrifice ^; and because they said, 'we will offer prayer to you first : ' for that reason they invite them last, and offer prayer to them first.</p>
+<p>10. By the fourth fore-offering the gods, assuredly, obtained the sacrifice, and by the fifth they firmly established it; and by what part of the sacrifice after that remained unaccomplished they gained the world of heaven.</p>
+<p>11. In going to heaven they were afraid of an attack from the Asuras and Rakshas. They placed Agni at their head, as the Rakshas-killer, the repeller of the Rakshas; they placed Agni in their midst, as the Rakshas-killer, the repeller of the Rakshas; they placed Agni in their rear, as the Rakshas-killer, the repeller of the Rakshas.<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">46</a></sup></p>
+<p>12. And if the Asuras and Rakshas wished to attack them in front, Agni repelled them, as the Rakshas-killer, the repeller of the Rakshas ; if they wished to attack in the centre, Agni repelled them, as the Rakshas-killer, the repeller of the Rakshas; and if they wished to attack in the rear, Agni repelled them, as the Rakshas-killer, the repeller of the Rakshas : being thus guarded on all sides by Agnis, they reached the world of heaven.</p>
+<p>13. And in the same way this one now obtains the sacrifice by means of the fourth fore-offering, and by means of the fifth he establishes it ; and by what part of the sacrifice after that remains unaccomplished, he gains the world of heaven.</p>
+<p>14. Now when he pronounces the offering-prayer over Agni's butter-portion, he thereby places Agni in front, as the Rakshas-killer, the repeller of the Rakshas ; and when Agni's sacrificial cake is (offered), he thereby places Agni in the midst, as the Rakshas-killer, the repeller of the Rakshas ; and when he pronounces the offering-prayer to Agni Svish/akr^'t (the maker of good offering), he thereby places Agni in the rear, as the Rakshas-killer, the repeller of the Rakshas.</p>
+<p>15. And if the Asuras and Rakshas try to attack him (the sacrificer) in front, Agni repels them, as the Rakshas-killer, the repeller of the Rakshas ; if they try to attack him in the centre, Agni repels them, as the Rakshas-killer, the repeller of the Rakshas ; and if they try to attack him from behind, Agni repels them, as the Rakshas-killer, the repeller of the Rakshas : being thus guarded on every side by Agnis, he gains the world of heaven.</p>
+<p>16. And if any one were to imprecate evil on him previously to (or, in the fore-part of) the (chief) sacrifice, let him be thus spoken to, ' Thou shalt suffer some disease of the face ! thou shalt become either bHnd or deaf!' for these, in truth, are diseases of the face : and thus it would indeed fare with him.</p>
+<p>17. If any one were to imprecate evil on him in the middle of the sacrifice, let him be thus spoken to, 'Thou shalt be without offspring, without cattle! ' for offspring and cattle, indeed, constitute the centre (i.e. the substantial possession of man): and thus it would indeed fare with him.</p>
+<p>18. If any one were to imprecate evil on him after the completion of the (chief) sacrifice, let him be thus spoken to, ' Unstable and poor, thou shalt swiftly go to yonder world!' for thus it would indeed fare with him. One should not therefore utter imprecations : for whosoever thus understands this has the advantage.</p>
+<p>19. He who gains by means of the fore-offerings, assuredly, gains the year But he alone gains it who knows its doors ; for what were he to do with a house who cannot find his way inside ? Even as those (fore-offerings) are (the doors) of this (sacrifice), so is the spring a door, and so is the winter a door, of that (year). This same year he enters, as the world of heaven ; for, assuredly, the year is all, and the All (universe) is imperishable : his thereby becomes imperishable merit, the imperishable world. The Two Butter-portions (AgyabhAga) to Agni and Soma.</p>
+<p>20. Here now some say, ' To what deity belong the butter-portions?' Let him reply, 'To Pra^apati;'<sup id="fnref:p211-1"><a class="footnote-ref" href="#fn:p211-1">47</a></sup> for, assuredly, Pra^dpati is undefined^ (mysterious); and undefined are the butter-portions, because they have the sacrificer for their deity ; for the sacrificer is Praj'apati at his own sacrifice, since it is by his order that the priests spread and produce it.</p>
+<p>21. Having basted the havis with butter and made two cuttings from it, he pours some of the butter thereon : thus the oblation is offered combined with butter, and thereby indeed it is offered combined with the sacrificer; and for one who knows this, — whether he has a sacrifice performed for him while he is far away, or while he is near, — the sacrifice is performed in the same way as it would be performed if he were near ; and he w^ho knows this, even though he do much evil, is not shut out from the sacrifice.</p>
+<p>Second BRAHMA^■A.</p>
+<p>I. Verily, by means of the sacrifice the gods made that conquest (of the world of heaven). When they had conquered, they said, ' How may this (celestial region) be made unattainable by men ?' They then sipped the sap of the sacrifice, as bees would suck out honey; and having drained the sacrifice and effaced the traces of it with the (sacrificial) post^ they concealed themselves : and because they effaced (ayopayan, viz. the sacrifice) with it, therefore it is called yupa (sacrificial post). Now this was heard by the 7?/shis</p>
+<p>2. ' Verily, by means of the sacrifice the gods gained this conquest. When they had conquered, they said, " How may this (celestial region) be made unattainable by men ?" They then sipped the sap of the sacrifice, as bees would suck out honey ; and having drained the sacrifice and effaced the traces of it with the (sacrificial) post, they concealed themselves.' They (the i?/shis) thereupon set about searching for it.</p>
+<p>3. They went on praising and toiling ; for by (religious) toil, the gods indeed gained what they wished to gain, and (so did) the ^/shis. Now whether it be that the gods caused it (the sacrifice) to attract (or, peep forth to) them, or whether they took to it of their own accord, they said, ' Come, let us go to the place whence the gods obtained possession of the world of heaven !' They went about saying (to one another), 'What attracts? What attracts^?' and came upon the sacrificial cake which had become a tortoise and was creeping about. Then they all thought, ' This surely must be the sacrifice ! '</p>
+<p>4. They said, ' Stand still for the A.cvins ! stand still for Sarasvati ! stand still for Indra!' still it 5, 3, I. The legend is intended to supply, by means of a fanciful etymology, a symbolical meaning for the yupa or sacrificial post to which the victim is tied. ^ Kim praro/C'ate = *vhatthinkest thou?' Sayawa. The primary meaning of pra-ru/?' is 'to shine forth.' Here it has apparently to be taken in the double sense of ' to peep forth, to appear,' and<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">48</a></sup> crept on ; — ' Stand still for Agni !' at this it stopped. Having then enveloped it in fire (Agni), knowing, as they did, that it had stopped for Agni, they offered it up entirely, for it was an oblation to the gods. Then the sacrifice pleased them ^ ; they produced it, they spread it. And this same sacrifice is taught by the former to the later ; the father (teaches it) to his son w^hen he is a student (brahma/C'arin).</p>
+<p>5. Now that (cake), which caused the sacrifice to attract (or, appear to) them, first (puras) bestowed (dai") it upon them: hence it is (called) puroda^a, for purora, doubtless, is the same as purodai^a^. This same cake on eight potsherds for Agni is indispensable on both occasions (at the new and full-moon ceremonies). 6. That (cake for Agni) does not constitute the (special) sacrificial food (havis) either at the full-moon, or at the new-moon, sacrifice ; since the one for Agni and Soma constitutes the havis at the full-moon, and the Sinnayya^ at the new-moon sacrifice. That one (for Agni) constitutes rather the regular (or, corresponding) sacrifice on both occasions, and because of its fearino- lest it should become detached from the sacrifice, it is offered up at the beginning of both the full-moon and the new-moon sacrifice : this is the reason why it is offered at this particular time. ^ Or 'appeared to them, shone forth to them,' praro&gt;('ata; see preceding note. ^ In the compound purort'asa or pure^/aj the original dental d has been changed to the lingual d, apparently through the influence of the preceding r.<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">49</a></sup></p>
+<p>7. And if any one (householder) were to resort to him (the Adhvaryu) and say, ' Perform an ish/i for me!' let him perform it. Whatever desire the i^z'shis entertained when they performed that sacrifice, that desire of theirs was accomplished ; and accordingly whatever desire he (the sacrificer) entertains in having this sacrifice performed, that desire of his is accomplished. For whatever deity sacrificial food is taken, to that deity they offer it up in the fire (Agni) ; — and if he is about to offer it up in the fire, why should he announce it to another deity ? To Agni alone therefore (it is announced).</p>
+<p>8. Agni (the fire), assuredly, represents all the deities, since it is in the fire that they make offering to all deities : to Agni alone therefore (he should announce it), since he thereby has recourse to all the deities. 9. Agni, assuredly, is the safest ^ among the gods let him then have recourse to him whom he considers the safest among the gods, and therefore (announce the sacrifice) to Agni,</p>
+<p>10. Agni, assuredly, is the most tender-hearted of gods : let him then have recourse to him whom he considers the most tender-hearted of gods, and therefore (announce the sacrifice) to Agni.</p>
+<p>1 1. Agni, assuredly, is the nearest of the gods : let him then have recourse to him whom he considers as the nearest of those to be approached, and therefore (let him announce the sacrifice) to Agni.</p>
+<p>12. If (beside the full-moon sacrifice) he perform an ish/i (with a view to the accomplishment of some ^ Addhatamam, adv., literally ' most surely ;' according to Saya«a = atijayena pratyakshaphaladam, 'pre-eminently a giver of perceptible benefits.' special desire) ^ let him recite seventeen kindling verses ; {and in that case) he utters the offering-prayer (ya^ya) in a low voice, for this is the characteristic form of an ish/i; the ya^ya and the aniivakya should contain the word 'head^;' the two butter-portions should be offered to theVmra-slayer (Indra); and the two sa^y^^yas^ should be in the vira^ metre.</p>
+<p>Third Brahmajva.</p>
+<p>1. Tvash/rz' had a three-headed, six-eyed son. He had three mouths; and because he was thus shaped, his name was Vii-varupa (' All-shape').</p>
+<p>2. One of his mouths was Soma-drinking, one spirit-drinking, and one for other kinds of food. Indra hated him and cut off those heads of his.</p>
+<p>3. Now from the one which was Soma-drinking, a hazel-cock (francoline partridge) sprang forth; whence the latter is of brownish colour, for king Soma is brown.</p>
+<p>4. From the one which was spirit-drinking, further, a sparrow sprang ; whence the latter talks as if stammering, for he who has drunk spirits, talks as if he stammered.</p>
+<p>5. Then from the one which served for other kinds of food, a partridge sprang; whence the latter<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">50</a></sup> is much variegated in colour : on its wings, namely, butter-drops, as it were, have dropped in one place and honey- (or mead-) drops in another, for such-like, as it were, was the food which he consumed with that (mouth).</p>
+<p>6. Tvash/rz was furious : ' Has he indeed slain my son ?' he exclaimed. He brought Soma-juice from which Indra was excluded ; and just as the Soma-juice on being produced had Indra excluded from it (apendra), so it remained (when it was offered up).</p>
+<p>7. Indra thought with himself, ' They are now excluding me from Soma ! ' and though uninvited, he consumed what pure (Soma) there was in the tub, even as the stronger (consumes) that of a weaker. That (Soma), however, injured him ; it flowed in all directions from (the openings of) his vital airs; from his mouth alone it did not flow, but from all the other (openings of the) vital airs it flowed; hence (was instituted) at that time the ish/i, called Sautrama;^i: on the occasion of that (ceremony) it is explained how the gods healed him</p>
+<p>8. Tvash/re was furious, and exclaimed, 'Has he indeed consumed my Soma uninvited?' However, he himself desecrated the sacrifice, for what pure (Soma) there was left in the tub he let flow (into the fire), saying, 'Grow thou, having Indra for developed (into human shape), or, as some say, it so developed whilst on its way (to the fire). It became possessed of^ Agni and Soma, of all sciences, all glory, all nourishment, all prosperity. 9. And since it so developed whilst rolling onwards (vr/t), it became Vrztra; and since he sprang forth footless, therefore he was a serpent. Danu and Danayu received him like mother and father-, whence they call him Danava.</p>
+<p>10. And because he (Tvash/rz) said, 'Grow thou, having Indra for thy foe !' therefore Indra slew him (Vr/tra). Had he said, 'Grow thou, the foe (slayer) of Indra !' he (Vr/tra) would certainly have forthwith slain Indra.</p>
+<p>IT. And because he (Tvash/;-/) said, ' Grow thou I' therefore he (Vr/tra) grew an arrow's range sideways and an arrow's range forward : he forced back both the western ocean and the eastern one ; and in proportion as he extended did he devour the food.</p>
+<p>12. In the fore-noon the gods offered him food, at mid-day the men, and in the after-noon the Fathers.</p>
+<p>13. Now while Indra was thus moving on (in pursuit of Vmra), he addressed Agni and Soma, ' Ye belong to me and I belong to you ! That one is nothing to you : why then do ye support that Dasyu against me ? Come over to me !' Indra); but by accenting it on the first member, indraxatru, lie made it ' having Indra for his foe (slayer).' According to the version of the Taitt. S., Agni, the fire, on the Soma being poured into it, rose up (spirted) as if to execute Tvash/r/'s wish ; but immediately relapsed into its former state of inertness on hearing the mis-pronounced word. ^ Abhi sambabhfiv a, ' he grew by consuming,' &amp;c. Sdya;/a. ^ The Kaz/va text has, 'Danu and Danavi received him as mother and father.'</p>
+<p>14. They replied, 'What Is to be our reward in that case ?' He offered them that Agni-Soma cake on eleven potsherds : this is the reason why there is a cake on eleven potsherds for Agni and Soma.</p>
+<p>15. They went over to him, and after them went forth 1 all the gods, all the sciences, all glory, all nourishment, all prosperity: thus by offering that (cake to Agni and Soma) Indra became what Indra now is. Such then is the significance of the full-moon offering ; and he who, knowing this, performs the full-moon offering in this wise, attains to the same state of prosperity, becomes thus endowed with glory, becomes such a consumer of food (as Vrztra).</p>
+<p>16. Now Vrz'tra, on being struck, lay contracted like a leather bottle drained of its contents, like a skin bag with the barley-meal shaken out. Indra rushed at him, meaning to slay him.</p>
+<p>17. He said, 'Do not hurl (thy thunderbolt) at me! thou art now what I (was before). Only cut me in twain; but do not let me be annihilated!' He (Indra) said, 'Thou shalt be my food!' He replied, ' So be it ! ' He accordingly cut him in twain; and from that (part) of his which was of the Soma nature ^ he made the moon, and that which was demoniacal (asurya) he made enter these creatures as their belly; hence people say ^ : 'Vr^'tra was then a consumer of food, and Vrhra. is so now.' For even now, whenever that one (the moon) waxes<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">51</a></sup><sup id="fnref:p219-2"><a class="footnote-ref" href="#fn:p219-2">52</a></sup><sup id="fnref:p219-3"><a class="footnote-ref" href="#fn:p219-3">53</a></sup> ever these creatures crave for food, they pay tribute to this Vr/tra, the belly. Whosoever knows that Vmra as a consumer of food, becomes himself a consumer of food.</p>
+<p>1 8. Those deities then said, 'Ye, Agni and Soma, whom we have followed hither, take the best part (of the sacrificial food) : do let us share along with you in what ye have !'</p>
+<p>19. They both said, ' What (share) shall then be ours?' They replied, 'For whatever deity they shall take out sacrificial food, they shall in the first place offer to you some clarified butter!' Whenever, therefore, they take out sacrificial food for any deity, they in the first place offer two butter-portions to Agni and Soma. This does not take place at the Soma-sacrifice, nor at the animal offering; for they said, 'for whatever deity they takeout. . .'</p>
+<p>20. Agni then said, ' In me they shall sacrifice for all of you, and thus I give you a share in me !' For this reason they sacrifice in Agni (the fire) to all the gods ; and for this reason they say that Agni is all the deities.</p>
+<p>21. Soma then said, 'Me they shall offer up to all of you, and thus I give you a share in me ! ' For this reason they offer up Soma to all the gods ; and hence they say that Soma is all the deities.</p>
+<p>22. And further, since all the gods were abiding in Indra, for that reason they say that Indra is all the deities, that the gods have Indra for their chief (^-resh/Z^a). Thus the gods came in a threefold way to consist of one deity; and he who knows this becomes individually the chief of his own (people),</p>
+<p>2^. Twofold, verily, is this, there is no third: to wit, the moist and the dry; and what is dry, that relates to Agni ; and what is moist, that relates to Soma. But (it may be objected) if this is twofold only, why then this manifold performance : — the two butter-portions for Agni and Soma, the low-voiced offering to Agni and Soma, and the rice-cake for Agni and Soma, — when by means of any one of these he obtains all, why then this manifold performance ? [The answer to this objection is that] so manifold is the power, the generative force of Agni and Soma.</p>
+<p>24. The sun, indeed, relates to Agni, and the moon to Soma ; the day relates to Agni, and the night to Soma; the waxing half-moon relates to Agni, and the waning one to Soma.</p>
+<p>25. * By means of the two butter-portions he obtains the sun and the moon ; by means of the low-voiced offering he obtains the day and the night; and by means of the rice-cake he obtains the two half-moons,' thus say some.</p>
+<p>26. Asuri, on the other hand, said: 'By means of the two butter-portions he gains any two (of those objects 1); by means of the low-voiced offering he obtains any (other) two ; and by means of the rice-cake he obtains any (other) two : " all has been obtained, all has been conquered by me ! with that All I will slay Vmra ! with the All I will slay the<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">54</a></sup> Spiteful enemy!" thus he thinks, and for that reason there is this manifold performance.'</p>
+<p>27. On this point it has also been remarked: ' Why this sameness (of performance) ? By what is introduced between the butter(-offering) to Agni and Soma and the rice-cake to Agni and Soma, a repetition of performance (is committed) ^' Sameness (of performance), nevertheless, is avoided in this way : the one (viz. the low-voiced offering) consists of butter, and the other of a rice-cake, hence the one is different from the other. Moreover, after reciting a i?zk-verse as anuvakya, he pronounces the ya^ya with the word 'pleased' (in the case of the butter-portions to Agni and Soma); and after reciting a y?/k-verse as anuvakya, he pronounces the ya^ya in the form of a i?/k-verse (in the case of the low-voiced offering to Agni and Soma), hence the one is (again) different from the other-. Sameness of performance is also avoided in this way : in a low voice (he utters the formulas when) he offers of the butter, and with a loud voice of the cake; and what is (uttered) in a low voice, that is the manner of Pra^apati : hence he recites for that (low- ^ See p. 80, note 2. The objection here raised is, that the low-voiced offering, which is intermediate between the two above-mentioned oblations to Agni-Soma, is made to the same two deities. '^ When the two butter-portions to Agni and Soma are offered the Hotn recites the verses Rig-veda VI, 16, 34 (Va^. S. 33, 9), and Rig-veda I, 95, 5 (Va^. S. 19, 42) respectively, as anuvakyas, or invitatory prayers, each of which is followed by the ya^}'^ (offering-formula) : ' We who pronounce the offering-prayer to Agni (or Soma respectively), — may Agni (Soma) pleased (^usha«a//) accept of the butter-oblation! Vausha/1' At the low-voiced offering (upaw/j-uya^a) to Agni-Soma, on the other hand, he first utters (in a low voice) as anuvakya the verse Rig-veda I, 93, 2, and thereupon as ya^'-ya Rig-veda I, 93, 6. voiced offering) an anush/ubh-verse as the invitatory formula (anuvakya), for the anush/ubh represents speech, and Pra^apati also is speech.</p>
+<p>28. By means of that low- voiced offering the o^ods stealing near slew, with that thunderbolt, the vasha/-call, whichever they wished of the Asuras; and so does this one, after stealing near by means of that low-voiced offering, slay with that thunderbolt, the vasha^call, the wicked, spiteful enemy^ This is why he performs the low-voiced offering.</p>
+<p>29. Having recited (at the butter-portions) a J^ikverse as the anuvakya, he recites the ya^ya with the word ' pleased :' in consequence of this, creatures are brought forth here with teeth on one side (in one jaw) ; for the J^ik means bone and the tooth also is bone, so that he thereby produces bone on one side.</p>
+<p>30. Having recited (at the low- voiced offering) a 7?/k-verse as the anuvakya, he recites as the ya^ya a (second) Rik-verse : in consequence of this, creatures with teeth on both sides are brought forth here ; for the Rik means bone and the tooth also is bone, so that he thereby produces bone on both sides. These creatures, indeed, are of two kinds, viz. such as have teeth on one side only, and such as have teeth on both sides - ; and verily he who sacrifices, knowing<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">55</a></sup> thus the generative power of Agni and Soma, becomes rich in offspring and cattle.</p>
+<p>31. When he (the sacrificer) is about to enter upon the fast of the full-moon ceremony, he may not be entirely sated. He therefore now compresses (that part of) his belly which relates to the Asuras ; and next morning, by means of the oblations, that which relates to the gods. Now the practice regarding the full-moon ceremony is as follows</p>
+<p>32. One may (enter on the) fast at the very time (of full moon), thinking, ' Now I will slay Vmra, now I will slay the spiteful enemy ! '</p>
+<p>33. One may also fast only on the following day. Now he who (enters on the) fast at the very time (of full moon), gets, as it were, into collision ^ (with some one); and when two come into collision with one another, it is indeed doubtful which of the two will get the better of the other. He, on the other hand, who prefers to fast on the second day (only), is as one who crushes from behind a retreating (enemy) before he is able to resist the attack : strikino; in one direction^, in fact, is he who thus keeps the fast on the second day only.</p>
+<p>34. Let him therefore enter on the fast at the very time (of full moon). He who keeps the fast on the following day only is as one who finally crushes one struck down by some one else ; he only does what has been done before by some one else, he only ^ Sam-kramate, literally 'comes together with, meets (somebody).' This symbolical explanation was probably suggested by the circumstance that the full moon marks the junction (sandhi) of the two pakshas or half months; whereas the new moon (amavasy a, ' dwelling together') marks the point of least distance between sun and moon. ^ Anyatoghatin, ?thus St. Petersburg Dictionary. follows another's lead; let him therefore enter on the fast at the very time (of full moon).</p>
+<p>35. After Pra^apati had created the living beings, his joints (par van) were relaxed. Now Pra^apati, doubtless, is the year, and his joints are the two junctions of day and night (i. e. the twilights), the full moon and new moon, and the beginnino-s of the seasons.</p>
+<p>36. He was unable to rise with his relaxed joints; and the gods healed him by means of these havisofferings: by means of the Agnihotra they healed that joint (which consists of) the two junctions of day and night, joined that together; by means of the full-moon and the new-moon sacrifice they healed that joint (which consists of) the full and new moon, joined that together ; and by means of the (three) A'aturmasyas (seasonal offerings) they healed that joint (which consists of) the beginnings of the seasons, joined that together.</p>
+<p>3,7. With his joints thus repaired he betook himself to this food, — to the food which is here (offered) to Pra^apati ; and he who, knowing this, enters upon the fast at the very time (of full moon), heals Pra- ^apati's joint at the proper time, and Pra^apati favours him. Thus he who, knowing this, enters upon the fast at the very time (of full moon) becomes a consumer of food : let him therefore enter on the fast at the very time (of full moon).</p>
+<p>T,S. These two butter-portions (to Agni and Soma), truly, are the eyes of the sacrifice ; he, therefore, offers them in front (of, or before, the havis), for these eyes are in the front (of the head). Hence he thereby places the eyes in the front ; and for this reason these eyes are in the front (of the head).</p>
+<p>39. Some people offer Agni's butter-portion in the north-eastern part (of the fire), and Soma's butter-portion in the south-eastern part, thinking, * Thereby we place the eyes in the front (of the head).' This, however, is rather unintelligible ; for the several dishes of sacrificial food (ha vis) represent the body of the sacrifice ; when therefore he offers in front of (or before) the havis, he thereby places the eyes in the front. Let him rather make the offerings (in that part of the fire) where he thinks the fiercest blaze is ; for only by being offered in blazing (fire) are oblations successful^ 40. Having recited (at the butter-portions) a Rik-verse as anuvakya (invitatory formula), he recites by way of ya^ya (offering-prayer) the (formula containing the word) ' pleased ; ' thereby these boneless eyes are set in what is bone. If, on the other hand, after reciting a -Rik-verse as anuvakya, he ^ Katy. Ill, 3, 20-22 admits either mode of offering the butter-portions. These oblations are effected in the following way : — The Adhvaryu, having called on the Holri to recite the anuvakya, takes with the dipping-spoon (sruva) butter from the dhruva and puts it into the j^uhu ; he then draws some with the sruva from the butter-pot and replenishes the dhruva with it [according to the KamSLS, with the text ' May the dhruva fatten with the havis-butter, sacrifice after sacrifice, for those who go to the gods, — the udder of Surya in the lap of Aditi : may the earth flow abundantly at this sacrifice !']. The same process is then repeated three (additional) times (with a Gamadagni four times): hence the offering is said to consist of four (or five) cuttings. The Holri then recites the anuvakya (see note on I, 6, 3, 27), which is followed by the Adhvaryu's call 'om i'ravaya ' and the Agnidhra's response ' astu jrausha/.' Thereupon the Hot/-/', having been called upon by the Adhvaryu to give the offering-prayer to Agni (or Soma), recites the respective ya^ya, at the concluding vausha/ of which the oblation is poured into the fire, (whilst the sacrificer utters the usual dedicatory formula, ' This for Agni (Soma), not for me !') were to use a /?/k-verse as the ya^ya, he would make it bone instead of eye.</p>
+<p>41, Those two (quaUties), truly, are related to the natures of Agni and Soma : that which is white is related to Agni, and that which is black is related to Soma. If, however (it were asserted), on the contrary, that what is black is related to Agni, and what is white is related to Soma, — [the answer would be : — ] what sees is of the nature of Agni, for dry, as it were, are the eyes of one who looks, and that which is dry relates to Agni ; — and what sleeps is of the nature of Soma, for moist, as it were, are the eyes of one who is asleep, and moist also is Soma. And, verily, he who thus knows those two butter-portions to be eyes, remains endowed with eye-sight till old age in this world, and starts in yonder world possessed of eye-sight.</p>
+<p>Fourth Brahmajva.</p>
+<p>Special Preliminary Rites of the New-moon Sacrifice.</p>
+<p>1. When Indra had hurled the thunderbolt at Vmra, thinking himself to be the weaker, and fearing lest he had not brought him down, he concealed himself and went to the farthest distances ^ Now the gods knew that Vr/tra had been slain and that Indra had concealed himself.</p>
+<p>2. Agni of the deities, H ira;^yastupa^ of the 7?/shis, and the Brthati of the metres, set about searching for him. Agni discovered him and stayed<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">56</a></sup><sup id="fnref:p227-2"><a class="footnote-ref" href="#fn:p227-2">57</a></sup> with him (as a guest) that (day and) night. He (Indra), namely, is the Vasu^ of the gods, for he is their hero.</p>
+<p>3. The gods said, ' Our Vasu, who has gone to live away from us, is this day dwelling together (a ma vas, viz. with Agni");' and as one would cook a dish of rice or a goat in common for two relatives or friends who have come to stay with him, — for such-like is human (fare), as the sacrificial food (ha vis) is that of the gods, — in like manner they offered to those two together that sacrificial food, the rice-cake on twelve potsherds for Indra and Agni. This is the reason why there is a rice-cake on twelve potsherds for Indra and Agni.</p>
+<p>4. Indra said, ' When I had hurled the thunderbolt at Vr/tra, I was terrified, and (in consequence of this fright) I am much emaciated. This (cake) does not satiate me : prepare for me what will satiate me!' The gods replied, 'So be it!'</p>
+<p>5. The gods said, ' Nothing but Soma will satiate him: let us prepare Soma for him !' They prepared Soma for him. Now this king Soma, the food of the gods, is no other than the moonl When he<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">58</a></sup><sup id="fnref:p228-2"><a class="footnote-ref" href="#fn:p228-2">59</a></sup> (the moon, masc.) is not seen that night either in the east or in the west, then he visits this world; and here he enters into the waters (f.) and plants (f.). He is indeed a treasure for the gods, he is their food. And since during that night he here dwells together^ (a ma vas), therefore that (night of new moon) is called amavasya (the dwelling together, or at home).</p>
+<p>6. They prepared it - (Soma for Indra), after having it collected, part by part, by the cows : in eating plants (they collected it) from the plants, and in drinking water (they collected it) from the waters. Having prepared and coagulated it, and made it strong (pungent), they gave it to him'</p>
+<p>7. He said, 'This does indeed satiate me, but it does not agree with me^ : devise some means by which it may agree with me!' They made it agree with him by means of boiled (milk).</p>
+<p>8. Now although this (mixture of sweet and sour milk) is, indeed, one and the same substance — it being milk (payas) and belonging to Indra — they,<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">60</a></sup> nevertheless, declare it to be (two) different (substances). Since he said 'it satiates (dhi) me,' therefore it is sour milk (dadhi); and since they made it agree (sri) with him with boiled milk (or, by boiling), therefore it is (fresh) boiled milk (srits)'^.</p>
+<p>9. In the same way as the Soma stalk becomes strong^ (by being touched or sprinkled with water), so he (Indra) became strong (by the Soma being mixed with boiled milk) and overcame that evil, the jaundiced Such is likewise the significance of the new-moon ceremony (and the Sannayya, or libation of sweet and sour milk offered to Indra thereat); and verily he who, knowing this, mixes (sweet and sour milk at the new-moon sacrifice) in like manner increases in offspring and cattle, and overcomes evil : let him therefore mix together (sweet and sour milk)^ ^ The author here endeavours to establish some connection between the Sannayya (or offering of sweet and sour milk to Indra, which may take the place of the second sacrificial cake offered, at the new-moon sacrifice, to Indra and Agni) and the Soma libations. Sayawa refers to the passage Taitt. Br. I, 4, 7, 6-7, where it is stated that for the morning libation the Soma is to be mixed with boiled milk, for the mid-day libation with sour milk, and for the third (or evening) libation with sour milk that is partly changed into butter (nitamijra). ^ Apyayeta. On the strengthening or increasing(apyayanam) of the Soma-plant by sprinkling it with water before the juice is extracted, see III, 4, 3, 12 seq. Saya^/a seems to take the passage thus : ' In the same way as the Soma would make strong (? or become strong), so also the sannayyam destroys that evil, the jaundice, in those who drink it.'<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">61</a></sup><sup id="fnref:p230-2"><a class="footnote-ref" href="#fn:p230-2">62</a></sup></p>
+<p>10. In reference to this point they say, ' One who has not performed the Soma-sacrifice must not offer the Sannayya; for, indeed, the Sannayya is (of the same significance as) a Soma Hbation, and the latter is not permitted to one who is not a Soma-sacrificer : hence he who has not performed the Soma-sacrifice, must not offer the Sannayya.'</p>
+<p>11. He may nevertheless offer the Sannayya; for have we not heard within this place ^ that he (Indra) said, ' Do ye now offer Soma to me, and then ye will prepare for me that invigorating draught (apyayana, viz. the Sannayya)!' 'This does not satiate me, prepare for me what will satiate me!' That invigorating draught they indeed prepared for 443) : ' The Adhvaryu takes the milk from three cows called Ganga, Yamuna, and Sarasvati, on the morning and evening, and gives it to the Agntdhra. Half the milk is first drawn from the udder of each of the three cows under the recital of mantras ; then the same is done silently. The milk is taken from these cows on the evening of the new-moon day, and on the morning of the following day, the so-called Pratipad (the first day of the month). The milk drawn on the evening is made hot, and lime-juice poured over it to make it sour; whereupon it is hung up. The fresh milk of the following morning is then mixed with it, and both are sacrificed along with the Puroc/a^a. Only he who has already performed the Agnish/oma is allowed to sacrifice the Sannayya at the Dar^apiir^ima ish/i. (Oral information.)' In Va^. S. I, 4 {Sat. Br. I, 7, i, 17; Katy. IV, 2, 25, 26) the names of the three cows are given as Vijvayu, Vijvakarman, and Vijvadhayus, unless these are intended merely for epithets or mystic names. Cf. p. 188 note; Weber, Ind. Stud. IX, 232. Instead of the lime-juice, mentioned by Haug as used for rennet, Katy. IV, 2, 33 prescribes that the milk remaining from the Agnihotra of the preceding evening, and since become sour, should be used.<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">63</a></sup> him, and therefore even one who has not performed the Soma-sacrifice, may offer the Sannayya.</p>
+<p>12. The full-moon oblation, assuredly, belongs to the Vmra-slayer, for by means of it Indra slew Vr/tra ; and this new-moon oblation also represents the slaying of VHtra, since they prepared that invigorating draught for him who had slain Vr/tra.</p>
+<p>13. An offering in honour of the Vmra-slayer, then, is the full-moon sacrifice. Vr/tra, assuredly, is no other than the moon^; and when during that night (of new moon) he is not seen either in the east or in the west, then he (Indra) completely destroys him by means of that (new-moon sacrifice), and leaves nothing remaining of him. And, verily, he who knows this, overcomes all evil and leaves nothing remaining of evil.</p>
+<p>14. Here now some people enter upon the fast when they (still) see (the moon, on the fourteenth day of the half-month), thinking, ' To-morrow he will not rise : already, then, there is unfailing food for the gods in yonder heaven-, and to this we will offer them more from hence (to-morrow)!' — He, indeed, is in a prosperous state with whom, while the old food is still unfailing, fresh food is accruing; for such a one has indeed abundant food. However, he is not now offering Soma, but he is offering milk (i.e. the Sannayya), and that (milk) becomes king Soma^ (in yonder world)<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">64</a></sup></p>
+<p>15. But as they (the cows), previously (to the new moon), eat mere plants (not imbued with the moon or Soma), and drink mere water, and yield mere milk, — so that (milk which they offer on the day before new moon, is not imbued with Som.a, is ordinary milk). For king Soma, the food of the gods, indeed, is no other than the moon. When he is not seen that night either in the east or in the west, then he visits this world, and here enters into the waters and plants. Having then collected him from the water and plants, he (the performer of the San n ay y a) causes him to be reproduced from out of the libations ; and he (Soma, the moon), being reproduced from the libations, becomes visible in the western sky.</p>
+<p>t6. Now it is only when that food of the gods is unfailing that it comes back (to men) : for him, therefore, who knows this, there is unfailing food in this, and imperishable righteousness in yonder, world.</p>
+<p>17. Thus during that night (of new moon) food moves away from the gods and comes to this world. Now the gods were desirous as to how that (food) might (be made to) come back to them ; how it might not perish away from them. For this they put their trust in those who prepare the libation of sweet and sour milk (sannayya), thinking, ' when they have prepared it, they will offer it to us.' And, verily, in him, who knows this, both his own kin and strangers put their trust; for in him, who attains to the highest rank, people indeed put their trust.</p>
+<p>18. Now the one that burns there (viz. the sun) is, assuredly, no other than Indra, and that moon is no other than Vr/tra. But the former is of a nature hostile to the latter, and for this reason, though this one (the moon, Vr/tra) had previously (to the night of new moon) risen at a great distance from him (the sun, Indra), he now swims towards him and enters into his open mouth.</p>
+<p>19. Having swallowed him, he (the sun) rises; and that (other) one is not seen either in the east or in the west. And, verily, he who knows this, swallows his spiteful enemy, and of him they say, ' He alone exists, his enemies exist not^'</p>
+<p>20. Having sucked him empty, he throws him out ; and the latter, thus sucked out, is seen in the western sky, and again increases ; he again increases to serve that (sun) as food : and verily if the spiteful enemy of one who knows this, thrives either by trade or in any other way, he thrives again and again in order to serve him as food.</p>
+<p>21. Now some people offer (the Sannayya) to (Indra under the name of) ' Mahendra' (the great Indra), arguing, ' Before the slaying of Vr/tra he was Indra, it is true; but after slaying Vr/tra he became Mahendra, even as (a ra^an, or king, becomes) a Maharaja after obtaining the victory : hence (the Sannayya should be offered) to Mahendra.' Let him, nevertheless, offer it to 'Indra;' for Indra he was before the slaying of Vr/tra, and Indra he is after slaying Vr/tra : therefore let him offer it to 'Indra-.'<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">65</a></sup></p>
+<p><em>Scan pages 147–234 of the <a href="https://archive.org/details/satapathabrahmana00egge">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p147-1">
+<p>This does not take place until the pravara or invitation addressed to Agni, the Hotn" of the gods, to assist in caUing the&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>The pa?l/^ada^a-stoma, or form of recitation in fifteen verses at the Soma-sacrifice, is sacred to Indra (Nirukta 7, 10), the wielder of the thunderbolt.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>The gayatri verse consists of three times eight syllables, and 24 X 15 = 360. In the place of the last samidheni (called paridhaniya), however, the Vasish//zas have a trish/ubh stanza (4x11 syllables), so that the above computation of syllables does not hold good in their case. One might be inclined to infer from this that the trish/ubh was the more original, a gayatri being substituted later to yield the above symbolical number of syllables. Cf. Taitt. S. II, 5, 7 seq. ; Taitt. Br. Ill, 5, 3.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-2">
+<p>The kamyesh/is, and ish/is generally, are performed with cer-</p>
+<p>tain modifications, on the model of the new and full-moon sacrifice, of which they are therefore said to be vikrais or modifications.</p>
+<p>[13] H&#160;<a class="footnote-backref" href="#fnref:p149-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>endowed with the Saman. ^ That is, by uttering ' Om !' after each verse. The recitation of the first verse is preceded by the mystic words ' Hin bhCir bhuva^ svar om !' Asv. ^. I, 2, 3. Both syllables ' hih ' and ' om ' are essential elements in the recitation of Saman hymns. See II, 2, 4, 1 1 seq.&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>The particles pra and a were apparently used in phrases wishing one a safe journey and return (cf. Ait. Br. 3, 26, with Haug's note). The first samidheni begins, 'pra vo va^a abhidya- V2l/i' (forth go your viands, heavenward); and the second, ' agna a yahi vitaye ' (come hither, Agni, to the feast!). It is from these verses that the above symbolical explanation is derived. Cf. Taitt. S. II, 5, 7, 3 [pra-^inaw/ reto dliiyate - prati/(-i/z pra^a ^ayante].&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>As Hotrz' the all-knowing, — him,</p>
+<p>Performing well this sacrifice.</p>
+<p>9. He who is kindled at the cult,</p>
+<p>Agni, the bright, the laudable,</p>
+<p>The flaming-locked, him we adore.</p>
+<p>10, O Agni, worshipped, thou art lit</p>
+<p>Adore, good worshipper, the gods !</p>
+<p>Oblation-bearer, sure, art thou.</p>
+<p>11. Make offerings! do reverence! —</p>
+<p>Him, Agni, while the cult proceeds.</p>
+<p>For your oblation-bearer choose ! ^ See further on, par. 22 seq. ^ Inasmuch as Agni, whilst coming to the sacrifice, goes away from the gods. Say. ^ In the Taitt. S. II, 5, 7, 3-4 also va^a is in the first place rendered by ' food,' while afterwards it is identified with the months (i.e. the coursers? gamana^ila. Say.); as abhidyava/^ (in the sense of ' shining in both directions,' i. e. in the form of the waxing and waning moon, Say.) is referred to the half-moons. ^ To this important legend attention was first drawn by Professor Weber, Ind. Stud. I, 170 seq. (cf. also Ind. Streifen, I, p. 13; J. IMuir, Sanskrit Texts, II, p. 402). It was pointed out by Weber that this legend distinguishes three successive stages of the eastward migration of the Brahmanical Hindus. In the first place the settlements of the Aryans had already been extended from the Vdngab (where they were settled in the times of the hymns of the Rig-veda) as far as the Sarasvati. They thence pushed forward, led by the Videgha Mathava and his priest, according to our legend, as far east as the river Sadanira (that is, 'she that is always filled with water '), which, according to Sayawa, is another name for the Kara toy a (the modern Kurattee, on which Bograh lies), which formed the eastern boundary of the Videhas ; or more probably the Ga;/^/aki (the modern Gunduck, a noble river which falls into the Ganges opposite Patna, and) which formed the boundary between the Kosalas and the Videhas (cf. par. 17). It would appear from our legend, that for some time the Aryans did not venture to cross this river ; but at the time of the author the country to the east of it had long been occupied by them. Sayawa takes the hero of the legend to be Videgha, the Mddhava or son of Madhu; but Videgha, an older form of Videha, is more probably intended here (as Weber takes it) for the name of that people and country (corresponding to the modern Tirhut). The Agni Vaij-vanara (or Agni who is common to all men) of our legend Professor Weber considers a personification of Brahmanical worship and civilisation and the destructive effects of their extension.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>^ That is to say, it is not affected by the heat of the summer, as the other rivers, but rushes along as rapidly and as well-filled as ever. ^ Gigati is taken by Saya;/a in the sense of ' he sings, praises.' Our author, on the other hand, seems to interpret it by ' he conquers (g'i);' see, however, next note. ^ The text has, ' Sa hi devan ^^Mgishati sa hi devan ^i,^iga;//sati.' The Ka«va recension has the same reading, except that it omits 'hi' tions!' 'The giver of oblations^,' of course, is the in both cases. Instead of^igawsati, however, some [Skt.] as well as Sayawa, read ^igha/«sati ('he wishes to conquer, or beat, the gods'), probably an old corruption, easily accounted for by the circumstance that ^igishati is the regular desiderative of ^i, 'to conquer,' though it also occurs in some passages as the desiderative of ga, 'to go.' Saya«a, however, though he reads ^igha7«sati, here allows to the root han (with Naigh. 2, 14) the meaning of ' to go.' Cf. Weber, Omina und Portenta, p. 406, note 4. ^ Viz. by stretching the arms upwards. Saya;za. ^ That is, vi-itaye, 'for going asunder,' a fanciful analysis of the word viti ; the correct rendering is ' for the meal or food,' ' for the feast.' ^ Havyadati, the correct meaning of the word is ' the giving of oblations.'&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>Rig-veda I, 31, i, he is called the first of the Angiras. ^ The fire which has just been kindled is frcciuemly called the youngest (yavish///a). Saya;/a takes it as 'the ever young.' See also the legend regarding the three Agnis who preceded the present Agni in the office of divine Hotr/, I, 2, 3, i ; 3, 3, 13. ^ Vivasasi, Sayawa explains it by prakasaya, 'illuminate it;' but cf. Saya«a on Rig-veda VI, 16, asman aHV/a abhigamaya,&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>make it (dhanam) come to us/ ^ Suvirya is taken by our author as an adjective, co-ordinate with the others ; but it is evidently a noun (' abundance of heroes ' or&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>manliness, manly power,' St. Petersburg Dictionary) qualified by the adjectives.&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-3">
+<p>Na is taken by our author as a particle of asseveration ; though in reality it is a particle of comparison. In later Sanskrit na is only used as particle of negation.&#160;<a class="footnote-backref" href="#fnref:p161-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>V/-/slm.n,'the male, the vigorous one, the bull;' cf. Max IMiiller, Translation of Rig-veda Sanhila, I, p. 121 seq. "^ ' On the {o&gt; of Mount Meru lies the city of Amardvati, wherein the gods dwell ; and beneath Meru lies Iravati, the city of the Asuras : between these two lies the earth.' Saya//a.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>According to Saya«a, because it no longer occupies the eighth place for which it is specially appropriate on account of its being, according to our author, 'peculiarly a gayatri (eight-syllabled) verse.' This reasoning is far from satisfactory, since the two dhayyas (Rig-veda III, 27, 5 and 6) are also gayatri verses.&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>See I, 8, 2, 3.</p>
+<p>[12] I ^ Saumya adhvara is the common designation of the solemn Soma-sacrifice; hence, our author argues, the word adhvara is here used for sacrifice {ya.gna.) with a view to insure to this offering the efficacy of a Soma-sacrifice. ^ The invocations he now proceeds to recite, on the termination of the samidhenis or kindling verses, belong to the class of formulas called nigada. In the present case, they consist of the pravara mantra — or formula by which Agni is invited to assist the sacrificer as Hotr/ or Invoker on the present occasion, as he has of old assisted his ancestors (cf. the following note) — and of short detached formulas called nivid. Sayawa on Taitt. S. II, 5, 8.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>^ At this point of the recitation a pause is made, during which (as already partly during the preceding recitation) the Adhvaryu and Agnidhra engage in the acts detailed in I, 4, 4, 13 seq. Cf. Hillebrandt, Neu und Vollm, p. 81. ^ As-patram: the fire is, as it were, the vessel into which the sacrificial food is thrown and from which it is eaten by the gods. ^ ? Saya«a supplies * food :' he obtains the vessel of that food of which he wishes to obtain the vessel. ^ Here begins what is called the devatanam avahanam, or invitation (lit. bringing) of the deities to the oblations. Whilst the Hot;-/ recites these formulas, the Adhvaryu performs what is set forth in I, 4, 5, 2 seq. ^ AX'yuta, lit. ' not fallen,' i. e. immutable, invariable. For the legendary explanation of this epithet of Agni and his oblation, see I, 6, I, 6 ; 2, 5-6.&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>The three preceding invocations are used alike at the new and full-moon sacrifices, but the subsequent ones differ according to the oblations that are made, viz. a rice-cake to Indra-Agni (or an oblation of mixed milk and butter to Indra) at the new-moon ceremony; and to Agni-Soma at the full-moon sacrifice. Pre-</p>
+<p>viously to these an upa///.fuya^a or 'low-voiced oblation ' is made by some to Agni-Soma at the full moon, and one to Vishwu (or to Agni-Soma) at the new- moon sacrifice; according to others also one to Pra^apati, — the names of the gods being whispered in the respective formulas. ^ Saya//a on Taitt. S. II, 5, 9 explains the formula 'Bring hither the own greatness' by 'bring hither whatever greatness or power is peculiar to each of the havis-eating gods,' and he remarks expressly that it is not to be referred to Agni, as our author certainly appears to do. Cf. I, 7, 3, 13. - 6^atavedas probably means 'he who knoweth (all) beings,' but it is more generally explained by ' he who possesseth riches (or wisdom),' not to mention other interpretations. Acording to Haug, Ait. Br. vol. ii. p. 224. the proper meaning of the term is&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>having possession of all that is born. i. e. pervading it.' He further mentions that the i?/shis are quite familiar with the idea of the fire being an all-pervading power; and that by Gatavedas the&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-2">
+<p>animal fire' is particularly to be understood. Our present fonnula&#160;<a class="footnote-backref" href="#fnref:p171-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-3">
+<p>a ita vaha ^^^ataveda/; suya^a H yii^x ' somewhat diifers from the corresponding formula of the TaitL S. II, 5, 9, 5, ' a -^agne devan vaha suya^ ia. yag^ gataveda/i.' ^ For the anuvakya or invitatory prayer, and the ya^ya or oflfermg-prayer, see p. 135 note.&#160;<a class="footnote-backref" href="#fnref:p171-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>^ Viz. the two aghSras, or pourings (libations) of butter. The first Ubalion, which belongs to Pra^;?-apati, is made by the Adhvaryu, while seated north of the fire, immediately after the commencement of the pravara, in a continuous line from west to east, on the north part of the fire. The second libation (cf note on I, 4, 5, 3) is made by the Adhvaryu while standing on the south side, in the same way on the southern part of the fire. According to some authorities of the Black Ya^us ritual (quoted by Hillebrantit, Neu und VoUm. pp. 80, 86) the sacrificer pronounces the anumantrawas, 'For Pra^^^apati is this, not for me: thou art the mind of Pra^apati!' and 'Indra's voice (speech) art thou: enter into me with the voice, with Indra's power 1' over the two libations respectively.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>^ The sweeping of the fire is performed with the straw-band with which the fire-wood was tied together (Katy. Ill, 1, 13), and which is here compared with the lash of a whip. formed his heroic deed.' — 'Erect stood the cult;' cult, ^ While he pronounces this formula (and while the Hotr/ recites the formula of invitation to the gods, cf. note on I, 4, 2, 16) the Adhvaryu steps to the south side of the altar (and Ahavaniya fire) and in so doing must take care always to keep the left foot before the right (Katy. III. i, 16, 18) and not to touch the top of the prastara, ib. 17, schol. In returning (par. 5) to his former position he has to keep the right foot before the left. '^ With this and the succeeding formulas, the Adhvar)'u makes the second libation (cf. note on I, 4, 4, i). Before the butter is poured into the fire the sacrificer pronounces the dedicatory formula,&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>Om ! for Indra this, not for me !' ^ Ve//, in the formula, our author refers to vid, 'to know,' instead of to vi, 'to strive after, undertake.' ^ Cf. I, 3, 2, 2, and Taitt. S. II, 5, 11, 7-8. The second libation (aghara) has just been made Yith the ^uhu. [12] K&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>The same idea has been expressed above, I, 3, 2, i r.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-2">
+<p>Cf. Taitt. S. II, 5, II, 4: 'Mind and Speech (or Voice) were contending against one another.' ' I will carry the oblation to the gods !' said Speech. ' T (will carry it) to the gods I' said the Mind. They went to Pra^apati to question him. Pra^apaii said (to Speech), 'Thou art the handmaid (duti) of the mind, for what one thinks in one's mind that one speaks with one's speech.' [Speech replied], ' Then indeed they shall not offer to thee with speech !' For this reason they offer to Pra^apati with the mind; for Pra^apati, as it were, is the mind, &amp;c. ^ ' Tasmad apy atreyya yoshitainasvy etasyai hi yoshayai va-('0 devataya ete sambhfitd/^,' [ete laukika/z sarve garbha-^ sambhuta/z, Say.] — The Ka/zva text has, 'Tasmad api striyatreyyainasvity ahur etasya hi sa yoshaya devataya va.kix/i sambhuta iti' ['—for it is from that woman, from the goddess Speech, that he (Atri) originated'].&#160;<a class="footnote-backref" href="#fnref:p182-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>The Uotri, on concluding the invitation of the gods, sits down "with raised knees in the same place where he has been standing (see p. 95, note i), parts the sacrificial grass of the altar, and measures a span on the earth, with the text {Asv. I, 3, 22), 'Aditi is his mother, do not cut him off from the air. With the aid of&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>See p. 127, note i. ^ Thus our author. It should rather be 'May (he) worship the gods, he the wise, the considerate one.' ^ Cf. p. 115, note I.&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>Except the beginning, these formulas are entirely different from those given by ksv. S. I, 3, 23-24. ^ The ya^yas (oflfering-prayers) are the prayers which the Hoirt pronounces when the offerings are poured into the fire (this being done simultaneously with, or immediately after, the vausha/, 'may he carry it,' with which the ya^ya ends, is pronounced). At the chief oblations the offering-prayer is preceded by an anuvakya or pure'nuvakya (invitatory prayer) by which the gods are invited p come to the offering, and which ends with ' om.'&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>Narajawsa [' the hope or desire (sLsams^) of man (nara)'] is a mystical form of Agni, invoked chiefly in the Apri-hymns at animal sacrifices. ' Yatha sarve'pinara a sarvata// jamsanti tathavidhaya.' SSya/za. ^ See the legend I, 2, 3, i seq.&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-2">
+<p>This and the succeeding formulas also are entirely different from those given in Aj-v. S. I, 3, 27 seq. The 6"ahkhay. ^S". I, 6 (Hillebrandt, Neu und Vollm. p. 91) seems to coincide, to some extent, with those given by our author.&#160;<a class="footnote-backref" href="#fnref:p188-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-3">
+<p>The six spaces or wide expanses (urvi) are several times referred to in Vedic texts, but the conception seems to have been very vague. They arc generally supposed to include the space above, the space below, and the four quarters. In Rig-veda VI, 47, 3-5 it is stated that they have been measured ouL by Indra, and that outside of them there is no being (bhuvanam); and they are then enumerated thus: the expanse of the earth, the height (varshman, ? highest point or sphere) of the sky (div), the sap (piyusha) in the three elevations [? i. e. flowing, animating moisture, as rain, rivers, sap, &amp;c.], the atmosphere, the ocean (? ar«as, ? of light, air), and the sky (div). The enumeration of six objects in Atharva-veda II, 12, i seems to refer to the same conception: heaven and earth (dyavapr/thivi), the wide atmospheric region, the genius (fem.) of the field (kshetrasya patni), the far-strider (Sun, Light), the wide atmospheric region (uru-antariksham as before; cf. the double enumeration of div in the J^tk passage) ; and what has the Wind for its guardian (vatagopa). Cf. Weber, Ind. Stud. XIII, p. 164. -S'ahkh. Gnliyasutra I, 6, 4 gives heaven and earth, day and night, water and plants (St. Petersburg Dictionary s.v.). ^ According to the Kaushit. Br. VI, 10, Arvavasu was the Brahman of the gods. Weber, Ind. Stud. II, 306. ^ The Hotn's seat stands north of the north-west corner of the altar, the Ahavaniya and the Garhapatya fires being about equidistant from it towards south-east and south-west respectively.&#160;<a class="footnote-backref" href="#fnref:p188-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>^ Asv. I, 4, 10, and -S'ahkh. I, 6 give as belonging to the text of the mantra : yo agni?« hotaram avr/iha//, ' thou who hast chosen Agni for thy Hotr/;' the same reading is mentioned in Taitt. S. II, 5, 9, 5- ^ Thus Sayawa (asyasva= haste dharaya); ' schopfe ein (ladle in),' St. Petersburg Dictionary; ' pour into the fire,' Hillebrandt, p. 93.&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>See p. 20, note i. ^ The legend is intended to explain the origin and symbolical meaning of the call (ajravawa) of the Adhvaryu (viz. O jravaya! 'make listen !') and the response (pratyajrava;/a) of the Agnidhra (viz. astu jrausha/!).&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>The sacrifice is the seed (vi^^1) that produces heaven as its fruit. Saya«a.&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-3">
+<p>I. e. ' even as they pass on from hand to hand a pail (gha/a) filled with water when a tub is to be filled inside the house.' Saya«a.&#160;<a class="footnote-backref" href="#fnref:p192-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>samidho ya^a (pronounce the offering-prayer to the kindling-sticks)!' Katy. Ill, 2, 16.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>See IV, 2, 5, 7-8.&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-2">
+<p>(i) O j-rAvava (for a jravaya), the Adhvaryu's call ; (2) astu jrausha/, the Ap^nidhra's response; (3) (samidho) ya^j^-a, the Adhvaryu's summons to the Hotr;'; (4) ye ya^amahe, the begin-</p>
+<p>ning of the Hot/V's yiVya, or ofTering-prayer (see p. 135 note); (5) vausha/, concluding formula of the ya^ya. ^ For a^ravaya (cf. p. 131, note 2), i.e. 'bid (him, Agni, or them) hear!' but the author here makes i-ravaya the causative of sru (sru), 'to flow ;' hence a jravaya, 'make flow;' and astu jrausha/ [properly 'Yea, may he (or one) hear !'] he makes ' Yea, may it flow ! '&#160;<a class="footnote-backref" href="#fnref:p194-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>A fanciful etymology ofvasha/ from root vrz'sh, 'to rain;' for the true derivation of the word, see p. 88, note 2.</p>
+<p>^ I. e. an off"ering made with a view to the obtainment of some special wish (kamyesh/i).&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-2">
+<p>Thus (or 'they led it up to the udder of the cow') Saya«a explains udanayan. In his commentary on Taitt. S. I, 6, 11 he interprets the analogous udanaishit by 'he raises (or brings) the milk-pail;' where the St. Petersburg Dictionary apparently takes it in the sense of ' he led the calf away from the cow.' ^ In reality praya^a (from ya^, 'to sacrifice') has, of course, nothing to do with pra^aya (from ^i, 'to conquer').&#160;<a class="footnote-backref" href="#fnref:p195-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-1">
+<p>^ Cf. p. 118, note 3, The words 'Svaha Agnim' &amp;c. are pre-</p>
+<p>ceded by 'ye ya^amahe,' see before, p. 148, note 2. ^ After the Adhvaryu has performed the last fore-offering, he&#160;<a class="footnote-backref" href="#fnref:p203-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>^ Viz. as anumantra«a, or after-call, supplementary prayer, pronounced immediately after the oblation has been poured into the fire. According to Katy. Ill, 3, 5, a second anumantrawa has to be added each time, consisting of a single word, viz. ' brilliant,'&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-2">
+<p>respectable,' ' famous,' ' holy,' ' an eater of food ' [suppl. ' may I become'] respectively. Differently the Black Ya^us; cf. Hillebrandt, p. 96, note 6.&#160;<a class="footnote-backref" href="#fnref:p206-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-1">
+<p>^ ' Kaniya in nv ato dvishan dvishate 'ratiyati kim v etavanmatram upa^anita yathedam ito 'nyathasad iti.' The Ka«va MS. has, ' tad u vai devanam atathasa kaniya in nu tato dvishan dvishate 'ratiyed atha km tavanmatram. Te ho^'uh katham idam ito no 'nyatha syad iti.' ^ A/tyuta, literally ' not fallen,' hence invariable, indispensable is an epithet frequently applied to Agni's sacrificial cake; of. I, 4, 2, 16 ; I, 6, 2, 5.&#160;<a class="footnote-backref" href="#fnref:p208-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-2">
+<p>See p. 148, note 2. ^ In the devatanam avahanam or invitation of the deities, the last formula, addressed to the butter-drinking deities, is supposed to refer to the fore- and after-offerings. Cf. I, 4, 2, 16-17.&#160;<a class="footnote-backref" href="#fnref:p208-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>See I, 5, 3, 23.&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-1">
+<p>See I, 5, 3, 3. ^ Because he (? as lord of creatures) represents all the deities, and one cannot say ' he is such or such a one,' Sayawa. Cf. also 1,1, I, 12. ^ Yfipena yopayitva, literally 'having made it level by means of the yfipa/=yupenaX'/^/mdya, 'having covered it over with the yd pa,' Sayawa (cf. also on Rig-veda I, 104, 4). For other versions of the same myth, cf. Ait. Br. II, i ['they debarred them (ay op ay an, viz. the men and 7?/shis from the sacrificial knowledge) by means of the yftpa,' Haug]; Taitt. S. VI, 3, 4, 7;&#160;<a class="footnote-backref" href="#fnref:p211-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>to please.' The German ' einleuchten ' (St. Petersburg Dictionary) approaches more nearly to the original.</p>
+<p>[12] M&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>See I, 6, 4, 9. One would expect the Sannayya (to Indra) or the cake to Indra-Agni. The full-moon offering is sacred to Agni- Soma; and the nev-moon offering to Indra-Agni; see I, 8, 3, i seq.&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>See I, 3, 5, 10. ^ For these verses, the first of which begins ' Agni is the head of the sky,' seeVoi^. S. XIII, 14 and 15. ■'' That is, the ya^ya (offering-prayer) and pure'nuvakya (invitatory prayer) at the Svish/akr/t, or oblation to Agni, as the maker of good offering, at the end of the chief oblations. The two vira^ formulas are Rig-veda VII, i, 3 (Va^. XVII, 76 ; Taitt. S. IV, 6, 5, 4) preddho agne didihi, and Rig-veda VII, i, 18 (Taitt. S. IV, 3, 13, 6) imo agne. Cf. Ail. Br. I, 5. thy foe^!' The moment it reached the fire, it ^ See V, 5, 4, 2 seq., where the whole legend is repeated ; and Taitt. S. II, 4, 12, I. One of the objects of the Sautramam is the expiation of an immoderate consumption of Soma by a priest. '^ According to Taitt. S. II, 4, 12, i, also the fault committed by Tvash/r?' consisted in his faulty accentuation of the compound indra^atru in the formula. What he intended to say was that Agni, on drinking the Soma, should grow strong so as to be 'the foe (slayer) of Indra,' and the compound should therefore have been accented on the second member, viz. indra^atru (the foe of&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-1">
+<p>fuller, it fills itself out of this world ^ ; and when- ^ Preyuh, 'the gods &amp;c. that were in Vn'tra's mouth went out,' Sayawa; see preceding page, note i.&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-2">
+<p>'Yat saumyam nyaktam asa' ['yat saumyo nyanga asa,' Ka«va rec], 'what was imbued with Soma,' 'what had Soma inherent in it.' Cf. 'yat somasya nyaktam asa,' I, 7, i, r. ^ ' People say so when anybody eats much food.' Saya;/a.&#160;<a class="footnote-backref" href="#fnref:p219-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-3">
+<p>Seel, 6, 4, 15. ^ The nirvapanam, or taking out (literally throwing out) of (handfuls of) havis from the receptacle and putting it into the winnowing basket (or other vessels), does not apply to these two kinds of sacrifices. Cf. I, i, 2, 5 seq.&#160;<a class="footnote-backref" href="#fnref:p219-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-1">
+<p>Yatame va yatame va dve apnoti.' Saya»a supplies vast uni, 'objects.' The Kawva recension, on the other hand, reads, 'Yatame va yatame va dve devate apnoti.'&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>^ The two prayers of the low-voiced offering are muttered in a low voice ; but the ' Vausha/ ! ' at the end of the offering-prayer (as the 'Om!' at the end of the invitatory prayer) is uttered aloud. Hence the above symbolical explanation. ^ The same distinction is made in Rig-veda X, 90, lo, where it is stated that from the Purusha sprang the horse and what other animals with two rows of teeth (viz. the ass and mule, according to Saya«a) on the one hand, and cows, goats, and sheep on the other. In Taitt. II, 2, 6, 3, also the horse is mentioned along with man as belonging to the former class of living beings. Cf. also Taitt. V, I, 2, 6; Ath.-vedaV, 19, 2; 31, 3; Weber, Ind. Stud. X, 58.&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>^ Para&gt;^ paravata^, literally 'to the most distant distances,'&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-2">
+<p>zu den fernsten Fernen.' ^ Hirawyastupa, of the family of the Afigiras, is' the reputed author (or seer) of the hymns Rig-veda I, 31-35; IX, 4; 69. Of these, I, 32 and 33, which celebrate the exploits of Indra, seem to have been especially prized. ^ That is, as would seem, the benefactor, or the treasure (dh an ar(ipa, Sayawa) of the gods. Indra is the chief of the Vasus. Indra being so beneficent and important a personage, it was, according to Saya«a, worth Agni's while to stay with him. Possibly also a play on the word Vasu, and vas, ' to dwell,' is intended here.&#160;<a class="footnote-backref" href="#fnref:p227-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>Thus Sayawa ; but it probably means, ' he is sta}ing at a home, or at home (ama) to-day.'&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-2">
+<p>The identification of the Soma (plant and juice) with the moon already occurs in some of the hymns of the Rig-veda, all of which, however, probably belong to the later ones. According to the St. Petersburg Dictionary, the identification was probably sug-</p>
+<p>gested by the circumstance that indu, 'drop, spark,' applies both to the Soma and the moon. Rig-veda X, 85, 3 says that 'of that Soma which the priests know, no one ever eats.' ^ Viz. with the waters and plants (or, he stays at home). ^ It should be borne in mind that Soma is masculine in Sanskrit. ^ In Taitt. S. II, 5, 3, 2 seq. the corresponding story is applied directly to the Sannayya. In consequence of the struggle with Vr/tra, Indra lost his energy, which fell to the earth and produced plants and shrubs. He thereupon complained to Pra^apati, who bade the catde collect (sam-ni) it again by browsing the plants and shrubs. It was then milked out from them, and as the milk did not agree with Indra, it was boiled, and as it still did not satisfy Indra, it was mixed with sour milk.&#160;<a class="footnote-backref" href="#fnref:p228-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>Na mayi irayate, literally 'it does not stay in me' = na tish///ati, na satmyam bha^ate, Sayawa. The author here (as in I, 8, r, 17) connects, or confounds, the verb i-ri with ira, 'to cook, make done,' — hence, ' it does not boil in me ; ' the milk being warm, or, as it were, boiled, when it comes from the cow, see II, 2, 4, 15. Hence also boiled milk is mixed with the Soma.</p>
+<p>[12] N&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-1">
+<p>By the admixture of milk the Soma-juice loses its brownish colour, and is therefore apparently considered to produce the same effect in those who drink the mixture.&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-2">
+<p>The preparation of the sannayya, as it is now practised by priests in Western India, is thus described by Haug (Ait. Br. II, p.&#160;<a class="footnote-backref" href="#fnref:p230-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>Thus Taitt. S. II, 5, 5, i- ^ Atrantarewa ; atra vishaye antare«a madhye, Sayawa ; ? wiihm this our range of hearing ; or, in the course of the present ceremony.&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>See I, 6, 3, 17. ^ Viz. in the form of Soma, i. e. the moon, still shining in the heavens during the night preceding the new moon. ^ Who, as we saw, resides in the plants and waters at the time of new moon and consequently in the milk used for the Sannayya. If, however, one were to enter upon the fast (and hence on the sacrifice) previously to the new moon, he would be offering mere milk, not imbued with, and not liable to change into, Soma, and therefore unfit for the gods.&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>With this explanation of the disappearance of the moon may be compared the later notion of the sun and moon being swal-</p>
+<p>lowed by the demon Rahu, at the time of the eclipses. ^ Katy. IV, 2, 10 leaves it optional whether the libation of mixed&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="fifth-brahmajva.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Fifth Brahmajva">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Fifth Brahmajva
+</div>
+</div>
+</a>
+<a href="seventh-adhyaya-first-brahmaata.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Seventh Adhyaya. First Brahmaata">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Seventh Adhyaya. First Brahmaata
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
