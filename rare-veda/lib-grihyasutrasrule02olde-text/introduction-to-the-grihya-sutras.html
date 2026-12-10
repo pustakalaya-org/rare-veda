@@ -1,0 +1,1301 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda/rare-veda/lib-grihyasutrasrule02olde-text/introduction-to-the-grihya-sutras.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="introduction-to-the-grihya-sutra-of-gobhila.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3ee1278d74"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION TO THE GRIHYA-SUTRAS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-to-the-grihya-sutras_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRAS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Grihya-sutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grihya-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE GRIHYA-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRAS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-to-the-grihya-sutras.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRAS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-to-the-grihya-sutras_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-grihya-sutra-of-gobhila.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRA OF GOBHILA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-note-to-the-grihya-sutra-of-hiranyake5in.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. INTRODUCTORY NOTE TO THE GRIHYA-SUTRA OF HIRANYAKE5IN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-note-to-the-grihya-sutra-of-apastamba.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. INTRODUCTORY NOTE TO THE GRIHYA-SUTRA OF APASTAMBA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="synoptical-survey-of-the-contents-of-the-grihya-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYNOPTICAL SURVEY OF THE CONTENTS OF THE GRIHYA-SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-to-the-grihya-sutras_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-to-the-grihya-sutras">INTRODUCTION TO THE GRIHYA-SUTRAS<a class="headerlink" href="#introduction-to-the-grihya-sutras" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-to-the-grihya-sutras_1">INTRODUCTION TO THE GRIHYA-SUTRAS<a class="headerlink" href="#introduction-to-the-grihya-sutras_1" title="Permanent link">&para;</a></h2>
+<p>portant data which throw light on the development of the GWhya ritual during the oldest period of Hindu antiquity.</p>
+<p>it seems, no of the Grthya. There direct traces are, as of Vedic the most ancient portion literaceremonies of the most a number indeed that certain ture. important of those ceremonies are contemporaneous with earlier than the most ancient hymns of the Rigor even veda, as far as their fundamental elements and character are concerned, whatever their precise arrangement may have</p>
+<p>However, in the literature of the oldest period they been.</p>
+<p>ritual that</p>
+<p>It was another portion of the play no part. attracted the attention of the poets to whom we owe the deities of the Vedic hymns to Agni, Indra, and the other Olympus, viz. the offerings of the .Srauta-Ritual with their state the matter more far superior pomp, or, to precisely, among the offerings of the 5rauta-Ritual the Soma offerthe Soma thought, the the centred offering ing. poetry, and we may almost say the life of the Vasish^//as, of the Vii-vamitras, &amp;c., in whose families the poetry of the</p>
+<p>We may assume that the acts of its home. Rig-veda had extent and more</p>
+<p>Grzhya worship, being limited the ritual construction than the great Soma simpler their offerings, were not yet at that time, so far as they existed of the poetic texts, all, decked out with the reciting which we find later on connected with them, and which in of the Soma offering came used.</p>
+<p>early the case Probably they were celebrated in simple unadorned fashion say was making had what person the the offeruig doubtless limited to short, possibly prose formulas, so that remained from poetry of the ceremonies the these free</p>
+<p>We think that the above-mentioned families of priests</p>
+<p>Gr/hya-sutras, which character of the verses given the had to be repeated at the performance of the different ceremonies.justifiesus in making these conjectures. Some of these verses indeed are old Vedic verses, but we have no proof for the purposes of the Gr/hya that they were composed in which we find them ceremonies, and the connection</p>
+<p>Another portion the Rig-veda proves rather the contrary. of these verses and songs proves to have been composed indeed for the very Gnhya ceremonies for which they are</p>
+<p>\: but these verses are prescribed in the texts of the ritual more recent than the old parts of the Rig-veda.</p>
+<p>Part of them are found in the Rig-veda in a position which speaks for their more recent origin, others are not contained in the</p>
+<p>Many of these verses are found Rig-veda in the all. more recent Vedic Saw^hitas, especially in the Atharva-veda, a Sa?;«hita which may be regarded in the main as a treasure been finally have yet of Grzhya not verses others traced to any Vedic Sawhita, and we know them from the</p>
+<p>We may infer that, during the latter Gr/hya-sutras only. part of the Rig-veda period, ceremonies such as marriage and burial began to be decked out with poetry as had long been the case with the Soma offering.</p>
+<p>The principal collecand the sentences of marriage sentences ^ the for tion</p>
+<p>It is doubtful whether at the time of the Rig-veda the custom was established for the sacrificer to ketp burning constantly a sacred Grihya.</p>
+<p>fire besides the</p>
+<p>There is, as far as I know, no express mention of the Gr/hya three Aauta fires.</p>
+<p>it had then not yet come into is no proof that fire in the Rig-veda</p>
+<p>; but that</p>
+<p>Of the 6'rauta is the only one that mentioned, garhapatya fires the use.</p>
+<p>all three were known beyond a doubt.</p>
+<p>(Ludwig, Rig-veda, vol. though iii, in some of the passages cited the word garhapatya does not refer to p. 355 the garhapatya fire.)</p>
+<p>is clear that what we have here is not a hymn intended<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup></p>
+<p>^ are found in the tenth Ma;/^ala of the burial of the dead is known to be of later Rig-veda, which, for the most part, origin than the preceding portions of the collections I we look into the character of the verses, which these long of, we are composed additional Grihya songs shall find origin. A few remarks for assuming their early grounds about their metrical character will make this clear ^.</p>
+<p>There contrast between the early is no other metre in which the manifests of Vedic and periods literature itself later</p>
+<p>The Anush/ubh</p>
+<p>Anush/ubh-metre ^.</p>
+<p>the clearly syllables, which are divided sixteen hemistich consists by the caesura into two halves of eight syllables each. The rule the iambic ending halves has second of these (^^ -^ ^}, though this rule was not so strictly carried out in</p>
+<p>The iambic ending period s.</p>
+<p>in the the early as later also the rule in the older parts of the Veda for the close of first half, i.e. for the four syllables before the caesura ^ the We know that the as we certain later prosody, see of the</p>
+<p>Pi/akas late parts of Vedic in the</p>
+<p>Pali literature, not only epic poems, Buddhists, and the great later departs from the usage of the older period, but adopts i. e. the iambic ending of the directly contrary course, first is not allowed pada, which was formerly the all rule, it the prevailing ending is the anti-later, and instead</p>
+<p>It goes without saying that such a change spast (w described, cannot have usage, as the one just in metrical</p>
+<p>Compare &gt; Rig-veda X, 14-16, and several other hymns of the tenth book. the note at Aj-valayana-GrzTiya IV, 4. 6.<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">2</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">3</a></sup><sup id="fnref:p15-3"><a class="footnote-ref" href="#fn:p15-3">4</a></sup><sup id="fnref:p15-4"><a class="footnote-ref" href="#fn:p15-4">5</a></sup><sup id="fnref:p15-5"><a class="footnote-ref" href="#fn:p15-5">6</a></sup></p>
+<p>And accordingly a consideration taken place at one jump. of the Vedic texts reveals a transition period or rather a series of several transition periods between the old and the</p>
+<p>The every other first change new that standpoints. ending of the first pada is allowed by the side of the iambic</p>
+<p>The two forms of the ending, the one prevailing ending.</p>
+<p>later period in the earliest, and the one prevailing in the</p>
+<p>(^ - ^ ^) and the antispastic of the prosody, the iambic that occur most frequently in the</p>
+<p>^), are those termediate period, but besides them all other possible forms are allowed ^. This is precisely the stage of metrical development which the great Grihya. songs of the tenth Maw^^ala of the Rig-</p>
+<p>Let the veda have consider, instance, reached.</p>
+<p>for</p>
+<p>85, and sayings, X, marriage songs and the marriage see is at the end of the first pada. what kind of ending there Of the of this Sukta sixteen are first seventeen verses Anush/ubh metre (verse 14 is Trish/ubh); we have therefore thirty-two cases in which the metrical form of these syllables</p>
+<p>The quantity of the syllable immemust be investigated. diately preceding the caesura being a matter of indifference, we have not sixteen but only eight a priori possible combinations for the form of the last four syllables of the pada I give each of these forms below, adding each time in how many of the thirty-two cases it is used<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">7</a></sup> We see that all the possible combinations are actually represented in these thirty-two cases, and accordingly the metrical build of this Sukta shows that it belongs to a period to which only the latest songs of the Rig-veda collection can peculiarities of which may be referred, but the often in the Atharva-veda and in the verses scattered noticed throughout the Brahmawa literature ^. A hasty glance suffices to show that those verses of the ritual which do not appear</p>
+<p>Sa;«hitas, but the G;'zhya which are quoted in the GnTiya-sutras, are full length</p>
+<p>For instance, the seven Anush/ubh also in the same stage. verses which are quoted vSahkhayana-Grzhya I, 19, 5-</p>
+<p>^-^ give if we investigate them as we did us the following relations, those in Rig-veda X, 85 Thus even the small number of fourteen hemistichs enough to give us seven of the eight existing combinations, and no single one occurs at all often enough to allow us to it predominant. call Or we may take the saying that accompanies the perof the medha^anana on the new-born formance child. In the version of Aj-valayana ^ we have medhaw te deva/z Savitd w-llwmedha;« te Ai-vinau devau.</p>
+<p>the adopted of Gobhila ^ the version the school<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">8</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">9</a></sup></p>
+<p>different, but the metre is the context of the line first same te Mitravaruwau.</p>
+<p>medha;/^ Or the saying with which the pupil (brahmaMrin) has to lay a log of wood on the fire of the teacher ^</p>
+<p>Agnaye samidham aharsham taya tvam Agne vardhasva.</p>
+<p>in multiplying the number of There would be no object those here given are sufficient to prove our proexamples position, that the development of the Gr/hya in the rites form in which they are described to us in the Sutras, that especially their being accompanied with verses, which were to be recited by their performance, is later than the time of and rather with the oldest Vedic the poetry, coincides the Anush/ubh development period the transition lies between the old Vedic and the metre, a period which later Buddhistic and epic form. Besides the formulae intended to be recited during the performance of the various sacred acts, the Gr/hya-sutras verses, which second kind essentially contain differ metre from kind regard verses the viz.</p>
+<p>first and character, which here are inserted there ritualistic between the prose Sutras, and of which the subject-matter</p>
+<p>We shall have is similar to that of the surrounding prose.</p>
+<p>as they consider these are occasionally ya^;7agathas, let us go on looking for traces of at present called, later;</p>
+<p>ritual and the Grzhya.</p>
+<p>for the origin of Grihya.</p>
+<p>literature in the literature which precedes the Sutras. The Brahma;/a texts, which, as a whole, have for their subject-matter the Vaitanika ceremonies celebrated with the three holy fires, furnish evidence that the Grzhya. fire, together it, were with the holy acts accomplished in connection with</p>
+<p>The Aitareya-Brahma;/a ^ gives this also already known.<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">10</a></sup> fire the most usual name, the same name which is used for in the Sutras, grihya. agni, and describes a ceremony to be performed over this fire with expressions which agree exactly with the style of the</p>
+<p>Grz'hya-sutras ^ often find in the Brahma;/a texts also mention of the terminus use many times as technicus, which</p>
+<p>Gr/hya-sutras the term comprehensive the connected with offerings for Grihya. ritual, the word pakaya^/^a^.</p>
+<p>For instance, the 5atapatha</p>
+<p>Brahma;/a order designate the whole body of offerings, uses the expression offerings, those all</p>
+<p>Pakaya^was and that are the especially others. common to</p>
+<p>Pakaya^'-/7as mentioned in the Brahfind the</p>
+<p>The in connection with the myth of Manu. ma;/a texts</p>
+<p>Sa/z/hita"^ opposes the whole body of sacrifices Taittiriya</p>
+<p>The former belonged to the gods, who to the Pakaya^was. through heavenly world attained the the latter concerned Manu thus the goddess turned him.</p>
+<p>Ida. Similar remarks, bringing Manu or the goddess into</p>
+<p>Ida. relation with the to be found</p>
+<p>Pakaya^/'^as, are</p>
+<p>Taittiriya</p>
+<p>How-</p>
+<p>; Aitareya-Brihma;/a III, 40, Saw^hita VI,</p>
+<p>2, 5, 4 ever, in this case as in many others, the ^atapatha Brahma;^a contains the most detailed data, from which we see how the idea of Manu as the performer of Pakaya^was is connected with the history of the great deluge, out of which Manu</p>
+<p>We read in the 5atapatha Brahma;/a ^ alone was left.</p>
+<p>kawsena vish/ayanvarabdhaya riWig antata/^</p>
+<p>^aturgr/hitas a^yahutir tisra aindri//. prapadaw ^uhoti, &amp;c.<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">11</a></sup> ' Now the flood had carried away all these creatures, and</p>
+<p>Then Manu went about thus Manu was left there alone.</p>
+<p>And he singing praises and toiling, wishing for offspring.</p>
+<p>poured with</p>
+<p>Paka-sacrifice.</p>
+<p>there also sacrificed milk, whey, and curds the thickened butter, clarified told how the goddess I^a is then water as a libation.'</p>
+<p>I presume that the story of the arose out of this offering.</p>
+<p>offering made by Manu after the Pakaya^;7a the first the idea flood, stands certain correlation great fires through the three the introduction sacrificial</p>
+<p>; the original man</p>
+<p>Pururavas is the son of I(T^a Pururavas^ Manu, who brings</p>
+<p>I&lt;^a through offering, cannot his forth have made use of a form of offering which presupposes the existence of I^a, and which moreover is based on the triad</p>
+<p>; hence Manu's of the sacred fires introduced by Pururavas offering must have been</p>
+<p>Pakaya^?7a one read</p>
+<p>' All are performed</p>
+<p>Pakaya^;7as of the</p>
+<p>GrzTiya-sutras ^ without</p>
+<p>Ida..'</p>
+<p>in the Brahmawa There are other passages texts still already known offerings were showing that the</p>
+<p>Grzhya. I will mention a saying of Ya^;/avalkya's reported in the</p>
+<p>\: he would not allow that the daily ^atapatha Brahma//a ^ morning and evening offering was a common offering, but said that, in a certain measure, it w^as a Pakaya^;^a.</p>
+<p>Finally I would call attention to the offering prescribed in the last</p>
+<p>' who wishes book of the Satapatha Brihmawa^ for the man to him son should be born that a learned there stated that the preparation of the A^a butter)</p>
+<p>(clarified<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">12</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">13</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">14</a></sup></p>
+<p>performed by means of an described expression, upaghatam^, which often occurs in the Grzhya. Hterature in a technical sense. We thus see that the Brahma;/a books are acquainted with the Grthys. fire, and know about the Grthya offerings their permanent technical and and is not peculiarities later portions of the Brahma;^a works such as merely the the fourteenth book of the 6'atapatha Brahmawa, in which we meet with evidence this kind find also portions against the antiquity of which no objections can be raised. While therefore on the one hand the Brahma;/a texts prove the existence of the Gnhya ceremonial, we see on the other hand, and all by means of the Brahma;/a first literary treatment texts themselves, that this ritualistic subject-matter, as we in the Brahma/^as find themselves with regard</p>
+<p>6&gt;auta the cannot offerings, then have</p>
+<p>If there had existed.</p>
+<p>existed texts, similar to the Brahma;^a texts preserved to us, which treated of the Grzhya ritual, then, even supposing the texts themselves had disappeared, we should necessarily find traces of still</p>
+<p>He who will take the them in the Brahmawas and Sutras.</p>
+<p>Brahma;/a trouble the texts the collect scattered references to the then existing literature, will be astonished at the great mass of notices of this kind that are preserved nowhere but of Gr/hya traces</p>
+<p>Brahma;/as.</p>
+<p>find And ever existed, we should if such works had besides, be at a loss to understand the difference which the Hindus make between based the</p>
+<p>5rauta-sutras</p>
+<p>(reve-</p>
+<p>6"ruti lation), and the Gr/hya-sutras resting on Smrz'ti</p>
+<p>(tradition)</p>
+<p>The sacred Gr/hya acts are regarded as alone<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">15</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">16</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">17</a></sup> hidden, so that its existence can only be demonstrated reasoning 1.</p>
+<p>in another way But the Brahma;/a texts furnish us still the most decisive arguments to prove that there have been in Brahmawa form of the expositions</p>
+<p>Grihya.</p>
+<p>ritual and through they exceptionally scattered their contain which mass in which they treat subjects sections, later custom would have been treated the cording;</p>
+<p>appearance sporadic</p>
+<p>Precisely GrzTiya-sutras.</p>
+<p>this chapters the midst of expositions of a Grthya.</p>
+<p>totally to draw the contents leads conclusion that different in which literary compositions did not then these exist, would have occupied proper place chapters their a whole.</p>
+<p>Discussions questions integral parts Grihya. ritual are found in the Brahma;/a literature, naturally enough of various kinds which those appendices generally follow the exposition of the principal subject of</p>
+<p>Accordingly we in the eleventh the</p>
+<p>6"rauta find ritual.</p>
+<p>vSatapatha Brahma;^a ^, among book manifold of the the subjects previously treated, which make up additions principal contents of this book ^, an exposition of the the Upanayana, the solemn reception of the pupil by the teacher, who</p>
+<p>The way in which is to teach him the Veda. the chapter on the Upanayana is joined to the preceding is eminently it shows one, characteristic that is the merest accident which has brought about in that place the discussion of a subject connected with the</p>
+<p>Gr^Tiya ritual, and that a ceremony such as the Upanayana is properly not in its proper place in the midst of the literature of Brahmawa</p>
+<p>A dialogue (brahmodya) between Uddalaka and texts. Saukeya precedes the two talk of the Agnihotra and of</p>
+<p>(prayaj-^-itta) connected with that various expiations sacri-</p>
+<p>At the end Saukeya, filled with astonishment at the fice. wisdom of Uddalaka, declares that he wishes to come him bhagavantam), and pupil</p>
+<p>(upay^ni</p>
+<p>Uddalaka<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">18</a></sup> accepts him as his pupil.</p>
+<p>It is the telh'ng of this story and the decisive words upayani and upaninye which furnish for introducing the following section on the the occasion</p>
+<p>The subject is there treated Upanayana in the peculiar style which we need not style of the Brahmawa texts, a</p>
+<p>I shall only mention one point, viz. that characterize here.</p>
+<p>of the Upanayana description and explanation the into ceremony has been inserted one of those Slokas, such as we often find in the GrzTiya-sutras also, as a sort of ornamental<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">19</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">20</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">21</a></sup><sup id="fnref:p23-4"><a class="footnote-ref" href="#fn:p23-4">22</a></sup> Another Grzhya</p>
+<p>5atapatha Brahma^^a the section seems to have found its place there through a similar accidental kind of joining on preceding chapter as the above-mentioned passage.</p>
+<p>In XI, 5,5 a story of the battle the gods beat the Asuras of the gods and Asuras is told back by means of constantly larger Sattra celebrations and</p>
+<p>It seems conquer for themselves the world of heaven. me that the description of the great Sattras celebrated by is the occasion of the joining on of a section bethe gods</p>
+<p>' There ginning with the words ^ are five great sacrifices (mahaya^??as); they are great Sattras: the offering to Beings, offering to men, the the offering to the Fathers</p>
+<p>(i. e. the Manes), the offering to the Gods, the offering to the Brah-</p>
+<p>After this introduction follows an account of one of man.' the five great offerings, namely of the Brahmaya^;7a, i. e. of the daily Veda recitation (svadhyaya).</p>
+<p>The third Adhyaya in exactly the same of A.yvaliyana's Grzliya-siitra begins</p>
+<p>' Now (follow) the way with the sentence five sacrifices sacrifice to the Gods, the the to the Beings, the sacrifice sacrifice to the Brahman, the sacrifice to the Fathers, the sacrifice to men,' and then follows here also a discussion of the Brahmaya^/7a, which entirely analogous to that given in the 6"atapatha Brahmawa.</p>
+<p>Aj-valayana here does not content himself with describing the actual course ceremonies as is the rule in the Sutra texts</p>
+<p>; he undertakes, quite in the way of the Brahmawa texts, to explain their meaning<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">23</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">24</a></sup></p>
+<p>last sections of the 5atapatha Brahma//a, there is a in the rather long section, which also really belongs to the Grihya.</p>
+<p>' If a man wishes</p>
+<p>To quote from domain.</p>
+<p>this section^ that a learned son should be born to him, famous, a public man, a popular speaker, that he should know all theVedas, age, then, after having and that he should his full live prepared boiled rice with meat and butter, they should both eat, being fit to have offspring,' &amp;c. Then follows a description of an A^ya offering, after which the marital cohabitaperformed with formulas.</p>
+<p>This, certain tion however, is not the last of the acts through which the father possession of such a distinguished assures himself of the follow, which performed are son certain rites</p>
+<p>Ayushya ceremony and and the the birth after birth,</p>
+<p>These the Medhac^anana.</p>
+<p>are here prescribed for rites above-mentioned case where has the father the special</p>
+<p>; but the description wishes for the prosperity of his child agrees essentially with the description of the corresponding</p>
+<p>Gr/hya-sutras ^ which inculcated the are for all acts cases, without reference to a determined wish of the father.</p>
+<p>is a justifiable conjecture that, although certainly this does not apply to the whole of ceremonies described in the many and ceremonies portions these Gr/hya-sutras, in connection with them, &amp;c., were verses that were used rite or duty, but as the first developed, not as a universal special possession of individuals, who hoped to attain special goods and advantages by performing the ceremony in this way.</p>
+<p>such It was only that prescriptions think, later,<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">25</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">26</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">27</a></sup> assumed the character of universality, with which we find them propounded in the Grzliya-sutras.</p>
+<p>is scarcely necessary to go through the sections of the texts of other Vedic schools referring to the Grihya. ritual in the same way in which we have done it in the case of the</p>
+<p>The data which we have produced vSatapatha Brahmawa. from the great Brahma;za of the white Ya^ur-veda, will for our purpose, which to give an idea of sufficient in which the stage the literary treatment of the</p>
+<p>Grihya.</p>
+<p>As we see, there ritual stood during the Brahma;za period.</p>
+<p>but many of properly no were then the</p>
+<p>Grzhya. texts elements which we texts were the</p>
+<p>Grihya.</p>
+<p>find later either already formed or were in the process of formation.</p>
+<p>for the Gr/hya acts Most of the verses which are used far as they are not verses composed the oldest period for the Soma offering and transferred to the Grzhya ceremonies—bear</p>
+<p>Brahma;/a the formal imprint the fire and the ritual period</p>
+<p>; the domestic peculisacrificial arities of the Pakaya^;7as which were to be performed at were known descriptions of some such Pakaya^«as were</p>
+<p>; there were also already vSlokas which gave in given in prose metrical form explanations about certain points ofthe Grzhya ritual,just as we find in the Brahmawa texts analogous .Slokas referring to subjects connected with the vSrauta ritual. Thus was the next step which the literary development</p>
+<p>The took in the Sutra period prepared and rendered easy. more character which systematic the exposition the ritualistic discipline assumed in this period, necessarily led to the domain of the Grihya the taking of this step sacrifices was recognised and expounded second great principal part of the sacrifices alongside of the ritual vSrauta domain which was alone attended to in the earlier</p>
+<p>The</p>
+<p>Grzhya-sutras arose which period.</p>
+<p>according treat, to the expression of Ai-valayana in his first sentence, of the gr/hya«i' as distinguished from the vaitanikani, or, as vSankhayana of the pakaya^;7as,</p>
+<p>Paraskara says, or, as grzhyasthalipak^na;« karma.</p>
+<p>The the says,</p>
+<p>Similarly Gobhila</p>
+<p>\: gr/hyakarmam.</p>
+<p>their subject of course in exactly the Gr/hya-sutras treat</p>
+<p>6"rauta ritual had same style in which the sacrifices of the been treated by the vSrauta-sutraS; which they constantly assume to be known and which are the works of teachers of the same Vedic schools, and oftentimes even perhaps the</p>
+<p>Only certain differences in the works of the same authors. character of the two groups of texts are naturally conditioned on the one hand by the greater complexity of the sacrifices and the comparative the simplicity vSrauta sacrifices, on the other hand by the fact Gr/hya that the</p>
+<p>Brahmawa entirely based texts, 5rauta-sutras are which the same subjects were treated, while the</p>
+<p>Grz'hya-sutras, as we have seen, possessed such a foundation only for a very small portion of their contents. It goes without saying that the above-mentioned statement that the subjects treated of in the Gr/hya-sutras are Pakaya^?7as^ or GnTiyasthalipakas should not be pressed though nothing were utmost with the strictness, the Grzhya-sutras which does not come under treated</p>
+<p>First of all the term Sthalip^ka is too narrow, these heads.</p>
+<p>it does not include the offerings of sacrificial butter since</p>
+<p>But number ceremonies. which great constituted besides many ceremonies and observances are taught in the in any way be characterised Grzhya-sutras, which cannot all, only possessing some inner resemblance as sacrifices at of, or standing to the group of sacrifices there treated more or less close connection with them ^.</p>
+<p>The Sutra texts divide the Pakaya^;7as in various ways</p>
+<p>The are taken principal forms four or seven either</p>
+<p>I believe with Stenzler (see his translation of Aj-valayana, pp.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">28</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">29</a></sup><sup id="fnref:p27-3"><a class="footnote-ref" href="#fn:p27-3">30</a></sup><sup id="fnref:p27-4"><a class="footnote-ref" href="#fn:p27-4">31</a></sup><sup id="fnref:p27-5"><a class="footnote-ref" href="#fn:p27-5">32</a></sup> commonest of the division that into the four classes</p>
+<p>The hutas, ahutas, prahutas, praj-itas^.</p>
+<p>division into is doubtless occasioned by the division of the seven classes Havirya^;7as and of the Somaya^;^as, which also each innature of the clude seven the classes ^ for sacrifices question would hardly of itself have led to such a division. The seven classes taken up are either those given by Gau-<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">33</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">34</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">35</a></sup><sup id="fnref:p28-4"><a class="footnote-ref" href="#fn:p28-4">36</a></sup><sup id="fnref:p28-5"><a class="footnote-ref" href="#fn:p28-5">37</a></sup> which is assigned to a given chapter is not to be explained without assuming a certain arbitrariness on the part of the</p>
+<p>But, as a whole, we cannot fail to recognise in the author.</p>
+<p>agreement, arrangement texts of the different certain which we will here merely try to explain in its main traits the points of detail, which would complete what we here say, will occur of themselves to any one who looks at the texts themselves. The domestic life of the Hindus represents, so to speak, it is in a certain measure indifferent what circle, in which</p>
+<p>Two especially point selected the starting-point.</p>
+<p>one hand, the important epochs the are this life of the young Brahma^arin devoted period of studentship to the study of the Veda at the beginning of this period comes the ceremony of the Upanayana, at the end that of the Samavartana on the other hand, marriage</p>
+<p>(vivaha), which besides has a special importance for the Grzhya ritual, from the circumstance, that as a rule the cultus of the domestic sacrificial fire begins with marriage. One can just as well imagine an exposition of the GnTiya ritual, which proceeds from the description of the studentship to that of the marriage, as one which from the description of proceeds</p>
+<p>The Samavartana, the marriage to that of the studentship. which designates the end of the period studentship, gives the Hindu the right and the duty to found a household On the other hand, if the exposition begins with the of ceremonies marriage, there follows naturally the series to the birth of a child, and which are to be performed up for the young child, which finally lead then the ceremonies to the Upanayana and a description of the period of</p>
+<p>The of the</p>
+<p>Sutras studentship.</p>
+<p>Hira;/yakei-i-sutra alone, translations, follows the first of the two treated of in these orders mentioned ^</p>
+<p>; the other texts follow the other order,<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">38</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">39</a></sup></p>
+<p>Prof. Max which has been ah"eady described by</p>
+<p>Miiller almost thirty years ago, and we cannot do better than to</p>
+<p>' Then</p>
+<p>(i. e. after the marriage) give description ^ his follow the Sa;«skaras, the rites to be performed at the conception of a child, at various periods before his birth, at the the ceremony of naming the time his birth, child, carrying him out to see the sun, of feeding him, of cutting of investing him student, and and his hair, lastly handing him to a Guru, under whose care he to study say, to learn them by heart, the sacred writings, that is to and to perform all the offices of a BrahmaMrin, or religious student.'</p>
+<p>this way we rule, in the foreground in the find, as a group part the</p>
+<p>Grz'hya-sutras great of acts this first which accompany the domestic life from marriage to the studentship and the Samavartana of the child sprung from wedlock.</p>
+<p>find, however, inserted into the description, of these ceremonies, in various ways in the different Sutras, of a few ritualistic matters which we have the exposition not yet mentioned.</p>
+<p>the place description first the setting up of the sacred domestic fire, i. e. of the ceremony which in the domain of the Grihya. ritual corresponds</p>
+<p>The setting up of to the agnyadheya of the .Srauta ritual. the fire forms the necessary preliminary to all sacred acts the regular time for it is the wedding^, so that the fire used for the wedding acts accompanies the young couple to their home, and there forms the centre of their household wor-</p>
+<p>Accordingly in the Gn'hya-sutras the description of ship. the setting up of the fire stands, as a rule, at the beginning of the whole, not far from the description of the wedding. Next the introductory sections of the</p>
+<p>Grz'hya-sutras have to describe the type of the Grz'hya sacrifice, which universally available and recurs at all household ceremonies. This can be done in such a way that this type is described itself, without direct reference to a particular for sacrifice. This is the case in Paraskara, who in the first chapter of his</p>
+<p>History of Ancient Sanskrit Literature, p.</p>
+<p>204.<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">40</a></sup> Sutra describes the rites recurring at each sacrifice, and then</p>
+<p>' This holds good, whenever a remarks sacrifice ritual</p>
+<p>Similarly Awalayana, in one of the first chapters ofi*ered ^' of his work, enumerates the rites which are to be performed</p>
+<p>Other give a 'whenever he texts intends sacrificed'</p>
+<p>sacrifice by exempliof the Gr/hya general description it by one</p>
+<p>6"ankhayana^ chooses fying special sacrifice.</p>
+<p>the bridegroom sacrifice which has to this the for off"er, when a favourable answer has been granted to his wooing Gobhila^ gives at least the greater part of the rules in question a propos of the full moon and of the new moon sacri-</p>
+<p>Hira;^yakej-in^, who opens his account at the period of fice of the young</p>
+<p>Brahma;/a, the the studentship describes sacrificial type a propos of the Upanayana rite. The sacrifices which are to be offered daily at morning and at evening, those which are celebrated monthly on the full moon—the Gr/hya days of the new moon and of the copies of the Agnihotra and of the Dar^apurwamasa sacrifices—and, thirdly, the daily distribution of the Bali offercommonly along ceremonies described are ings these with what we have called the first great group of the Gnliya acts, immediately preceding or following the Vivaha.</p>
+<p>find, as a second group of sacred acts, a series if the man has founded his household, celebrations, which, are to be performed regularly at certain times of the year</p>
+<p>So the Sravana.</p>
+<p>sacrifice, which at the household fire.</p>
+<p>at the time when, on account the snakes offered couch danger from is necessary at the snakes, raised the end festival of the period the night.</p>
+<p>this</p>
+<p>\: the exchanging of the high couch descent is celebrated two</p>
+<p>Between the low couch these the ground. for offering on the full-moon festivals comes</p>
+<p>Pn'shataka the day of the month Aj-vayu^a it receives in the GrzTiya texts the place corresponding to that which actually belongs to</p>
+<p>I, 1,5:</p>
+<p>esha eva vidhir yatra kva/Jid dhoma/;.</p>
+<p>atha khalu yatra kva ^a hoshyant syat, &amp;c.</p>
+<p>I, 7-10.</p>
+<p>I, 6 seqq.</p>
+<p>As a rule ^ the acts we have it in the series of the festivals. just mentioned are followed, in accordance with the natural series, by the Ash/aka festivals, which are celebrated during the last months of the year. Alongside of these acts which are connected with fixed points of the year we</p>
+<p>Grzhya the various texts find an account of a of other ceremonies, which, in acseries cordance nature, have no with such fixed position their in the system of the</p>
+<p>Thus, for instance, the rites ritual. which of a piece of ground the choice build refer to a house rites conor to the building further, the itself</p>
+<p>In many texts nected with agriculture and cattle raising.</p>
+<p>together with this group also an account of acts find ceremonies, the the related fixed points year, which stand connection with the annual course Vedic study festival and the description of the opening of the closing festival of the school term, as well as a point which generally follows these descriptions, the rules as to the anadhyaya, i.e. as to the occasions which necessitate an in the study of the Veda for a longer or for intermission</p>
+<p>As a a shorter period.</p>
+<p>rule, the Grzhya-sutras bring the account of these things into the group of acts which refer to for the Adhyapana^ the household life of the Grzliastha first place among the the teaching of the Veda, held the rights and duties of the Brahma;/a who had completed his</p>
+<p>On the other hand these ceremonies can time at school. naturally also be considered as connected with the school life of the young Hindu, and accordingly they are placed division by Gobhila -, between the description that the Upanayana and that of the Samavartana. The sacred connected with and acts the burial the worship of the dead (the various kinds of 5'raddha rites) may be designated third group of the ceremonies which are described to us in the Gr/hya-sutras.</p>
+<p>Finally, a fourth group acts which comprises the connected with the are</p>
+<p>Among attainment particular</p>
+<p>(kamyani).</p>
+<p>the desires<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">41</a></sup> texts here translated we find a somewhat detailed account and</p>
+<p>Gobhila-sutra the ceremonies the these Khadira-Grzhya only These remarks cannot claim to give a complete outline of the contents and arrangement of the GrzTiya texts ; they only aim at giving an idea of the fundamental traits, which in each particular text are modified by manifold variations, but which nevertheless are to these variations as the rule is to the exceptions. We must now speak of the relations of the Grzliya-sfttras to the two other kinds of Sutra texts, with which they have so many points of contact</p>
+<p>5rauta-sutras and the the Dharma-sutras.</p>
+<p>of the excellent intro-</p>
+<p>Biihler, several places Prof.</p>
+<p>his translations of the ductions which he has prefixed to the that the Dharma-sutras, has attention called fact in which the Sutra texts of the same school stand relation</p>
+<p>Many to each other is very different different schools. schools possess a great corpus of Sutras, the parts of which</p>
+<p>This</p>
+<p>5rauta-sutra, the</p>
+<p>Grzhya-sutra, &amp;c.</p>
+<p>for the are</p>
+<p>Apastambiya school ^ the case with the its instance, into thirty Pra^nas, the contents of which Sutra is divided are divided as follows</p>
+<p>I-XXIV:</p>
+<p>5rauta-sutra.</p>
+<p>XXV</p>
+<p>Paribhashas, &amp;c.</p>
+<p>XXVI</p>
+<p>\: Mantras for the Grzhya-sutra.</p>
+<p>XXVII</p>
+<p>Gr/hya-sutra.</p>
+<p>XXVIII-XXIX</p>
+<p>\: Dharma-sutra.</p>
+<p>XXX</p>
+<p>5ulva-sutra.</p>
+<p>stand more</p>
+<p>Sutra texts other cases the single side by they not considered dependently are side the same of one and great work, but different parts above</p>
+<p>Dharma-sutras works.</p>
+<p>course the all which could be freed from the connection with the other their belonging extent, that even Sutra texts to such an to a distinct Vedic school may be doubtful.</p>
+<p>The contents<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">42</a></sup></p>
+<p>class of Sutras indeed have hardly any connection of this subdivisions and differences of the Vedic with the texts handed down there was no reason in the various schools why Brahmans, who studied various</p>
+<p>6"akhas of the Veda, should not learn the ordinances concerning law and morals they were formulated given these</p>
+<p>Sutras the</p>
+<p>The Gr/liya-siitras are not so independent of same texts.</p>
+<p>The differences of the Vedic close analogy the schools. between the ritual of the Grihya. acts and that sacrificial acts, and the consequent necessity of taking of the vSrauta account the of the</p>
+<p>6"rauta the exposition into ritual Gr/hya ritual, necessarily brought the G/^z'hya-sutras into and greater dependence on connection with closer into the 5rauta-sutras than in the case of the Dharma-sutras ^.</p>
+<p>ceremonies demanded But</p>
+<p>Gr/hya above the the all, knowledge of numerous Mantras, and accordingly as these Mantras were borrowed from the one or the other Mantra there followed</p>
+<p>Grzhya.</p>
+<p>text vSakha^, the case of the in question an intimate connection with the corresponding Mantra school ^.</p>
+<p>find accordingly as a general rule, each</p>
+<p>Gr/hya-sutra presupposes</p>
+<p>Vedic</p>
+<p>Sawhita, that whose</p>
+<p>Mantras and quotes only</p>
+<p>Pratikas their each presupposes besides</p>
+<p>Grz'hya-sutra previous that<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">43</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">44</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">45</a></sup></p>
+<p>through ritual which acquired the knowledge the study of the proper 5rauta-sutra ^ is not necessary to quote the numerous places where the Grzhya-sutras either to them by vSrauta-sutras, or point expressly refer to the even whole the same phrases often</p>
+<p>Sutras. repeating to quote one out of many places, the It will be sufficient in a way opening words of the Aj-valayana-Grzhya, which characterise this work as a second part of the .Srauta-sutra 'The based spreading</p>
+<p>(of the three sacred the rites</p>
+<p>; we shall declare the Grihya. rites ^.' fires) have been declared Thus it is not difficult to perceive the dependence of the Grzhya-sutras on the 5rauta-sutras</p>
+<p>; but there remains the much more question whether each particular difficult case both texts are to be regarded as by the same author, or whether the Grzhya-sutra is an appendix to the ^rauta-sutra composed by another author.</p>
+<p>Tradition accepts the one alternative for some Sutras for other Sutras it accepts thus in the domain of the Rig-veda literature the other; Ajvalayana and vSahkhayana are credited with the authorship of a 5rauta-sutra as well as of a GWhya-sutra</p>
+<p>; the same of Apastamba,</p>
+<p>Hira«yakej-in, and other authors.</p>
+<p>true On the authorship of the Grzhya-sutras other hand, the</p>
+<p>.S'rauta-sutras of Katyayana, La/yayana, which follow the Drahyaya«a,</p>
+<p>Katyayana,</p>
+<p>La/yayana, not ascribed and</p>
+<p>Khadira- Drahyiyawa,</p>
+<p>Gobhila, but</p>
+<p>Paraskara, karya..</p>
+<p>It seems to me that we should consider the testimony the second entirely trustworthy class tradition is very much of cases.</p>
+<p>Tradition inclined ascribe celebrated masters and heads of schools the origin of works which are acknowledged authorities in their schools, even</p>
+<p>But though not they are not the authors.</p>
+<p>likely that tradition should have made a mistake in the opposite</p>
+<p>&gt; In the domain of the Atharva-veda literature alone we find this relation</p>
+<p>; here the Aauta-sutra (the Vaitana-siitra) presupposes the GrAya-sutra reversed</p>
+<p>Prof. Garbe's preface to his edition of the Vaitana- (the Kau«ka-sutra).</p>
+<p>This relation is not extraordinary, considering the secondary sutra, vii. character of the Vaitana-sutra.<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">46</a></sup></p>
+<p>it should designate Paraskara as author direction, that e.g. when Katydyana himself was the author. We shall not be able to trust so implicitly to tradition it puts down the same author for the Gr/hya-sutra where as for the corresponding vSrauta-sutra the possibility that is so large that we have to treat them such data are false as doubtful so long as we have not discovered certain proofs</p>
+<p>At present, so far as I can see, we are of their correctness.</p>
+<p>in considering that such a proof has just as little justified been made as we are able to prove the opposite state of</p>
+<p>It is easy to find the many agreements in contents things. and expression which exist, for instance, between thcSrautaor between sutra and of 5aiikhayana, the</p>
+<p>Grz'hya-sutra</p>
+<p>But 5rauta-sutra and the Gr/hya-sutra of Ai'valayana ^. these agreements cannot be considered as sufficient proof that in each case the Gr/hya-sutra and the vSrauta-sutra are by the same author.</p>
+<p>Even if the author of the Gr/hya-sutra was not A^valayana or Sahkhayana in person, still he must have been at all events perfectly familiar with the works of fit his work to those teachers, and must have intended to theirs as closely as possible, so that agreements of this kind in no way astonish the other hand, if the can ^rauta-sutras and Gr/hya-sutras are read together, small the easy discover exposition, irregularities like, which might seem repetitions and such indicate</p>
+<p>But the irregularities of this kind which different authors. have been detected up to the present are scarcely of such<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">47</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">48</a></sup> a character as not to be easily ascribable to mistakes and carelessness such as even a careful author may be guilty of</p>
+<p>It seems to me then that in the course of a large work ^. until the discovery of further circumstances throwing light on the question of the identity of the authors of the 5rautas if we were to it would be premature and of the Grzhyas, in one direction or venture on a decision of this question the other.</p>
+<p>investigations have made perfectly clear Prof.</p>
+<p>Biihler's in which the GrzTiya-sutras and the Dharmathe relation in those cases, where we have to each other sutras stand texts of both kinds by the same</p>
+<p>In the case of school. the Gr/hya-sutra and the Dharma-sutra of the Apastambiyas he has proved ^ that both texts were the work of the a common same that the author according plan, short and because Grzhya-sutra terse possible, Apastamba had reserved for the Dharma-sutra a portion of the Grzhyathe subject-matter generally treated each of the two</p>
+<p>Besides are there references sutras. texts to the other which strengthen the proof of their being written by the same</p>
+<p>In the Sutra author.</p>
+<p>collection</p>
+<p>Here, Hirawyakei-in the things state different.</p>
+<p>find numerous discrepalso shown Prof. Biihler has ancies between the Grihya. and the Dharma-sutra, which took are owing while teacher the that this fact, of Apastamba with some Dharma-sutra that unessential</p>
+<p>Of the changes, he composed a GrzTiya-sutra of his own.</p>
+<p>same</p>
+<p>Baudh^yana, two the distinguished</p>
+<p>Sutras scholar, to whom we owe the remarks we have just men-</p>
+<p>Sacred Books the</p>
+<p>East, tioned, has treated the vol. xiv, p. xxxi. I believe that every reader who compares the two kinds of texts will notice that the frame within which the exposi-</p>
+<p>Dharma-sutras of the inclosed, essentially tion</p>
+<p>Cf. my remarks in the introduction to the ^'ankhayana-Grz'hya, vol. xxix,</p>
+<p>5, 6. ^ Sacred Books of the East, vol.</p>
+<p>ii, p. xiii seq.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">49</a></sup> broader one than in the case of the Grzliya-sutras. We have</p>
+<p>I think, the same phenomenon that may also be obhere, served, for instance, in the domain of the Buddhist Vinaya literature, where the exposition of the life of the community was at first given only in connection with the explanation of list of sins (Patimokkha) which was promulgated every the half month at the meetings of the spiritual brethren.</p>
+<p>It was till later that a more comprehensive exposition, touchnot ing all the sides of the life of the community was attempted^, which, on the one hand, no exposition longer limited itself to the points discussed in the Patimokkha, and which, in common with on the other hand, necessarily had much laid down</p>
+<p>The what was in the Patimokkha, relation of the Gr/hya-sutras and Dharma-sutras seems to me to be</p>
+<p>The</p>
+<p>Grz'hya-sutras begin to of a similar nature.</p>
+<p>treat of the events of the daily life of the household, but they do not yet undertake to exhaust the great mass of this subject-matter</p>
+<p>; on the contrary they confine themselves principally to the ritual or sacrificial side of household life, as is natural owing to their connection with the older ritualistic literature. Then the Dharma-sutras take an important step further rights and their purpose to describe the whole of the customs which civic, and public prevail private, life. They naturally among other things touch upon the ceremonies treated the GrzTiya-sutras, but they generally merely mention them and discuss the questions of law and custom which are connected with them, without undertaking to the way in which to go into the technical ordinances as these ceremonies are to be performed Only in a few cases do portions treated of in the domain of the Dharma-sutras happen coincide with portions treated of in the Gr/hya-sutras. Thus especially, apart from a few objects of less importance, the detailed rules for the behaviour of the Snataka and the rules for the interruptions ^ In the work which has Khandhaka as its general title and which has been transmitted to us in two parts, Mahavagga and Aullavagga. ^ Compare, for instance, the explanations concerning the Upanayana in the</p>
+<p>; Gautama 1) with the corresponding sections of Dharma-sutras (Apastamba I, the Gr/hya-sutras. of the Veda study (anadhyaya) are generally treated in an exactly similar way in the texts of the one and those the other category. We have spoken above of the metrical peculiarities of the Mantras quoted in the</p>
+<p>Grz'hya-sutras, the metre of which clearly proves what is indubitable from other reasons, that most, if not all, of these verses were composed at a perceptibly older period than the descriptions of the sacred acts in the midst of which they are inserted ^. A second kind of verses which are quoted in the Gr/hya-sutras must be carefully dis-</p>
+<p>It is doubtful whether there are any tinguished from these. to be found among them which the authors of the Sutras have themselves composed</p>
+<p>; but they were composed at a period decidedly more recent than those Mantras -, and they therepeculiarities which exhibit metrical are fore essentially</p>
+<p>The verses I mean are 51okas of ritual contents, different. which are quoted to confirm or to complete what is stated in the prose, and which are introduced by such expressions as tad apy ahu/2 'here they say also,' or tad api sloka/i<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">50</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">51</a></sup><sup id="fnref:p39-3"><a class="footnote-ref" href="#fn:p39-3">52</a></sup><sup id="fnref:p39-4"><a class="footnote-ref" href="#fn:p39-4">53</a></sup><sup id="fnref:p39-5"><a class="footnote-ref" href="#fn:p39-5">54</a></sup></p>
+<p>— , which, for instance, 51oka Pada for the later period ^ in the Nalopakhyana of the Mahabharata covers precisely all the cases, occurs in vSaiikhayana in thirty five-sixths is in about three quarters of cases out of thirty-nine, that</p>
+<p>; ^ankhayana has still twice the ending ^ - w — the cases ^ which in the Rig-veda, but which is the is forbidden rule prahuta// pitr/karma/m, uktva manby the later prosody</p>
+<p>It may be observed tra?;/ spmed that similar treatment of the vSloka metre appears also in the Rig-veda</p>
+<p>Here too the modern form of the Pratijakhya of ^aunaka. ending of the first pada dominates, although sometimes the old iambic form is preserved,</p>
+<p>II; 5 anta//pada;;zvivr/ttaya//, III, 6 anudattodaye puna//. It seems evident that we have in this vSloka form of the Sutra period, the last preparatory stage which the development this metre had before arrived traverse, it assumes in epic poetry</p>
+<p>; and the shape which it is to be that more hoped observations on exhaustive point this numerous being taken (account especially of the verses quoted throw the</p>
+<p>Dharma-siitras)</p>
+<p>important will light on the chronology of the literature of this period lying between the Vedas and the post-Vedic age. We add to these remarks on the vSlokas quoted the Gr/hya-sutras, that we come upon a number of passages in the midst of the prose of the</p>
+<p>Sutras, which without being in any way externally designated verses, have an unmistakable metrical character, being evidently verses which the authors of the</p>
+<p>Sutras found ready made, and which they used for their own aphorisms, either without changing them all, or with such slight changes that the original</p>
+<p>Thus we form remained clearly recognisable.</p>
+<p>read Aj'valayana (Gr/hya</p>
+<p>I, 6, 8), as a definition of the Rakshasa marriage hatva bhittva rudadbhyo jirshawi rudati;;/ ^ The few verses which are found in Gobhila preserve the same metrical standard as those quoted in ^"ankhayana it follows that in Gobhila IV, ajvatthad agnibhayaw bruyat, we cannot change briiyat in</p>
+<p>Jta., as Prof Knauer</p>
+<p>The supernumerary syllable of the first foot is unobjectionable, but proposes. the form of the second foot should not be touched. ^ Both passages are to be found in ^"ankhayana-G;7hya I, 10.</p>
+<p>the approximation these words the vSloka haret metre cannot escape attention, and is only necessary to make rudadbhya/^ and rudati;// change places in order</p>
+<p>Gobhila</p>
+<p>51oka the obtain hemistich.</p>
+<p>regular three hemistichs, which with</p>
+<p>2, 21-27 Sutras represent kva/tit) exactly conform one exception (na k-A. sopanatka/^</p>
+<p>II, 4, 2 gives also a hemito the laws of the 51oka metre. stich by slightly changing the order kz. vishama;n /^a^.</p>
+<p>Mahavr^Tcshan j-ma^anam kdi nadi.y Somewhat more remote from the original verses</p>
+<p>8. 9 na pravasann upavased the wording of the Sutras</p>
+<p>; we have the metrical ahu/^, patnya vrataw bhavatiti ity order in one of the 5Iokas quoted by 5ahkhayana (Grz'hya nopavasa/^ pravase syat patni dharayate vratam. II, 17) The verses which are thus either expressly quoted, or at any rate made use of by the authors of the Gr/hya-sutras, do not seem to be taken from connected metrical works any more than the ya^;7agathas quoted in the Brahma;^as; on literature, when in a period texts the contrary later to Manu's Code were composed, they evidently similar furnished these texts with some of their materials ^. Leaving out of consideration the Khadira-GrzTiya, which</p>
+<p>Gobhiliya-Grz'hya, and the is evidently a the recast</p>
+<p>Hira7/yake.yin, which based Sutra least part, on that of Apastamba ^, we are not in regard to the other of them Gr/hya texts one prove in a condition that borrowed often happens from that single the other. Sutras or whole rows of Sutras agree so exactly in different to chance this agreement cannot be ascribed texts that not— so least— enable but does this far tell to be looked upon which source the text the<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">55</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">56</a></sup> other, or whether they have a common source which has been lost. I will content myself with mentioning two such cases of agreement, in the one of which we can at least prove that a certain Sutra cannot originally spring from one of the texts in which we find it, while in the other case we are able by means of a possibly not too uncertain conjecture to reconstruct the opening Sutras of a lost Gr/Tiya-sutra. The description of the vr/shotsarga (i.e. of the setting a bull at liberty) agrees almost word for word in the Sutras vSaiikhayana</p>
+<p>Paraskara</p>
+<p>9), and the</p>
+<p>(III,</p>
+<p>(III^</p>
+<p>In wSankhayana we read Ka/Z/aka-Gr/hya. § 15: nabhyasthe^numantrayate mayobhur ity anuvaka- .feshe;/a. (' When the is in the midst of the cows, he recites bull over them</p>
+<p>&amp;c.," down to the end of</p>
+<p>" mayobhu/i!^ the texts the Anuvaka.') On the other hand in Paraskara we have</p>
+<p>\: nabhyastham abhimantrayate mayobhur ity anuvakai-eshe/za. (' When the bull in the midst of the cows, he recites over it the texts " mayobhu//, &amp;c.," down to the end of the Anuvaka.') The quotation mayobhu/^ if we refer it to the is clear,</p>
+<p>Hymn Rig-veda.</p>
+<p>which about stands the</p>
+<p>169, middle of an Anuvaka, begins with this word ^.</p>
+<p>the other hand in the V^^asaneyi is no Mantra</p>
+<p>Sa;//hita there beginning with Mayobhu/z</p>
+<p>; we find this word in the middle of the Mantra XVIII, 45, and there follow verses whose use at the vr/shotsarga would seem in part extremely strange. There can thus be no doubt that Paraskara here borrowed from a Sutra text belonging to the Rig-veda, a</p>
+<p>Pratika, which, when referred to the Va^asaneyi Samhlta, results in nonsense. The other passage which</p>
+<p>I wish to discuss here is Parais the beginning</p>
+<p>In the Taittiriya Sawhita (VII, 4, 17) mayobhu/^ of an Anuvaka the expression anuvakajeshe^^a would have no meaning if referred to this text.</p>
+<p>Paraskara, being just on the point of describskara 1, 4, 1-5. ing the marriage ritual, prefixes a few sentences, the position it is not very easy to understand. A general of which here all Pakaya^;7as—general remarks on the nature division of this looks very strange between of the place for sacrificing a discussion of the Arghya and marriage ceremonies. Now these same sentences are found almost word for word and with the same passing on to the marriage ritual in ^ahkhacases, we yana also (Gr/hya</p>
+<p>Here, as in other have the borrowing word for word of such portions of text from an older text, and, closely related to this phenomenon, the fact that the sentences in question are awkwardly woven into the context of the Grihya. where we read them, and are</p>
+<p>Unless we poorly connected with the surrounding parts. are much deceived; we have here a fragment from an older source inserted without connection and without change. would seem that this fragment was the beginning of the original work for the style and contents of these Sutras</p>
+<p>Thus, are peculiarly appropriate for the beginning.</p>
+<p>if this</p>
+<p>Grz'hya began conjecture that old with the right, lost main four classes, and division of all the Pakaya^;7as into then proceeded once the marriage</p>
+<p>Later, ritual.</p>
+<p>texts which we have, came when existence, the the into in this way an important part feeling evidently arose, that</p>
+<p>The supplementary of the matter had been overlooked. matter was then inserted before the old beginning, which<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">57</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0044.jpg" alt="Page 44 of the scan: a picture, a plate or a page with little text." loading="lazy" width="544" height="885">
+<figcaption><strong>Scan page 44.</strong> Page 44 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 13–44 of the <a href="https://archive.org/details/grihyasutrasrule02olde">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>Rig-veda X, 85. to be recited all at once, but that, as in a number of other cases in the Rig-veda,</p>
+<p>different points</p>
+<p>the the single verses or groups of verses were to be used</p>
+<p>Compare</p>
+<p>(or, in other cases, in the telling of a story). performance of a</p>
+<p>rite my paper, 'Akhyana-Hymnen im Rig-veda,' Zeitschrift derDeutschen Morgenliindischen Gesellschaft, vol. xxxix, p. 83.—Many verses of Rig-veda X, 85 occur again in the fourteenth book of the Atharva-veda.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Compare my Hymnen des Rig-veda, vol.</p>
+<p>i (Prolegomena), pp. 265 seq. ^ Compare the account of the historical development of some of the Vedic&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>Das altindische Akhyana,' Zeitschrift metres which I have given in my paper, der Deutschen Morgenliindischen Gesellschaft, vol. xxxvii, and my Hymnen des Rig-veda, vol.</p>
+<p>i, pp. 26 seqq.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-3">
+<p>The TrishAibh and Cagati offer a much less promising material for investigation, because, so far as can now be made out, the departures from the old type begin at a later period than in the case of the Anush/ubh.&#160;<a class="footnote-backref" href="#fnref:p15-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-4">
+<p>Compare Max Miiller's introduction to his E; glish</p>
+<p>translation of the Rig-</p>
+<p>i, pp. cxiv seq. veda, vol.&#160;<a class="footnote-backref" href="#fnref:p15-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-5">
+<p>To demonstrate this, I have given in my last-quoted paper, p. 62, statistics</p>
+<p>in the former the with regard to the two hymns, Rig-veda I, 10 and VIII, 8</p>
+<p>in twenty out of twenty-four cases, in iambic ending of the</p>
+<p>first pada obtains the latter in forty-two out of forty-six cases.&#160;<a class="footnote-backref" href="#fnref:p15-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Compare the statistics as to the frequency of the different metrical forms at the</p>
+<p>p. 63 of my above-quoted</p>
+<p>paper, and Hymnen des ending of the</p>
+<p>first pada,</p>
+<p>in the same paper, p. 65 seq., to Rig-veda, vol.</p>
+<p>I have endeavoured</p>
+<p>i, p. 28. make it seem probable that this was the stage of prosody prevailing during the government of the two Kuru kings Parikshit and G^aname^aya.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>For instance, in the verses Avhich occur in the well-known story of 6'unaAjepa (Aitareya-Brahmawa VII, 13 seq.).&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>Arvalayana-GriTiya I, ^ Mantra-Brahmawa I, 5, 9;</p>
+<p>of. Gobhila-Gr^Tiya II,</p>
+<p>7, 21.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Aj-valayana-Gr/hya I,</p>
+<p>in the Mantra-Brahmawa</p>
+<p>In Faraskara and only the first hemistich has the Anush/ubh form. ^ Aitareya-Brahmawa VIII,</p>
+<p>etya grelian pajZ'ad gr^Tiyasyagner upa-</p>
+<p>10, 9&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Some of the places in which the St. Petersburg dictionary sees names of the Grihya fire in Brahmawa texts are erroneous or doubtful.</p>
+<p>Taittiriya Sawhita</p>
+<p>not grzhya</p>
+<p>but gahya</p>
+<p>Aupasana, V, 5, 9,</p>
+<p>is to be</p>
+<p>read.</p>
+<p>i'atapatha Brahma«a XII, 3, 5, 5, seems not to</p>
+<p>Following the</p>
+<p>refer to a</p>
+<p>sacrificial</p>
+<p>fire.</p>
+<p>of aupasana and sabhya maintained</p>
+<p>under the identity</p>
+<p>the dictionary heading aupasana, one might be tempted in a place like ^'atapatha Brahmawa</p>
+<p>2, 3 to refer the words ya esha sabhayam agnik to the domestic fire. II, 3, A different fire is however really meant (Katyayana-^rauta-sutra IV, 9, 20). ^ ^aiikhayana I,</p>
+<p>\: pakaya^«an vyakhyasyama/«</p>
+<p>I, 5, i=Paraskara 1,4,</p>
+<p>^atvara// pakaya^^v/a liuto^huta/z prahuta/; prajita</p>
+<p>iti.</p>
+<p>2, 10</p>
+<p>\: sarvan ya_f;7an ... ye Aa pakaya^vla ye /('etare.</p>
+<p>\: sarvewa vai ya^lena deva/i suvargaw lokam ayan, pakaya^'-fena Manur a^ramyat, &amp;c.</p>
+<p>is that of Prof. Max Midler (India, what</p>
+<p>The translation</p>
+<p>I, 6 seq. can</p>
+<p>it teach us?</p>
+<p>p. 135 seq.).&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>according to the rule of the should be performed</p>
+<p>Sthalipaka (pot-boiling),' and the way in which the offering</p>
+<p>is to</p>
+<p>It is true that, as far as I know, passages expressly stating this with regard to Pururavas have not yet been pointed out in the Brahma«a texts</p>
+<p>; but the words in ^atapatha Brahmawa XI, 5,</p>
+<p>i, 14-17, and even in Rig-veda X, 95, 18 stand in close connection to this prominent characteristic of Pururavas</p>
+<p>in the later texts. ^ .Sankhayana I, 10, 5.</p>
+<p>II, 3,</p>
+<p>i, 21.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>XIV, 9, 4,&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>8 = BrzTiadarawyaka VI, 4, 19 (Sacred Books of the East, vol.</p>
+<p>Grzliya-sawgraha</p>
+<p>I, 114</p>
+<p>p. 220).</p>
+<p>for the expression sthalipakavr^'ta which is here used, and which has a technical force in the Gr^hya literature.&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>smarta,' and when</p>
+<p>raised with what</p>
+<p>the question</p>
+<p>right they can be considered as a duty resting on the</p>
+<p>sacrificer alongside of the ^rauta</p>
+<p>acts, the answer</p>
+<p>is given that they too are</p>
+<p>a ^akh^ based on</p>
+<p>of the Veda, but</p>
+<p>this ^akha</p>
+<p>that&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>See GrzTiya-sawgraha</p>
+<p>I, iii. 112.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>The G;-zhya-svitra of Baudhayana is called Smarta-sutra in the best known MS. of this work (Sacred Books of the East, vol.</p>
+<p>xiv, p. xxx).&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Max Miiller, History of Ancient Sanskrit Literature, pp. 94-96. ^-atapatha Brahma;/a XI, 5, 4. Max Miiller, History of Ancient Sanskrit Literature, p. 359.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Here a 51oka amplification of the prose exposition ^. also sung,' says the Brahma/za</p>
+<p>hastam adhaya dakshi;^am</p>
+<p>a/^aryo garbhi bhavati</p>
+<p>sa ^yate</p>
+<p>savitrya saha brihma^/a/?*.</p>
+<p>trztiyasya;;^ From</p>
+<p>passage we</p>
+<p>see, on</p>
+<p>one</p>
+<p>hand,</p>
+<p>that</p>
+<p>the</p>
+<p>the</p>
+<p>this composition</p>
+<p>of such</p>
+<p>explaining</p>
+<p>certain</p>
+<p>isolated ^</p>
+<p>vSlokas</p>
+<p>of the Gr/hya</p>
+<p>ritual goes back</p>
+<p>quite an</p>
+<p>early points</p>
+<p>on the other hand, we</p>
+<p>to assume</p>
+<p>are compelled period that the 5"lokas of this kind which are quoted in the Grzhya-sutras differ nevertheless from the analogous vSlokas of the early period, or at any rate that the old</p>
+<p>6'lokas must have undergone a change which modernized</p>
+<p>their structure^ so</p>
+<p>for the metre of as to be received into the Gr/hya-sutras</p>
+<p>vSloka just quoted, which has the antispast before the the</p>
+<p>its two</p>
+<p>halves,- and which has even a caesura in</p>
+<p>neither of double iambus before the caesura in one half, is decidedly of an older type than the one peculiar to the ^lokas quoted in the Grzliya-sutras ^ This is also the way in which Sayawa understands the matter</p>
+<p>; he makes the following remark</p>
+<p>\: taw hopaninya ity upanayanasya prastutatvat taddharma asmin brahma^e niriipyante.</p>
+<p>Cf. above, p. xiv; below, p. xxxv.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Sect.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>2 of the chapter quoted.&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-4">
+<p>The teacher becomes pregnant by laying his right hand (on the pupil for</p>
+<p>(i.e. the pupil) is born as a Brahma«a the Upanayana); on</p>
+<p>the third day he along with the Savitri (which is repeated to him on that day).'</p>
+<p>It is not likely that verses of this kind are taken from more comprehensive and connected metrical texts.</p>
+<p>Cf. on this point below, p. xxxv.&#160;<a class="footnote-backref" href="#fnref:p23-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>In that he recites the RiksiS,, he thereby satiates the gods</p>
+<p>with</p>
+<p>oblations</p>
+<p>milk, in</p>
+<p>that (he</p>
+<p>recites) the Ya^us, with oblations of ghee,'</p>
+<p>plain that the mode of exposition adopted by Ajvalayana in this passage, which</p>
+<p>from</p>
+<p>the</p>
+<p>usual</p>
+<p>Sutra</p>
+<p>different</p>
+<p>finds</p>
+<p>style,</p>
+<p>its explanation</p>
+<p>in the supposition that</p>
+<p>exceptionally</p>
+<p>this</p>
+<p>before him case</p>
+<p>the</p>
+<p>author of</p>
+<p>had</p>
+<p>the</p>
+<p>Grzhya-sutra Brahmawa text, which he could take as his model, whether that text was the 5atapatha itself or another similar text. Among the extremely various prescriptions which we find&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>.Satapatha Brahmawa XI, 5, 6,&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>^atapatha Brahma«a XIV, 9, 4, 17 = Briha.d Arawyaka VI, 4, 18 i^Sacred Books of the East, vol. xv, p. 219 seq.).</p>
+<p>Cf. Prof. Max Miiller's notes to the passage quoted from the Brihad Araw-</p>
+<p>I must mention in this connection a point touched upon by Prof. Miiller, yaka.</p>
+<p>viz. that A^valayana, Grihya.</p>
+<p>p. 222, note</p>
+<p>i, expressly calls loc.</p>
+<p>cit.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>the text in which the Puwsavana and</p>
+<p>similar ceremonies are&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>the Upanishad</p>
+<p>the Upanishad which A.fvalayana had</p>
+<p>in mind</p>
+<p>is probable that treated. treated these riles not as a duty to which all were bound,</p>
+<p>but as a secret that</p>
+<p>This follows from the character of assured the realisation of certain wishes. the Upanishads, which did not form a part of the Vedic course which all had to study, but rather contained a secret doctrine intended for the few.&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>seq.) that</p>
+<p>It seems to me that the expression paka&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>boiled offering.' pakaya^/la means</p>
+<p>in the word sthalipaka in this connection cannot be otherwise taken than</p>
+<p>Prof. Max Miiller (History of Ancient</p>
+<p>Sanskrit</p>
+<p>Literature, V' pot-boiling').&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-3">
+<p>a small sacrifice,' p. 203), following Hindu authorities, explains Pakaya^;1a as</p>
+<p>The definition of La/yayana may be also or, more probably,&#160;<a class="footnote-backref" href="#fnref:p27-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-4">
+<p>a good sacrifice.'</p>
+<p>\: pakaya^wa ity a^akshata ekagnau ya^;7an. here quoted (IV, 9, 2)&#160;<a class="footnote-backref" href="#fnref:p27-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-5">
+<p>Compare, for instance, the account of the ceremonies which are to be performed for the journey of the newly-married pair to their new home, .Sankhayana- Grihya I, 15, or the observances to which the Snataka is bound, Gobhila III, 5,</p>
+<p>According to the rule .Sankhayana I, 12, 13 we</p>
+<p>are, however, to suppose a sacrifice in many ceremonies where there does not seem to be any.&#160;<a class="footnote-backref" href="#fnref:p27-5" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>The seven kinds of Pakaya^/7as, tama VIII, 15 ^</p>
+<p>viz. the Ash/aka, the Parva/^a (Sthalipaka, offered on the new and full moon</p>
+<p>oblations, the</p>
+<p>the</p>
+<p>funeral</p>
+<p>Srkva.m, the</p>
+<p>days),</p>
+<p>iTaitri, and the Ai-vayu^i.' Agrah^ya;/!, the</p>
+<p>else the seven classes are established as follows, the fourfold division&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Huta, Prahuta, Ahuta (sic, being utilised to some extent*</p>
+<p>sacrifice, the not Ahuta), the spit-ox</p>
+<p>Bali offering, the re-</p>
+<p>the Ash/ak^</p>
+<p>the Agrah^ya;/a descent (on</p>
+<p>day),</p>
+<p>sacrifice.' According to the account of Prof. Biahler ^, the exposition of Baudhayana, who</p>
+<p>division, keeps closely</p>
+<p>gives</p>
+<p>this</p>
+<p>For the the course which</p>
+<p>rest, however, the</p>
+<p>prescribes.</p>
+<p>I am acquainted do not Grz'hya texts with which</p>
+<p>follow any of these</p>
+<p>divisions, and</p>
+<p>easily accounted</p>
+<p>this</p>
+<p>for, we consider the</p>
+<p>artificial character of these classifications, which are undertaken merely for the sake of having a com-</p>
+<p>On the contrary, as a whole plete scheme of the sacrifices. the texts give an arrangement which is based on the nature</p>
+<p>In many instances we of the</p>
+<p>ceremonies they describe. find considerable variations between the</p>
+<p>texts of the</p>
+<p>different schools</p>
+<p>often enough,</p>
+<p>given</p>
+<p>text, the place&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>6ankhayana</p>
+<p>10, 7; Paraskara</p>
+<p>Doubtless</p>
+<p>Prof.</p>
+<p>Biihler right in finding the same division mentioned also Vasish/Zza XXVI, 10 (Sacred Books of the East, vol. xiv, p. 128).</p>
+<p>A^fvalayana (I,</p>
+<p>i, 2) mentions only three of the four classes. ^ In La/yayana (V, 4, 22-24) ^^^ the sacrifices are divided into seven Havirya^/Ja-sawsthas and into seven Soma-sawsthas, so that the Pakaya^^/as do not</p>
+<p>class of their own form a</p>
+<p>; they</p>
+<p>are strangely brought</p>
+<p>in as the</p>
+<p>last of the</p>
+<p>Cf. Indische Studien, X, 325. Havirya^/las. ^ Sacred Books of the East, vol.</p>
+<p>ii, p.</p>
+<p>214.&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-4">
+<p>Baudhayana</p>
+<p>G;7'hya-sutra, quoted by</p>
+<p>Biihler, Sacred Books of the</p>
+<p>East,</p>
+<p>cf Saya^a's Commentary on Aitareya-Brahma;;a</p>
+<p>p. xxxi vol. xiv,</p>
+<p>III, 40, (p. 296 of Aufrecht's edition).&#160;<a class="footnote-backref" href="#fnref:p28-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-5">
+<p>Sacred Books of the East, vol. xiv, p. xxxii.&#160;<a class="footnote-backref" href="#fnref:p28-5" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Hira;/yakennsays: samavritta a&gt;^aryakulan matapitarau bibhr/yat, tabhyam anu^«ato bharyam upayaXV^/'et.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>The same may be said with regard</p>
+<p>to two other Grihya texts which also belong to the black Ya^ir-veda, the Manava and the Ka///aka.</p>
+<p>See Jolly, Das</p>
+<p>; Von Ikadke, Dharmasutra</p>
+<p>des Vish;m und das Ka/Z^akagr/hyasiitra, Zeitschrift der Deutschen Morgenlaiid. Gesellschaft, vol. xxxvi, p. 445.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>See, for instance, Paraskara I,</p>
+<p>\: avasathyadhanaw darakale.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Not ill .Sankhayaija, who describes the Ash/akas before these sacrifices.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Gobhila IV, 5 seq.</p>
+<p>; Khad. IV,</p>
+<p>seq. Biihler, Sacred Books of the East, vol.</p>
+<p>ii, pp. xi seq.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Professor Jolly in his article on the Dharma-sutra of Vish«u, p- 71, note i,</p>
+<p>in the eyes of Hindu commentators also points out that</p>
+<p>the Dharma-sutras differ from the Grzhya-sutras in that the former contain rather the</p>
+<p>universal rules, while the</p>
+<p>latter contain the</p>
+<p>rules peculiar to</p>
+<p>individual</p>
+<p>schools. Weber, Indische Literaturgeschichte,</p>
+<p>2. Aufl., S. 296.</p>
+<p>It seems as though the choice of the Mantras which were to be prescribed for the Grzhya ceremonies had often been intentionally made so as to comprise as many Mantras as possible occurring in the Mantra-6'akha, which served as foundation to the Gr/hya texts in question.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>When Govindasvamin (quoted by</p>
+<p>Biihler, Sacred Books of the East, vol. xiv, p. xiii) designates the Gr/hyajastra«i as sarvadhikara«i, this should not be</p>
+<p>is true the Grzhya understood literally.</p>
+<p>acts are the same for</p>
+<p>In general</p>
+<p>the Vedic schools,</p>
+<p>but the Mantras</p>
+<p>to be used the</p>
+<p>disciples</p>
+<p>all</p>
+<p>in connection with them differ.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>In the introduction to Gobhila I have treated of the special case where a Grzhya-sutra, besides being connected with one of the great Sawhitas,</p>
+<p>is connected also with a Grzhya-sawhita of its own, so to speak, with a collection of the Mantras to be used at the GrzTiya acts.&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Uktani vaitanikani, grihyhii vakshyama^.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>The parallel passages from the</p>
+<p>.Srauta-sutra and the G^-zTiya-sutra of the&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Ueber</p>
+<p>in Dr. Von Bradke's interesting paper, Manavas are brought together das Manava-G;7hya-sutra,' Zeitschrift der Deutschen Morgenland. Gesellschaft, vol. xxxvi, p. 451. ^ For</p>
+<p>this reason I cannot accept the reasoning through which Prof. Biihler (Sacred Books of the East, vol.</p>
+<p>ii, p. xiv) attempts to prove the identity of the author of the 6'rauta-sutra and of the Dharma-sutra of the Apastambiya school. Biihler seems to assume that the repetition of the same Sutra, and of the same irregular grammatical form in the .^rauta-sutra and in the Dharma-siitra, must either be purely accidental, or, if this is impossible, that</p>
+<p>it proves the</p>
+<p>identity</p>
+<p>But there remains a third possible explanation, that the two of the authors. texts are by different authors, one of whom knows and imitates the style of the other.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Sacred Books of the East, vol.</p>
+<p>ii, p. xxiii seq.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>here there are also ^'lokas,' and other similar phrases ^ We called attention above (p. xix) to the fact that a verse of this kind occurs</p>
+<p>in one</p>
+<p>of the</p>
+<p>Grz'hya chapters</p>
+<p>of the 5atapatha</p>
+<p>metre</p>
+<p>Brahma;/a,</p>
+<p>corresponding</p>
+<p>the</p>
+<p>On the other hand, peculiarities of the older literary style. the verses appearing in the Gr/hya-sutras</p>
+<p>differ only in a few cases from the standard of the later .Sloka prosody, as we have</p>
+<p>in the Mahabh^rata and</p>
+<p>the</p>
+<p>laws Manu.</p>
+<p>Deutschen</p>
+<p>the</p>
+<p>der</p>
+<p>Morgenland.</p>
+<p>Zeitschrift</p>
+<p>I have</p>
+<p>xxxvii,</p>
+<p>given Gesellschaft,</p>
+<p>vol.</p>
+<p>tables</p>
+<p>for the verses</p>
+<p>in question out</p>
+<p>of the 6"ankhayana-Gr/hya, and these tables show that the characteristic ending of the first&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>We do not mean to deny that among these verses too a few of especially modem appearance are to be found;</p>
+<p>is tme of the verses which Dr.</p>
+<p>e.g. this Von Bradke has quoted from the Manava-Gr/hya</p>
+<p>(Zeitschrift der</p>
+<p>II, 14, 34 Deutschen Morgenland. Gesellschaft, vol. xxxvi, p. 429).&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-3">
+<p>Let me here</p>
+<p>refer to the</p>
+<p>fact that one of these verses (Ajvalayana-GrzTiya IV, 7,</p>
+<p>16) concludes with the words,&#160;<a class="footnote-backref" href="#fnref:p39-3" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-4">
+<p>thus said .Saunaka.'&#160;<a class="footnote-backref" href="#fnref:p39-4" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-5">
+<p>Ajvalayana-Grzliya I,</p>
+<p>3, 10 designates such a verse as ya^«agatha.&#160;<a class="footnote-backref" href="#fnref:p39-5" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>The text has:</p>
+<p>nadijf kz. vishama«i kx mahav;7'kshan j-maj^ana;;/ k7i.</p>
+<p>ii. We do not mean to imply anything as</p>
+<p>Cf. Indische Studien, XV,</p>
+<p>As regards the metrical portions of other Sutra texts than the GrzTiya-sutras. some</p>
+<p>Baudhayana-Dharma-sutra,</p>
+<p>Biihler (Sacred</p>
+<p>quoted</p>
+<p>Prof.</p>
+<p>verses</p>
+<p>the Books of the East, vol. xiv, p. xli) has shown that they are actually borrowed from a metrical treatise on the Sacred Law.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Cf. Prof. BUhler's remarks, Sacred Books of the East, vol.</p>
+<p>ii, p. xxiii.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>then naturally, as</p>
+<p>is to be seen in our texts, joins on rather strangely and abruptly to these newly-added portions.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="introduction-to-the-grihya-sutra-of-gobhila.html" class="md-footer__link md-footer__link--next" aria-label="Next: INTRODUCTION TO THE GRIHYA-SUTRA OF GOBHILA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INTRODUCTION TO THE GRIHYA-SUTRA OF GOBHILA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
